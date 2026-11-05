@@ -1,0 +1,4956 @@
+# The Right Question — Index
+
+> Generated from `data/`. Do not edit by hand; run `node tools/build.mjs`.
+
+## Contents
+
+- **Skeptics & atheists**
+  - [1. There is no absolute truth.](#1-there-is-no-absolute-truth)
+  - [2. Faith is believing without evidence.](#2-faith-is-believing-without-evidence)
+  - [3. I only believe what science can prove.](#3-i-only-believe-what-science-can-prove)
+  - [4. If everything needs a cause, who created God?](#4-if-everything-needs-a-cause-who-created-god)
+  - [5. If God exists, why is there so much evil and suffering?](#5-if-god-exists-why-is-there-so-much-evil-and-suffering)
+  - [6. You don't believe in Zeus or Thor. I just go one god further.](#6-you-dont-believe-in-zeus-or-thor-i-just-go-one-god-further)
+  - [7. You're only a Christian because you were born in Spain.](#7-youre-only-a-christian-because-you-were-born-in-spain)
+  - [8. Religion has caused most of the wars in history.](#8-religion-has-caused-most-of-the-wars-in-history)
+  - [9. Can God make a rock so heavy He cannot lift it?](#9-can-god-make-a-rock-so-heavy-he-cannot-lift-it)
+  - [10. I don't need God to be a good person.](#10-i-dont-need-god-to-be-a-good-person)
+  - [11. If God exists, why doesn't He just show Himself? Then I'd believe.](#11-if-god-exists-why-doesnt-he-just-show-himself-then-id-believe)
+  - [12. Religion is a crutch. You believe because you want it to be true.](#12-religion-is-a-crutch-you-believe-because-you-want-it-to-be-true)
+  - [13. Physics shows the universe can come from nothing. No God needed.](#13-physics-shows-the-universe-can-come-from-nothing-no-god-needed)
+  - [14. Morality is just a product of evolution.](#14-morality-is-just-a-product-of-evolution)
+  - [15. God is just a way to fill the gaps that science hasn't explained yet.](#15-god-is-just-a-way-to-fill-the-gaps-that-science-hasnt-explained-yet)
+  - [16. Evolution has disproved God.](#16-evolution-has-disproved-god)
+  - [17. Atheism is just a lack of belief. I don't have to prove anything.](#17-atheism-is-just-a-lack-of-belief-i-dont-have-to-prove-anything)
+  - [18. Believing in God is like believing in the Flying Spaghetti Monster.](#18-believing-in-god-is-like-believing-in-the-flying-spaghetti-monster)
+  - [19. Why does God allow earthquakes and children with cancer?](#19-why-does-god-allow-earthquakes-and-children-with-cancer)
+  - [20. Extraordinary claims require extraordinary evidence.](#20-extraordinary-claims-require-extraordinary-evidence)
+  - [21. Prayer doesn't work. Studies have proved it.](#21-prayer-doesnt-work-studies-have-proved-it)
+  - [22. The Bible is an old book. We've moved on.](#22-the-bible-is-an-old-book-weve-moved-on)
+  - [23. I don't really care whether God exists. It doesn't affect my life.](#23-i-dont-really-care-whether-god-exists-it-doesnt-affect-my-life)
+- **Culture & ethics**
+  - [24. Who are you to judge? Jesus said "do not judge".](#24-who-are-you-to-judge-jesus-said-do-not-judge)
+  - [25. You're intolerant.](#25-youre-intolerant)
+  - [26. Abortion: my body, my choice.](#26-abortion-my-body-my-choice)
+  - [27. What about pregnancy from rape?](#27-what-about-pregnancy-from-rape)
+  - [28. Gender is a social construct. I am whatever I feel I am.](#28-gender-is-a-social-construct-i-am-whatever-i-feel-i-am)
+  - [29. Love is love. Why oppose same-sex marriage?](#29-love-is-love-why-oppose-same-sex-marriage)
+  - [30. Jesus never said anything about homosexuality.](#30-jesus-never-said-anything-about-homosexuality)
+  - [31. Christianity oppresses women.](#31-christianity-oppresses-women)
+  - [32. The church is full of hypocrites.](#32-the-church-is-full-of-hypocrites)
+  - [33. Euthanasia: my life, my choice. It's compassion.](#33-euthanasia-my-life-my-choice-its-compassion)
+  - [34. Life has no built-in meaning. It means whatever you decide.](#34-life-has-no-built-in-meaning-it-means-whatever-you-decide)
+  - [35. What about the Inquisition? Look what Christians did.](#35-what-about-the-inquisition-look-what-christians-did)
+  - [36. The Church has always been against science. Look at Galileo.](#36-the-church-has-always-been-against-science-look-at-galileo)
+  - [37. That may be true for you, but not for me.](#37-that-may-be-true-for-you-but-not-for-me)
+  - [38. Religion should be private. Keep it out of politics and schools.](#38-religion-should-be-private-keep-it-out-of-politics-and-schools)
+  - [39. Humans are just animals.](#39-humans-are-just-animals)
+  - [40. If we love each other, why should we wait until marriage?](#40-if-we-love-each-other-why-should-we-wait-until-marriage)
+  - [41. Christianity is just a list of rules. It takes all the fun out of life.](#41-christianity-is-just-a-list-of-rules-it-takes-all-the-fun-out-of-life)
+  - [42. Christianity is a white Western religion, imposed by colonisers.](#42-christianity-is-a-white-western-religion-imposed-by-colonisers)
+  - [43. The Church only wants your money.](#43-the-church-only-wants-your-money)
+- **The Bible & Jesus**
+  - [44. The Bible has been translated and changed so many times, we can't know what it said.](#44-the-bible-has-been-translated-and-changed-so-many-times-we-cant-know-what-it-said)
+  - [45. Jesus never existed.](#45-jesus-never-existed)
+  - [46. The Bible is full of contradictions.](#46-the-bible-is-full-of-contradictions)
+  - [47. The Bible supports slavery.](#47-the-bible-supports-slavery)
+  - [48. The God of the Old Testament is a moral monster.](#48-the-god-of-the-old-testament-is-a-moral-monster)
+  - [49. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?](#49-all-religions-are-basically-the-same-isnt-it-arrogant-to-say-jesus-is-the-only-way)
+  - [50. Jesus never claimed to be God. That was invented later.](#50-jesus-never-claimed-to-be-god-that-was-invented-later)
+  - [51. Dead people don't rise. The resurrection is impossible.](#51-dead-people-dont-rise-the-resurrection-is-impossible)
+  - [52. Jesus is a copy of Horus, Mithras and other pagan gods.](#52-jesus-is-a-copy-of-horus-mithras-and-other-pagan-gods)
+  - [53. Do you really believe in a talking snake and a world made in six days?](#53-do-you-really-believe-in-a-talking-snake-and-a-world-made-in-six-days)
+  - [54. Constantine chose which books went into the Bible at the Council of Nicaea.](#54-constantine-chose-which-books-went-into-the-bible-at-the-council-of-nicaea)
+  - [55. The Gospels are anonymous, written decades later by people who never met Jesus.](#55-the-gospels-are-anonymous-written-decades-later-by-people-who-never-met-jesus)
+  - [56. Paul invented Christianity. Jesus was just a Jewish teacher.](#56-paul-invented-christianity-jesus-was-just-a-jewish-teacher)
+  - [57. The Bible was written by men.](#57-the-bible-was-written-by-men)
+- **Salvation & the gospel**
+  - [58. How can a loving God send people to hell?](#58-how-can-a-loving-god-send-people-to-hell)
+  - [59. I'm a good person. If there is a God, He'll let me in.](#59-im-a-good-person-if-there-is-a-god-hell-let-me-in)
+  - [60. What about people who never heard of Jesus? Do they go to hell?](#60-what-about-people-who-never-heard-of-jesus-do-they-go-to-hell)
+  - [61. It's arrogant to say Jesus is the only way.](#61-its-arrogant-to-say-jesus-is-the-only-way)
+  - [62. So a murderer can repent on his deathbed and go to heaven? That's unfair.](#62-so-a-murderer-can-repent-on-his-deathbed-and-go-to-heaven-thats-unfair)
+- **Spiritual, not religious**
+  - [63. I'm spiritual, but not religious.](#63-im-spiritual-but-not-religious)
+  - [64. I believe in reincarnation and karma. What goes around comes around.](#64-i-believe-in-reincarnation-and-karma-what-goes-around-comes-around)
+- **Believers' doubts**
+  - [65. I have doubts. Maybe I'm not a real Christian.](#65-i-have-doubts-maybe-im-not-a-real-christian)
+  - [66. I pray and feel nothing. Maybe God isn't there.](#66-i-pray-and-feel-nothing-maybe-god-isnt-there)
+  - [67. How can I know I'm really saved?](#67-how-can-i-know-im-really-saved)
+- **Muslims**
+  - [68. The Bible has been corrupted.](#68-the-bible-has-been-corrupted)
+  - [69. How can God be three? 1 + 1 + 1 = 3.](#69-how-can-god-be-three-1-1-1-3)
+  - [70. Show me where Jesus said "I am God, worship me".](#70-show-me-where-jesus-said-i-am-god-worship-me)
+  - [71. Jesus was not crucified. It only appeared so (Qur'an 4:157).](#71-jesus-was-not-crucified-it-only-appeared-so-quran-4157)
+  - [72. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.](#72-the-bible-foretells-muhammad-the-prophet-like-moses-and-the-comforter-jesus-promised)
+  - [73. No one can produce a chapter like the Qur'an. That proves it is from God.](#73-no-one-can-produce-a-chapter-like-the-quran-that-proves-it-is-from-god)
+- **Jehovah's Witnesses**
+  - [74. Jesus is a created being. John 1:1 says "the Word was a god".](#74-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
+  - [75. The Governing Body is God's channel, the "faithful and discreet slave".](#75-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
+  - [76. The holy spirit is God's active force, not a person.](#76-the-holy-spirit-is-gods-active-force-not-a-person)
+  - [77. Jesus is Michael the archangel.](#77-jesus-is-michael-the-archangel)
+- **Latter-day Saints**
+  - [78. Pray about the Book of Mormon, and God will confirm it with a feeling.](#78-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
+  - [79. As man now is, God once was; as God now is, man may become.](#79-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
+  - [80. The church fell into total apostasy and needed to be restored.](#80-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
+  - [81. The Book of Mormon is the true history of ancient America.](#81-the-book-of-mormon-is-the-true-history-of-ancient-america)
+- **Catholics**
+  - [82. Where does the Bible teach "sola Scriptura"?](#82-where-does-the-bible-teach-sola-scriptura)
+  - [83. The Catholic Church gave you the Bible.](#83-the-catholic-church-gave-you-the-bible)
+  - [84. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#84-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
+  - [85. James 2:24 says we are justified by works, not by faith alone.](#85-james-224-says-we-are-justified-by-works-not-by-faith-alone)
+  - [86. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#86-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
+- [Moves glossary](#moves-glossary)
+
+## Skeptics & atheists
+
+### 1. There is no absolute truth.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Self-refuting
+
+**Ask first**
+
+- Is that statement absolutely true?
+- Do you mean there is no truth, or that we cannot be certain of it?
+
+**Assumptions they may be making**
+
+- That the statement itself is exempt from its own rule.
+- That uncertainty about truth means there is no truth.
+- That truth is a matter of preference, like taste in food.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: There is no absolute truth."]
+  N1["You: Is that absolutely true?"]
+  N2a["If… Yes: then at least one absolute truth exists, and the claim is false."]
+  N2b["If… No: then it is just an opinion, and I have no reason to accept it."]
+  N3(["Landing: Truth exists. The real question is not whether, but which claims are true."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+```
+
+**Answers**
+
+- **Short** (Santi). The sentence refutes itself. If it is absolutely true, it is false. If it is not, it is optional. Either way, it cannot do the work it is meant to do.
+- **Gentle** (Santi). Distinguish *truth* from *certainty*. We can be humble about what we know while still holding that some things are simply the case. "The Holocaust was evil" is not a preference. Most people who say "there is no truth" mean "I am wary of people who claim too much." That is a fair concern, and we can share it.
+- **Augustine of Hippo**, _The City of God_, XI, 26 (paraphrase). Against the skeptics of his day, Augustine argued: even if I am mistaken, I exist, because someone who does not exist cannot be mistaken ("si fallor, sum"). Doubt itself proves that some things are certainly true.
+- **G. K. Chesterton**, _Orthodoxy_, ch. 3 (paraphrase). Chesterton saw that the modern sceptic doubts everything, including the reason he doubts with. He called the chapter "The Suicide of Thought": a mind that attacks its own authority ends up unable to say anything at all.
+- **Frank Turek**, _I Don't Have Enough Faith to Be an Atheist_, ch. 1 (paraphrase). Geisler and Turek call it the "Road Runner tactic". Like the cartoon coyote who runs off a cliff and only falls when he looks down, a self-defeating claim has nothing under it. Turn it on itself: "Is that true?"
+
+**If they reply…**
+
+- «You're just playing with words.» → I am taking your words seriously. If a sentence cannot survive being applied to itself, it was never a good guide.
+- «Science shows everything is relative.» → Relativity in physics is about motion and measurement, not truth. Einstein's theory is about what stays the same for every observer: the laws of physics and the speed of light.
+
+**Further reading**
+
+- _Tactics_ (Greg Koukl): The "suicide" tactic: claims that defeat themselves.
+- _The City of God_, XI, 26 (Augustine of Hippo)
+
+**Scripture & references:** John 18:37-38 · John 14:6
+
+**See also:** That may be true for you, but not for me. · You're intolerant. · Who are you to judge? Jesus said "do not judge".
+
+---
+
+### 2. Faith is believing without evidence.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
+
+**Ask first**
+
+- Where did you get that definition of faith?
+- Do you mean Christian faith, or faith in general?
+
+**Assumptions they may be making**
+
+- That faith and reason are opposites.
+- That the Bible defines faith as blind belief.
+- That the skeptic believes nothing on trust.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Faith is believing without evidence."]
+  N1["You: Whose definition is that? Is it the Bible's?"]
+  N2["They: It's what everyone means by faith."]
+  N3["You: When you board a plane, do you have faith in the pilot? Is that blind?"]
+  N4(["Landing: Biblical faith is trust based on evidence, not a substitute for it."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). That is a definition from critics, not from the Bible. In Scripture, faith (*pistis*) means trust: confidence placed in someone who has proven reliable. John says his Gospel was written "so that you may believe" (John 20:31), which means evidence is offered for faith.
+- **Paul's wager** (Santi). Paul stakes everything on a historical fact: "If Christ has not been raised, your faith is futile" (1 Cor 15:17). No blind faith would hand its critics a way to falsify it. Christianity does.
+- **C. S. Lewis**, _Mere Christianity_, Book III, ch. 11 (exact quote). «Faith, in the sense in which I am here using the word, is the art of holding on to things your reason has once accepted, in spite of your changing moods.»
+- **Anselm of Canterbury**, _Proslogion_, ch. 1 (exact quote). _For Anselm faith is where thinking starts, not where it stops. He first called the book "Faith seeking understanding"._ «For I do not seek to understand in order to believe, but I believe in order to understand.»
+- **Alvin Plantinga**, _Warranted Christian Belief_ (paraphrase). Plantinga argues that belief in God can be rational without being inferred from arguments, as belief in other minds or in the past is. And if God exists, it is likely He made us able to know Him directly. So whether faith is rational cannot be settled without asking whether it is true.
+
+**If they reply…**
+
+- «But Hebrews 11:1 says faith is about things not seen.» → Not seen is not the same as without evidence. I have not seen my great-grandparents, but I have good reason to think they existed. Hebrews 11 is full of people who trusted God because of what He had already done.
+- «Then why call it faith and not knowledge?» → Because it is trust in a person, not just a fact. I can know my wife is faithful and still need to trust her. Faith adds commitment to evidence; it does not replace it.
+
+**Further reading**
+
+- _Mere Christianity_, Book III, ch. 11 (C. S. Lewis): "Faith".
+- _Letters to a Skeptic on Religious Matters_ (Jaime Balmes)
+
+**Scripture & references:** John 20:30-31 · 1 Corinthians 15:14-17 · Acts 17:31 · Luke 1:1-4
+
+**See also:** I only believe what science can prove. · I have doubts. Maybe I'm not a real Christian. · Religion is a crutch. You believe because you want it to be true. · Extraordinary claims require extraordinary evidence.
+
+---
+
+### 3. I only believe what science can prove.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Self-refuting, Just the facts
+
+**Ask first**
+
+- Can science prove that statement?
+- Do you believe your mind is reliable? Can you prove that scientifically?
+
+**Assumptions they may be making**
+
+- That science is the only source of knowledge (scientism).
+- That science and faith have been enemies.
+- That logic, mathematics and ethics are "scientific".
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I only believe what science can prove."]
+  N1["You: Which experiment proved that sentence?"]
+  N2["They: ...None, it's a principle."]
+  N3["You: Then by your own rule you shouldn't believe it."]
+  N4(["Landing: Science is a superb tool, but it rests on philosophical assumptions it cannot itself prove."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The claim "only science gives knowledge" is not a scientific claim. It is philosophy, and it fails its own test. Science also assumes things it cannot prove: that nature is orderly, that our reasoning is reliable, that honesty in reporting data matters.
+- **History** (Santi). Modern science was born largely among believers who expected an orderly universe because a rational God made it: Kepler, Boyle, Newton, Faraday, Maxwell. The Big Bang theory was first proposed by a Catholic priest, Georges Lemaître. The conflict story is a myth of the 19th century, not a finding of history.
+- **John Lennox**, _God's Undertaker_ (paraphrase). Lennox points out that "only science gives knowledge" is not a statement of science but a statement about science. It cannot be tested scientifically, so by its own rule it cannot be known.
+
+**If they reply…**
+
+- «Science is the most reliable method we have.» → For physical questions, yes, and I love it. But "is it wrong to torture children?" and "do other minds exist?" are not answered in a lab, and you are sure of both.
+- «Other ways of knowing are just opinions.» → Then so is your claim, because it is not a scientific result. Logic, mathematics, memory and testimony are ways of knowing that science itself depends on.
+
+**Facts & sources**
+
+- Georges Lemaître, Belgian priest and physicist, proposed the expanding-universe "primeval atom" hypothesis in 1927-1931. — _Lemaître, Annales de la Société Scientifique de Bruxelles (1927)_
+- The "conflict thesis" was popularised by J. W. Draper (1874) and A. D. White (1896); historians of science now largely reject it. — _R. Numbers (ed.), Galileo Goes to Jail and Other Myths about Science and Religion (2009)_
+
+**Further reading**
+
+- _God's Undertaker_ (John Lennox)
+- _Where the Conflict Really Lies_ (Alvin Plantinga)
+- _Stealing from God_ (Frank Turek): Chapters on Reason and Science
+
+**Scripture & references:** Psalm 19:1 · Romans 1:20
+
+**See also:** The Church has always been against science. Look at Galileo. · God is just a way to fill the gaps that science hasn't explained yet. · Evolution has disproved God.
+
+---
+
+### 4. If everything needs a cause, who created God?
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror
+
+**Ask first**
+
+- Who said everything needs a cause?
+- Do you mean everything, or everything that begins to exist?
+
+**Assumptions they may be making**
+
+- That the argument says "everything has a cause" (it says: whatever begins to exist).
+- That God is one more thing inside the universe.
+- That the atheist needs no uncaused starting point.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Who created God?"]
+  N1["You: What do you mean by 'God'?"]
+  N2["They: The being Christians say made everything."]
+  N3["You: An uncreated being. So you're asking: who created the uncreated one?"]
+  N4(["Landing: Every worldview ends in something uncaused. The question is which candidate fits best: a universe that began, or an eternal mind."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The question is a category mistake, like asking "Who is the bachelor's wife?" The classic argument does not say everything has a cause. It says whatever *begins* to exist has a cause. God, by definition, did not begin.
+- **Mirror** (Santi). You also need a stopping point: either the universe, a multiverse, or the laws of physics are uncaused. So we both believe in something eternal and uncaused. The universe had a beginning (Big Bang cosmology points that way), so it is a poor candidate. An eternal, personal cause is a better one.
+- **Thomas Aquinas**, _Summa Theologiae_, I, q. 2, a. 3 (second way) (exact quote). «Now in efficient causes it is not possible to go on to infinity... Therefore it is necessary to admit a first efficient cause, to which everyone gives the name of God.»
+- **William Lane Craig**, _On Guard_ (paraphrase). Craig's reply: the argument never says "everything has a cause", only "whatever begins to exist has a cause". God, being eternal, did not begin. And to recognise that an explanation is the best one, you do not need an explanation of the explanation.
+- **Augustine of Hippo**, _Confessions_, XI, 12-13 (paraphrase). _On a nearby question: what was God doing before He made the world?_ Augustine records a joking answer, that God was preparing hell for people who pry into such things, and refuses to give it. His serious answer: time is itself part of creation. There was no "before" in which God sat waiting, because God made time along with the world.
+
+**If they reply…**
+
+- «Then why can't the universe be eternal?» → Good question. The evidence points the other way: the expansion of the universe and the second law of thermodynamics suggest a beginning. Something that begins needs a cause; something eternal does not.
+- «You just defined God to win the argument.» → Every explanation must stop somewhere, with something that is not caused by something else. The only question is whether that stopping point is a mind or blind matter. Let us compare them.
+
+**Further reading**
+
+- _Reasonable Faith_, ch. 3 (William Lane Craig): The kalam argument in full.
+- _On Guard_ (William Lane Craig)
+- _Handbook of Christian Apologetics_, ch. 3 (Peter Kreeft)
+- _Answering Atheism: How to Make the Case for God with Logic and Charity_ (Trent Horn): The case for a cause of the universe
+
+**Scripture & references:** Psalm 90:2 · John 1:1-3 · Genesis 1:1
+
+**See also:** Physics shows the universe can come from nothing. No God needed. · Believing in God is like believing in the Flying Spaghetti Monster.
+
+---
+
+### 5. If God exists, why is there so much evil and suffering?
+
+`Skeptics & atheists` · ●●○ charged · Moves: Clarify, Borrowed ground, Bridge
+
+**Ask first**
+
+- Are you asking as a philosopher, or because something happened to you?
+- What do you mean by "evil"?
+
+**Assumptions they may be making**
+
+- That evil is real, not just an unpleasant feeling.
+- That a good God would have no reason to allow suffering.
+- That if we cannot see a reason, none exists.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: Before I answer: is this personal for you?"]
+  N1["They: No, I just think evil disproves God."]
+  N2["You: What makes something evil rather than just unpleasant?"]
+  N3["They: It's wrong. Things shouldn't be that way."]
+  N4["You: 'Shouldn't' according to what standard?"]
+  N5(["Landing: Evil is a departure from how things ought to be. An 'ought' needs a design and a Designer. Evil is evidence for God, not against Him."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Logical** (Santi). To call something evil, you need a standard of good it falls short of. Without God, there is no "ought", only what happens. C. S. Lewis noticed this: his argument against God was that the universe seemed cruel and unjust, but he had to ask where he got the idea of "just" in the first place.
+- **Pastoral** (Santi). If the person is hurting, do not argue. Weep with those who weep (Rom 12:15). Christianity is the only faith whose God entered suffering Himself. The cross does not explain every pain, but it proves God is not indifferent to it.
+- **Reasons** (Santi). A God who grants real freedom allows real evil. And the fact that we cannot see a reason does not mean there is none: a toddler cannot see why the doctor gives a vaccine. A limited mind is a poor judge of an infinite one.
+- **Thomas Aquinas**, _Summa Theologiae_, I, q. 2, a. 3, ad 1 (exact quote). «As Augustine says: "Since God is the highest good, He would not allow any evil to exist in His works, unless His omnipotence and goodness were such as to bring good even out of evil." This is part of the infinite goodness of God, that He should allow evil to exist, and out of it produce good.»
+- **C. S. Lewis**, _Mere Christianity_, Book II, ch. 1 (exact quote). «My argument against God was that the universe seemed so cruel and unjust. But how had I got this idea of just and unjust? A man does not call a line crooked unless he has some idea of a straight line.»
+- **Alvin Plantinga**, _God, Freedom, and Evil_ (paraphrase). Plantinga's free will defence: a world with creatures who freely choose good is more valuable than a world of robots. But God cannot cause free creatures to always do right; if He causes it, they are not free. So it is possible that God has a good reason to allow evil.
+- **Ravi Zacharias** (paraphrase). Zacharias's reply in many university talks: when you say there is evil, you assume there is good. When you say there is good, you assume a moral law to tell good from evil. A moral law implies a moral lawgiver, the very one the objection set out to remove.
+- **Fyodor Dostoevsky**, _The Brothers Karamazov_, Book V, ch. 4 ("Rebellion"); Book VI (paraphrase). Dostoevsky, a believer, gave the strongest case against God to Ivan Karamazov: no future harmony could be worth the tears of one tortured child, so Ivan "returns his ticket". Dostoevsky answered not with an argument but with lives: the elder Zosima and Alyosha, who meet suffering with love.
+
+**If they reply…**
+
+- «Evil is just a word for what hurts us.» → Then the Holocaust was not evil, only painful for some. Few of us can say that and mean it. If evil is real, so is the standard it violates.
+- «If God allows evil, He is responsible for it.» → A parent who allows a teenager to drive is not responsible for every choice the teenager makes. Real freedom means real responsibility, and God promises to judge evil and to heal what it broke.
+
+> **Lower the temperature:** Ask first: "Is this a question you're thinking about, or something you've lived?" The answer decides whether you argue or listen.
+
+**Facts & sources**
+
+- "My argument against God was that the universe seemed so cruel and unjust. But how had I got this idea of just and unjust?" — _C. S. Lewis, Mere Christianity, Book 2, ch. 1 (1952)_
+
+**Further reading**
+
+- _The Problem of Pain_ (C. S. Lewis): Lewis's argument, written before his own grief.
+- _God, Freedom, and Evil_ (Alvin Plantinga): The free will defence.
+- _The Reason for God_, ch. 2 (Timothy Keller): "How could a good God allow suffering?"
+- _Summa Theologiae_, I, q. 2, a. 3 (Thomas Aquinas)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 11 (Rebecca McLaughlin)
+- _What Kind of God? Responses to 10 Popular Accusations_ (Michael Ots): Chapter "What kind of God doesn't prevent suffering?"
+- _Stealing from God_ (Frank Turek): Chapter on Evil: evil presupposes a standard of good
+
+**Scripture & references:** Romans 12:15 · Genesis 50:20 · Romans 8:18-28 · Revelation 21:4
+
+**See also:** Why does God allow earthquakes and children with cancer? · I pray and feel nothing. Maybe God isn't there. · How can a loving God send people to hell? · I don't need God to be a good person.
+
+---
+
+### 6. You don't believe in Zeus or Thor. I just go one god further.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror
+
+**Ask first**
+
+- Do you think the God of the Bible is the same kind of thing as Zeus?
+- Why do you reject Zeus? For the same reasons?
+
+**Assumptions they may be making**
+
+- That all gods belong to one category.
+- That rejecting some answers means rejecting all answers.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I just go one god further than you."]
+  N1["You: Was Zeus the creator of the universe, or a character inside it?"]
+  N2["They: Inside it, I suppose. Born of Titans."]
+  N3["You: Then he's not a rival to God, he's a creature. The question is different."]
+  N4(["Landing: Rejecting 999 wrong answers on a test does not make the last one wrong too."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Zeus was a powerful being within nature, with parents and a birthday. The God of the Bible is the uncreated source of nature itself. They are not two items on one list; they are different categories. The reasons for rejecting Zeus do not apply to God.
+- **Mirror** (Santi). A student who knows 999 answers are wrong is not wise to cross out the last one too. The question is whether one answer is true. That is decided by evidence, not by counting.
+- **John Lennox** (paraphrase). _Reported from a talk at the London Evangelists' Conference (Christian Today, "Ten quick responses to atheist claims")._ Lennox answers that Zeus and Thor are not comparable with the God of the Bible. They are gods inside the world, part of its story; the God of Genesis is the Creator of the world itself. Rejecting the first kind tells you nothing about the second.
+- **Edward Feser** (paraphrase). Feser argues that the objection mixes two kinds of thing. Zeus and Thor would be beings alongside others; the God of classical theism is Being itself, pure actuality, the source of everything that exists. Crossing one more item off a list is not the same as denying the source of the list.
+
+**If they reply…**
+
+- «Every believer thinks their god is the right one.» → True, and every scientist thinks their theory is right. That does not make them all wrong; it means we need to look at the reasons.
+- «So you admit you're an atheist about thousands of gods.» → Yes, about beings inside the world. But the question of whether there is a Creator of the world is not answered by rejecting Thor.
+
+**Further reading**
+
+- _Handbook of Christian Apologetics_, ch. 3 (Peter Kreeft)
+- _The Reason for God_, ch. 1 (Timothy Keller)
+
+**Scripture & references:** Acts 17:22-31 · Isaiah 44:6
+
+**See also:** Atheism is just a lack of belief. I don't have to prove anything. · Believing in God is like believing in the Flying Spaghetti Monster. · All religions are basically the same. Isn't it arrogant to say Jesus is the only way?
+
+---
+
+### 7. You're only a Christian because you were born in Spain.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Mirror, Clarify
+
+**Ask first**
+
+- Does where I learned a belief tell us whether it is true?
+- Where did you learn your own view?
+
+**Assumptions they may be making**
+
+- That the origin of a belief decides its truth (the genetic fallacy).
+- That the skeptic's own view has no cultural origin.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: You only believe because of where you were born."]
+  N1["You: If you'd been born in medieval Castile, would you be a secular skeptic?"]
+  N2["They: Probably not."]
+  N3["You: So does that make your skepticism false?"]
+  N4(["Landing: How we got a belief is one question. Whether it is true is another. Let's look at the second."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Where I learned something does not decide whether it is true. I learned arithmetic in Spain too. The question is not where a belief came from, but whether there are good reasons for it.
+- **Mirror** (Santi). The argument cuts both ways. Secular skepticism is far more common in modern Western Europe than elsewhere. If geography refutes my belief, it refutes yours. Since it cannot refute both, it refutes neither.
+- **Alvin Plantinga** (paraphrase). Plantinga turns the objection round. Had the pluralist been born in medieval France, he would very probably not be a pluralist either. If where you were born discredits a belief, it discredits his as well. Where a belief came from does not settle whether it is true.
+
+**If they reply…**
+
+- «But you have to admit it's a big coincidence.» → It would be, if belief were the end of the story. Many people leave the faith they were raised in, and many come to Christ from outside. The question is not where I started but whether I have reasons now.
+- «So you never questioned it?» → I have, and I think everyone should. Questioning is not the opposite of faith; it is how faith becomes your own.
+
+**Further reading**
+
+- _The Reason for God_, ch. 1 (Timothy Keller)
+- _Letters to a Skeptic on Religious Matters_ (Jaime Balmes)
+- _But Is It True? Honest Responses to 10 Popular Objections to the Christian Faith_ (Michael Ots): On whether faith is just a sociological construct.
+
+**Scripture & references:** 1 Thessalonians 5:21 · Acts 17:11
+
+**See also:** All religions are basically the same. Isn't it arrogant to say Jesus is the only way? · Religion is a crutch. You believe because you want it to be true. · Christianity is a white Western religion, imposed by colonisers.
+
+---
+
+### 8. Religion has caused most of the wars in history.
+
+`Skeptics & atheists` · ●●○ charged · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Which wars do you have in mind?
+- If it were true, would it show that Christianity is false?
+
+**Assumptions they may be making**
+
+- That most wars were religious.
+- That people's abuse of an idea refutes the idea.
+- That secular regimes have been more peaceful.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Religion causes most wars."]
+  N1["You: Which ones? Can you name a few?"]
+  N2["They: The Crusades, the wars of religion..."]
+  N3["You: And the two World Wars? Stalin, Mao, Pol Pot?"]
+  N4(["Landing: Wars come from the human heart, which is exactly what Christianity diagnoses."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). One reference work, the Encyclopedia of Wars, classifies about 123 of 1,763 recorded wars (roughly 7%) as primarily religious. The bloodiest century in history, the 20th, was dominated by secular ideologies, including officially atheist regimes.
+- **Logic** (Santi). Even if many wars were religious, that would not show Christianity is false. Doctors have caused deaths; medicine is still real. The question is whether Jesus taught violence. He taught to love enemies (Matt 5:44) and rebuked Peter for drawing the sword (Matt 26:52).
+- **Thomas Aquinas**, _Summa Theologiae_, II-II, q. 40, a. 1 (paraphrase). _On a nearby question: when, if ever, is a war just?_ Aquinas sets three conditions for a just war: it must be waged by legitimate public authority, not by private individuals; it must have a just cause; and those who wage it must have a right intention, to promote good and avoid evil.
+
+**If they reply…**
+
+- «Even one religious war is too many.» → Agreed. And even one war fought for an ideology without God is too many. The question is which view condemns war from within: "love your enemies" is not a call to arms.
+- «The Crusades were religious wars.» → They were, in large part, and much in them was wrong. They were also a response to centuries of conquest. History is more complex than a slogan, on all sides.
+
+> **Lower the temperature:** Concede what is true: Christians have done real wrong in Christ's name, and Jesus would condemn it. Admitting that disarms more than any statistic.
+
+**Facts & sources**
+
+- About 123 of 1,763 wars classified as primarily religious. — _C. Phillips & A. Axelrod, Encyclopedia of Wars (2004)_
+
+**Further reading**
+
+- _The Reason for God_, ch. 4 (Timothy Keller): "The Church is responsible for so much injustice."
+- _Dominion_ (Tom Holland)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 5 (Rebecca McLaughlin): "Doesn't religion cause violence?"
+- _Gunning for God: Why the New Atheists Are Missing the Target_, ch. 2 (John Lennox): "Is religion poisonous?"
+- _What Kind of God? Responses to 10 Popular Accusations_, ch. 5 (Michael Ots): "Crusades, inquisitions and car bombs"
+
+**Scripture & references:** Matthew 5:44 · Matthew 26:52 · James 4:1-2
+
+**See also:** What about the Inquisition? Look what Christians did. · Christianity is a white Western religion, imposed by colonisers.
+
+---
+
+### 9. Can God make a rock so heavy He cannot lift it?
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify
+
+**Ask first**
+
+- What do you mean by "all-powerful"?
+- Can God make a square circle?
+
+**Assumptions they may be making**
+
+- That omnipotence means doing logically impossible things.
+- That a self-contradictory phrase names a real task.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Can God make a rock He can't lift?"]
+  N1["You: Can He make a married bachelor?"]
+  N2["They: That's nonsense."]
+  N3["You: Exactly. So is a rock too heavy for infinite power."]
+  N4(["Landing: Omnipotence is the power to do anything that is possible. Nonsense is not a thing, so it is not a limit."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Omnipotence means God can do anything that can be done. A "rock too heavy for an infinite power to lift" is a contradiction, like a square circle. It is not a task, just words. As C. S. Lewis put it, nonsense remains nonsense even when we talk it about God.
+- **Bonus** (Santi). The Bible itself lists things God cannot do: He cannot lie (Titus 1:2), cannot deny Himself (2 Tim 2:13). That is not weakness. It is what perfect power and perfect character look like together.
+- **Thomas Aquinas**, _Summa Theologiae_, I, q. 25, a. 3 (exact quote). «Whatever implies contradiction does not come within the scope of divine omnipotence, because it cannot have the aspect of possibility. Hence it is better to say that such things cannot be done, than that God cannot do them.»
+- **C. S. Lewis**, _The Problem of Pain_, ch. 2 (exact quote). «Meaningless combinations of words do not suddenly acquire meaning simply because we prefix to them the two other words "God can".»
+
+**If they reply…**
+
+- «So God isn't really all-powerful.» → He can do everything that is something. "A rock too heavy for an omnipotent being to lift" is not a thing; it is a contradiction in words.
+- «You're dodging with logic.» → You used logic to ask the question. I am only asking that the answer obey the same rules.
+
+**Facts & sources**
+
+- "Nonsense remains nonsense even when we talk it about God." — _C. S. Lewis, The Problem of Pain, ch. 2 (1940)_
+
+**Further reading**
+
+- _The Problem of Pain_, ch. 2 (C. S. Lewis): "Divine Omnipotence".
+- _Summa Theologiae_, I, q. 25, a. 3 (Thomas Aquinas)
+
+**Scripture & references:** Titus 1:2 · 2 Timothy 2:13 · Hebrews 6:18
+
+**See also:** How can God be three? 1 + 1 + 1 = 3.
+
+---
+
+### 10. I don't need God to be a good person.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Borrowed ground
+
+**Ask first**
+
+- Do you mean you can *know* right from wrong without believing in God, or that right and wrong *exist* without God?
+- What makes something good, in your view?
+
+**Assumptions they may be making**
+
+- That the theist claims atheists cannot be moral (we do not).
+- That knowing morality and grounding it are the same question.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I don't need God to be good."]
+  N1["You: I agree you can be good. My question is different: what makes good good?"]
+  N2["They: Not harming others. Well-being."]
+  N3["You: Why is harming others wrong, if we're just evolved animals?"]
+  N4(["Landing: You can read the moral law without believing in the Lawgiver. But the law still needs one."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Agree first: atheists can be kind, honest and brave. Many are. Paul says the moral law is written on every heart (Rom 2:14-15). The question is not whether you can know morality, but what grounds it. If there is no God, why is cruelty wrong rather than merely unpopular?
+- **Roof** (Santi). If morality is only evolution or social agreement, then a society that agreed slavery was good would not be wrong, only different. Most people cannot accept that. That intuition is evidence of a moral law above every society.
+- **C. S. Lewis**, _Mere Christianity_, Book I, ch. 1-4 (paraphrase). Lewis starts from quarrels: people do not just say "I don't like that", they say "that's not fair". They appeal to a standard both sides are expected to know. That law of right and wrong is not ours to invent, and it points to a Mind behind the universe.
+- **William Lane Craig**, _Reasonable Faith_ (paraphrase). Craig separates two questions. Can we be good without believing in God? Of course. Can there be objective good and evil if God does not exist? That is the real question, and he argues the answer is no.
+- **Thomas Aquinas**, _Summa Theologiae_, I-II, q. 94, a. 2 (exact quote). _The first precept of the natural law. Aquinas holds that every person knows it by reason, believer or not; that is exactly why it points to a Lawgiver._ «Good is to be done and pursued, and evil is to be avoided.»
+- **Fyodor Dostoevsky**, _The Brothers Karamazov_ (paraphrase). _A famous line that is not in the book._ "If God does not exist, everything is permitted" is not a sentence Dostoevsky wrote, but the idea runs through the novel: Ivan argues that without God and immortality there is no ground for virtue, and Smerdyakov takes him at his word and kills. Dostoevsky shows where the idea leads rather than arguing it.
+- **Frank Turek**, _Stealing from God_ (paraphrase). Turek argues that atheists must borrow from God to make their case. His acronym is CRIMES: Causality, Reason, Information and Intentionality, Morality, Evil and Science. On morality: atheists can know and do good, but without God they cannot ground an objective moral law.
+
+**If they reply…**
+
+- «So you're saying atheists are immoral?» → No. I am saying they are often very moral, and that their goodness makes more sense if God exists. The question is not whether you can be good, but what makes "good" real.
+- «Morality is just what reduces harm.» → Why is reducing harm good, rather than just something we prefer? You need a standard above us for "should" to mean anything.
+
+**Further reading**
+
+- _Mere Christianity_, Book I, ch. 1 (C. S. Lewis): "The Law of Human Nature".
+- _Stealing from God_ (Frank Turek)
+- _Reasonable Faith_, ch. 3 (William Lane Craig)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 4 (Rebecca McLaughlin)
+- _Gunning for God: Why the New Atheists Are Missing the Target_, ch. 4 (John Lennox): "Can we be good without God?"
+- _Answering Atheism: How to Make the Case for God with Logic and Charity_ (Trent Horn): The moral argument
+
+**Scripture & references:** Romans 2:14-15 · Micah 6:8
+
+**See also:** Morality is just a product of evolution. · I'm a good person. If there is a God, He'll let me in.
+
+---
+
+### 11. If God exists, why doesn't He just show Himself? Then I'd believe.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- What would count as God showing Himself?
+- If it happened tomorrow, how would you rule out a hallucination?
+
+**Assumptions they may be making**
+
+- That the only obstacle to belief is a lack of evidence.
+- That God has not already shown Himself.
+- That more spectacular evidence would be accepted.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: If God showed Himself, I'd believe."]
+  N1["You: What would that look like for you?"]
+  N2["They: A voice from the sky. A miracle in front of me."]
+  N3["You: Richard Dawkins was asked this. He said he'd more likely think he was hallucinating. Would you?"]
+  N4a["If… If yes: then the problem is not evidence, but what we allow to count as evidence."]
+  N4b["If… If no: then let's look at how God already showed Himself, in a person, in history."]
+  N5(["Landing: 'If they do not hear Moses and the Prophets, neither will they be convinced if someone should rise from the dead' (Luke 16:31)."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Answers**
+
+- **Mirror** (Santi). Ask what evidence would convince them, then ask if they would really accept it. When Dawkins was asked, he said even a voice from heaven would more likely be a hallucination. If no possible evidence is allowed to count, the issue is not evidence.
+- **He did** (Santi). Christianity's claim is exactly that God showed Himself: "No one has ever seen God; the only God, who is at the Father's side, he has made him known" (John 1:18). Jesus said, "Whoever has seen me has seen the Father" (John 14:9). The question is not whether God appeared, but what we do with the one who did.
+- **The will** (Santi). Jesus did miracles in public, and many still refused to believe (John 12:37). Philosopher Thomas Nagel admitted: "I want atheism to be true." Ask gently: "If Christianity were true, would you want it to be?"
+- **Blaise Pascal**, _Pensées_ (paraphrase). Pascal suggests God gives enough light for those who want to see and enough shadow for those who do not. He reveals Himself in a way that respects the will: clear enough to be found by seekers, hidden enough not to force those who would rather not.
+- **John Calvin**, _Institutes of the Christian Religion_, Book I, ch. 3 (paraphrase). Calvin argued that every human being has a built-in "sense of the divine" (sensus divinitatis). The problem is not that God has left no trace in us, but that we suppress what we already sense.
+
+**If they reply…**
+
+- «But Jesus' miracles were 2,000 years ago.» → So was Caesar's life, and we believe it on evidence. The question is whether the evidence for Jesus is good, not whether it is recent.
+- «If God wanted me to believe, He would make it obvious.» → Perhaps He wants more than belief. Even demons believe (Jas 2:19). He wants trust and love, which cannot be forced by a display of power.
+
+**Further reading**
+
+- _Pensées_ (Blaise Pascal)
+- _Institutes of the Christian Religion_, Book I, ch. 3 (John Calvin)
+
+**Scripture & references:** Luke 16:31 · John 1:18 · John 14:9 · John 12:37 · Romans 1:18-20 · John 20:29
+
+**See also:** I pray and feel nothing. Maybe God isn't there. · Extraordinary claims require extraordinary evidence.
+
+---
+
+### 12. Religion is a crutch. You believe because you want it to be true.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Mirror, Clarify, Just the facts
+
+**Ask first**
+
+- Does wanting something to be true make it false?
+- Could someone also disbelieve because they want God not to exist?
+
+**Assumptions they may be making**
+
+- That the origin of a belief decides its truth.
+- That only believers have motives.
+- That the Christian God is what people would naturally wish for.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Religion is a crutch. Wish-fulfilment."]
+  N1["You: If I want something to be true, does that make it false?"]
+  N2["They: No, but it explains why you believe."]
+  N3["You: Thomas Nagel, an atheist philosopher, wrote: 'I want atheism to be true.' Does that explain his atheism?"]
+  N4(["Landing: Motives can run both ways. So set them aside and ask: is it true?"])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Mirror** (Santi). Freud said belief in God is wish-fulfilment. But unbelief can be too. Nagel admitted he hopes there is no God. Aldous Huxley wrote that "the philosophy of meaninglessness" liberated him from a morality that "interfered with our sexual freedom". If motives disprove beliefs, they disprove atheism as well. They disprove neither.
+- **Not a wish** (Santi). A God invented to comfort us would not be holy, would not judge, and would not demand that we die to ourselves. The God of the Bible is often the opposite of what people wish for. And a crutch is not an insult if your leg is broken (Mark 2:17).
+- **C. S. Lewis**, _God in the Dock_, "Answers to Questions on Christianity" (1944) (exact quote). «I didn't go to religion to make me happy. I always knew a bottle of Port would do that. If you want a religion to make you feel really comfortable, I certainly don't recommend Christianity.»
+- **R. C. Sproul**, _If There's a God, Why Are There Atheists? (first titled The Psychology of Atheism)_ (paraphrase). Sproul looks at Freud, Marx, Feuerbach and Nietzsche, who explained belief away by its psychological or social roots, and shows that there are just as many psychological explanations for unbelief. Motives can be found on both sides; they do not tell us whether God exists.
+
+**If they reply…**
+
+- «You need God because you can't face reality.» → Maybe. But that would not show God is unreal. Someone with a broken leg needs a crutch because the leg really is broken.
+- «I'm stronger: I don't need anything.» → Everyone leans on something: work, approval, love, control. The question is whether what you lean on can bear the weight.
+
+**Further reading**
+
+- _Pensées_ (Blaise Pascal)
+- _Mere Christianity_, Book III, ch. 10 (C. S. Lewis)
+- _But Is It True? Honest Responses to 10 Popular Objections to the Christian Faith_ (Michael Ots): On whether faith is a psychological crutch.
+- _If There's a God, Why Are There Atheists? (first titled The Psychology of Atheism)_ (R. C. Sproul)
+
+**Scripture & references:** Mark 2:17 · Romans 1:18 · John 3:19-20
+
+**See also:** Prayer doesn't work. Studies have proved it.
+
+---
+
+### 13. Physics shows the universe can come from nothing. No God needed.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Self-refuting, Just the facts
+
+**Ask first**
+
+- What do you mean by "nothing"?
+- Is a law of physics nothing?
+
+**Assumptions they may be making**
+
+- That the "nothing" of physics is literally nothing.
+- That laws of nature can cause things to exist.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The universe can come from nothing. Hawking said so."]
+  N1["You: What does he mean by nothing?"]
+  N2["They: A quantum vacuum, or the law of gravity."]
+  N3["You: Is a vacuum full of energy, governed by laws, nothing?"]
+  N4(["Landing: Physics describes how something changes into something else. It has never shown something coming from nothing."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Clarify** (Santi). Hawking wrote: "Because there is a law such as gravity, the universe can and will create itself from nothing." But a law of gravity is not nothing. And for the universe to "create itself" it would have to exist before it existed. Nothing has no properties, no laws, no potential. From nothing, nothing comes.
+- **Laws** (Santi). Laws describe what happens; they do not make anything happen. The law of addition has never put a coin in my pocket. As John Lennox puts it, nonsense remains nonsense even when talked by world-famous scientists. Philosopher of physics David Albert made a similar point about Lawrence Krauss's book.
+- **John Lennox**, _God and Stephen Hawking_ (exact quote). «Nonsense remains nonsense, even when talked by world-famous scientists.»
+- **R. C. Sproul**, _Not a Chance: The Myth of Chance in Modern Science and Cosmology_ (paraphrase). Sproul argues that "chance" is a word for mathematical possibility, not a thing. It has no being, so it has no power to do anything, least of all to produce a universe. To say the universe arose "by chance" is to give a cause that is not there.
+
+**If they reply…**
+
+- «Quantum particles pop into existence from nothing.» → From a quantum vacuum, which is a field full of energy governed by laws. That is something, not nothing.
+- «The multiverse explains it.» → Then what explains the multiverse and the laws that generate universes? It moves the question back a step without answering it.
+
+**Further reading**
+
+- _God and Stephen Hawking_ (John Lennox)
+- _Reasonable Faith_, ch. 3 (William Lane Craig)
+- _Not a Chance: The Myth of Chance in Modern Science and Cosmology_ (R. C. Sproul)
+
+**Scripture & references:** Genesis 1:1 · Hebrews 11:3 · Colossians 1:16-17
+
+**See also:** God is just a way to fill the gaps that science hasn't explained yet.
+
+---
+
+### 14. Morality is just a product of evolution.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Borrowed ground, Take the roof off, Clarify
+
+**Ask first**
+
+- Do you mean evolution explains why we *feel* things are wrong, or why they *are* wrong?
+- If our minds are only tuned for survival, can we trust them about truth?
+
+**Assumptions they may be making**
+
+- That explaining a belief's origin settles whether it is true.
+- That moral feelings and moral facts are the same.
+- That reason is reliable even if it is only a survival tool.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Morality is just evolution. It helped us survive."]
+  N1["You: So is rape wrong, or just unhelpful to the species?"]
+  N2["They: It's wrong!"]
+  N3["You: Wrong even if it had helped survival?"]
+  N4a["If… If yes: then morality is more than evolution."]
+  N4b["If… If no: then nothing is really wrong, only unfit."]
+  N5(["Landing: Evolution may explain how we come to know morality. It cannot make anything truly right or wrong."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Answers**
+
+- **Roof** (Santi). If morality is only what helped our ancestors survive, then cruelty that helps survival would be good. Nobody believes that. Richard Dawkins himself wrote that a universe without God has "no evil and no good, nothing but blind, pitiless indifference". Nietzsche saw it too: give up the faith and you lose the right to its morality.
+- **Reason too** (Santi). The same logic undercuts reason. Darwin felt the "horrid doubt" whether a mind evolved from animals can be trusted. Patricia Churchland: the brain is for "feeding, fleeing, fighting, and reproducing... Truth, whatever that is, definitely takes the hindmost." If so, why trust the theory of naturalism, which that brain produced? (Plantinga)
+- **Alvin Plantinga**, _Where the Conflict Really Lies_, ch. 10 (paraphrase). Plantinga argues that if our minds were shaped only for survival, not for truth, we would have no reason to trust them, including when they tell us that naturalism and evolution are true. Naturalism saws off the branch it sits on.
+
+**If they reply…**
+
+- «Evolution explains why we feel morality is real.» → Explaining why we have a belief does not show the belief is false. Evolution also explains why we trust our eyes, and our eyes are often right.
+- «Animals show morality too.» → Animals show cooperation and care, which is beautiful. But no animal is guilty or praiseworthy. Morality, in the full sense, needs a "should".
+
+**Further reading**
+
+- _Where the Conflict Really Lies_, ch. 10 (Alvin Plantinga): The evolutionary argument against naturalism.
+- _Mere Christianity_, Book I, ch. 1 (C. S. Lewis)
+- _Stealing from God_ (Frank Turek): Chapter on Morality (the M of CRIMES)
+
+**Scripture & references:** Romans 2:14-15 · Genesis 1:27
+
+---
+
+### 15. God is just a way to fill the gaps that science hasn't explained yet.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- Which argument for God do you think depends on a gap?
+- What do you mean by "explain": how something works, or why it exists at all?
+
+**Assumptions they may be making**
+
+- That God and science compete as the same kind of explanation.
+- That belief in God rests on what we do not know rather than on what we do.
+- That science could, in principle, explain why there is anything at all.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: God is just a stopgap for what science hasn't explained."]
+  N1["You: Which argument for God depends on a gap?"]
+  N2["They: Like 'we don't know how life started, so God did it'."]
+  N3["You: Agreed, that is a bad argument. What about arguments from what we know: the universe began, its laws are mathematical, its constants are finely tuned?"]
+  N4(["Landing: God is not a gap in the explanation. He is the reason there is anything to explain."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). A "God of the gaps" argument is bad, and Christians should not use one. But the classic arguments start from what science has found, not from what it has not: a universe with a beginning, intelligible laws, fine-tuned constants. Those are not gaps that shrink with research. They grow.
+- **Ford** (Santi). Explaining how a car engine works never disproves Henry Ford. Mechanism and agent are two different kinds of explanation, and you need both. Science tells us how nature works; it cannot tell us whether someone is behind the nature it describes.
+- **John Lennox**, _God's Undertaker_ (paraphrase). Lennox's point: there are two kinds of explanation, mechanism and agency. Knowing how the internal combustion engine works does not make Henry Ford unnecessary; knowing how the universe works does not make God unnecessary. God is not a rival to scientific explanation but the reason science is possible.
+- **Isaac Newton** (exact quote). «This most beautiful system of the sun, planets, and comets, could only proceed from the counsel and dominion of an intelligent and powerful Being.»
+
+**If they reply…**
+
+- «Every time science advances, God shrinks.» → Only if God were a mechanism. Newton discovered universal gravitation and wrote in the same book that the solar system "could only proceed from the counsel and dominion of an intelligent and powerful Being". Finding out *how* did not push out *who*.
+- «Saying "God did it" stops research.» → Historically it started it. Kepler, Boyle, Newton and Faraday studied nature because they expected order from a Lawgiver. Belief in a rational Creator is one reason modern science arose where it did.
+
+**Facts & sources**
+
+- Newton saw his physics as pointing to a designer. — _Isaac Newton, Principia, General Scholium (2nd ed., 1713)_
+
+**Further reading**
+
+- _God's Undertaker_ (John Lennox): Mechanism and agency; why science arose under theism.
+- _The Reason for God_, ch. 6 (Timothy Keller): "Science has disproved Christianity."
+
+**Scripture & references:** Psalm 19:1 · Romans 1:20 · Colossians 1:16-17
+
+---
+
+### 16. Evolution has disproved God.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Just the facts, Burden of proof
+
+**Ask first**
+
+- What do you mean by evolution: change over time, common descent, or a process that no mind is behind?
+- Which part of the evidence shows that no one is behind it?
+
+**Assumptions they may be making**
+
+- That "unguided" is a finding of biology rather than a philosophy added to it.
+- That Genesis must be read as a science textbook.
+- That if a process explains something, no one stands behind the process.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Evolution has disproved God."]
+  N1["You: Which part: that species change, or that no mind is behind it?"]
+  N2["They: That it's unguided. No designer needed."]
+  N3["You: Is 'unguided' something the data shows, or a philosophical conclusion added to the data?"]
+  N4(["Landing: Science can describe a process. It cannot show that no one stands behind it."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Biology describes how living things change. Whether that process has a purpose behind it is not something a fossil or a gene can show. Plenty of leading biologists believe in God: Francis Collins led the Human Genome Project and is a Christian. The conflict is not between science and God; it is between two philosophies of science.
+- **Where Christians differ** (Santi). Christians hold different views on how God created: young earth, old earth, evolutionary creation. That is an in-house debate about *how*. The question you raised is whether there is a *Who*. Let us keep those apart, or we will argue about Genesis 1 and miss the real question.
+- **Alvin Plantinga**, _Where the Conflict Really Lies_, Preface (exact quote). «There is superficial conflict but deep concord between science and theistic religion, but superficial concord and deep conflict between science and naturalism.»
+
+**If they reply…**
+
+- «If evolution is true, Genesis is false.» → Only if Genesis is a science textbook. Augustine, fourteen centuries before Darwin, already argued that the six "days" were not ordinary days. Ask first what kind of text it is and what it is trying to say: that one God made everything, and made it good.
+- «Natural selection explains design without a designer.» → It explains how life adapts once self-replicating life exists. It does not explain the origin of life, the laws that make chemistry possible, or why the universe is the kind of place where evolution can happen at all.
+
+**Facts & sources**
+
+- Francis Collins, director of the Human Genome Project, describes his faith in God. — _Francis S. Collins, The Language of God (2006)_
+- Augustine read the days of Genesis as non-literal. — _Augustine, The Literal Meaning of Genesis, book IV (c. 415)_
+
+**Further reading**
+
+- _Where the Conflict Really Lies_ (Alvin Plantinga): Evolution, guidance and naturalism.
+- _Seven Days That Divide the World_ (John Lennox): Reading Genesis 1 without forcing it into a science debate.
+- _The Literal Meaning of Genesis_, IV (Augustine of Hippo)
+
+**Scripture & references:** Genesis 1:1 · Psalm 104:24-30 · Romans 1:20
+
+---
+
+### 17. Atheism is just a lack of belief. I don't have to prove anything.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Burden of proof, Mirror
+
+**Ask first**
+
+- Do you think God does not exist, or are you unsure?
+- Is your view that the universe is all there is?
+
+**Assumptions they may be making**
+
+- That a definition can settle who carries the burden of proof.
+- That the person holds no view about whether God exists.
+- That not believing is a neutral, cost-free position.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Atheism is just lack of belief. I don't need to prove anything."]
+  N1["You: Fair enough. So do you think God does not exist, or are you unsure?"]
+  N2a["If… If unsure: that is agnosticism, and the honest next step is to look at the evidence together."]
+  N2b["If… If God does not exist: that is a claim too. What are your reasons?"]
+  N3(["Landing: Whoever makes a claim carries a burden, including the claim that there is nothing there."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+```
+
+**Answers**
+
+- **Short** (Santi). By that definition my cat is an atheist: it lacks belief in God. That makes atheism a state of mind, not a view about the world. Most atheists do hold a view: that the universe is all there is. That is a claim, and claims need reasons.
+- **Honest middle** (Santi). If you really have no view, you are an agnostic, and that is a reasonable place to stand while you look. But then "there is no God" is off the table, and so is mocking those who think there is. Let us look at the evidence together.
+- **William Lane Craig** (paraphrase). Craig argues that defining atheism as a mere "lack of belief" is a recent redefinition. It turns atheism from a view into a psychological state, so that even babies would count as atheists, and it spares the atheist from defending anything. Suspending judgment is agnosticism; atheism is the view that God does not exist, and that view needs reasons like any other.
+
+**If they reply…**
+
+- «You can't prove a negative.» → We prove negatives all the time: there is no elephant in this room. What you mean is that this one is hard. Then the honest position is "I don't know", not "there is no God".
+- «The burden is on whoever says something exists.» → The burden is on whoever claims anything. "Matter and energy are all there is" is a claim about everything that exists. It needs support like any other.
+
+**Facts & sources**
+
+- The "lack of belief" definition was argued for influentially by philosopher Antony Flew. — _Antony Flew, "The Presumption of Atheism" (1972; book 1976)_
+- Standard philosophy reference works define atheism as the claim that God does not exist. — _Stanford Encyclopedia of Philosophy, "Atheism and Agnosticism"_
+
+**Further reading**
+
+- _Tactics_ (Greg Koukl): Columbo, step 2: "How did you come to that conclusion?"
+- _I Don't Have Enough Faith to Be an Atheist_ (Frank Turek): Why atheism also requires faith.
+
+**Scripture & references:** Psalm 14:1 · Acts 17:27-28 · Romans 1:20
+
+---
+
+### 18. Believing in God is like believing in the Flying Spaghetti Monster.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- What reasons do people give for believing in the Monster?
+- Which arguments for God do you have in mind?
+
+**Assumptions they may be making**
+
+- That God would be one more object inside the universe.
+- That there is no more evidence for God than for an invented being.
+- That believers argue "you can't disprove it, so it's true".
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: God is like the Flying Spaghetti Monster."]
+  N1["You: What evidence do people give for the Monster?"]
+  N2["They: None. That's the point."]
+  N3["You: Then the comparison only works if there is no evidence for God either. Shall we look at what the arguments actually say?"]
+  N4(["Landing: The Monster was invented in 2005 to make a point. Why anything exists at all is an older and harder question."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The Monster and Russell's teapot are objects inside the universe, made of stuff, invented on a known date. Nobody argues for them from the beginning of the universe, the moral law or a historical resurrection. The comparison only works if those arguments do not exist. They do. Which one have you looked at?
+- **Different question** (Santi). The question of God is not "is there one more thing out there?" but "why is there anything at all, and why is it intelligible?" A teapot cannot answer that. A necessary, personal Creator is a candidate answer. You may reject it, but it is not the same kind of claim.
+- **William Lane Craig** (paraphrase). Craig points out that a spaghetti monster would be a physical, contingent thing, so it could not be the uncaused, immaterial cause of the universe that the arguments for God conclude to. The parody only works against an argument nobody is making.
+
+**If they reply…**
+
+- «You're an atheist about Zeus too; same thing.» → Zeus was born, had parents and lived on a mountain: a being inside the world. Classical theism asks about the source of the world itself. Rejecting Zeus and accepting God is not inconsistent; they answer different questions.
+- «You only believe because I can't disprove it.» → That would be a bad reason, I agree. I believe for positive reasons: a beginning, fine-tuning, the moral law, the resurrection. Pick one and let us test it.
+
+**Facts & sources**
+
+- Russell's teapot comes from an essay commissioned in 1952 and unpublished in his lifetime. — _Bertrand Russell, "Is There a God?" (1952)_
+- The Flying Spaghetti Monster began as a satirical letter to a school board. — _Bobby Henderson, open letter to the Kansas State Board of Education (2005)_
+
+**Further reading**
+
+- _Reasonable Faith_, ch. 3 (William Lane Craig): The arguments for God, set out formally.
+- _Handbook of Christian Apologetics_, ch. 3 (Peter Kreeft): Twenty arguments for God, a page each.
+
+**Scripture & references:** Romans 1:20 · Acts 17:24-28 · Hebrews 11:3
+
+---
+
+### 19. Why does God allow earthquakes and children with cancer?
+
+`Skeptics & atheists` · ●●● sensitive · Moves: Bridge, Clarify, Borrowed ground
+
+**Ask first**
+
+- Is this a question you are asking for someone you love?
+- What would you expect a good God to do?
+
+**Assumptions they may be making**
+
+- That a good God would prevent all suffering we cannot see a reason for.
+- That if we cannot see a reason, there is none.
+- That a world of stable laws could have all the goods with none of the dangers.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Why does God allow earthquakes and children with cancer?"]
+  N1["You: Can I ask first: is this abstract for you, or has it touched someone you love?"]
+  N2a["If… If personal: listen. Ask their name. The argument can wait."]
+  N2b["If… If abstract: what would you expect a good God to do?"]
+  N3["You: If this is really unjust, and I think it is, we are appealing to a justice beyond nature."]
+  N4(["Landing: Christianity does not explain every tear. It says God entered our suffering, and will wipe every tear away."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). I do not know why this child, this earthquake. Neither does anyone. But the Christian answer is not a theory; it is a person. God did not stay out of suffering: He took it on, on the cross. And He promises a world where "death shall be no more" (Rev 21:4).
+- **Stable laws** (Santi). A world with fixed laws, where fire warms, is a world where fire can burn. The same plate tectonics that cause earthquakes recycle carbon and keep the planet habitable. That does not make any loss less painful, but it shows the choice is not as simple as "a world with no dangers".
+- **The standard** (Santi). If there is no God, cancer is not unjust. It is unlucky chemistry. Your outrage is right, and it points beyond nature to a justice nature cannot supply. Scripture shares the outrage: death is "the last enemy" (1 Cor 15:26).
+- **C. S. Lewis**, _The Problem of Pain_, ch. 6 (exact quote). «God whispers to us in our pleasures, speaks in our conscience, but shouts in our pains: it is His megaphone to rouse a deaf world.»
+- **Augustine of Hippo**, _Enchiridion on Faith, Hope and Love_, ch. 11 (paraphrase). Augustine argues that evil is not a thing God created but a lack of good, as disease and wounds are an absence of health. And God, being supremely good, would not allow any evil in His works unless He were so powerful and good as to bring good even out of evil.
+- **Thomas Aquinas**, _Summa Theologiae_, I, q. 48, a. 2, ad 3 (paraphrase). Aquinas notes that many goods would disappear if God allowed no defect at all in nature: fire does not arise unless something is consumed, and the lion does not live unless the ass is killed. A world of living, changing things includes loss.
+
+**If they reply…**
+
+- «An all-powerful God could make a world without suffering.» → Could He make a world with stable laws, free creatures and real consequences, and no possibility of harm? It is not obvious that such a world is coherent. Christianity says He will make a world without suffering, but by redeeming history, not by skipping it.
+- «Then God is either cruel or not there.» → Those are not the only options. A third: God has reasons we cannot see from inside one life, and has shown His character where we can see it, at the cross. We do not trust Him because we understand everything, but because of what He did.
+
+> **Lower the temperature:** If they have lost someone, stop arguing. Ask their name and listen. Grief needs presence before answers: "weep with those who weep" (Rom 12:15).
+
+**Facts & sources**
+
+- Plate tectonics drives the long-term carbon cycle that keeps Earth habitable. — _Peter Ward, Donald Brownlee, Rare Earth (2000)_
+
+**Further reading**
+
+- _The Problem of Pain_, ch. 2 (C. S. Lewis): Why a world of fixed laws makes pain possible.
+- _A Grief Observed_ (C. S. Lewis): Lewis after his wife's death: faith that does not pretend.
+- _The Reason for God_, ch. 2 (Timothy Keller)
+
+**Scripture & references:** Romans 8:18-23 · Revelation 21:4 · 1 Corinthians 15:26 · John 11:35 · Romans 12:15
+
+---
+
+### 20. Extraordinary claims require extraordinary evidence.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Burden of proof
+
+**Ask first**
+
+- What would count as extraordinary evidence for you?
+- Who decides in advance what is extraordinary?
+
+**Assumptions they may be making**
+
+- That "extraordinary" is set by what the skeptic finds unlikely beforehand.
+- That historical evidence must be of a special kind when the event is a miracle.
+- That the slogan itself is obviously true.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Extraordinary claims require extraordinary evidence."]
+  N1["You: What would count as extraordinary evidence for you?"]
+  N2["They: I don't know. Something I could see myself."]
+  N3["You: So ordinary evidence (testimony, documents, an empty tomb) could never be enough, however much of it there is?"]
+  N4(["Landing: Claims need sufficient evidence. The question is whether the evidence for the resurrection is sufficient, not whether it is exotic."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Every claim needs sufficient evidence. But "extraordinary" is in the eye of the beholder: to a naturalist any miracle is extraordinary, so no evidence is ever enough. That is not a standard; it is a filter. Let us ask instead: what is the best explanation of the facts we have?
+- **Mirror** (Santi). A universe from nothing, life from non-life, consciousness from matter: all extraordinary, and accepted on ordinary evidence by many skeptics. Even a lottery win, wildly improbable, is believed on a newspaper report. Enough ordinary evidence can establish an extraordinary event.
+- **C. S. Lewis**, _Miracles_, ch. 8 (paraphrase). Lewis argues that a miracle does not break the laws of nature. The laws tell us what happens if nothing interferes; a miracle is a new event fed into nature from outside, after which the laws carry on as usual. The real question is not whether nature allows it, but whether there is anything outside nature.
+
+**If they reply…**
+
+- «A miracle is always less likely than a mistake.» → Only if you already know miracles do not happen, which is the question. How likely a resurrection is depends on whether God exists. If He does, raising Jesus is not unlikely at all.
+- «I would need to see it myself.» → Do you believe anything in history you did not see? That Caesar crossed the Rubicon? We believe it on testimony. The question is whether the testimony for the resurrection is good. Let us look at it.
+
+**Facts & sources**
+
+- The slogan was popularised by Carl Sagan; earlier versions go back to Laplace and Hume. — _Carl Sagan, Cosmos (TV series, 1980), episode 12_
+
+**Further reading**
+
+- _Miracles_, ch. 8 (C. S. Lewis)
+- _The Case for the Resurrection of Jesus_ (Gary Habermas): The minimal facts most historians accept.
+- _Cold-Case Christianity_ (J. Warner Wallace): Testing the Gospels as eyewitness statements.
+- _Gunning for God: Why the New Atheists Are Missing the Target_, ch. 7 (John Lennox): "Are miracles pure fantasy?"
+
+**Scripture & references:** 1 Corinthians 15:3-8 · Luke 1:1-4 · Acts 26:26
+
+---
+
+### 21. Prayer doesn't work. Studies have proved it.
+
+`Skeptics & atheists` · ●●○ charged · Moves: Clarify, Just the facts, Mirror
+
+**Ask first**
+
+- Which study do you have in mind?
+- What would "prayer working" look like?
+
+**Assumptions they may be making**
+
+- That prayer is a technique for getting outcomes.
+- That God would agree to be a variable in an experiment.
+- That an unanswered request means no one heard.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Prayer doesn't work. Studies prove it."]
+  N1["You: Which study? And what would 'working' mean?"]
+  N2["They: Patients who were prayed for didn't recover better."]
+  N3["You: Could you test a friendship with a double-blind trial? Would your friend still talk to you if he knew he was being tested?"]
+  N4(["Landing: Prayer is not a vending machine. It is talking to Someone who can say yes, no, or wait."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The best-known study (STEP, 2006) found that prayer by strangers for heart-surgery patients made no measurable difference. Christians should not be surprised: prayer is not a technique that works on God, and Jesus refused to put God to the test (Matt 4:7). A God who could be measured like a drug would not be God.
+- **Jesus** (Santi). Jesus Himself asked for the cup to pass and then said "not my will, but yours, be done" (Luke 22:42). The cup did not pass, and the world was saved through it. Unanswered requests are not unheard prayers.
+- **C. S. Lewis**, _The World's Last Night_, "The Efficacy of Prayer" (paraphrase). Lewis argues that prayer cannot be tested like a machine, because the person praying for a test result is not really praying. Prayer is a request to a Person who may grant or refuse it; if it worked automatically, it would be magic, not prayer.
+
+**If they reply…**
+
+- «Then prayer is unfalsifiable.» → Prayer is not a hypothesis about outcomes; it is speaking to someone. The real question is whether that Someone exists, and that we can test in other ways, such as the resurrection.
+- «I prayed for my grandmother and she died.» → I am so sorry. Jesus wept at a grave He was about to empty (John 11:35). Unanswered prayer is real pain, and so is His presence in it.
+
+> **Lower the temperature:** Often behind this is a prayer that was not answered: a grandparent who died, parents who divorced. Ask gently before arguing about studies.
+
+**Facts & sources**
+
+- The STEP trial found no effect of intercessory prayer on recovery after cardiac bypass surgery. — _H. Benson et al., American Heart Journal 151 (2006), pp. 934-942_
+
+**Further reading**
+
+- _The World's Last Night_, "The Efficacy of Prayer" (C. S. Lewis)
+
+**Scripture & references:** Matthew 4:7 · Luke 22:42 · Matthew 7:7-11 · 2 Corinthians 12:7-10 · John 11:35 · Philippians 4:6-7
+
+---
+
+### 22. The Bible is an old book. We've moved on.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Borrowed ground
+
+**Ask first**
+
+- Moved on towards what?
+- Which part of it do you think is out of date?
+
+**Assumptions they may be making**
+
+- That newer ideas are better because they are newer.
+- That moral progress needs no fixed standard.
+- That modern values did not come from that old book.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible is an old book. We've moved on."]
+  N1["You: Moved on towards what?"]
+  N2["They: Equality, human rights, compassion."]
+  N3["You: Where do you think those ideas came from? Historians trace many of them to that old book."]
+  N4(["Landing: Old is not the same as false, and new is not the same as true."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Age does not decide truth. Pythagoras is old and still right. Lewis called the opposite mistake "chronological snobbery": assuming that whatever has gone out of date is discredited. Ask whether it is true, not when it was written.
+- **Progress** (Santi). Progress means getting closer to a goal. If we have no fixed standard of good, we cannot say we are progressing, only changing. And the values you name, the equal worth of every person and care for the weak, were taught by that old book long before they were fashionable.
+- **C. S. Lewis**, _Surprised by Joy_, ch. 13 (exact quote). «Chronological snobbery, the uncritical acceptance of the intellectual climate common to our own age and the assumption that whatever has gone out of date is on that account discredited.»
+- **C. S. Lewis**, _Mere Christianity_, Book I, ch. 5 (exact quote). «We all want progress. But progress means getting nearer to the place where you want to be. And if you have taken a wrong turning, then to go forward does not get you any nearer.»
+- **G. K. Chesterton**, _Orthodoxy_, ch. 4 (exact quote). «Tradition means giving votes to the most obscure of all classes, our ancestors. It is the democracy of the dead.»
+
+**If they reply…**
+
+- «Old ideas were sexist and racist.» → Some were. Some of our ideas will look terrible in a hundred years too. Judge ideas by truth, not by date.
+- «We don't need ancient rules.» → Do you think "do not murder" and "love your neighbour" are outdated? Tell me which part, specifically.
+
+**Further reading**
+
+- _Dominion_ (Tom Holland): How Christian ideas shaped the values the West now takes for granted.
+- _Surprised by Joy_, ch. 13 (C. S. Lewis)
+
+**Scripture & references:** Isaiah 40:8 · Matthew 24:35 · Hebrews 13:8 · Ecclesiastes 1:9
+
+**See also:** The Bible was written by men. · Do you really believe in a talking snake and a world made in six days?
+
+---
+
+### 23. I don't really care whether God exists. It doesn't affect my life.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Take the roof off
+
+**Ask first**
+
+- If you found out tomorrow that it was true, would nothing change?
+- Is it that you don't care, or that you think it can't be known?
+
+**Assumptions they may be making**
+
+- That the question has no consequences.
+- That not deciding is a neutral option.
+- That a busy, happy life answers the big questions.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I don't care whether God exists."]
+  N1["You: If you found out tomorrow that He does, would anything change?"]
+  N2["They: Well... probably, yes."]
+  N3["You: Then it does affect your life. It might be the question that affects everything else."]
+  N4(["Landing: Indifference is still an answer. If God exists, nothing matters more."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). If God exists, then your life has a purpose, death is not the end, and you will meet Him. If He does not, then none of that is true. Few questions change more. Not deciding is deciding, for now, to live as if He did not exist.
+- **Gently** (Santi). You do not have to be religious to be honest about this. Would you give the question an hour? Read one Gospel, Mark is short, and ask what you make of Jesus. That is all.
+- **Blaise Pascal**, _Pensées_, fr. 418 (Lafuma) (paraphrase). Pascal's wager begins here: you must wager; it is not optional, you are already embarked. Since you must choose, weigh what is at stake. If you bet on God and win, you win everything; if you lose, you lose nothing that matters.
+- **C. S. Lewis**, _God in the Dock_, "Christian Apologetics" (1945) (exact quote). «Christianity is a statement which, if false, is of no importance, and, if true, of infinite importance. The only thing it cannot be is moderately important.»
+- **Blaise Pascal**, _Pensées_, fr. 136 (Lafuma) (exact quote). _From his notes on "diversion": we keep busy so as not to think about death, ourselves and God._ «All the unhappiness of men comes from one single thing: not knowing how to stay quietly in a room.»
+
+**If they reply…**
+
+- «I'm happy as I am.» → I am glad. But happiness now does not answer what your life is for or what happens at death. Pascal said we keep busy precisely so we do not have to think about those questions.
+- «There's no way to know anyway.» → That is a question about evidence, not about caring. Would you look at the evidence with me?
+
+**Further reading**
+
+- _Pensées_, fr. 418 (Lafuma) (Blaise Pascal): The wager.
+
+**Scripture & references:** Ecclesiastes 3:11 · Mark 8:36 · Hebrews 9:27 · Acts 17:30-31 · Luke 12:16-21
+
+---
+
+## Culture & ethics
+
+### 24. Who are you to judge? Jesus said "do not judge".
+
+`Culture & ethics` · ●●○ charged · Moves: Self-refuting, Clarify, Just the facts
+
+**Ask first**
+
+- What do you mean by "judge"? Condemning, or saying something is wrong?
+- Do you think I'm wrong to judge?
+
+**Assumptions they may be making**
+
+- That every moral claim is a condemnation.
+- That Matthew 7:1 forbids all moral evaluation.
+- That saying "you shouldn't judge" is not itself a judgment.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Who are you to judge?"]
+  N1["You: Are you saying I'm wrong to judge?"]
+  N2["They: Yes."]
+  N3["You: Then you're judging me. Which is fine. We both think some things are wrong."]
+  N4(["Landing: The question isn't whether we judge, but whether we judge rightly and humbly."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The objection is itself a judgment: "you are wrong to judge". So we agree that moral evaluation is unavoidable. The real issue is how we judge.
+- **Context** (Santi). In Matthew 7 Jesus condemns hypocritical judgment, not discernment. Verse 5 ends: "first take the log out of your own eye, and *then* you will see clearly to take the speck out of your brother's eye." He also says: "judge with right judgment" (John 7:24). The same sermon calls some people "dogs" and "wolves" (Matt 7:6, 15). That requires judgment.
+- **Greg Koukl** (paraphrase). Koukl calls Matthew 7:1 probably the most abused verse in the Bible. His point: the passage does not end there. Jesus goes on to the speck and the log, and tells us to take the log out "and then you will see clearly". He forbids hypocritical judging, not judging as such.
+
+**If they reply…**
+
+- «You know what I mean: don't condemn people.» → Agreed, and so does Jesus. Condemning a person is God's place. But saying an action is wrong is not condemning the person who did it.
+- «Only God can judge.» → Then you agree there is a God who judges. That is a good place to start a conversation.
+
+> **Lower the temperature:** Concede the good concern behind it: "You're right that Christians have often been harsh. I don't want to be."
+
+**Further reading**
+
+- _Tactics_ (Greg Koukl)
+
+**Scripture & references:** Matthew 7:1-5 · John 7:24 · Galatians 6:1
+
+**See also:** The church is full of hypocrites. · You're intolerant.
+
+---
+
+### 25. You're intolerant.
+
+`Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Bridge
+
+**Ask first**
+
+- What do you mean by tolerance?
+- Can you tolerate someone you agree with?
+
+**Assumptions they may be making**
+
+- That tolerance means accepting every view as equally true.
+- That disagreement is disrespect.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: Do you consider yourself a tolerant person?"]
+  N1["They: Yes, of course."]
+  N2["You: Do you think I'm wrong?"]
+  N3["They: Yes."]
+  N4["You: So you think I'm wrong, and you still respect me. That's tolerance. I'm doing the same."]
+  N5(["Landing: Tolerance is respecting people we disagree with. It requires disagreement."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Classic tolerance means bearing with people whose views you think are wrong. You only tolerate what you disagree with. If I am intolerant for thinking you are mistaken, you are intolerant for thinking I am. The new definition, "all views are equally valid", cannot be lived by anyone.
+- **Distinction** (Santi). Separate people from ideas. Every person deserves respect because they bear God's image. Not every idea deserves agreement. Treating ideas critically is how we treat people seriously.
+- **D. A. Carson**, _The Intolerance of Tolerance_ (paraphrase). Carson distinguishes the old tolerance, which accepted the right of others to hold views you think wrong, from the new tolerance, which says every view is equally valid. The new kind cannot tolerate anyone who disagrees with it, and so becomes intolerant.
+
+**If they reply…**
+
+- «Tolerance means accepting all views as valid.» → Then you would have to accept my view as valid too, including my disagreement with you. That definition cannot be lived.
+- «But your views hurt people.» → If they do, I want to know how. Disagreement is not harm. Contempt is, and I hope you will tell me if I show any.
+
+> **Lower the temperature:** Start with: "Do you consider yourself a tolerant person?" Then show that you are doing exactly what they value.
+
+**Further reading**
+
+- _The Intolerance of Tolerance_ (D. A. Carson): Old tolerance versus new tolerance.
+- _Tactics_ (Greg Koukl)
+
+**Scripture & references:** 1 Peter 3:15-16 · Colossians 4:6 · Genesis 1:27
+
+**See also:** That may be true for you, but not for me. · It's arrogant to say Jesus is the only way. · Religion should be private. Keep it out of politics and schools.
+
+---
+
+### 26. Abortion: my body, my choice.
+
+`Culture & ethics` · ●●● sensitive · Moves: Clarify, Take the roof off, Bridge
+
+**Ask first**
+
+- Is there one body involved, or two?
+- What is the unborn?
+
+**Assumptions they may be making**
+
+- That the unborn is part of the mother's body, like an organ.
+- That size, development, location or dependency decide human worth.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: Would you agree we shouldn't kill innocent human beings?"]
+  N1["They: Of course."]
+  N2["You: Then everything hangs on one question: what is the unborn?"]
+  N3a["If… If it is not a human being, no justification is needed."]
+  N3b["If… If it is, no justification is enough."]
+  N4["You: Could you say the same about a toddler? 'My home, my choice'?"]
+  N5(["Landing: The issue is not choice, but what is being chosen."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3a
+  N2 --> N3b
+  N3a --> N4
+  N3b --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Science says the unborn is a distinct, living, whole human organism from conception, with its own DNA, often its own blood type and sex. "My body" assumes one body. There are two.
+- **SLED** (Santi). What separates a fetus from you? Only four things: **S**ize, **L**evel of development, **E**nvironment, **D**egree of dependency. None of them decides worth after birth. A small child is less developed than a teen; a patient on a ventilator is dependent. Why would they decide it before birth?
+- **Trot out the toddler** (Santi). Take any argument for abortion and apply it to a two-year-old. "It's too expensive." "It interrupts my career." If the argument doesn't justify killing the toddler, it doesn't justify abortion, unless the unborn is not human. So the question is always: what is it?
+- **Greg Koukl**, _Precious Unborn Human Persons_ (paraphrase). Koukl's summary, often repeated: if the unborn is not a human being, no justification for abortion is necessary. But if the unborn is a human being, no justification for abortion is adequate. So everything turns on one question: what is it?
+- **Didache** (exact quote). _One of the oldest Christian texts outside the New Testament, against practices common in the Roman world._ «You shall not murder a child by abortion, nor kill one that has been born.»
+
+**If they reply…**
+
+- «It's just a clump of cells.» → So are you and I, scientifically: a very organised clump. The question is not the number of cells but what kind of being it is. From conception it is a living human organism.
+- «Men should have no say on abortion.» → Then arguments for abortion made by men should be discarded too, including the 1973 Roe v. Wade majority. An argument stands or falls on its reasons, not on who makes it.
+
+> **Lower the temperature:** Begin with compassion. Many listeners have had or been part of an abortion. Say: "I'm not here to condemn anyone. There is forgiveness in Christ for all of us." Then reason.
+
+**Facts & sources**
+
+- The SLED test. — _Stephen Schwarz, The Moral Question of Abortion (1990); popularised by S. Klusendorf_
+- "Trot out the toddler." — _Greg Koukl, Stand to Reason; S. Klusendorf, The Case for Life (2009)_
+
+**Further reading**
+
+- _Precious Unborn Human Persons_ (Greg Koukl)
+- _Tactics_ (Greg Koukl): "Trot out the toddler" and other examples.
+- _Persuasive Pro-Life: How to Talk about Our Culture's Toughest Issue_ (Trent Horn): A case made without appeal to religion
+
+**Scripture & references:** Psalm 139:13-16 · Jeremiah 1:5 · Exodus 20:13 · 1 John 1:9
+
+**See also:** What about pregnancy from rape? · Euthanasia: my life, my choice. It's compassion. · Humans are just animals.
+
+---
+
+### 27. What about pregnancy from rape?
+
+`Culture & ethics` · ●●● sensitive · Moves: Bridge, Clarify, Mirror
+
+**Ask first**
+
+- If I agreed abortion should be legal in cases of rape, would you agree it should be restricted in the rest?
+- Does the way a person was conceived change what they are?
+
+**Assumptions they may be making**
+
+- That the hardest case decides the general rule.
+- That a child's value depends on the father's actions.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: That is a horrific crime. The woman deserves every support."]
+  N1["You: Can I ask an honest question? If a two-year-old were conceived in rape, could the mother end its life now?"]
+  N2["They: No, of course not."]
+  N3["You: Why not?"]
+  N4["They: Because it's a child."]
+  N5(["Landing: Then the question is not how the child was conceived, but what the child is."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Rape is a grievous evil, and the victim deserves support, justice and care. But a second victim does not undo the first. The child did nothing wrong. We do not punish a child for the crime of its father.
+- **Clarify** (Santi). Ask: "If we made an exception for rape, would you support protecting the unborn in all other cases?" Usually the answer is no. Then the case is not the real reason; it is the hardest example of a general view.
+- **Scott Klusendorf**, _The Case for Life_, chapter on the hard cases (paraphrase). Klusendorf grants that rape is a horrific crime and that the woman deserves every support. Then he applies his test: would we allow a mother to kill a two-year-old who reminds her of the rapist? If not, and if the unborn is equally a human being, how the child was conceived does not change what the child is.
+
+**If they reply…**
+
+- «So you would force a victim to carry her rapist's child?» → I would never want to add to her suffering. I would want everyone around her, starting with the Church, to carry her. But the child is not the attacker, and is innocent too.
+- «You can't understand unless you've been through it.» → You are right that I cannot feel what she feels. That is why I want to listen more than speak, and why I hope we can protect both lives.
+
+> **Lower the temperature:** Speak slowly. This may be personal for someone present. Lead with care for the woman before any argument.
+
+**Further reading**
+
+- _Precious Unborn Human Persons_ (Greg Koukl)
+- _The Case for Life_ (Scott Klusendorf)
+
+**Scripture & references:** Deuteronomy 24:16 · Ezekiel 18:20 · Psalm 34:18
+
+---
+
+### 28. Gender is a social construct. I am whatever I feel I am.
+
+`Culture & ethics` · ●●● sensitive · Moves: Bridge, Mirror, Clarify
+
+**Ask first**
+
+- What do you mean by "gender": roles and customs, or male and female?
+- Do feelings decide reality in other areas?
+
+**Assumptions they may be making**
+
+- That inner feeling overrides bodily reality.
+- That sex (male/female) and cultural roles are the same thing.
+- That disagreeing means rejecting the person.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: How old are you?"]
+  N1["They: Twenty-five."]
+  N2["You: Why not sixty? What if you felt sixty?"]
+  N3["They: I can't change my age. It's a fact."]
+  N4["You: Right. Some things about us are given, not chosen. Is sex like that?"]
+  N5(["Landing: Feelings are real and deserve care. But they describe our experience, not our nature."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Some customs around men and women are cultural, and Christians can agree. But male and female are not customs. They are written into the body: reproductive anatomy, chromosomes, and the kind of gametes the body is organised to produce. Like age, sex is given, not chosen.
+- **Mirror** (Santi). In 2018 a Dutch man asked a court to change his legal age from 69 to 49, because he felt younger. The court refused: feeling younger does not change the date of birth. Most people agree. The question is why feelings would decide sex but not age.
+- **Pastoral** (Santi). People who struggle with their sex often suffer deeply. Compassion does not mean agreeing with every interpretation of that suffering; it means caring for the whole person. God made us "male and female" (Gen 1:27), and the body is a gift, not a mistake to correct.
+- **Carl R. Trueman**, _The Rise and Triumph of the Modern Self_ (paraphrase). Trueman opens with Caitlyn Jenner's statement "For all intents and purposes, I am a woman" and asks how such a sentence came to seem obviously true to so many. His answer is historical: over three centuries the West came to locate the real self in inner feeling, which he calls "expressive individualism", until the body became something to overrule.
+
+**If they reply…**
+
+- «You're denying people's existence.» → No. I believe the person exists, is loved by God and deserves respect. I am disagreeing about what makes someone a man or a woman. That is a disagreement about ideas, not a denial of a person.
+- «Science says gender is a spectrum.» → Biology says sex is binary in humans, with rare disorders of development that do not create a third sex. Gender roles vary by culture. Which of the two do you mean?
+
+> **Lower the temperature:** Ask: "Do you consider yourself a tolerant person? Then can we disagree and still be friends?" Make clear you are speaking about ideas, not attacking anyone present.
+
+**Facts & sources**
+
+- Emile Ratelband, 69, asked a Dutch court to lower his legal age by 20 years; the Arnhem court rejected it (December 2018). — _Rechtbank Gelderland, ruling of 3 Dec 2018_
+
+**Further reading**
+
+- _Love Thy Body_ (Nancy Pearcey): Body and person: a Christian view of sexuality and identity.
+- _The Rise and Triumph of the Modern Self_ (Carl R. Trueman): How the idea of the self as inner feeling arose.
+- _The Secular Creed_ (Rebecca McLaughlin): Chapter "Transgender women are women".
+
+**Scripture & references:** Genesis 1:27 · Matthew 19:4 · Psalm 139:13-14
+
+**See also:** Love is love. Why oppose same-sex marriage? · Humans are just animals.
+
+---
+
+### 29. Love is love. Why oppose same-sex marriage?
+
+`Culture & ethics` · ●●● sensitive · Moves: Clarify, Take the roof off, Bridge
+
+**Ask first**
+
+- What is marriage?
+- Why does the state register marriages but not friendships?
+
+**Assumptions they may be making**
+
+- That marriage is only a public recognition of love.
+- That disagreeing about marriage means denying someone's love is real.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Love is love."]
+  N1["You: Agreed, love is real. But is marriage just love?"]
+  N2["They: Yes, two people who love each other."]
+  N3["You: Why two? Why not three? Why not two siblings who love each other?"]
+  N4["They: That's different."]
+  N5["You: Why? Not because of love. So something besides love defines marriage."]
+  N6(["Landing: Marriage is the union of a man and a woman, the kind of union that by its nature can bring forth children."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  N5 --> N6
+```
+
+**Answers**
+
+- **Short** (Santi). Nobody denies that two people of the same sex can love each other. The question is what marriage is. If it were only love, there would be no reason to limit it to two, or to exclude relatives. Every definition draws lines. The Christian line follows the body: a man and a woman, the union that makes new life.
+- **Why the state cares** (Santi). The state does not register friendships, however deep. It registers marriage because marriage produces children who need a mother and a father. That is a public interest, not a private feeling.
+- **G. K. Chesterton**, _The Thing_, "The Drift from Domesticity" (paraphrase). Chesterton's fence: a reformer finds a fence across a road and, seeing no use for it, wants to clear it away. The wiser reformer answers that if he does not see the use of it, he certainly will not let him clear it away: let him go and think, and come back when he can say what it was for.
+- **Rebecca McLaughlin**, _The Secular Creed_ (paraphrase). _From the chapter "Love is love"._ McLaughlin answers the slogan with an older one: God is love. Christians agree that love matters supremely, but they learn what love is from Jesus, who laid down His life, and not from the strength of a desire.
+
+**If they reply…**
+
+- «How does my marriage affect yours?» → It does not change mine. But marriage law teaches everyone what marriage is, and that shapes the next generation. The question is what marriage is for.
+- «You're on the wrong side of history.» → History does not have sides; people do. Many "inevitable" ideas of the past were later judged wrong. Let us argue the question on its merits.
+
+> **Lower the temperature:** Say plainly: "I'm not questioning anyone's feelings or worth. I'm asking what marriage is." Keep the topic on the definition, not on people.
+
+**Further reading**
+
+- _The Thing_, "The Drift from Domesticity" (G. K. Chesterton): Chesterton's fence.
+- _The Meaning of Marriage_ (Timothy Keller)
+- _The Secular Creed_ (Rebecca McLaughlin)
+
+**Scripture & references:** Genesis 2:24 · Matthew 19:4-6 · Ephesians 5:31-32
+
+**See also:** Jesus never said anything about homosexuality. · If we love each other, why should we wait until marriage?
+
+---
+
+### 30. Jesus never said anything about homosexuality.
+
+`Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- Does silence on a topic mean approval?
+- What did Jesus say about marriage?
+
+**Assumptions they may be making**
+
+- That only words in red letters count.
+- That silence equals approval (argument from silence).
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus never mentioned homosexuality."]
+  N1["You: Did Jesus mention incest or child abuse by name?"]
+  N2["They: No..."]
+  N3["You: So silence doesn't mean approval. What did He say about marriage?"]
+  N4(["Landing: Jesus defined marriage positively: male and female, one flesh, for life (Matt 19:4-6)."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Arguments from silence prove too much: Jesus did not name many sins we all reject. But He was not silent on sexuality. He defined marriage by quoting Genesis: "male and female... the two shall become one flesh" (Matt 19:4-6). And He condemned *porneia*, "sexual immorality" (Mark 7:21), a word that for a first-century Jew covered all sex outside that union.
+- **Who is Jesus** (Santi). For Christians, Jesus is the Word through whom all Scripture came. He affirmed the Law and the Prophets (Matt 5:17-18). Separating His words from the rest of the Bible assumes He disagreed with it. He said the opposite.
+- **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 9 (paraphrase). _From the chapter "Isn't Christianity homophobic?"_ McLaughlin writes as someone who has experienced same-sex attraction all her life and is married to a man. She distinguishes attraction from action, holds that the Bible places sex within marriage between a man and a woman, and urges the church to honour deep same-sex friendship.
+- **Sam Allberry**, _Is God Anti-Gay?_ (paraphrase). Allberry, a pastor who experiences same-sex attraction, argues that the Bible is not "anti-gay": it calls every person, whatever their desires, to follow Jesus, and that costs every disciple something. He writes as someone for whom faithfulness has meant staying single.
+
+**If they reply…**
+
+- «Paul's views were just his culture.» → Then so were Jesus' views on marriage: "from the beginning of creation, God made them male and female" (Mark 10:6). He grounds marriage in creation, not in culture.
+- «The Bible's verses are about abuse, not loving relationships.» → Some ancient practices were abusive, but Romans 1 speaks of mutual desire. The positive picture of marriage in Genesis 2 and Mark 10 is the deeper point.
+
+> **Lower the temperature:** Ask whether this is personal for them, or for someone they love. If so, listen first. Make clear that Christ calls everyone, you included, to deny themselves (Luke 9:23).
+
+**Further reading**
+
+- _The Meaning of Marriage_ (Timothy Keller)
+- _Is God Anti-Gay?_ (Sam Allberry)
+
+**Scripture & references:** Matthew 19:4-6 · Mark 7:21-23 · Matthew 5:17-18 · Romans 1:26-27
+
+**See also:** The Bible was written by men.
+
+---
+
+### 31. Christianity oppresses women.
+
+`Culture & ethics` · ●●○ charged · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Compared to what? The world into which it was born?
+- Do you mean the teaching of Jesus, or the failures of Christians?
+
+**Assumptions they may be making**
+
+- That women's equality arose in opposition to Christianity.
+- That different roles imply unequal worth.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Christianity is misogynist."]
+  N1["You: Who first argued, in modern Europe, for the equality of the sexes?"]
+  N2["They: Some Enlightenment philosopher?"]
+  N3["You: A priest: François Poullain de la Barre, in 1673. He later became a Protestant."]
+  N4(["Landing: The idea that women and men are equal in worth is a Christian idea before it is a modern one."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **History** (Santi). In the Roman world, unwanted baby girls were often abandoned. A letter from 1 BC tells a wife: "if it is a boy, keep it; if it is a girl, cast it out." Christians rejected infanticide and rescued abandoned infants. Sociologist Rodney Stark notes that women were drawn to the early church in large numbers, partly because it gave them higher status and security.
+- **Jesus** (Santi). Jesus taught women as disciples (Luke 10:39), spoke with a Samaritan woman in public (John 4), and chose women as the first witnesses of His resurrection, when a woman's testimony was barely accepted in court. Paul wrote: "there is neither male nor female, for you are all one in Christ Jesus" (Gal 3:28).
+- **Modern feminism** (Santi). One of the first modern defenders of the equality of the sexes was François Poullain de la Barre, a Catholic priest who later converted to Calvinism, in *De l'égalité des deux sexes* (1673). Simone de Beauvoir quotes him in the epigraph of *The Second Sex*.
+- **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 8 (paraphrase). _From the chapter "Doesn't Christianity denigrate women?"_ McLaughlin answers no: following Christ has empowered women, often in ways that were revolutionary in their culture. In a later book, Jesus Through the Eyes of Women (2022), she retells the Gospels through the women Jesus taught, healed and defended.
+
+**If they reply…**
+
+- «Paul said women should be silent.» → In a specific context about order in worship (1 Cor 14). The same Paul praises women who pray and prophesy (1 Cor 11:5), names Phoebe and Junia (Rom 16), and writes that in Christ "there is no male and female" (Gal 3:28).
+- «The Church has kept women down for centuries.» → Sometimes Christians have, and that is wrong. But the ideas that eventually freed women came largely from the Christian conviction that both sexes bear God's image.
+
+> **Lower the temperature:** Grant the real failures: Christians have at times treated women unjustly. The question is whether that came from following Jesus, or from failing to.
+
+**Facts & sources**
+
+- François Poullain de la Barre, De l'égalité des deux sexes (1673). Quoted in the epigraph of The Second Sex (1949). — _S. de Beauvoir, Le Deuxième Sexe (1949)_
+- "If it is a boy, keep it; if it is a girl, cast it out." Letter of Hilarion to Alis, 1 BC. — _Papyrus Oxyrhynchus 744_
+- Women over-represented in the early church. — _R. Stark, The Rise of Christianity (1996), ch. 5_
+
+**Further reading**
+
+- _On the Equality of the Two Sexes_ (François Poullain de la Barre): A 1673 Christian case for the equality of the sexes.
+- _Dominion_ (Tom Holland)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 8 (Rebecca McLaughlin): "Doesn't Christianity denigrate women?"
+- _Jesus Through the Eyes of Women_ (Rebecca McLaughlin)
+
+**Scripture & references:** Galatians 3:28 · Luke 10:38-42 · John 4 · John 20:11-18 · 1 Peter 3:7
+
+**See also:** The Bible supports slavery. · The God of the Old Testament is a moral monster.
+
+---
+
+### 32. The church is full of hypocrites.
+
+`Culture & ethics` · ●○○ calm · Moves: Mirror, Clarify
+
+**Ask first**
+
+- What do you mean by hypocrite? Someone who fails, or someone who pretends?
+- Does a doctor who smokes prove medicine false?
+
+**Assumptions they may be making**
+
+- That Christianity claims Christians are good people.
+- That the failure of followers refutes the leader.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The church is full of hypocrites."]
+  N1["You: You're right. There's room for one more."]
+  N2["You: But does a smoking doctor prove smoking is healthy?"]
+  N3["They: No."]
+  N4(["Landing: The church is a hospital for sinners, not a museum of saints. Judge Christianity by Christ, not by Christians."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Agree. Christians fail, and some pretend. Jesus condemned hypocrisy more harshly than anyone (Matt 23). But Christianity never claimed its followers are good. It claims they need grace. Failure in the patients does not refute the doctor.
+- **Mirror** (Santi). A hypocrite is someone who does not live up to the standard he professes. Everyone has standards they fail. If that disqualifies Christianity, it disqualifies every moral view, including yours. The fair test is Jesus Himself.
+- **G. K. Chesterton**, _What's Wrong with the World_, Part I, ch. 5 (exact quote). «The Christian ideal has not been tried and found wanting. It has been found difficult; and left untried.»
+- **C. S. Lewis**, _Mere Christianity_, Book IV, ch. 10 (paraphrase). Lewis says the fair comparison is not between a Christian and someone else, but between that person and what they would be without Christ. A bad-tempered believer may be far kinder than he would otherwise have been; a naturally pleasant unbeliever still needs to be remade, not merely to be nice.
+
+**If they reply…**
+
+- «Then why should I join?» → Because the church is a hospital, not a museum of saints. You do not avoid hospitals because they are full of sick people.
+- «Christians should be better than everyone else.» → They should be better than they would be without Christ. Many started far behind. Judge the faith by its founder first.
+
+**Further reading**
+
+- _What's Wrong with the World_, Part I, ch. 5 (G. K. Chesterton)
+- _The Reason for God_, ch. 4 (Timothy Keller)
+- _What Kind of God? Responses to 10 Popular Accusations_, ch. 6 (Michael Ots): "What kind of God lets the church represent him?"
+
+**Scripture & references:** Matthew 23 · Mark 2:17 · Romans 7:15-25
+
+**See also:** The Church only wants your money. · What about the Inquisition? Look what Christians did.
+
+---
+
+### 33. Euthanasia: my life, my choice. It's compassion.
+
+`Culture & ethics` · ●●● sensitive · Moves: Bridge, Clarify, Take the roof off, Just the facts
+
+**Ask first**
+
+- Is the reason autonomy, or suffering?
+- If it is autonomy, why limit it to the terminally ill?
+
+**Assumptions they may be making**
+
+- That the safeguards will stay where they are drawn today.
+- That the choice is free of pressure from family, cost or feeling like a burden.
+- That the only alternatives are suffering or death.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: I agree that no one should suffer alone or without care. Can I ask why you support it?"]
+  N1["They: It's my life. My choice."]
+  N2["You: Then why only for the terminally ill? Why not a healthy 20-year-old who wants to die?"]
+  N3["They: Because they could get better."]
+  N4["You: So it isn't only about choice. It's a judgment that some lives are not worth living. Who makes that judgment?"]
+  N5(["Landing: Compassion means 'suffering with': staying, caring, relieving pain. Not removing the sufferer."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Roof** (Santi). If the principle is autonomy, no limit makes sense: any adult who wishes to die should be helped. If the principle is suffering, consent stops being essential. Most supporters accept neither conclusion, which shows the principle is unstable. Where laws exist, limits have widened: Belgium removed the age limit for minors in 2014, and the Netherlands and Belgium allow it for psychiatric suffering.
+- **Pressure** (Santi). A "right to die" quietly becomes a duty to consider dying. The elderly, disabled and poor feel it first. The answer to suffering is good palliative care, which Spain still lacks in many regions, not a lethal injection.
+- **Thomas Aquinas**, _Summa Theologiae_, II-II, q. 64, a. 5 (paraphrase). _On a nearby question: whether it is lawful to take one's own life._ Aquinas gives three reasons against it: it goes against the natural love each person has for his own life; it wounds the community each person belongs to; and life is God's gift, so it is His to give and to take.
+
+**If they reply…**
+
+- «You'd let people suffer?» → No. I want the best palliative care for everyone, and nobody kept alive by every possible means at all costs. Refusing aggressive treatment is not euthanasia.
+- «It's only for extreme cases, with safeguards.» → Every country that legalised it said that. In several, eligibility has widened over time. The principle of autonomy has no natural stopping point.
+
+> **Lower the temperature:** Many people have watched someone they love die badly. Start there: "I'm sorry. That must have been terrible." Grief first, argument later.
+
+**Facts & sources**
+
+- Spain legalised euthanasia in 2021. — _Ley Orgánica 3/2021, de regulación de la eutanasia_
+- Belgium extended euthanasia to minors without age limit in 2014. — _Belgian law of 28 Feb 2014 amending the Euthanasia Act of 2002_
+
+**Further reading**
+
+- _Love Thy Body_ (Nancy Pearcey): Personhood at the end of life.
+
+**Scripture & references:** Exodus 20:13 · Psalm 31:15 · Galatians 6:2 · Job 1:21
+
+**See also:** Humans are just animals.
+
+---
+
+### 34. Life has no built-in meaning. It means whatever you decide.
+
+`Culture & ethics` · ●○○ calm · Moves: Take the roof off, Clarify, Mirror
+
+**Ask first**
+
+- If you give your life meaning, can someone else decide yours means nothing?
+- Is a meaning you invent different from a game you make up?
+
+**Assumptions they may be making**
+
+- That invented meaning can bear the weight of real suffering.
+- That we can live as if our choices matter while believing they do not.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Life means whatever you decide."]
+  N1["You: So if someone decides your life means nothing, are they wrong?"]
+  N2["They: For them, no. For me, yes."]
+  N3["You: Then a torturer who finds meaning in cruelty has a meaningful life too?"]
+  N4(["Landing: We cannot live as if meaning is made up. That hints it is real, and given."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Roof** (Santi). If meaning is invented, it is like the rules of a game: binding only while you play. Bertrand Russell was honest about the result: life must be built "on the firm foundation of unyielding despair". Most people cannot live there. We act as if love, justice and sacrifice really matter.
+- **Given** (Santi). Augustine: "You have made us for yourself, and our heart is restless until it rests in you." Meaning is not something we invent but something we receive: we were made by someone, for someone (Col 1:16).
+- **Augustine of Hippo**, _Confessions_, I, 1 (exact quote). «You have made us for yourself, and our heart is restless until it rests in you.»
+- **Francis Schaeffer**, _The God Who Is There_ (paraphrase). Schaeffer noticed that people who say there is no meaning still live as if there were: they love, protest injustice, hope. He called it the point of tension between what a person believes and how they must live, and he would gently press there.
+- **Thomas Aquinas**, _Summa Theologiae_, I-II, q. 2 (paraphrase). _On a nearby question: what does happiness consist in?_ Aquinas goes through wealth, honour, fame, power, bodily health and pleasure, and shows that none of them can be our final happiness. Only the universal good, found in God alone, can fully satisfy the human will.
+- **Albert Camus**, _The Myth of Sisyphus_, opening line (exact quote). _An honest atheist takes the question seriously. His answer was defiance: "One must imagine Sisyphus happy." Christians agree the question is serious; they deny that defiance is the answer._ «There is but one truly serious philosophical problem, and that is suicide.»
+- **Jean-Paul Sartre**, _Existentialism Is a Humanism_ (paraphrase). _The view behind this question, at its strongest._ Sartre argued that "existence precedes essence": there is no God to design human nature, so we first exist and then define ourselves by what we choose. He did not call this comfortable. He said we are "condemned to be free".
+
+**If they reply…**
+
+- «Isn't it freeing to make your own meaning?» → It sounds freeing, but invented meaning cannot hold you when it is tested: in grief, failure or old age. A meaning that is given cannot be taken away.
+- «Meaning is in love, family, friends.» → Those are real goods, and they point beyond themselves. If they are only chemistry that ends at death, why do they feel like they matter forever?
+
+**Further reading**
+
+- _Reasonable Faith_, ch. 2 (William Lane Craig): "The Absurdity of Life without God".
+- _The God Who Is There_ (Francis Schaeffer)
+- _Confessions_, I, 1 (Augustine of Hippo)
+
+**Scripture & references:** Ecclesiastes 1:2 · Ecclesiastes 12:13 · Colossians 1:16 · John 10:10
+
+**See also:** I don't really care whether God exists. It doesn't affect my life. · I'm spiritual, but not religious. · Humans are just animals.
+
+---
+
+### 35. What about the Inquisition? Look what Christians did.
+
+`Culture & ethics` · ●●○ charged · Moves: Just the facts, Mirror, Clarify
+
+**Ask first**
+
+- What do you know about what happened, and how many people died?
+- Do you think it was what Jesus taught, or a betrayal of it?
+
+**Assumptions they may be making**
+
+- That the Inquisition reflects Jesus' teaching rather than contradicting it.
+- That the abuse of an idea proves the idea false.
+- That the popular numbers (millions) are accurate.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: What about the Inquisition? Look what Christians did."]
+  N1["You: It was wrong. Can I ask: do you think it followed Jesus, or betrayed Him?"]
+  N2["They: It was done in His name."]
+  N3["You: Many things are done in the name of freedom or science too. Do we judge an idea by its founder or by those who abused it?"]
+  N4(["Landing: Jesus told Peter to put away his sword. The Inquisition did not follow Jesus; it disobeyed Him."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). It was wrong, and Christians should say so plainly. But notice the standard you are using: that it is wrong to coerce conscience and kill for belief. That standard comes from Jesus, who said "my kingdom is not of this world" (John 18:36) and rebuked the disciple who drew a sword. The best critique of the Inquisition is the Gospel.
+- **The facts** (Santi). The real history is grim enough without inflating it. A study of about 44,000 Spanish cases from 1540 to 1700 found that around 1.8 % ended in execution in person. Historians estimate a few thousand executions over three and a half centuries, not millions. Every one was an injustice. But the "black legend" numbers are myth.
+- **Augustine of Hippo** (paraphrase). _An honest note: even Augustine was part of the problem._ Late in life Augustine came to approve of the Roman state using force against the Donatists, a rival Christian group, and read Jesus' words "compel them to come in" (Luke 14:23) as support. Later defenders of religious coercion appealed to him. Christians today, Catholic and Protestant, reject that reading.
+
+**If they reply…**
+
+- «Religion always ends in violence.» → The twentieth century tried societies without religion. The Soviet Union and Maoist China killed many millions. That does not prove atheism false, just as the Inquisition does not prove Christianity false. Abuse is a human problem. The question is which worldview condemns it from within.
+- «The Church only apologised centuries later.» → True, and that is a fair criticism. But Christians also opposed it at the time: Spanish humanists and many converts' families suffered under it, and the critique always came from the Gospel itself.
+
+> **Lower the temperature:** Do not defend the indefensible. Start by agreeing it was wrong; that lowers the guard. Then separate the founder from the abuse.
+
+**Facts & sources**
+
+- Of about 44,000 cases tried by the Spanish Inquisition in 1540-1700, around 1.8 % ended in execution in person. — _Gustav Henningsen, Jaime Contreras, "Forty-four Thousand Cases of the Spanish Inquisition (1540-1700)", in The Inquisition in Early Modern Europe (1986)_
+- Most executions came in the first decades after 1478. — _Henry Kamen, The Spanish Inquisition: A Historical Revision (1997)_
+
+**Further reading**
+
+- _The Spanish Inquisition: A Historical Revision_ (Henry Kamen): What the archives show, beyond the black legend.
+- _The Reason for God_, ch. 4 (Timothy Keller): "The Church is responsible for so much injustice."
+- _Dominion_ (Tom Holland)
+
+**Scripture & references:** John 18:36 · Matthew 26:52 · Luke 9:54-55 · Matthew 5:44
+
+---
+
+### 36. The Church has always been against science. Look at Galileo.
+
+`Culture & ethics` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- What do you think happened to Galileo?
+- Can you name other cases, or is Galileo the main one?
+
+**Assumptions they may be making**
+
+- That the Galileo affair was faith versus science, rather than a clash of science, politics and personalities.
+- That one case represents the whole history.
+- That science grew despite Christianity rather than within it.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Church has always been against science. Look at Galileo."]
+  N1["You: What do you think happened to him?"]
+  N2["They: He was tortured for saying the Earth goes round the Sun."]
+  N3["You: He was tried and put under house arrest, which was wrong. He was not tortured, and he died a believer. Shall we look at the rest of the story?"]
+  N4(["Landing: Modern science was born mostly among believers who expected to find order because they believed in a Lawgiver."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The Galileo trial (1633) was a real injustice. But it is the exception people remember because it is an exception. Universities were founded by the Church; Copernicus was a cleric; Kepler, Boyle, Newton, Pascal and Faraday were believers; Mendel, the father of genetics, was a friar; the Big Bang was first proposed by Georges Lemaître, a Catholic priest.
+- **The myth** (Santi). The idea of permanent "warfare" between science and religion was popularised in the nineteenth century by John Draper and Andrew Dickson White. Historians of science today regard it as a myth. The real story is more interesting: conflict sometimes, cooperation far more often.
+- **Galileo Galilei** (exact quote). «I would say here something that was heard from an ecclesiastic of the most eminent degree: "That the intention of the Holy Ghost is to teach us how one goes to heaven, not how heaven goes."»
+- **Thomas Aquinas**, _Summa Theologiae_, I, q. 1, a. 8, ad 2 (exact quote). _On how faith and reason relate. Because of this, Aquinas uses philosophy and natural knowledge inside theology._ «Grace does not destroy nature, but perfects it.»
+- **Albert Einstein** (exact quote). _Einstein did not believe in a personal God; by "religion" he meant awe and a faith that the world is rational. Quote him on compatibility, not as a Christian._ «Science without religion is lame, religion without science is blind.»
+
+**If they reply…**
+
+- «They burned Giordano Bruno.» → They did, in 1600, and it was wrong. But he was condemned mainly for theological views (on the Trinity and Christ), not for astronomy. Burning anyone for beliefs contradicts the Gospel; it does not show that faith opposes science.
+- «Today's scientists are mostly atheists.» → Many are, many are not. Francis Collins led the Human Genome Project; John Lennox is an Oxford mathematician. The question is not a headcount but whether the arguments hold.
+
+**Facts & sources**
+
+- The "conflict thesis" came from 19th-century polemics and is rejected by historians of science. — _Ronald L. Numbers (ed.), Galileo Goes to Jail and Other Myths about Science and Religion (2009)_
+- Georges Lemaître, a Catholic priest, first proposed an expanding universe from a "primeval atom". — _G. Lemaître, Annales de la Société Scientifique de Bruxelles (1927); Nature (1931)_
+
+**Further reading**
+
+- _Galileo Goes to Jail and Other Myths about Science and Religion_ (Ronald L. Numbers (ed.)): Twenty-five myths, each by a specialist historian.
+- _The Victory of Reason_ (Rodney Stark)
+- _God's Undertaker_ (John Lennox)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 7 (Rebecca McLaughlin): "Hasn't science disproved Christianity?"
+- _Gunning for God: Why the New Atheists Are Missing the Target_, ch. 1 (John Lennox)
+
+**Scripture & references:** Psalm 111:2 · Proverbs 25:2 · Romans 1:20
+
+---
+
+### 37. That may be true for you, but not for me.
+
+`Culture & ethics` · ●○○ calm · Moves: Clarify, Self-refuting, Mirror
+
+**Ask first**
+
+- Do you mean it is true for me, or that I believe it?
+- Is the statement "truth is relative" true for everyone?
+
+**Assumptions they may be making**
+
+- That claims about God are like tastes in food.
+- That believing something makes it true for the believer.
+- That holding a view firmly is the same as being arrogant.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: That may be true for you, but not for me."]
+  N1["You: Do you mean I believe it, or that it's true for me?"]
+  N2["They: Truth is different for everyone."]
+  N3["You: Is that true for everyone, or just for you?"]
+  N4(["Landing: Jesus either rose or He did not. That is not a taste; it is a fact we can look into together."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Some things are true for me: that I like coffee. Others are true, full stop: that the Earth goes round the Sun. Whether Jesus rose from the dead is the second kind. If He did, He did for both of us; if He did not, my believing it does not make it so.
+- **Gentle** (Santi). Usually "true for you" means "please don't push". That is fair, and I will not. But I care about you too much to pretend it is a matter of taste. Would you be willing to look at the reasons with me, and decide for yourself?
+- **Jaime Balmes**, _El criterio (The Art of Thinking)_, ch. 1 (exact quote). «Thinking well consists either in knowing the truth or in directing the understanding along the road that leads to it. Truth is the reality of things.»
+- **Frank Turek**, _I Don't Have Enough Faith to Be an Atheist_, ch. 1 (paraphrase). Turek and Geisler argue that truth is discovered, not invented: it is telling it like it is. Statements such as "there is no truth" or "that's only true for you" fail their own standard, because they are offered as true for everyone.
+
+**If they reply…**
+
+- «Who are you to say what is true?» → Nobody special. I do not make anything true. I am saying it either is or is not, for both of us, and we can look at the evidence.
+- «Everyone has their own perspective, like the blind men and the elephant.» → Notice who tells that story: someone who sees the whole elephant. The parable assumes there is a real elephant, and that the blind men are wrong about it.
+
+**Further reading**
+
+- _El criterio (The Art of Thinking)_, ch. 1 (Jaime Balmes)
+- _Tactics_ (Greg Koukl): The "suicide" tactic: claims that defeat themselves.
+- _The Reason for God_, ch. 1 (Timothy Keller)
+
+**Scripture & references:** John 18:37-38 · John 8:32 · 1 Corinthians 15:14-17
+
+---
+
+### 38. Religion should be private. Keep it out of politics and schools.
+
+`Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Self-refuting
+
+**Ask first**
+
+- Do you mean the state should not have an official religion, or that believers should not bring their convictions to public life?
+- Is "religion should be private" itself a view about how to live?
+
+**Assumptions they may be making**
+
+- That secular views are neutral and religious ones are not.
+- That laws can be made without any moral convictions.
+- That faith only concerns the inner life, not how we treat others.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Religion should be private."]
+  N1["You: Do you mean no state religion, or that believers should keep their convictions at home?"]
+  N2["They: That they shouldn't impose them on others."]
+  N3["You: Agreed: no imposing. But was Martin Luther King wrong to argue from the Bible against segregation?"]
+  N4(["Landing: Everyone brings a worldview to the public square. The question is not whether, but which one, argued how."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). I agree the state should not impose a religion, and the Spanish Constitution says so. But every law expresses some moral conviction, and every voter brings a worldview. Secularism is a worldview too. Asking Christians alone to leave theirs at home is not neutrality; it is a privilege for one view.
+- **Mirror** (Santi). The abolition of the slave trade (Wilberforce) and the civil rights movement (King, a Baptist pastor) were driven by faith argued in public. Few people today wish those believers had kept their religion private. What we want is persuasion, not coercion, for everyone.
+- **Abraham Kuyper**, _Sphere Sovereignty_ (exact quote). «There is not a square inch in the whole domain of our human existence over which Christ, who is Sovereign over all, does not cry: "Mine!"»
+
+**If they reply…**
+
+- «You want to impose your religion.» → I want to propose, not impose. Giving reasons and voting freely is how democracy works for everyone, including secular views.
+- «Laws should be based on reason, not faith.» → Agreed that laws need public reasons, and Christians can give them. But where does reason alone get the equal dignity of every human being? Historically, that idea came from the claim that we are made in God's image.
+
+> **Lower the temperature:** Start with real agreement: no one should be forced to believe, and the state should not run the church. That is a Christian conviction too.
+
+**Facts & sources**
+
+- The Spanish Constitution says no faith will be the state religion, and that public authorities will cooperate with the Catholic Church and other confessions. — _Constitución Española (1978), art. 16.3_
+- It guarantees parents' right to religious and moral education in line with their convictions. — _Constitución Española (1978), art. 27.3_
+- Martin Luther King argued from Scripture and natural law against segregation. — _M. L. King Jr., Letter from Birmingham Jail (1963)_
+
+**Further reading**
+
+- _Sphere Sovereignty_ (Abraham Kuyper): Faith in public life without a state church.
+- _Dominion_ (Tom Holland): How Christian ideas shaped secular values.
+- _What the Saints Never Said: Pious Misquotes and the Myths Behind Them_ (Trent Horn): Pious quotes that saints never said, e.g. "preach the Gospel, and if necessary use words"
+
+**Scripture & references:** Matthew 5:13-16 · Matthew 22:21 · Jeremiah 29:7 · Acts 5:29
+
+---
+
+### 39. Humans are just animals.
+
+`Culture & ethics` · ●○○ calm · Moves: Clarify, Take the roof off, Borrowed ground
+
+**Ask first**
+
+- What do you mean by "just"?
+- If we are just animals, are human rights real or a useful fiction?
+
+**Assumptions they may be making**
+
+- That sharing biology means sharing value.
+- That human dignity can survive the claim.
+- That the person saying it lives as if it were true.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Humans are just animals."]
+  N1["You: We are animals, biologically. What does 'just' add?"]
+  N2["They: That we're not special. No soul, no purpose."]
+  N3["You: Then human rights are a useful fiction. Is it wrong, or just unusual, to treat a person like livestock?"]
+  N4(["Landing: We are animals who ask whether we are just animals. That question is itself the difference."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Biologically we are animals; the Bible agrees we are dust (Gen 2:7). The question is the word "just". No lion is guilty of murder, and no chimpanzee has written a constitution or a symphony. If we are only animals, dignity and rights are inventions. Almost nobody lives as if that were so.
+- **Roof** (Santi). Follow it through. If humans have no special value, there is no principled reason to prefer a child to a pig. Some philosophers, such as Peter Singer, have accepted that conclusion. Most people find it monstrous, which suggests they do believe humans are more than animals.
+- **G. K. Chesterton**, _The Everlasting Man_, Part I, ch. 1 (paraphrase). Chesterton looks at the prehistoric cave paintings and draws the opposite lesson from the one expected: the more we learn about early humans, the clearer it is that man is not simply a cleverer animal. Art, he says, is the signature of man.
+- **C. S. Lewis**, _The Weight of Glory_ (exact quote). «There are no ordinary people. You have never talked to a mere mortal.»
+
+**If they reply…**
+
+- «We share most of our DNA with chimpanzees.» → Yes. And no chimpanzee has judged a war crime, prayed, or asked whether it is just an animal. The difference that matters is not in the genes we share.
+- «Morality is just herd instinct.» → Then your sense that cruelty is wrong is an instinct like any other, no truer than its opposite. Do you really believe that?
+
+**Facts & sources**
+
+- Peter Singer has argued that newborn infants lack the moral status of persons. — _Peter Singer, Practical Ethics (1979)_
+
+**Further reading**
+
+- _The Everlasting Man_, Part I, ch. 1 (G. K. Chesterton): "The Man in the Cave".
+- _Dominion_ (Tom Holland)
+
+**Scripture & references:** Genesis 1:26-27 · Genesis 2:7 · Psalm 8:3-6 · James 3:9
+
+---
+
+### 40. If we love each other, why should we wait until marriage?
+
+`Culture & ethics` · ●●● sensitive · Moves: Clarify, Mirror
+
+**Ask first**
+
+- What do you think sex says between two people?
+- What do you mean by love: a feeling, or a commitment?
+
+**Assumptions they may be making**
+
+- That love is mainly a feeling.
+- That sex is only physical, without meaning beyond the moment.
+- That marriage is just a piece of paper.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: If we love each other, why wait?"]
+  N1["You: Good question. What do you think sex says between two people?"]
+  N2["They: That we love each other."]
+  N3["You: Does it say 'for now' or 'for good'?"]
+  N4a["If… If 'for good': then marriage simply says out loud, in public, what your bodies already say."]
+  N4b["If… If 'for now': then is it love, or a trial run?"]
+  N5(["Landing: God is not against sex. He values it so much that He gives it a home: a promise."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). The Christian view of sex is not low but very high. Sex unites two whole persons: "the two will become one flesh" (Gen 2:24). Your body says "I give you all of me". Marriage is the promise that matches what the body says: all of me, for good. Without the promise, the body says something the heart has not committed to.
+- **Love** (Santi). Feelings come and go; love in the Bible is a commitment that keeps its word (1 Cor 13:4-7). Waiting is not a sign of less love but of love that is willing to protect the other person, even from yourself.
+- **Timothy Keller**, _The Meaning of Marriage_ (paraphrase). Keller argues that sex is God's appointed way for two people to say to each other with their bodies "I belong completely and exclusively to you". Used inside marriage, it renews the covenant; used outside it, the body says something the life has not promised.
+- **Augustine of Hippo**, _Confessions_, VIII, 7 (exact quote). _Looking back on his youth, Augustine quotes his own prayer. He knows the struggle from inside._ «Give me chastity and continence, but not yet.»
+- **C. S. Lewis**, _Mere Christianity_, Book III, ch. 5 (exact quote). «Chastity is the most unpopular of the Christian virtues. There is no getting away from it: the old Christian rule is, "Either marriage, with complete faithfulness to your partner, or else total abstinence."»
+
+**If they reply…**
+
+- «Marriage is just a piece of paper.» → So is a mortgage, and nobody calls that meaningless. The paper records a public promise. What is hard about marriage is the promise, not the paper.
+- «We need to know if we are compatible first.» → Sex is learned together, not tested like a car. The incompatibility that breaks couples is usually character, not technique.
+- «The Church is just against sex.» → The Bible contains the Song of Songs. Christianity says sex is so good it needs a covenant to hold it.
+
+> **Lower the temperature:** Many people asking this already have a history. Do not make it about shame. Grace first: "there is therefore now no condemnation for those who are in Christ Jesus" (Rom 8:1). Then talk about what is best from here.
+
+**Further reading**
+
+- _The Meaning of Marriage_ (Timothy Keller)
+- _Mere Christianity_, Book III, ch. 5 (C. S. Lewis): "Sexual Morality".
+- _What Kind of God? Responses to 10 Popular Accusations_, ch. 8 (Michael Ots): "What kind of God would limit my sexuality?"
+
+**Scripture & references:** Genesis 2:24 · 1 Corinthians 6:18-20 · 1 Corinthians 13:4-7 · Hebrews 13:4 · Romans 8:1
+
+---
+
+### 41. Christianity is just a list of rules. It takes all the fun out of life.
+
+`Culture & ethics` · ●○○ calm · Moves: Clarify, Mirror, Take the roof off
+
+**Ask first**
+
+- Which rules are you thinking of?
+- What would a life with no rules at all look like?
+
+**Assumptions they may be making**
+
+- That freedom means the absence of limits.
+- That Christianity is mainly about rules rather than a person.
+- That what we enjoy now is the best joy available.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Christianity is just rules. No fun."]
+  N1["You: Which rules are you thinking of?"]
+  N2["They: No sex, no partying, no this, no that."]
+  N3["You: Is a fish freer out of the water? Or does freedom depend on living the way you were made?"]
+  N4(["Landing: Behind every 'no' in the Bible is a bigger 'yes'. Christianity is not rules but a Person who gives life."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). If Christianity were mainly rules, you would be right to be bored. But its centre is a Person who says "I came that they may have life and have it abundantly" (John 10:10). The rules are like the banks of a river: without them, you do not get a freer river, you get a swamp.
+- **Mirror** (Santi). Football has rules, music has scales, a language has grammar. Nobody says rules take the fun out of football: they make the game possible. A fish "freed" from water dies. Freedom is not the absence of limits but the right limits.
+- **C. S. Lewis**, _The Weight of Glory_ (exact quote). «We are half-hearted creatures, fooling about with drink and sex and ambition when infinite joy is offered us, like an ignorant child who wants to go on making mud pies in a slum because he cannot imagine what is meant by the offer of a holiday at the sea. We are far too easily pleased.»
+- **G. K. Chesterton**, _Orthodoxy_, ch. 9 (paraphrase). Chesterton's image: children playing on a grassy plateau on top of a high cliff. While there was a wall round the edge, they played freely all over it. When the walls were removed, they huddled in the middle, afraid. Doctrine is the wall that makes play possible.
+- **Augustine of Hippo**, _Homilies on the First Epistle of John_, Homily 7, 8 (exact quote). _Often quoted as a licence for anything. In context he means that love for God shapes everything else, including the correction a loving father gives._ «Love, and do what you will.»
+- **Irenaeus of Lyon**, _Against Heresies_, IV, 20, 7 (exact quote). «The glory of God is a living man; and the life of man consists in beholding God.»
+
+**If they reply…**
+
+- «But you can't do what you want.» → Neither can anyone. Everyone serves something: success, approval, pleasure. Jesus says the question is which master sets you free (John 8:34-36).
+- «Christians are the most boring people I know.» → Some are, sadly. But judge the music by the composer, not by the worst performers. And ask yourself if you have met many who were truly joyful. They exist.
+
+**Further reading**
+
+- _The Weight of Glory_ (C. S. Lewis)
+- _Orthodoxy_, ch. 9 (G. K. Chesterton): "Authority and the Adventurer".
+- _The Reason for God_, ch. 3 (Timothy Keller): "Christianity is a straitjacket."
+
+**Scripture & references:** John 10:10 · John 8:34-36 · Psalm 16:11 · Galatians 5:1 · Matthew 11:28-30
+
+**See also:** If we love each other, why should we wait until marriage?
+
+---
+
+### 42. Christianity is a white Western religion, imposed by colonisers.
+
+`Culture & ethics` · ●●○ charged · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Where do you think Christianity began?
+- Do you mean the faith itself, or how some Europeans used it?
+
+**Assumptions they may be making**
+
+- That Christianity started in Europe.
+- That colonial abuse expresses Christian teaching.
+- That most Christians today are Western.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Christianity is a white Western religion."]
+  N1["You: Where do you think it began?"]
+  N2["They: In Europe, with Rome."]
+  N3["You: It began with a Jew from Galilee, spread to Ethiopia, Egypt, Syria and India before most of Europe, and today most Christians live in Africa, Latin America and Asia."]
+  N4(["Landing: Christianity is not Western. It is the most widely spread faith in history, and the West received it too."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Jesus was a Middle Eastern Jew. The first convert in Africa, an Ethiopian official, was baptised in Acts 8. Ethiopia's king adopted Christianity in the fourth century, centuries before many European peoples. Today most Christians live in the Global South. The faith was never a Western possession.
+- **Abuse** (Santi). Some colonisers used the name of Christ to justify cruelty, and that must be called what it is. But the fiercest critics of that cruelty, such as Bartolomé de las Casas and Francisco de Vitoria, were Christians arguing from the Gospel.
+- **Bartolomé de las Casas**, _A Short Account of the Destruction of the Indies_ (paraphrase). Las Casas, a former colonist turned friar, wrote this account for the Spanish crown to expose the massacres and enslavement of the native peoples. He argued that conquest by violence was contrary to the Gospel, which must be offered only by persuasion and example.
+- **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 2 (exact quote). _From the chapter "Doesn't Christianity crush diversity?"_ «Christianity is the most ethnically, culturally, socioeconomically, and racially diverse belief system in all of history.»
+
+**If they reply…**
+
+- «Missionaries destroyed cultures.» → Some did harm, and it is right to say so. But missionaries also wrote the first grammars and dictionaries of many languages. Translating the Bible into a people's own tongue often helped preserve their culture.
+- «Jesus is always painted white.» → Paintings show the painter. Ethiopian icons show an African Jesus. The historical Jesus was a first-century Jew from Galilee.
+
+> **Lower the temperature:** Concede the real history of colonial abuse first and plainly. Then separate the faith from those who misused it.
+
+**Facts & sources**
+
+- Most Christians live outside Europe and North America. — _Pew Research Center, Global Christianity (2011)_
+- Bible translation into local languages often strengthened local cultures and identities. — _Lamin Sanneh, Whose Religion Is Christianity? (2003)_
+
+**Further reading**
+
+- _Whose Religion Is Christianity?_ (Lamin Sanneh): An African historian on Christianity as a world faith.
+- _A Short Account of the Destruction of the Indies_ (Bartolomé de las Casas)
+- _Relectio de Indis_ (Francisco de Vitoria)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 2 (Rebecca McLaughlin)
+
+**Scripture & references:** Acts 8:26-40 · Acts 2:5-11 · Galatians 3:28 · Revelation 7:9
+
+---
+
+### 43. The Church only wants your money.
+
+`Culture & ethics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- Which church do you have in mind?
+- Have you seen how a local church spends its money?
+
+**Assumptions they may be making**
+
+- That every church is like the worst televangelist.
+- That asking for gifts means greed.
+- That churches are funded by the state or by force.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Church only wants your money."]
+  N1["You: Some preachers do, and Jesus condemned that. Which church are you thinking of?"]
+  N2["They: The ones on TV with private jets."]
+  N3["You: Agreed, that is a scandal. Would you judge every charity by its worst fraud?"]
+  N4(["Landing: Salvation is free. A church that sells it has stopped preaching the gospel."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Jesus drove the money-changers out of the temple and said "you cannot serve God and money" (Matt 6:24). Paul worked making tents so as not to be a burden (1 Thess 2:9). The "prosperity gospel" is a distortion that most Christians reject. Most local churches are small, run by volunteers, and give away a great deal.
+- **Spain** (Santi). In Spain, taxpayers may tick a box giving 0.7 % of their income tax to the Catholic Church; it is voluntary. Evangelical churches receive nothing from that box and live from their members' voluntary giving. Ask to see a local church's accounts: many publish them.
+- **Timothy Keller**, _Counterfeit Gods_, ch. 3 (paraphrase). Keller treats money as one of the great idols of our age, and one that is hard to see in ourselves. His example is Zacchaeus: once Jesus became his treasure, money lost its grip, and he gave away half of what he owned. The cure for greed is not a rule but a better treasure.
+
+**If they reply…**
+
+- «Then why do they ask for tithes?» → In the New Testament giving is free and cheerful (2 Cor 9:7), not a fee for God's favour. Nobody pays for salvation.
+- «The Vatican is full of treasures.» → That is a fair question to put to the Catholic Church. It does not tell us whether Jesus rose from the dead, which is the question that matters most.
+
+**Further reading**
+
+- _Counterfeit Gods_ (Timothy Keller): Money as one of the idols of our age.
+
+**Scripture & references:** Matthew 6:24 · Matthew 21:12-13 · 1 Thessalonians 2:9 · Acts 20:33-35 · 2 Corinthians 9:7 · Isaiah 55:1
+
+---
+
+## The Bible & Jesus
+
+### 44. The Bible has been translated and changed so many times, we can't know what it said.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- How do you think translation works? A copy of a copy of a translation?
+- Which changes do you have in mind?
+
+**Assumptions they may be making**
+
+- That each translation is made from the previous one (like the telephone game).
+- That there is a single chain of copies.
+- That we have no early manuscripts.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: It's been changed over centuries, like the telephone game."]
+  N1["You: In the telephone game, how many lines are there? And can you check the first person?"]
+  N2["They: One line. No."]
+  N3["You: With the New Testament there are thousands of lines, and early copies to check against."]
+  N4(["Landing: Modern Bibles are translated from Greek and Hebrew manuscripts, not from earlier translations."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). There are more than 5,800 Greek manuscripts of the New Testament, some from the 2nd century, plus thousands in Latin, Syriac and Coptic. Most ancient works survive in a handful of copies made centuries later. Comparing many independent copies lets scholars reconstruct the original text with high confidence. Most variants are spelling or word order.
+- **Old Testament** (Santi). The Dead Sea Scrolls (found 1947) included a complete Isaiah scroll from about 125 BC, a thousand years older than the previous oldest copy. The text is substantially the same.
+- **Translation** (Santi). Your Bible is not a translation of a translation. Translators work directly from the Hebrew and Greek, so every new version starts again from the source.
+- **Josh McDowell**, _Evidence That Demands a Verdict_ (paraphrase). _McDowell began as a sceptic who set out at college to refute Christianity, and ended up convinced._ McDowell applies to the New Testament the "bibliographical test" used for any ancient text: how many manuscripts survive, and how close are they to the original? Caesar's Gallic Wars survives in about ten good manuscripts, the oldest some 900 years after Caesar. The New Testament survives in thousands, some within a few generations of the writing.
+
+**If they reply…**
+
+- «But there are hundreds of thousands of variants.» → Most are spelling differences or word order, which Greek allows. Very few affect meaning, and none overturns a core Christian belief. The many variants come from the many manuscripts, which is a strength.
+- «The originals are lost.» → So are the originals of every ancient book. Scholars compare the copies, and with thousands of them they can trace the original text with great confidence.
+
+**Facts & sources**
+
+- More than 5,800 catalogued Greek NT manuscripts. — _Institute for New Testament Textual Research (INTF), Münster_
+- Great Isaiah Scroll (1QIsa-a), c. 125 BC. — _Israel Museum, Shrine of the Book_
+
+**Further reading**
+
+- _The New Testament Documents: Are They Reliable?_ (F. F. Bruce): Manuscripts and dating, by a classicist.
+- _Cold-Case Christianity_ (J. Warner Wallace)
+- _But Is It True? Honest Responses to 10 Popular Objections to the Christian Faith_ (Michael Ots): A clear illustration of how manuscripts were copied.
+- _Evidence That Demands a Verdict_ (Josh McDowell)
+
+**Scripture & references:** Isaiah 40:8 · Matthew 24:35 · 2 Peter 1:16-21
+
+**See also:** The Bible has been corrupted. · Constantine chose which books went into the Bible at the Council of Nicaea. · The Gospels are anonymous, written decades later by people who never met Jesus.
+
+---
+
+### 45. Jesus never existed.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Burden of proof
+
+**Ask first**
+
+- Where did you hear that?
+- Which historians hold that view?
+
+**Assumptions they may be making**
+
+- That the New Testament documents are not historical sources.
+- That there are no non-Christian references to Jesus.
+- That scholars are divided on the question.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus never existed."]
+  N1["You: How did you come to that conclusion?"]
+  N2["They: There's no evidence outside the Bible."]
+  N3["You: What about Tacitus and Josephus? And why exclude the Bible's 27 documents?"]
+  N4(["Landing: Virtually all historians, including skeptics, agree Jesus existed. The debate is about who He was."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). The Roman historian Tacitus (c. AD 116) writes that "Christus" was executed under Pontius Pilate in Tiberius's reign. The Jewish historian Josephus mentions "James, the brother of Jesus who was called Christ". The New Testament itself is a collection of first-century sources, not one book.
+- **Scholars** (Santi). Bart Ehrman, an agnostic New Testament scholar and a well-known critic of Christianity, wrote a whole book defending the historical existence of Jesus. The "myth" view has almost no support among specialists, believing or not.
+- **C. S. Lewis**, _Christian Reflections_, "Modern Theology and Biblical Criticism" (exact quote). _A professor of literature on whether the Gospels read like legend._ «I have been reading poems, romances, vision-literature, legends, myths all my life. I know what they are like. I know that not one of them is like this.»
+- **Trent Horn**, _Counterfeit Christs: Finding the Real Jesus Among the Impostors_ (paraphrase). Horn examines eighteen "counterfeit" versions of Jesus, from the mythical Jesus to the pagan copy, and tests each against the historical sources. His point: the real Jesus is the one the earliest sources describe, not the one built to fit a theory.
+
+**If they reply…**
+
+- «Those historians wrote decades after Jesus.» → So did nearly all ancient historians about the people they described. Tacitus wrote about Tiberius after his death too. By ancient standards, Jesus is well attested.
+- «Christian scribes could have added those passages.» → Scholars debate one sentence in Josephus, and most still accept a core mention. Tacitus calls Christianity a "superstition": not a phrase a Christian would add.
+
+**Facts & sources**
+
+- Tacitus on Christus executed under Pilate. — _Tacitus, Annals 15.44_
+- "James, the brother of Jesus who was called Christ." — _Josephus, Antiquities 20.200_
+- An agnostic scholar's defence of Jesus's existence. — _B. Ehrman, Did Jesus Exist? (2012)_
+
+**Further reading**
+
+- _Did Jesus Exist?_ (Bart D. Ehrman): An agnostic scholar answers the mythicists.
+- _The Case for the Resurrection of Jesus_ (Gary Habermas)
+
+**Scripture & references:** Luke 1:1-4 · 1 Corinthians 15:3-8 · 2 Peter 1:16
+
+**See also:** Jesus is a copy of Horus, Mithras and other pagan gods. · The Gospels are anonymous, written decades later by people who never met Jesus.
+
+---
+
+### 46. The Bible is full of contradictions.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Burden of proof, Clarify
+
+**Ask first**
+
+- Which one do you have in mind?
+- What is a contradiction?
+
+**Assumptions they may be making**
+
+- That differences between accounts are contradictions.
+- That the person has examined specific cases.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible is full of contradictions."]
+  N1["You: Really? Which one bothers you most?"]
+  N2a["If… They can't name one: 'Then maybe it's worth reading it first?'"]
+  N2b["If… They name one: look at it together."]
+  N3["You: A contradiction is A and not-A, at the same time, in the same sense. Is that what we have here?"]
+  N4(["Landing: Differences of detail are what we expect from independent witnesses. Identical stories would suggest collusion."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Ask: "Which one?" Often the person has heard the claim but not checked a case. If they name one, examine it honestly. A real contradiction means two claims cannot both be true. Most alleged cases are differences of perspective or detail.
+- **Example** (Santi). Matthew mentions one angel at the tomb (Matt 28:2); Luke mentions two (Luke 24:4). That is not a contradiction: if there were two, there was one. Matthew does not say "only one". Police know that independent witnesses always differ in detail; identical testimony is suspicious.
+- **J. Warner Wallace**, _Cold-Case Christianity_ (paraphrase). As a detective, Wallace learned that reliable witnesses never tell identical stories. Each notices different details. When accounts match word for word, he suspects collusion. The Gospels look like independent eyewitness accounts: different details, the same core.
+
+**If they reply…**
+
+- «There are so many, I don't have time to list them.» → Then pick the one that bothers you most. If the strongest one has a reasonable answer, it is worth looking at the rest more carefully.
+- «Different details mean the stories are made up.» → Detectives expect the opposite: identical stories suggest collusion. Independent witnesses differ in details and agree on the core.
+
+**Further reading**
+
+- _Cold-Case Christianity_ (J. Warner Wallace): How detectives read differing witness statements.
+
+**Scripture & references:** Matthew 28:2 · Luke 24:4 · John 20:12
+
+**See also:** The Gospels are anonymous, written decades later by people who never met Jesus. · The Bible was written by men.
+
+---
+
+### 47. The Bible supports slavery.
+
+`The Bible & Jesus` · ●●○ charged · Moves: Clarify, Just the facts, Borrowed ground
+
+**Ask first**
+
+- What kind of slavery do you mean? Ancient debt-servitude, or the Atlantic slave trade?
+- By what standard is slavery wrong?
+
+**Assumptions they may be making**
+
+- That biblical "slavery" is the same as race-based chattel slavery.
+- That regulating something means endorsing it.
+- That Christianity played no role in abolition.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible supports slavery."]
+  N1["You: What does the Bible say about kidnapping a person to sell him?"]
+  N2["They: I don't know."]
+  N3["You: It's a capital crime (Exod 21:16). That was the basis of the Atlantic trade."]
+  N4["You: And why do you think slavery is wrong?"]
+  N5(["Landing: The conviction that every human has equal dignity comes from the image of God. It is what abolished slavery."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Clarify** (Santi). In Israel, "servanthood" was mostly a way to pay debts, usually time-limited (Exod 21:2; Deut 15:12-15). Man-stealing was punishable by death (Exod 21:16), and an escaped slave was not to be returned (Deut 23:15-16). Paul lists "enslavers" among the lawless (1 Tim 1:10). This is not the race-based chattel slavery of the modern era.
+- **History** (Santi). Christians were found on both sides, and some used the Bible to defend slavery. But the movements that ended it were led largely by Christians: Bartolomé de las Casas defended the indigenous peoples of the Americas; William Wilberforce spent decades ending the British slave trade, explicitly for Christian reasons. In 1537 Pope Paul III condemned the enslavement of Native Americans.
+- **Ground** (Santi). If slavery is objectively wrong, not just disliked, then there is an objective moral law. That is a theistic idea. The Bible gave the abolitionists their premise: all are made in God's image and are one in Christ (Gal 3:28; Philem 16).
+- **Francisco de Vitoria**, _Relectio de Indis_ (paraphrase). Vitoria argued at Salamanca that the native peoples of the Americas were true owners of their lands and governments. Neither unbelief nor sin removes a person's rights under natural law, so conquest could not be justified on those grounds.
+- **Gregory of Nyssa** (paraphrase). Preaching on Ecclesiastes 2:7, Gregory attacked owning slaves itself, not just cruelty to them. What price, he asked, could buy a person made in the image of God? Historians count it among the very few outright condemnations of slavery in the ancient world.
+
+**If they reply…**
+
+- «Why didn't God just ban slavery outright?» → Scripture bans kidnapping people to sell them, on pain of death (Exod 21:16), and calls slave traders lawless (1 Tim 1:10). It planted the seed, "neither slave nor free", that grew into abolition.
+- «Christians used the Bible to defend slavery.» → Some did, and they were wrong. Others, such as Wilberforce and the Quakers, used it to end slavery. The question is which reading is faithful to the text.
+
+> **Lower the temperature:** Acknowledge the pain: slavery is a deep wound in history, and some people quoted the Bible to defend it. Agree that it was evil; then ask where that conviction comes from.
+
+**Facts & sources**
+
+- Sublimis Deus (1537), Paul III, on the freedom of indigenous peoples. — _Paul III, Sublimis Deus (1537)_
+- Las Casas, Brevísima relación de la destrucción de las Indias (1552). — _B. de las Casas (1552)_
+
+**Further reading**
+
+- _Dominion_ (Tom Holland)
+- _Relectio de Indis_ (Francisco de Vitoria)
+- _Is God a Moral Monster?_ (Paul Copan)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 10 (Rebecca McLaughlin): "Doesn't the Bible condone slavery?"
+
+**Scripture & references:** Exodus 21:16 · Deuteronomy 23:15-16 · 1 Timothy 1:10 · Philemon 15-16 · Galatians 3:28
+
+**See also:** The God of the Old Testament is a moral monster. · Christianity is a white Western religion, imposed by colonisers.
+
+---
+
+### 48. The God of the Old Testament is a moral monster.
+
+`The Bible & Jesus` · ●●○ charged · Moves: Borrowed ground, Just the facts, Clarify
+
+**Ask first**
+
+- By what standard do you judge God?
+- Which passages do you have in mind?
+
+**Assumptions they may be making**
+
+- That there is an objective moral standard (yet the atheist cannot ground one).
+- That God acted on impulse, without warning or reason.
+- That ancient war language is meant literally in every detail.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The OT God is a monster."]
+  N1["You: Monster according to what standard? Is it objective?"]
+  N2a["If… If no: it's your preference against God's."]
+  N2b["If… If yes: where does that standard come from without God?"]
+  N3["You: And did God judge Canaan suddenly, or after centuries of warning?"]
+  N4(["Landing: The OT shows a God slow to anger, who judges evil after long patience, and whose final answer to evil is the cross."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Ground** (Santi). To call God a "monster" assumes an objective moral law that God is breaking. Where does that law come from, if there is no God? The objection borrows the moral seriousness it gets from the Bible.
+- **Context** (Santi). God waited over 400 years before judging the Canaanites, "for the iniquity of the Amorites is not yet complete" (Gen 15:16). Their practices included child sacrifice (Lev 18:21; Deut 12:31). God also judged Israel when it did the same. And He says: "I take no pleasure in the death of the wicked" (Ezek 33:11).
+- **Language** (Santi). Ancient Near Eastern war reports used sweeping, hyperbolic language ("utterly destroyed") also found in other nations' records. The same books that say "all" were destroyed later mention survivors. See Paul Copan, *Is God a Moral Monster?*
+- **R. C. Sproul**, _The Holiness of God_, ch. 6, "Holy Justice" (paraphrase). Sproul faces the hardest cases head on: Nadab and Abihu, Uzzah, the Canaanites. He argues these judgments were not caprice but justice against real sin, and that what should astonish us is not that a holy God judges, but that He shows mercy to anyone at all.
+- **Michael Ots**, _What Kind of God? Responses to 10 Popular Accusations_ (paraphrase). Ots notes that most questions he is asked are not about whether God exists but about what He is like. After answering ten accusations against God's character, he turns the question round: what kind of person would reject a God so good?
+
+**If they reply…**
+
+- «Nothing justifies killing children.» → I feel the weight of that, and so does Scripture. God, who gives every life, has the right to take it in judgment, as He does in every death. And the texts say He waited centuries for repentance first.
+- «Jesus' God is different from the Old Testament God.» → Jesus did not think so. He called the God of Abraham His Father and quoted the Old Testament as God's word. The same God shows judgment and mercy in both.
+
+> **Lower the temperature:** Admit these texts are hard. Christians wrestle with them too. Honesty here earns you a hearing.
+
+**Facts & sources**
+
+- On ANE hyperbole and the Canaanite conquest. — _P. Copan, Is God a Moral Monster? (2011)_
+
+**Further reading**
+
+- _Is God a Moral Monster?_ (Paul Copan): Canaan, Old Testament law and ancient war language.
+- _Stealing from God_ (Frank Turek)
+- _The Holiness of God_, ch. 6 (R. C. Sproul)
+- _Hard Sayings: A Catholic Approach to Answering Bible Difficulties_ (Trent Horn): Hard passages: the Mosaic law and the conquest of Canaan
+
+**Scripture & references:** Genesis 15:16 · Leviticus 18:21-25 · Ezekiel 33:11 · Exodus 34:6-7
+
+---
+
+### 49. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?
+
+`The Bible & Jesus` · ●●○ charged · Moves: Clarify, Self-refuting, Just the facts
+
+**Ask first**
+
+- Same in what sense? Same moral teaching, or same claims about God?
+- Is your view, that all are equally valid, the only right one?
+
+**Assumptions they may be making**
+
+- That religions agree on essentials.
+- That claiming truth is arrogant, except for the one making the objection.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: All religions lead to God."]
+  N1["You: Christianity says Jesus died on a cross. Islam says He didn't. Can both be true?"]
+  N2["They: No, but the details don't matter."]
+  N3["You: Is whether Jesus died a detail? It's the centre of Christianity."]
+  N4["You: And isn't saying 'all religions are equal' a claim that everyone who disagrees is wrong?"]
+  N5(["Landing: Religions contradict each other on essentials. The question is not who is humble, but who is right."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Religions share some moral teachings, but contradict each other on the biggest questions: Is God personal? Did Jesus die and rise? Is salvation earned or a gift? Contradictory claims cannot all be true.
+- **Elephant** (Santi). In the parable of the blind men and the elephant, each touches one part and thinks he knows the whole. But the story only works because the narrator sees the whole elephant. Whoever tells it claims the very privileged view he denies to everyone else. (Lesslie Newbigin)
+- **Arrogance** (Santi). Jesus' claim is not that Christians are better, but that He is the way (John 14:6). If it is true, it is not arrogant to repeat it; it would be unkind to hide it.
+- **Ravi Zacharias** (paraphrase). Zacharias liked to say that religions are not fundamentally the same and only superficially different, but superficially similar and fundamentally different. At the heart of each is a particular answer to who God is and what life is for.
+- **Timothy Keller**, _The Reason for God_, ch. 1 (paraphrase). Keller on the blind men and the elephant: the story is told from the point of view of someone who sees the whole elephant. Saying "no religion sees the whole truth" is itself a claim to see the whole truth.
+
+**If they reply…**
+
+- «But they all teach love and the golden rule.» → Many teach similar ethics, and that is good. But Christianity is not mainly ethics; it is news: that God became man, died and rose. On that, the religions disagree.
+- «God is too big to fit in one religion.» → Then how do you know that about God? That claim also puts God in a box, just a different one.
+
+> **Lower the temperature:** Ask: "Do you consider yourself a tolerant person? Then we can disagree about which religion is true and still respect each other."
+
+**Facts & sources**
+
+- On the elephant parable. — _L. Newbigin, The Gospel in a Pluralist Society (1989)_
+
+**Further reading**
+
+- _The Reason for God_, ch. 1 (Timothy Keller): "There can't be just one true religion."
+- _Jesus Among Other Gods_ (Ravi Zacharias)
+
+**Scripture & references:** John 14:6 · Acts 4:12 · 1 Timothy 2:5
+
+**See also:** It's arrogant to say Jesus is the only way. · What about people who never heard of Jesus? Do they go to hell? · I believe in reincarnation and karma. What goes around comes around.
+
+---
+
+### 50. Jesus never claimed to be God. That was invented later.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- How would a first-century Jew claim to be God?
+- Why was Jesus executed for blasphemy?
+
+**Assumptions they may be making**
+
+- That only the exact words "I am God" count.
+- That the divine claims appear only in late texts.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus never said He was God."]
+  N1["You: Who can forgive sins against God?"]
+  N2["They: Only God, I suppose."]
+  N3["You: Jesus forgave sins, and the scribes said: 'Who can forgive sins but God alone?' (Mark 2:7)."]
+  N4(["Landing: Jesus claimed what only God can claim, in the earliest Gospel, in terms His hearers understood well enough to call it blasphemy."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Actions** (Santi). Jesus forgave sins (Mark 2:5-7), accepted worship (Matt 14:33; John 20:28), and called Himself Lord of the Sabbath (Mark 2:28). Each one claims a divine prerogative. These are in Mark, usually considered the earliest Gospel.
+- **Words** (Santi). At His trial, Jesus called Himself the Son of Man "coming with the clouds of heaven" (Mark 14:62), applying Daniel 7 to Himself. The high priest tore his robes: blasphemy. In John 8:58 He said "before Abraham was, I am", and they picked up stones.
+- **Trilemma** (Santi). Someone who says what Jesus said is either lying, deluded, or telling the truth. "Just a good teacher" is not an option He left open. (C. S. Lewis)
+- **C. S. Lewis**, _Mere Christianity_, Book II, ch. 3 (exact quote). «I am trying here to prevent anyone saying the really foolish thing that people often say about Him: "I'm ready to accept Jesus as a great moral teacher, but I don't accept His claim to be God." That is the one thing we must not say. A man who was merely a man and said the sort of things Jesus said would not be a great moral teacher.»
+
+**If they reply…**
+
+- «Those claims were added to the Gospels later.» → They are in Mark, our earliest Gospel, and in Paul's letters, written within about twenty years of Jesus. There is no early layer of a merely human Jesus.
+- «"Son of God" just means a good person.» → Not to the high priest. When Jesus accepted the title and spoke of sitting at God's right hand, he tore his robes and called it blasphemy (Mark 14:61-64).
+
+**Further reading**
+
+- _Mere Christianity_, Book II, ch. 3 (C. S. Lewis): "The Shocking Alternative".
+- _More Than a Carpenter_ (Josh McDowell)
+
+**Scripture & references:** Mark 2:5-12 · Mark 14:61-64 · Daniel 7:13-14 · John 8:58-59 · John 10:30-33 · John 20:28
+
+**See also:** Show me where Jesus said "I am God, worship me". · Paul invented Christianity. Jesus was just a Jewish teacher. · Jesus is a created being. John 1:1 says "the Word was a god".
+
+---
+
+### 51. Dead people don't rise. The resurrection is impossible.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Burden of proof
+
+**Ask first**
+
+- Do you mean dead people don't rise naturally, or that God could not raise them?
+- If God exists, is a resurrection impossible?
+
+**Assumptions they may be making**
+
+- That miracles are ruled out before examining evidence.
+- That Christians claim Jesus rose by natural means.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Dead people don't rise."]
+  N1["You: Agreed. Naturally, they don't. Christians don't claim Jesus rose naturally."]
+  N2["You: So the question is: does God exist? If He does, could He raise someone?"]
+  N3["They: I suppose so."]
+  N4(["Landing: Then let's look at the evidence, without deciding the answer in advance."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Logic** (Santi). Of course dead people don't rise by natural causes. That is precisely why the resurrection would be a sign. Ruling it out in advance assumes there is no God, which is the question under discussion.
+- **Minimal facts** (Santi). Most scholars, including skeptics, accept: Jesus died by crucifixion; His disciples sincerely believed they saw Him risen; the persecutor Paul was converted; James, His skeptical brother, was converted; the tomb was found empty (a majority view). The resurrection explains all of them. (Gary Habermas)
+- **Early** (Santi). The creed in 1 Corinthians 15:3-8 lists the witnesses and is dated by most scholars to within a few years of the crucifixion. Too early for legend.
+- **William Lane Craig**, _Reasonable Faith_, ch. 8 (paraphrase). Craig rests the case on three facts most historians accept: the tomb was found empty, individuals and groups saw Jesus alive after His death, and the first disciples suddenly and sincerely came to believe He had risen. He argues no natural theory explains all three.
+- **Gary Habermas**, _The Case for the Resurrection of Jesus_ (paraphrase). Habermas uses only "minimal facts" accepted by most scholars, believing or skeptical: Jesus died by crucifixion; the disciples believed He appeared to them; Paul, a persecutor, was converted; James, a skeptic, was converted. He adds the empty tomb as a fifth fact, accepted by a smaller but clear majority. Then he asks which explanation fits them all.
+
+**If they reply…**
+
+- «The disciples hallucinated.» → Hallucinations are private, like dreams. Groups do not share the same one, and hallucinations do not empty a tomb or convert a persecutor like Paul.
+- «The body was stolen.» → By whom? The disciples would not die for a lie they knew they had made up. The authorities would have produced the body.
+
+**Facts & sources**
+
+- The "minimal facts" approach. — _G. Habermas & M. Licona, The Case for the Resurrection of Jesus (2004)_
+
+**Further reading**
+
+- _The Case for the Resurrection of Jesus_ (Gary Habermas): The minimal facts approach.
+- _The Resurrection of the Son of God_ (N. T. Wright)
+- _Reasonable Faith_, ch. 8 (William Lane Craig)
+- _Miracles_, ch. 8 (C. S. Lewis)
+- _Gunning for God: Why the New Atheists Are Missing the Target_, ch. 8 (John Lennox): "Did Jesus rise from the dead?"
+
+**Scripture & references:** 1 Corinthians 15:3-8 · Acts 2:22-32 · Matthew 28
+
+**See also:** Extraordinary claims require extraordinary evidence. · Paul invented Christianity. Jesus was just a Jewish teacher. · Jesus was not crucified. It only appeared so (Qur'an 4:157).
+
+---
+
+### 52. Jesus is a copy of Horus, Mithras and other pagan gods.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Burden of proof, Just the facts
+
+**Ask first**
+
+- Which ancient text says Horus was born of a virgin, or crucified?
+- Where did you first see this?
+
+**Assumptions they may be making**
+
+- That the parallels come from ancient sources rather than modern popular ones.
+- That any similarity implies copying.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Horus was born of a virgin on 25 December, had 12 disciples, was crucified and rose again."]
+  N1["You: Interesting. Which ancient source says that?"]
+  N2["They: It's all over the internet. There was a documentary."]
+  N3["You: So the source is a 2007 film, not an Egyptian text?"]
+  N4(["Landing: The parallels evaporate when you read the primary sources. Even skeptical scholars reject the copycat theory."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). In Egyptian myth, Isis conceives Horus with the reassembled body of Osiris: not a virgin birth. Mithras is born from a rock. Neither is crucified. The "parallels" mostly trace to 19th-century popular writers and the 2007 online film *Zeitgeist*, not to ancient texts. The Bible never says Jesus was born on 25 December.
+- **Scholars** (Santi). Bart Ehrman, an agnostic critic of Christianity, dismisses the copycat theory in *Did Jesus Exist?* The Gospels are rooted in first-century Jewish monotheism, which despised pagan myths, and they name real places, rulers and dates.
+- **C. S. Lewis**, _God in the Dock_, "Myth Became Fact" (1944) (exact quote). «The heart of Christianity is a myth which is also a fact.»
+
+**If they reply…**
+
+- «But there are lots of dying and rising gods.» → Scholars have largely abandoned that category: the gods in question do not die and rise bodily in history. Ask for the primary source.
+- «Christmas is on a pagan festival date.» → The date of a celebration says nothing about whether the event happened. Even if December 25 was chosen later, the Gospels do not give a date.
+
+**Further reading**
+
+- _God in the Dock_, "Myth Became Fact" (C. S. Lewis)
+- _Did Jesus Exist?_ (Bart D. Ehrman)
+- _Counterfeit Christs: Finding the Real Jesus Among the Impostors_ (Trent Horn): The "pagan copy" Jesus
+
+**Scripture & references:** 2 Peter 1:16 · Luke 1:1-4 · Luke 3:1-2
+
+**See also:** Jesus never existed.
+
+---
+
+### 53. Do you really believe in a talking snake and a world made in six days?
+
+`The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
+
+**Ask first**
+
+- Which part do you find hardest to believe?
+- Do you read every text the same way, poetry and news reports alike?
+
+**Assumptions they may be making**
+
+- That Christians must read every passage of Genesis as a modern scientific report.
+- That the Bible stands or falls with one reading of Genesis 1-3.
+- That the main point of Genesis is how, rather than who and why.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: You believe in a talking snake and six-day creation?"]
+  N1["You: What do you think Genesis is trying to say?"]
+  N2["They: How the world was made."]
+  N3["You: Christians have debated how literally to read those chapters since long before Darwin. What they agree on is the who and the why. Shall we start there?"]
+  N4(["Landing: Genesis does not tell us how old the world is so much as whose it is."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Christians read Genesis 1-3 in different ways, and did so long before modern science: Augustine argued in the fifth century that the "days" were not ordinary days. What all agree on is the core: one God made everything, made it good, made us in His image; we turned away, and evil is an intruder. Those claims you can test against life.
+- **Genre** (Santi). Every reader decides how to read a text by its genre. Nobody thinks Jesus is a literal door (John 10:9). Genesis 1 is carefully patterned, like a hymn. The question is what the author meant to teach, using the clues in the text, not whether we can mock its most wooden reading.
+- **Augustine of Hippo**, _The Literal Meaning of Genesis_, I, 19 (paraphrase). Augustine warns that when a Christian talks nonsense about the earth, the heavens and nature to people who know these things well, it brings Scripture into contempt. Unbelievers then reject the books they think contain such errors, and with them the hope of the resurrection.
+
+**If they reply…**
+
+- «You just pick and choose what is literal.» → Every reader does, by genre, including you with the news and with poetry. The honest question is whether the clues are in the text, not in our convenience.
+- «A talking snake is ridiculous.» → Is a talking snake harder for God than a universe from nothing? If God exists, the question is not whether He could, but what the text is saying. Many read the serpent as a real evil presence described in symbolic terms.
+
+**Facts & sources**
+
+- Augustine argued that the creation "days" are not ordinary days. — _Augustine, The Literal Meaning of Genesis, book IV (c. 415)_
+
+**Further reading**
+
+- _Seven Days That Divide the World_ (John Lennox): How to read Genesis 1 without forcing a war with science.
+- _The Literal Meaning of Genesis_, I, 19 (Augustine of Hippo)
+- _The Reason for God_, ch. 7 (Timothy Keller): "You can't take the Bible literally."
+
+**Scripture & references:** Genesis 1:1 · Genesis 1:27 · Genesis 3:1-15 · Revelation 12:9
+
+**See also:** Evolution has disproved God.
+
+---
+
+### 54. Constantine chose which books went into the Bible at the Council of Nicaea.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Where did you come across that?
+- What do you think the Council of Nicaea discussed?
+
+**Assumptions they may be making**
+
+- That the canon was decided by a political decree.
+- That before Constantine Christians had no agreed Gospels.
+- That the excluded gospels were as early and as apostolic as the four.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Constantine decided what went into the Bible at Nicaea."]
+  N1["You: What do you think Nicaea discussed?"]
+  N2["They: Which books to keep and which to burn."]
+  N3["You: Its records deal with whether Jesus is fully God, and the date of Easter. The four Gospels were already defended as the only ones around 180, before Constantine was born."]
+  N4(["Landing: The Church did not create the canon; it recognised the books that already carried the apostles' voice."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The Council of Nicaea (325) dealt with Arius's teaching that Jesus was a created being, and with the date of Easter. It did not vote on books. Around 180, Irenaeus already defended the four Gospels as the only ones. In 367 Athanasius listed the 27 New Testament books we have today.
+- **The test** (Santi). The early church asked one main question of a book: does it come from the apostles or their close companions, and does it match what has been handed down? The four Gospels passed because they were early and were already read in churches everywhere. Later "gospels" were not.
+- **Athanasius of Alexandria** (exact quote). «These are fountains of salvation, that they who thirst may be satisfied with the living words they contain. In these alone is proclaimed the doctrine of godliness. Let no man add to these, neither let him take ought from these.»
+
+**If they reply…**
+
+- «Then why were the Gnostic gospels left out?» → Because they were written later, mostly in the second and third centuries, had no real link to the apostles, and taught a different Jesus. They were not suppressed: they never had a place.
+- «The winners wrote history.» → The four Gospels were already quoted as Scripture by Christians who were being persecuted, not winning, a century and a half before Constantine.
+
+**Facts & sources**
+
+- Irenaeus argued around 180 that there are four Gospels and only four. — _Irenaeus, Against Heresies III.11.8 (c. 180)_
+- Athanasius listed the 27 books of the New Testament in 367. — _Athanasius, Festal Letter 39 (367)_
+- The Da Vinci Code popularised the Nicaea myth. — _Dan Brown, The Da Vinci Code (2003), ch. 55_
+
+**Further reading**
+
+- _The Canon of Scripture_ (F. F. Bruce): How the books were recognised, century by century.
+- _The New Testament Documents: Are They Reliable?_ (F. F. Bruce)
+
+**Scripture & references:** 2 Peter 3:15-16 · 1 Timothy 5:18 · Luke 1:1-4
+
+---
+
+### 55. The Gospels are anonymous, written decades later by people who never met Jesus.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- How many decades is "decades later"?
+- Who do you think wrote them, and why would they choose those names?
+
+**Assumptions they may be making**
+
+- That anonymous in form means unknown in fact.
+- That a few decades is too long for accurate memory.
+- That later Christians attached names at random.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Gospels are anonymous and late."]
+  N1["You: How late do you think they are?"]
+  N2["They: Forty, fifty years after Jesus."]
+  N3["You: That is within living memory. And if the names were invented, why pick Mark and Luke, who were not apostles?"]
+  N4(["Landing: The Gospels are close to the events and carry the names of eyewitnesses and their companions."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). No manuscript that has a title attributes the Gospels to anyone but Matthew, Mark, Luke and John: no rival names exist. Around 110-130, Papias reported that Mark wrote down Peter's preaching. Forty years is within living memory, and many eyewitnesses were still alive to correct errors (1 Cor 15:6).
+- **Odd names** (Santi). Forgers choose big names. The later apocryphal gospels borrowed Peter, Thomas, Philip, Mary. If Christians had invented authors, why choose Mark and Luke, minor figures who never followed Jesus, and Matthew, a despised tax collector? Modest names are a sign of genuine tradition.
+- **Richard Bauckham**, _Jesus and the Eyewitnesses_ (paraphrase). Bauckham shows that the personal names in the Gospels match, in frequency, the names actually used by Jews in first-century Palestine, which later inventors elsewhere would hardly have known. And the Gospels name many minor characters as if to say: ask them, they were there.
+
+**If they reply…**
+
+- «Memories get distorted in decades.» → You can tell me clearly what happened at the key events of your life thirty years ago, and so can your parents. The Gospels report the public events of a few years, told and retold in communities where witnesses were still alive.
+- «The earliest copies are much later.» → Much earlier than for any other ancient biography. Our main sources for Alexander the Great were written around four centuries after his death; the Gospels within one lifetime of Jesus.
+
+**Facts & sources**
+
+- Papias said Mark recorded what Peter remembered of Jesus. — _Eusebius, Church History III.39.15, quoting Papias (c. 110-130)_
+- Our main biographies of Alexander (Arrian, Plutarch) date from about 400 years after his death. — _Arrian, Anabasis (2nd c. AD); Plutarch, Life of Alexander (late 1st-early 2nd c. AD)_
+
+**Further reading**
+
+- _Jesus and the Eyewitnesses_ (Richard Bauckham): Named witnesses and name statistics.
+- _The New Testament Documents: Are They Reliable?_ (F. F. Bruce)
+- _Cold-Case Christianity_ (J. Warner Wallace)
+
+**Scripture & references:** Luke 1:1-4 · John 21:24 · 1 Corinthians 15:6 · 2 Peter 1:16
+
+---
+
+### 56. Paul invented Christianity. Jesus was just a Jewish teacher.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Which of Paul's beliefs do you think Jesus did not hold?
+- Do you know when Paul wrote, and whom he met?
+
+**Assumptions they may be making**
+
+- That the earliest Christians before Paul saw Jesus as a mere teacher.
+- That Paul worked alone, unchecked by the first apostles.
+- That the Gospels' Jesus makes no claims about Himself.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Paul invented Christianity."]
+  N1["You: What do you think Paul added?"]
+  N2["They: That Jesus was divine and rose from the dead."]
+  N3["You: Paul quotes a creed about the death and resurrection that he 'received', and he checked his message with Peter and James. They agreed."]
+  N4(["Landing: Paul did not invent the faith; he received it, checked it with the eyewitnesses, and died for it."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Paul's letters are our earliest Christian documents (c. 48-60), and they already quote older material. In 1 Corinthians 15:3-7 he passes on a creed he "received", which many scholars date to within a few years of the cross. He spent fifteen days with Peter and met James (Gal 1:18-19), and they recognised his gospel (Gal 2:9).
+- **Jesus first** (Santi). Paul did not move the focus to Jesus; Jesus did. In Mark, our earliest Gospel, Jesus forgives sins (Mark 2:5-10), calls people to lose their life "for my sake" (Mark 8:35) and claims to be the Son of Man who will come on the clouds (Mark 14:62).
+- **N. T. Wright**, _What Saint Paul Really Said_ (paraphrase). Wright argues that Paul is best read as a first-century Jew announcing that Israel's God has kept His promises in Jesus the Messiah. Paul did not turn a Jewish teacher into a pagan god; he saw in Jesus the return of Israel's God in person.
+
+**If they reply…**
+
+- «Paul never met the earthly Jesus.» → True. That is why he went to those who did, and why the creed he passes on lists them by name, including Peter, James and "more than five hundred" witnesses (1 Cor 15:6).
+- «Jesus preached the kingdom; Paul preached Jesus.» → Jesus put Himself at the centre of the kingdom. Paul followed His lead.
+
+**Facts & sources**
+
+- Many critical scholars date the creed in 1 Corinthians 15:3-7 to within a few years of the crucifixion. — _Gary Habermas, Michael Licona, The Case for the Resurrection of Jesus (2004)_
+
+**Further reading**
+
+- _What Saint Paul Really Said_ (N. T. Wright)
+- _The Case for the Resurrection of Jesus_ (Gary Habermas): The early creed of 1 Corinthians 15.
+
+**Scripture & references:** 1 Corinthians 15:3-8 · Galatians 1:18-19 · Galatians 2:2-9 · Mark 2:5-10 · Mark 14:61-62 · Philippians 2:6-11
+
+---
+
+### 57. The Bible was written by men.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Clarify, Mirror
+
+**Ask first**
+
+- Did you expect it to be written by someone else?
+- What would a book from God look like, in your view?
+
+**Assumptions they may be making**
+
+- That human authorship rules out divine authorship.
+- That "written by men" means "unreliable".
+- That a message from God would have to bypass human language and personality.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible was written by men."]
+  N1["You: Agreed. What follows from that?"]
+  N2["They: That it's not from God."]
+  N3["You: Every book you trust was written by people too. If God wanted to speak to humans, how else would He do it?"]
+  N4(["Landing: The Bible claims to be fully human and fully from God, like the One it is about."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Yes, about forty authors over some fifteen centuries, with different styles and personalities. The Bible says so itself: "men spoke from God as they were carried along by the Holy Spirit" (2 Pet 1:21). Human authorship does not rule out divine authorship. The real question is whether these writers were reliable and whether God spoke through them.
+- **Mirror** (Santi). A letter typed by a secretary is still the boss's letter. A song sung by a choir is still the composer's song. If God exists and wanted to speak to humans, using human language, history and writers is exactly what we would expect.
+- **J. I. Packer**, _"Fundamentalism" and the Word of God_ (paraphrase). Packer argues that "written by men" and "given by God" are not alternatives. God did not dictate mechanically; He prepared the human writers in His providence and, by the Spirit, so moved them through the normal use of their own gifts that what they wrote was what He wished to be written. The words are fully theirs and fully His.
+
+**If they reply…**
+
+- «Men make mistakes.» → They do. So test the Bible as you would any ancient source: manuscripts, archaeology, consistency, eyewitness claims. It holds up better than almost any other ancient text.
+- «It has been changed over and over.» → We have over 5,800 Greek manuscripts of the New Testament. Comparing them lets scholars reconstruct the original with high confidence. Ask what specific change they have in mind.
+
+**Further reading**
+
+- _The New Testament Documents: Are They Reliable?_ (F. F. Bruce)
+- _The Reason for God_, ch. 7 (Timothy Keller)
+
+**Scripture & references:** 2 Peter 1:20-21 · 2 Timothy 3:16 · Luke 1:1-4 · Jeremiah 1:9
+
+---
+
+## Salvation & the gospel
+
+### 58. How can a loving God send people to hell?
+
+`Salvation & the gospel` · ●●○ charged · Moves: Clarify, Take the roof off, Borrowed ground
+
+**Ask first**
+
+- What do you think hell is?
+- Should a good judge let a guilty person go free?
+
+**Assumptions they may be making**
+
+- That love and justice are opposites.
+- That people are basically good and do not deserve judgment.
+- That God forces people into hell against their will.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: A loving God wouldn't send people to hell."]
+  N1["You: Would a good judge let a murderer go because he loves him?"]
+  N2["They: No, but that's a murderer."]
+  N3["You: So the question is how serious our wrongs are, and who decides."]
+  N4["You: And if God forced heaven on people who don't want Him, would that be love?"]
+  N5(["Landing: God does not send people to hell against their will. He gives them what they chose: life without Him. And He paid so we need not."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Justice** (Santi). A God who ignored evil would not be loving; He would be indifferent. We want justice for abusers and tyrants. The question is whether we ourselves fall short. Scripture says all of us do (Rom 3:23). The surprise of the gospel is not that some are judged, but that anyone is forgiven.
+- **Freedom** (Santi). C. S. Lewis: "There are only two kinds of people in the end: those who say to God, 'Thy will be done,' and those to whom God says, in the end, 'Thy will be done.'" Hell is, in part, God respecting a person's final "no".
+- **The cross** (Santi). The loving God did not stand at a distance. He took the judgment Himself in Christ (2 Cor 5:21). Nobody goes to hell because God did not love them enough.
+- **C. S. Lewis**, _The Problem of Pain_, ch. 8 (exact quote). «I willingly believe that the damned are, in one sense, successful, rebels to the end; that the doors of hell are locked on the inside.»
+- **Timothy Keller**, _The Reason for God_, ch. 5 (exact quote). «Hell, then, is simply one's freely chosen identity apart from God on a trajectory into infinity.»
+
+**If they reply…**
+
+- «Eternal punishment for finite sins is unjust.» → The seriousness of a wrong depends on whom it is against, not only on how long it took. And Scripture suggests those in hell keep choosing against God. The door, as Lewis said, is locked from the inside.
+- «I could never love a God who has a hell.» → Could you love a God who never judged the man who abused a child? A God who loves the victims must oppose evil. The cross shows He took that judgment on Himself for all who come.
+
+> **Lower the temperature:** Speak about hell with tears, not triumph. Say "we", not "you": we all need mercy.
+
+**Facts & sources**
+
+- "There are only two kinds of people in the end..." — _C. S. Lewis, The Great Divorce, ch. 9 (1945)_
+
+**Further reading**
+
+- _The Great Divorce_, ch. 9 (C. S. Lewis)
+- _The Problem of Pain_, ch. 8 (C. S. Lewis): "Hell".
+- _The Reason for God_, ch. 5 (Timothy Keller): "How can a loving God send people to hell?"
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 12 (Rebecca McLaughlin)
+
+**Scripture & references:** Romans 3:23-26 · 2 Corinthians 5:21 · 2 Peter 3:9 · John 3:16-19
+
+**See also:** What about people who never heard of Jesus? Do they go to hell? · So a murderer can repent on his deathbed and go to heaven? That's unfair.
+
+---
+
+### 59. I'm a good person. If there is a God, He'll let me in.
+
+`Salvation & the gospel` · ●●○ charged · Moves: Clarify, Mirror, Borrowed ground
+
+**Ask first**
+
+- Good compared to whom?
+- How good would you need to be?
+
+**Assumptions they may be making**
+
+- That God grades on a curve, against other people.
+- That good deeds can cancel out wrong ones.
+- That God's standard is roughly our own.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I'm a good person. God will let me in."]
+  N1["You: Good by whose standard?"]
+  N2["They: I don't hurt anyone. I'm better than most."]
+  N3["You: Would a judge release a guilty man because he did more good than bad?"]
+  N4a["If… If no: then being mostly good does not settle the case."]
+  N4b["If… If yes: would you want that judge if the man had hurt your family?"]
+  N5(["Landing: Heaven is not for good people. It is for forgiven people."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Compared to others, many of us look fine. Compared to God's goodness, nobody does: "all have sinned and fall short" (Rom 3:23). The good news is that Christianity is the one faith where you do not earn it. "By grace you have been saved through faith. And this is not your own doing; it is the gift of God" (Eph 2:8).
+- **The judge** (Santi). A good judge cannot ignore a crime because the criminal also gave to charity. That would be unjust to the victim. So how can a just God forgive? The cross is the answer: He pays the penalty Himself. Justice is done, and mercy is given.
+- **Martin Luther**, _On the Freedom of a Christian_ (paraphrase). Luther describes a "happy exchange": like a bridegroom who takes on his bride's debts and shares with her all he owns, Christ takes our sins as His own and gives us His righteousness. Good works do not make a person good; a person made good by grace does good works.
+- **Timothy Keller**, _The Prodigal God_ (paraphrase). In the parable of the two sons, Keller points out, both are lost: the younger by breaking the rules, the elder by keeping them in order to control the father. You can avoid God by being very bad, or by being very good and relying on that.
+- **Augustine of Hippo**, _Confessions_, X, 29 (exact quote). _A prayer, not a rule. Pelagius, who thought we could obey God by our own strength, objected to it._ «Give what you command, and command what you will.»
+- **NeedGod.net** (paraphrase). _A blunt evangelism method (as in Ray Comfort's "Are you a good person?"). Use it gently and only with someone open to it._ NeedGod asks a few quick questions: have you ever lied, stolen, used bad language, or been selfish or proud? God judges us against perfection, not against other people. Doing good later does not cancel a fine already owed, like a speeding ticket. Jesus took the punishment in our place, and salvation is by grace, not earned.
+
+**If they reply…**
+
+- «God will grade on a curve.» → Compared to whom? If the standard is God's own goodness, the curve does not help. The good news is that He does not grade; He forgives.
+- «So you think you're better than me?» → The opposite. I am in exactly the same position. That is why I needed grace, and why I am telling you about it.
+- «It's unfair that bad people who repent get in.» → It is not fair. It is better than fair, and it is the only way anyone gets in, including me.
+
+> **Lower the temperature:** Never imply they are a bad person and you are a good one. Put yourself in the same place: "I am not better than you. That is exactly why I needed grace."
+
+**Further reading**
+
+- _The Prodigal God_ (Timothy Keller): The elder brother: lost by being good.
+- _On the Freedom of a Christian_ (Martin Luther)
+- _Mere Christianity_, Book III, ch. 8 (C. S. Lewis): "The Great Sin": pride.
+
+**Scripture & references:** Romans 3:23-26 · Ephesians 2:8-9 · Isaiah 64:6 · Luke 18:9-14 · Titus 3:5
+
+---
+
+### 60. What about people who never heard of Jesus? Do they go to hell?
+
+`Salvation & the gospel` · ●●○ charged · Moves: Clarify, Borrowed ground
+
+**Ask first**
+
+- Are you asking about someone in particular?
+- Do you think God would be fair to them?
+
+**Assumptions they may be making**
+
+- That God judges people for what they could not know.
+- That geography decides salvation.
+- That if we do not know every detail, we know nothing.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: What about people who never heard of Jesus?"]
+  N1["You: Good question. Do you think God would treat them fairly?"]
+  N2["They: If He sends them to hell, no."]
+  N3["You: The Bible says God judges by the light each person had, and that He is more just than we are. Can I tell you what it does say, and what it does not?"]
+  N4(["Landing: We can trust God with those who never heard. The question for us is what we will do now that we have."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). God is not less fair than we are: "Shall not the Judge of all the earth do what is just?" (Gen 18:25). Scripture says people are judged by the light they had: creation and conscience (Rom 1:20; 2:14-16). It also says salvation is only through Christ (Acts 4:12). How those fit for each person, God has not told us in detail.
+- **Turn** (Santi). It is a good question, and Christians have answered it in more than one way. But notice: you have heard. Whatever God does with them, the question in front of you is what you will do with Jesus.
+- **C. S. Lewis**, _Mere Christianity_, Book II, ch. 5 (exact quote). «We do know that no man can be saved except through Christ; we do not know that only those who know Him can be saved through Him.»
+
+**If they reply…**
+
+- «So it's unfair to be born in the wrong place.» → It would be, if God judged by geography. Scripture says He placed people where they are "that they should seek God, and perhaps feel their way toward him" (Acts 17:26-27).
+- «Then why bother evangelising?» → Because the news is good now, not only later. Knowing Christ is life today (John 17:3), and He commanded us to tell it.
+
+> **Lower the temperature:** Often this is about a grandparent or a whole culture they love. Do not rush to verdicts about anyone. Say what we know about God's character first.
+
+**Further reading**
+
+- _Mere Christianity_, Book II, ch. 5 (C. S. Lewis): "The Practical Conclusion".
+- _The Reason for God_, ch. 5 (Timothy Keller)
+
+**Scripture & references:** Genesis 18:25 · Romans 1:20 · Romans 2:14-16 · Acts 4:12 · Acts 17:26-27 · John 17:3
+
+---
+
+### 61. It's arrogant to say Jesus is the only way.
+
+`Salvation & the gospel` · ●●○ charged · Moves: Clarify, Self-refuting, Mirror
+
+**Ask first**
+
+- Is it arrogant to say anything is the only way, or just this?
+- Is your view, that no religion is the only way, the right one?
+
+**Assumptions they may be making**
+
+- That holding a claim to be true is arrogant in itself.
+- That the claim comes from Christians rather than from Jesus.
+- That the speaker's own view is not exclusive.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: It's arrogant to say Jesus is the only way."]
+  N1["You: Do you think your view, that there is no one way, is right and mine is wrong?"]
+  N2["They: Well, yes."]
+  N3["You: Then we are both making exclusive claims. The question is not who is humble, but who is right."]
+  N4(["Landing: Christianity is one beggar telling another where he found bread."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Every view excludes something, including "all religions lead to God". So the question is not whether a claim is exclusive but whether it is true. And this one is not mine: Jesus said "I am the way, and the truth, and the life. No one comes to the Father except through me" (John 14:6).
+- **Humble** (Santi). Arrogance would be "we are better, so we get in". Christianity says the opposite: nobody earns it, I least of all. The only way is open to everyone on the same terms, as a gift. That is the least arrogant claim any religion makes.
+- **C. S. Lewis**, _God in the Dock_, "Christian Apologetics" (1945) (exact quote). «Christianity is a statement which, if false, is of no importance, and, if true, of infinite importance. The only thing it cannot be is moderately important.»
+
+**If they reply…**
+
+- «All religions teach basically the same thing.» → They agree more on ethics than on who God is or how to be saved. Islam denies the crucifixion that Christianity rests on. They cannot both be right.
+- «You only think that because you were born here.» → Possibly. But that would also explain your view, and it does not tell us whether either is true. Let us look at the reasons.
+
+> **Lower the temperature:** Tone matters more than logic here. Say it with open hands: you are not claiming to be better, only to have been found.
+
+**Further reading**
+
+- _The Reason for God_, ch. 1 (Timothy Keller): "There can't be just one true religion."
+- _Jesus Among Other Gods_ (Ravi Zacharias)
+- _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 3 (Rebecca McLaughlin)
+- _What Kind of God? Responses to 10 Popular Accusations_, ch. 7 (Michael Ots): "What kind of God allows only one way?"
+
+**Scripture & references:** John 14:6 · Acts 4:12 · 1 Timothy 2:5-6 · Ephesians 2:8-9
+
+---
+
+### 62. So a murderer can repent on his deathbed and go to heaven? That's unfair.
+
+`Salvation & the gospel` · ●●○ charged · Moves: Clarify, Mirror, Borrowed ground
+
+**Ask first**
+
+- What would be fair?
+- Do you think anyone deserves heaven?
+
+**Assumptions they may be making**
+
+- That heaven is a reward for the deserving.
+- That forgiveness ignores the victims.
+- That repentance is a password rather than a change of heart.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: A murderer can repent at the end and go to heaven? Unfair."]
+  N1["You: You're right. It isn't fair. What would be fair?"]
+  N2["They: That he gets what he deserves."]
+  N3["You: And if all of us got what we deserve?"]
+  N4(["Landing: Grace is not fair. It is better than fair, and it cost God everything."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Yes, and it is meant to shock. Jesus told a thief dying next to Him: "Today you will be with me in paradise" (Luke 23:43). If heaven were a reward for the deserving, it would be empty. Grace is not fair; it is better than fair.
+- **Victims** (Santi). Forgiveness does not pretend the crime did not happen. The debt is not waved away but paid, on the cross (Rom 3:26). And earthly justice still applies: a forgiven murderer can still go to prison. God takes evil more seriously than we do, not less.
+- **Dietrich Bonhoeffer**, _The Cost of Discipleship_, ch. 1 (exact quote). _The other side of free grace: it is free, but it is not cheap._ «Cheap grace is the preaching of forgiveness without requiring repentance, baptism without church discipline, Communion without confession, absolution without personal confession. Cheap grace is grace without discipleship, grace without the cross, grace without Jesus Christ, living and incarnate.»
+
+**If they reply…**
+
+- «Then I'll just repent at the end.» → Do you know when the end is? And repentance is not a password; it is turning to God. If you do not want Him now, why would you want Him then?
+- «What about the victims?» → God has not forgotten them. He calls evil evil, He will judge, and He promises to wipe every tear away. The cross shows forgiveness is costly, not cheap.
+
+> **Lower the temperature:** If they or someone close has been badly wronged, honour that first. Their sense of justice is right; it is God's own.
+
+**Further reading**
+
+- _The Prodigal God_ (Timothy Keller): Why the elder brother is angry at grace.
+
+**Scripture & references:** Luke 23:39-43 · Matthew 20:1-16 · Romans 3:23-26 · Ezekiel 18:23 · 2 Peter 3:9
+
+**See also:** I'm a good person. If there is a God, He'll let me in. · I'm a good person. If there is a God, He'll let me in.
+
+---
+
+## Spiritual, not religious
+
+### 63. I'm spiritual, but not religious.
+
+`Spiritual, not religious` · ●○○ calm · Moves: Clarify, Mirror
+
+**Ask first**
+
+- What does "spiritual" mean for you?
+- Is there someone there, or is it a feeling?
+
+**Assumptions they may be making**
+
+- That religion means rules and institutions, and spirituality means personal experience.
+- That a spirituality can be shaped to fit me and still be true.
+- That the hunger for something more says nothing about what exists.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I'm spiritual but not religious."]
+  N1["You: I like that you take that side of life seriously. What does spiritual mean for you?"]
+  N2["They: Feeling connected to something bigger."]
+  N3["You: Is that something a someone? And if it is, might it want to say something to you that you would not choose?"]
+  N4(["Landing: A spirituality I design can never surprise me. A God who is real can."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The hunger is real, and it is a clue: God "has put eternity into man's heart" (Eccl 3:11). The question is whether you are seeking something real or a feeling. A spirituality we design never tells us anything we do not want to hear. A real God would.
+- **Jesus agrees** (Santi). Jesus was harder on empty religion than you are (Matt 23). But He did not offer a vague spirituality instead. He offered Himself: "Come to me, all who labour and are heavy laden, and I will give you rest" (Matt 11:28).
+- **Augustine of Hippo**, _Confessions_, I, 1 (exact quote). «You have made us for yourself, and our heart is restless until it rests in you.»
+- **C. S. Lewis**, _Mere Christianity_, Book III, ch. 10 (exact quote). «If I find in myself a desire which no experience in this world can satisfy, the most probable explanation is that I was made for another world.»
+- **Blaise Pascal**, _Pensées_, fr. 148 (Lafuma) (paraphrase). Pascal argues that everyone seeks happiness and no one finds it in the things they try, because the infinite emptiness in us can be filled only by something infinite and unchanging, that is, by God Himself. The popular line about a "God-shaped hole" is a later summary, not his wording.
+
+**If they reply…**
+
+- «Organised religion is corrupt.» → Some of it is, and Jesus said worse things about religious leaders than you have. But a bad doctor does not make medicine false.
+- «I find God in nature.» → Good: Psalm 19 agrees nature points to God. But nature tells you He is powerful and wise. It cannot tell you whether He forgives. For that, He would have to speak.
+
+**Further reading**
+
+- _Confessions_, I, 1 (Augustine of Hippo)
+- _Mere Christianity_, Book III, ch. 10 (C. S. Lewis): "Hope": the argument from desire.
+
+**Scripture & references:** Ecclesiastes 3:11 · Acts 17:22-28 · Matthew 11:28-30 · Matthew 23:23-28 · Psalm 19:1-4
+
+---
+
+### 64. I believe in reincarnation and karma. What goes around comes around.
+
+`Spiritual, not religious` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
+
+**Ask first**
+
+- What do you think decides the next life?
+- Do you remember any past life? If not, how do you learn from it?
+
+**Assumptions they may be making**
+
+- That karma delivers justice.
+- That a person can be rightly punished for a past they cannot remember.
+- That we can improve ourselves enough, given enough lives.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I believe in karma and reincarnation."]
+  N1["You: So a child born with a disability is paying for a past life?"]
+  N2["They: Well... in a way, yes."]
+  N3["You: Would you say that to the parents? And how is it justice if the child cannot remember the crime?"]
+  N4(["Landing: Karma says you get what you deserve. Grace says Christ took what we deserve."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Karma sounds fair until you follow it through. It means suffering is deserved: the poor, the sick, the abused are paying debts. And punishment you cannot remember teaches nothing. Christianity says: "it is appointed for man to die once, and after that comes judgment" (Heb 9:27), and offers something karma cannot: grace.
+- **Grace** (Santi). Karma is a moral law with no lawgiver and no mercy. The gospel agrees there is a moral law, and adds a Person who keeps it for us. You do not climb back life after life; God comes down, once, for all.
+- **Bono**, _Bono: In Conversation with Michka Assayas_ (paraphrase). Asked about his faith, Bono said karma sits at the heart of most religions, what you put out comes back to you, and then along comes grace to upend all that "as you reap, so will you sow" stuff. He said he would be in big trouble if karma were going to be his final judge.
+
+**If they reply…**
+
+- «Some people remember past lives.» → There are reports, mostly from young children, and they are disputed. And most people remember none, which makes karma's lessons strange: you are punished for a past you cannot learn from.
+- «Karma is just fair.» → Then a child born into poverty deserves it. Grace says no one gets what they deserve; Christ took it in our place.
+
+**Further reading**
+
+- _Jesus Among Other Gods_ (Ravi Zacharias): Jesus compared with the founders of other faiths.
+
+**Scripture & references:** Hebrews 9:27 · John 9:1-3 · Galatians 6:7 · Romans 6:23 · Ephesians 2:4-9
+
+---
+
+## Believers' doubts
+
+_Questions Christians ask themselves. Answer as a friend, not as a debater._
+
+### 65. I have doubts. Maybe I'm not a real Christian.
+
+`Believers' doubts` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- What exactly do you doubt: God, the Bible, or yourself?
+- Are your doubts questions you want answered, or reasons you want to leave?
+
+**Assumptions they may be making**
+
+- That real faith never doubts.
+- That salvation depends on how strongly I feel sure.
+- That asking questions offends God.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I have doubts. Maybe I'm not a real Christian."]
+  N1["You: Thanks for telling me. What exactly do you doubt?"]
+  N2a["If… If a question about evidence: let us look at it together; faith has nothing to fear from truth."]
+  N2b["If… If doubt about yourself: your safety rests on Christ's grip on you, not yours on Him."]
+  N3["You: Do you know who said 'I believe; help my unbelief'? Jesus did not send him away."]
+  N4(["Landing: Faith is not the absence of doubt. It is bringing your doubts to Christ."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The Bible is full of believers who doubted: Thomas (John 20), John the Baptist in prison (Matt 11:3), the psalmists (Ps 13; 88). A father said to Jesus, "I believe; help my unbelief!" (Mark 9:24), and Jesus healed his son. Jude tells us to "have mercy on those who doubt" (Jude 22). Doubt is not the opposite of faith; unbelief, the refusal to trust, is.
+- **Grip** (Santi). Salvation does not depend on how tightly you hold on, but on who is holding you: "no one will snatch them out of my hand" (John 10:28). On bad days your faith may be weak. The Christ it trusts is not.
+- **Miguel de Unamuno**, _The Agony of Christianity_ (paraphrase). Unamuno argues that a living faith is one that struggles: "agony" in its Greek sense, a fight. He is often summed up in the line "faith that does not doubt is dead faith", and he wrote this book from inside that struggle, not from outside it.
+- **Timothy Keller**, _The Reason for God_, Introduction (exact quote). «A faith without some doubts is like a human body without any antibodies in it.»
+
+**If they reply…**
+
+- «But I should feel sure.» → Feelings rise and fall with sleep, stress and hormones. Assurance rests on God's promise, which does not (1 John 5:13).
+- «Asking questions is disrespectful to God.» → Jesus met Thomas's demand for evidence with His wounds (John 20:27). God can handle your questions.
+
+> **Lower the temperature:** Do not answer with a lecture. Thank them for their honesty and share one doubt of your own. Shame makes doubt grow in the dark.
+
+**Further reading**
+
+- _The Reason for God_, Introduction (Timothy Keller): Doubting your doubts.
+- _Mere Christianity_, Book III, ch. 11 (C. S. Lewis): "Faith": holding on through changing moods.
+
+**Scripture & references:** Mark 9:24 · John 20:24-29 · Matthew 11:2-6 · Jude 22 · John 10:28-29 · Psalm 13
+
+**See also:** I pray and feel nothing. Maybe God isn't there. · How can I know I'm really saved?
+
+---
+
+### 66. I pray and feel nothing. Maybe God isn't there.
+
+`Believers' doubts` · ●●○ charged · Moves: Clarify, Mirror
+
+**Ask first**
+
+- How long have you felt this way? Has something happened?
+- What did you expect to feel?
+
+**Assumptions they may be making**
+
+- That God's presence is measured by feelings.
+- That mature believers always feel God near.
+- That silence means absence.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: I pray and feel nothing."]
+  N1["You: That is hard. How long has it been like this?"]
+  N2["They: Months. Maybe He isn't there."]
+  N3["You: When a friend does not text back, do you conclude they do not exist? Many of God's friends felt exactly this, and wrote it down."]
+  N4(["Landing: God's presence is a fact He promised, not a feeling we produce."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). You are in good company. Psalm 88 ends in darkness. Jesus Himself cried "My God, why have you forsaken me?" (Matt 27:46). Mother Teresa felt God's absence for most of her adult life and kept serving. Silence is not proof of absence. Keep praying honestly: the Psalms give you words for it.
+- **Practical** (Santi). Check the ordinary things: sleep, rest, isolation, a hidden sin, grief, depression. Sometimes the soul is tired because the body is. Pray anyway, read a Psalm aloud, and tell a mature Christian. Dryness passes; giving up does not help it pass.
+- **Teresa of Ávila** (exact quote). «Let nothing disturb you, let nothing frighten you. All things are passing; God does not change. Patience obtains all things. Whoever has God lacks nothing: God alone suffices.»
+- **C. S. Lewis**, _The Screwtape Letters_, ch. 8 (exact quote). «Our cause is never more in danger than when a human, no longer desiring, but still intending, to do our Enemy's will, looks round upon a universe from which every trace of Him seems to have vanished, and asks why he has been forsaken, and still obeys.»
+- **Teresa of Ávila**, _The Book of Her Life_, 8, 5 (exact quote). «Mental prayer, in my view, is nothing else than a close sharing between friends; it means taking time frequently to be alone with Him who we know loves us.»
+- **John of the Cross**, _The Dark Night_ (paraphrase). John of the Cross describes a "dark night" in which God takes away the felt sweetness of prayer. It is not abandonment but a cure: the soul learns to love God for Himself, and not for the consolations He gives.
+
+**If they reply…**
+
+- «If God loved me, He would let me feel it.» → Feelings are one way love shows, not the proof of it. A parent teaching a child to ride lets go of the bike precisely because they love.
+- «Other people feel God. I don't.» → Feelings vary by temperament. Faith rests on what God did, "while we were still sinners, Christ died for us" (Rom 5:8), which does not change with your mood.
+
+> **Lower the temperature:** If they mention despair or self-harm, this is not a theology conversation. Stay with them and help them reach a professional and someone they trust today.
+
+**Facts & sources**
+
+- Mother Teresa's letters reveal decades of feeling God's absence. — _Mother Teresa, Come Be My Light, ed. Brian Kolodiejchuk (2007)_
+
+**Further reading**
+
+- _The Screwtape Letters_, ch. 8 (C. S. Lewis): The demon's fear: a Christian who obeys without feeling.
+- _The Book of Her Life_, 8, 5 (Teresa of Ávila)
+- _A Grief Observed_ (C. S. Lewis)
+
+**Scripture & references:** Psalm 88 · Psalm 13 · Matthew 27:46 · 1 Kings 19:9-13 · Romans 5:8 · Hebrews 13:5
+
+---
+
+### 67. How can I know I'm really saved?
+
+`Believers' doubts` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- What makes you wonder?
+- What are you trusting in: your feelings, your record, or Christ?
+
+**Assumptions they may be making**
+
+- That assurance depends on my performance.
+- That a Christian who still sins was never saved.
+- That salvation needs the right words in a prayer.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: How can I know I'm really saved?"]
+  N1["You: What makes you wonder?"]
+  N2["They: I keep failing. I don't feel saved."]
+  N3["You: John wrote a letter 'so that you may know that you have eternal life' (1 John 5:13). Shall we see what he points to?"]
+  N4(["Landing: You are not saved by how well you trust, but by how trustworthy Christ is."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). God wants you to know: "I write these things to you who believe in the name of the Son of God, that you may know that you have eternal life" (1 John 5:13). The ground is His promise: "whoever comes to me I will never cast out" (John 6:37). Changed desires, love for others and a fight against sin are signs of life, not the price of it.
+- **Sin** (Santi). Struggling with sin is not proof you are lost; it is often proof you are alive. Paul struggled (Rom 7:15-25). "If we confess our sins, he is faithful and just to forgive" (1 John 1:9). The dead do not fight.
+- **John Calvin**, _Institutes of the Christian Religion_, Book III, ch. 24 (paraphrase). Calvin warns against searching your own heart for proof of election. Christ, he says, is the mirror in which we should look: if we are in fellowship with Him, we have a sure enough testimony.
+
+**If they reply…**
+
+- «But I keep committing the same sin.» → Keep bringing it back. God is not tired of forgiving; the cross already paid for that sin. And ask for help from a Christian you trust (Jas 5:16).
+- «What if I didn't pray the right prayer?» → You are saved by trusting a Person, not by a formula. If you trust Him now, that is what matters.
+
+**Further reading**
+
+- _Institutes of the Christian Religion_, Book III, ch. 24 (John Calvin)
+- _The Prodigal God_ (Timothy Keller)
+
+**Scripture & references:** 1 John 5:11-13 · John 6:37 · John 10:28-29 · Romans 8:1 · Romans 8:38-39 · 1 John 1:8-9 · Romans 7:15-25
+
+**See also:** I'm a good person. If there is a God, He'll let me in. · James 2:24 says we are justified by works, not by faith alone.
+
+---
+
+## Muslims
+
+### 68. The Bible has been corrupted.
+
+`Muslims` · ●●○ charged · Moves: Clarify, Just the facts, Take the roof off
+
+**Ask first**
+
+- When was it corrupted: before or after Muhammad?
+- Can anyone change the words of God?
+
+**Assumptions they may be making**
+
+- That the Qur'an teaches the Bible was corrupted.
+- That corruption happened at a time we cannot check.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible has been corrupted."]
+  N1["You: When? Before or after the time of Muhammad?"]
+  N2a["If… Before: then why does the Qur'an tell Christians to judge by the Gospel they have (5:47)?"]
+  N2b["If… After: we have complete Bibles from the 4th century, centuries earlier. They say the same as ours."]
+  N3["You: And the Qur'an says no one can change the words of God (6:115). Is the Gospel the word of God?"]
+  N4(["Landing: If the Gospel was God's word and no one can change God's word, then the Gospel we read is reliable."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The dilemma** (Santi). The Qur'an tells the "People of the Gospel" to judge by what God revealed in it (Surah 5:47), and tells Muhammad to ask those who read the Scripture before him if he is in doubt (10:94). That assumes the Scripture of the 7th century was reliable. We have full manuscripts from about AD 350 (Codex Sinaiticus, Codex Vaticanus). So the text was the same before and after.
+- **Roof** (Santi). The Qur'an says "none can change His words" (6:115; 18:27). If the Torah and Gospel were God's word (5:46), and God's word cannot be changed, then the claim of corruption contradicts the Qur'an itself.
+- **Nabeel Qureshi**, _No God but One: Allah or Jesus?_ (paraphrase). _On the mirror question: how was the Qur'an's own text preserved?_ Qureshi recounts how the caliph Uthman (ruled 644-656) gathered the Qur'an manuscripts, had the other copies burned and issued a standard text. In doing so, he argues, Uthman left historians no way to check whether today's Qur'an goes back word for word to Muhammad.
+
+**If they reply…**
+
+- «It was corrupted after Muhammad.» → We have complete Bibles from centuries before Muhammad, such as Codex Sinaiticus and Codex Vaticanus (4th century). They say what our Bibles say.
+- «Only the meaning was distorted, not the text.» → Then the text we have is the one the Qur'an confirms, and we can read its meaning together. It is clear about the cross and the resurrection.
+
+> **Lower the temperature:** Thank them for taking Scripture seriously. Many Muslims honour Jesus deeply; start there.
+
+**Facts & sources**
+
+- Codex Sinaiticus and Codex Vaticanus, complete Greek Bibles, 4th century. — _British Library; Vatican Library_
+- "Let the People of the Gospel judge by what God has revealed therein." — _Qur'an 5:47_
+- "None can change His words." — _Qur'an 6:115; 18:27_
+
+**Further reading**
+
+- _Answering Islam_ (Norman Geisler, Abdul Saleeb)
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi)
+
+**Scripture & references:** Isaiah 40:8 · Matthew 24:35 · Qur'an 5:46-47 · Qur'an 10:94
+
+**See also:** The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised. · No one can produce a chapter like the Qur'an. That proves it is from God.
+
+---
+
+### 69. How can God be three? 1 + 1 + 1 = 3.
+
+`Muslims` · ●○○ calm · Moves: Clarify, Just the facts, Borrowed ground
+
+**Ask first**
+
+- What do you think Christians mean by the Trinity?
+- Who are the three, in your understanding?
+
+**Assumptions they may be making**
+
+- That the Trinity means three gods.
+- That the Trinity is God, Jesus and Mary (cf. Qur'an 5:116).
+- That "one" and "three" refer to the same thing.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: One plus one plus one is three, not one."]
+  N1["You: What do you think the Trinity is?"]
+  N2["They: Three gods: Allah, Jesus and Mary."]
+  N3["You: Christians reject that too. We believe in one God. Not three gods."]
+  N4["You: The Trinity is one What (one divine being) and three Whos (Father, Son, Spirit). One and three refer to different things."]
+  N5(["Landing: There is no contradiction in one being who is three persons. And it explains how God can be eternally loving."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Clarify** (Santi). Christianity is fiercely monotheistic: "the Lord our God, the Lord is one" (Deut 6:4; Mark 12:29). The Trinity does not say one god equals three gods. It says one divine *being* exists as three *persons*. A contradiction would be "one being and three beings", or "one person and three persons".
+- **Love** (Santi). Islam calls God *al-Wadud*, the Loving. Before creation, whom did God love? If God is a single person, love needed creation to exist, so God depended on creatures to be what He is. In the Trinity, love is eternal: the Father loved the Son "before the foundation of the world" (John 17:24).
+- **Caution** (Santi). Avoid analogies like "water, ice and steam": they describe one thing taking three forms at different times, which is an old error (modalism). Better to say honestly: God is unique, and no created thing is a perfect picture of Him.
+- **Augustine of Hippo**, _On the Trinity_, Book X (paraphrase). Augustine looks for faint images of the Trinity in the human mind: memory, understanding and will are three, yet one mind and one life. He insists these are only analogies. In a sermon he put the limit plainly: if you have understood it, what you have understood is not God.
+
+**If they reply…**
+
+- «Why is the word "Trinity" not in the Bible?» → Neither is "monotheism" or "tawhid" in the Qur'an's sense. The word names a teaching drawn from many texts: one God, and the Father, the Son and the Spirit each called God.
+- «It's too complicated to be true.» → If God is infinite, we should expect Him to be more than we can fully grasp. Complicated is not contradictory.
+
+**Further reading**
+
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi)
+- _Answering Islam_ (Norman Geisler, Abdul Saleeb)
+
+**Scripture & references:** Deuteronomy 6:4 · Matthew 28:19 · John 1:1-14 · John 17:24 · 2 Corinthians 13:14 · Qur'an 5:116
+
+**See also:** The holy spirit is God's active force, not a person. · Jesus is a created being. John 1:1 says "the Word was a god". · As man now is, God once was; as God now is, man may become.
+
+---
+
+### 70. Show me where Jesus said "I am God, worship me".
+
+`Muslims` · ●○○ calm · Moves: Mirror, Clarify, Just the facts
+
+**Ask first**
+
+- If Jesus said it in other words, would that count?
+- Where did Jesus say "I am only a prophet, do not worship me"?
+
+**Assumptions they may be making**
+
+- That only one exact sentence would count as evidence.
+- That Jesus refused worship.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Where did Jesus say 'I am God, worship me'?"]
+  N1["You: Where did He say 'I am only a prophet, don't worship me'?"]
+  N2["They: He doesn't say it that way."]
+  N3["You: So we look at what He did. When people worshipped Him, did He stop them?"]
+  N4(["Landing: Angels and apostles refuse worship. Jesus received it."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Mirror** (Santi). The demand for one exact phrase is a standard nobody applies elsewhere. Ask the same of the opposite claim: Jesus never says "I am only a man, do not worship me". We must look at what He said and did.
+- **Worship** (Santi). When Thomas said to Him "My Lord and my God", Jesus did not correct him (John 20:28-29). His disciples worshipped Him (Matt 14:33; 28:9, 17). By contrast, when Cornelius bowed to Peter, Peter stopped him (Acts 10:25-26), and an angel told John "Do not do that! Worship God" (Rev 22:8-9).
+- **Claims** (Santi). Jesus also forgave sins (Mark 2:5-7), said "before Abraham was, I am" (John 8:58), and "I and the Father are one", after which they tried to stone Him "because you, being a man, make yourself God" (John 10:30-33).
+- **C. S. Lewis**, _Mere Christianity_, Book II, ch. 3 (paraphrase). Lewis's trilemma: someone who claimed what Jesus claimed, forgiving sins against others and speaking as if He were the one chiefly offended, is either a madman, or something worse, or the Son of God, as he puts it (later summarised as "liar, lunatic or Lord"). "Great moral teacher" is the one option He did not leave open.
+
+**If they reply…**
+
+- «Jesus prayed to God, so He can't be God.» → The Son prays to the Father: two persons, one God. Jesus also prayed for the glory He had with the Father "before the world existed" (John 17:5).
+- «He said "the Father is greater than I".» → Greater in role, during the incarnation, as a king is greater than his son in office but not in nature. The same Gospel says "I and the Father are one" (John 10:30).
+
+**Further reading**
+
+- _Mere Christianity_, Book II, ch. 3 (C. S. Lewis)
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi)
+
+**Scripture & references:** John 20:28-29 · Matthew 14:33 · Matthew 28:9, 17 · Acts 10:25-26 · Revelation 22:8-9 · John 10:30-33
+
+---
+
+### 71. Jesus was not crucified. It only appeared so (Qur'an 4:157).
+
+`Muslims` · ●●○ charged · Moves: Just the facts, Take the roof off
+
+**Ask first**
+
+- Which sources are closer to the event?
+- If God made it appear so, who was deceived?
+
+**Assumptions they may be making**
+
+- That a source written about 600 years later outweighs first-century sources.
+- That God would create the appearance of a crucifixion.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus was not crucified."]
+  N1["You: Which sources are closest to the event: the 1st century, or the 7th?"]
+  N2["They: The Qur'an is revelation."]
+  N3["You: Then God made His prophet's mother and disciples believe a falsehood, and that belief became Christianity. Would God deceive His own followers?"]
+  N4(["Landing: The crucifixion is one of the best-attested facts of ancient history. And Jesus said it would happen."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). The crucifixion is attested by all four Gospels, by Paul's letters (written about 20-25 years after), and by non-Christian writers like Tacitus (Annals 15.44) and Josephus. Even skeptical scholars treat it as certain. The atheist scholar Gerd Lüdemann called Jesus' death by crucifixion indisputable.
+- **Roof** (Santi). If God made someone else look like Jesus, then God caused the apostles, Mary and the early church to believe and preach a falsehood. The result was the Christian faith. That makes God the author of the very error Islam says Christians fell into.
+- **Jesus** (Santi). Jesus predicted His death repeatedly (Mark 8:31; 9:31; 10:33-34) and explained it: "the Son of Man came... to give his life as a ransom for many" (Mark 10:45). Without the cross, His own words are false.
+- **Nabeel Qureshi**, _Seeking Allah, Finding Jesus_ (paraphrase). Raised a devout Muslim, Qureshi examined the historical evidence with a Christian friend and concluded that Jesus' death on the cross was too well attested to deny. He saw what followed: if history favours the crucifixion, it sets the evidence against Qur'an 4:157.
+
+**If they reply…**
+
+- «God would never let His prophet be humiliated.» → The prophets were often rejected and killed (Matt 23:37). And the cross was not God's defeat but His plan: Jesus said so before it happened (Mark 10:45).
+- «The Gospels were written by people who weren't there.» → John says he stood at the cross (John 19:26, 35). And non-Christian historians such as Tacitus and Josephus report the execution too.
+
+> **Lower the temperature:** Avoid triumphalism. Many Muslims love Jesus as a prophet. Say: "Let me show you why the cross matters so much to me."
+
+**Facts & sources**
+
+- Death by crucifixion described as indisputable. — _G. Lüdemann, The Resurrection of Christ (2004), p. 50_
+- "They killed him not, nor crucified him, but it was made to appear so to them." — _Qur'an 4:157_
+
+**Further reading**
+
+- _Answering Islam_ (Norman Geisler, Abdul Saleeb)
+- _The Case for the Resurrection of Jesus_ (Gary Habermas)
+
+**Scripture & references:** Mark 8:31 · Mark 10:45 · 1 Corinthians 15:3-4 · Qur'an 4:157
+
+---
+
+### 72. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.
+
+`Muslims` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- Which passages do you have in mind?
+- Shall we read them together, with the verses around them?
+
+**Assumptions they may be making**
+
+- That "from among your brothers" means Ishmaelites rather than Israelites.
+- That the Comforter in John is a human prophet.
+- That the Gospel texts were changed at these points.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible predicts Muhammad."]
+  N1["You: Which passages? Let's read them together."]
+  N2["They: Deuteronomy 18:18 and John 14:16."]
+  N3["You: John says the Comforter is the Holy Spirit, who will be 'in you', sent in Jesus' name to the disciples. Does that fit someone who came six centuries later?"]
+  N4(["Landing: Read in context, both promises point to Jesus and the Spirit He sent."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). In Deuteronomy, "from among your brothers" means fellow Israelites: the same phrase is used for Israel's king (Deut 17:15). The New Testament applies the promise to Jesus (Acts 3:22-26). In John, the Comforter is "the Spirit of truth", "the Holy Spirit", who "dwells with you and will be in you" (John 14:17, 26). Those words cannot describe a man born centuries later.
+- **Respect** (Santi). I am glad you take the Bible seriously, and the Qur'an asks you to: "Let the People of the Gospel judge by what Allah has revealed therein" (Qur'an 5:47). So let us read it carefully. Where it points, it points to Jesus as Lord, crucified and risen.
+
+**If they reply…**
+
+- «Christians changed the text.» → We have Gospel manuscripts from centuries before Muhammad, such as Codex Sinaiticus (4th century). They read "Paraclete". No manuscript reads "periklytos" (praised one, Ahmad).
+- «The Ishmaelites are Israel's brothers.» → In Deuteronomy "your brothers" means fellow Israelites. The king must be "from among your brothers" too (Deut 17:15), and no one thinks an Ishmaelite king was meant.
+
+**Facts & sources**
+
+- All Greek manuscripts of John 14-16 read "parakletos"; none reads "periklytos". — _NA28 Greek New Testament, apparatus on John 14:16_
+- The Qur'an claims Muhammad is described in the Torah and the Gospel. — _Qur'an 7:157; 61:6_
+
+**Further reading**
+
+- _Answering Islam_ (Norman Geisler, Abdul Saleeb)
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi): A former Muslim's honest search.
+
+**Scripture & references:** Deuteronomy 18:15-18 · Deuteronomy 17:15 · Acts 3:22-26 · John 14:16-17 · John 14:26 · Acts 1:4-8 · Qur'an 5:47
+
+---
+
+### 73. No one can produce a chapter like the Qur'an. That proves it is from God.
+
+`Muslims` · ●○○ calm · Moves: Clarify, Mirror, Burden of proof
+
+**Ask first**
+
+- What would count as a chapter "like" it, and who decides?
+- Would the same test work for any other masterpiece?
+
+**Assumptions they may be making**
+
+- That literary excellence proves divine origin.
+- That the criteria for "like it" are clear and neutral.
+- That a sign for all humanity can be judged only in one language.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: No one can produce a sura like the Qur'an."]
+  N1["You: Who decides whether an attempt is 'like' it?"]
+  N2["They: Experts in Arabic. They all agree."]
+  N3["You: Nobody can write another Don Quixote either. Does that make Cervantes a prophet?"]
+  N4(["Landing: Beauty can point to genius. God's sign to everyone, Christians say, is a public event: an empty tomb."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Many books are unique: Homer, Shakespeare, Cervantes. Nobody can write "a chapter like them" either, but that shows genius, not revelation. And if the judges are those who already believe, and the criteria are never defined, the challenge cannot be failed. A test that cannot be failed proves nothing.
+- **A public sign** (Santi). A sign for all humanity should be open to all humanity, not only to experts in classical Arabic. The New Testament rests on a public, historical claim anyone can examine: that Jesus died and rose. God "has given assurance to all by raising him from the dead" (Acts 17:31).
+- **Nabeel Qureshi**, _No God but One: Allah or Jesus?_ (paraphrase). Qureshi, who grew up reciting the Qur'an, examines the five arguments he was taught for its divine origin: its literary excellence, fulfilled prophecy, scientific foreknowledge, numerical patterns and perfect preservation. He concludes that none of them holds up, and that literary beauty, even if granted, would not show that a book comes from God.
+
+**If they reply…**
+
+- «You don't speak Arabic, so you can't judge.» → That is my point: a test only Arabic scholars can apply cannot be a sign to the whole world.
+- «Many Arab poets tried and failed.» → Who decided they failed? And many Arabic speakers, including Arab Christians, admire the Qur'an's style without believing it is divine.
+
+**Facts & sources**
+
+- The challenge appears several times in the Qur'an. — _Qur'an 2:23; 10:38; 17:88_
+
+**Further reading**
+
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi)
+- _Answering Islam_ (Norman Geisler, Abdul Saleeb)
+
+**Scripture & references:** Acts 17:31 · 1 Corinthians 15:14-17 · Qur'an 2:23 · Qur'an 17:88
+
+---
+
+## Jehovah's Witnesses
+
+### 74. Jesus is a created being. John 1:1 says "the Word was a god".
+
+`Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
+
+**Ask first**
+
+- Is Jesus a true god or a false god?
+- How many true gods are there?
+
+**Assumptions they may be making**
+
+- That there can be a lesser, created "god" alongside Jehovah.
+- That Jesus could create everything while being part of creation.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus is 'a god', not Almighty God."]
+  N1["You: Is He a true god or a false god?"]
+  N2a["If… False: then the Bible calls Jesus a false god?"]
+  N2b["If… True: then there are two true gods. But Isaiah 43:10 says no God was formed before or after Jehovah."]
+  N3["You: And if all things came into being through Him (John 1:3), did He make Himself?"]
+  N4(["Landing: The Word is not a created god. He is the eternal God who became flesh."])
+  N0 --> N1
+  N1 --> N2a
+  N1 --> N2b
+  N2a --> N3
+  N2b --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Dilemma** (Santi). Jehovah says: "Before me no God was formed, nor shall there be any after me" (Isa 43:10), and "Is there a God besides me? I know of none" (Isa 44:8). If Jesus is a created god, He is a god formed after Jehovah, which Jehovah says does not exist. If He is a false god, we should not follow Him.
+- **Mighty God** (Santi). Isaiah 9:6 calls the Messiah "Mighty God" (*El Gibbor*). One chapter later, Isaiah 10:21 uses the same title for Jehovah. The "mighty, not almighty" distinction is not in the text.
+- **Creation** (Santi). John 1:3: "All things came into being through him, and without him not one thing came into being that has come into being." If Jesus were created, He would have created Himself. The New World Translation adds "other" in Colossians 1:16 ("all other things"), a word not in the Greek.
+- **Athanasius of Alexandria** (paraphrase). _The same debate, fifteen centuries earlier._ Arius taught that the Son was the first and greatest creature: "there was when he was not". Athanasius answered that if the Son were a creature, worshipping Him would be idolatry, and He could not join us to God, since only one who is truly God can do that. The Council of Nicaea (325) confessed the Son to be of one substance with the Father.
+- **Bruce M. Metzger** (paraphrase). Metzger, one of the leading New Testament textual scholars of the century, called the New World Translation's "a god" in John 1:1 "a frightful mistranslation", arguing from the Greek that John is saying what the Word is: God.
+
+**If they reply…**
+
+- «Greek has no article before "God" in John 1:1c, so it means "a god".» → In the same chapter "God" without the article appears in verses 6, 12, 13 and 18, and your translation renders those as "God". The grammar marks quality: the Word was God in nature.
+- «Jesus is a mighty god, Jehovah is the Almighty God.» → Isaiah 10:21 calls Jehovah "Mighty God" with the same words. And God says there is no other God besides Him (Isa 44:6).
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+
+**Scripture & references:** John 1:1-3 · Isaiah 43:10 · Isaiah 44:6-8 · Isaiah 9:6 · Isaiah 10:21 · Colossians 1:16-17
+
+**See also:** Jesus is Michael the archangel.
+
+---
+
+### 75. The Governing Body is God's channel, the "faithful and discreet slave".
+
+`Jehovah's Witnesses` · ●●○ charged · Moves: Burden of proof, Mirror, Bridge, Just the facts
+
+**Ask first**
+
+- How do you know they are God's channel?
+- How does the Bible tell us to test a prophet?
+
+**Assumptions they may be making**
+
+- That an organisation can be trusted without testing it by Scripture.
+- That past failed expectations do not matter.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["You: If your organisation were mistaken, would you want to know?"]
+  N1["They: Yes, but it isn't."]
+  N2["You: How does Deuteronomy 18:22 say we recognise a false prophet?"]
+  N3["They: If what he says doesn't come true."]
+  N4["You: What if an organisation announced dates for the end that did not come true?"]
+  N5(["Landing: Christ, not an organisation, is the mediator between God and men (1 Tim 2:5). Test every teacher by the Scriptures."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Test** (Santi). Deuteronomy 18:21-22 gives a simple test: if a prophet speaks in the Lord's name and it does not happen, the Lord did not speak it. Watch Tower publications raised expectations about 1914, 1925 ("Millions now living will never die") and 1975 that did not happen as expected. By the Bible's own test, how should we evaluate that?
+- **Mirror** (Santi). Ask: "If a Mormon leader had set dates that failed, what would you conclude about him?" Then: "Should we use the same standard here?"
+- **Bereans** (Santi). The Bereans were praised because they checked even the apostle Paul against the Scriptures (Acts 17:11). If Paul could be checked, so can any organisation.
+- **Raymond Franz**, _Crisis of Conscience_ (paraphrase). _A witness from inside: he sat on the Governing Body from 1971 to 1980._ Franz describes how the Governing Body actually reached its decisions, including ones he came to see as arbitrary and without biblical basis, and how disagreeing with them, even from Scripture, was treated as disloyalty. He left convinced that a Christian's conscience answers to Christ and His word, not to an organisation.
+
+**If they reply…**
+
+- «Those were just adjustments, "new light".» → If a doctor's prescriptions kept changing and some caused harm, would we call it new light? Deuteronomy 18 asks us to test those who speak in God's name.
+- «Without the organisation, you can't understand the Bible.» → The Bereans checked even an apostle with the Scriptures, and were praised for it (Acts 17:11). God gave His Word to be read.
+
+> **Lower the temperature:** JWs are often sincere and sacrificial. Thank them for their dedication. Ask questions; do not mock. Leaving can cost them their family.
+
+**Facts & sources**
+
+- J. F. Rutherford, Millions Now Living Will Never Die (1920), pointing to 1925. — _Watch Tower Bible and Tract Society (1920)_
+- Expectations around 1975. — _Life Everlasting in Freedom of the Sons of God (1966); Awake!, 8 Oct 1968_
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+
+**Scripture & references:** Deuteronomy 18:20-22 · Acts 17:11 · 1 Timothy 2:5 · Galatians 1:8
+
+**See also:** The church fell into total apostasy and needed to be restored.
+
+---
+
+### 76. The holy spirit is God's active force, not a person.
+
+`Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- Can a force speak? Can you grieve electricity?
+- Who did Ananias lie to?
+
+**Assumptions they may be making**
+
+- That personal language about the Spirit is only figurative.
+- That impersonal power can teach, choose and intercede.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The holy spirit is a force, like electricity."]
+  N1["You: Can you lie to electricity? Can you grieve it?"]
+  N2["They: No."]
+  N3["You: Acts 5 says Ananias lied to the Holy Spirit, and Peter says he lied to God. Ephesians 4:30 says don't grieve Him."]
+  N4(["Landing: The Spirit speaks, teaches, chooses and is grieved. Those are the acts of a person, and Scripture calls Him God."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). The Spirit speaks: "Set apart for me Barnabas and Saul" (Acts 13:2). He teaches (John 14:26), intercedes (Rom 8:26), distributes gifts "as he wills" (1 Cor 12:11), and can be grieved (Eph 4:30). A force has no will and no feelings.
+- **God** (Santi). Peter tells Ananias he lied "to the Holy Spirit" and then "you have not lied to men but to God" (Acts 5:3-4). The Spirit is personal and divine.
+- **Basil of Caesarea** (paraphrase). _The same question, already debated in the fourth century._ Basil wrote to defend giving glory to the Spirit together with the Father and the Son. From the Spirit's names and works in Scripture, he argued, the Spirit is neither a creature nor an instrument, but shares the one divine glory.
+
+**If they reply…**
+
+- «The Bible says "filled with" the spirit, like a substance.» → People are also "filled with" joy or fear, which are not substances. Figurative language does not cancel the many texts where the Spirit speaks, decides and can be grieved.
+- «The spirit has no name, so it isn't a person.» → It is named with the Father and the Son: baptism is "in the name" (singular) "of the Father and of the Son and of the Holy Spirit" (Matt 28:19).
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+
+**Scripture & references:** Acts 5:3-4 · Acts 13:2 · John 14:26 · John 16:13-14 · Romans 8:26 · Ephesians 4:30 · 1 Corinthians 12:11
+
+---
+
+### 77. Jesus is Michael the archangel.
+
+`Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
+
+**Ask first**
+
+- Which verse says that Jesus is Michael?
+- In Hebrews 1, is the Son compared with the angels or counted among them?
+
+**Assumptions they may be making**
+
+- That "the voice of an archangel" (1 Thess 4:16) means Jesus is an archangel.
+- That doing similar work makes two persons the same.
+- That Hebrews 1 allows the Son to be an angel.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus is Michael the archangel."]
+  N1["You: Which verse says so?"]
+  N2["They: 1 Thessalonians 4:16: He comes with the voice of an archangel."]
+  N3["You: And with 'the trumpet of God'. Does that make Him a trumpet?"]
+  N4(["Landing: Hebrews says all God's angels worship the Son. No angel worships himself."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Hebrews 1 sets the Son apart from every angel: "To which of the angels did God ever say, You are my Son?" (Heb 1:5), and "Let all God's angels worship him" (Heb 1:6). Angels refuse worship (Rev 22:8-9). If all angels worship the Son, the Son is not an angel, chief or otherwise.
+- **Michael's manner** (Santi). Jude 9 says Michael "did not presume to pronounce a blasphemous judgment" on the devil, but said "The Lord rebuke you". Jesus rebukes Satan directly, in His own name (Matt 4:10). They do not speak like the same person.
+- **Ron Rhodes**, _Angels Among Us_ (paraphrase). Rhodes rests the case on Hebrews 1. "To which of the angels did God ever say, You are my Son?" (Heb 1:5): the expected answer is none. Jesus is the Son, so He is not an angel. And in verse 6 God commands all the angels to worship Him, with the same word used for worshipping God.
+
+**If they reply…**
+
+- «Archangel means chief angel, so He is the chief.» → Hebrews 1 contrasts the Son with all angels, chief or not. And Daniel 10:13 calls Michael "one of the chief princes": one of several.
+- «Michael fights for God's people, like Jesus.» → So do many angels. Similar work does not make identical persons.
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin): Jehovah's Witnesses: history and doctrine.
+
+**Scripture & references:** Hebrews 1:4-8 · 1 Thessalonians 4:16 · Jude 9 · Daniel 10:13 · Revelation 22:8-9 · Matthew 4:10
+
+---
+
+## Latter-day Saints
+
+### 78. Pray about the Book of Mormon, and God will confirm it with a feeling.
+
+`Latter-day Saints` · ●○○ calm · Moves: Clarify, Mirror, Bridge
+
+**Ask first**
+
+- If my feeling said it was false, would you accept that?
+- How would you know if a feeling was mistaken?
+
+**Assumptions they may be making**
+
+- That inner feelings are a reliable test of truth.
+- That God would confirm something that contradicts what He has already said.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Pray, and you'll feel it's true (Moroni 10:4)."]
+  N1["You: Muslims and others report the same kind of confirmation for their books. Can they all be true?"]
+  N2["They: No..."]
+  N3["You: So a feeling alone can't settle it. How did the Bereans test Paul?"]
+  N4(["Landing: We test new revelation by what God has already revealed, as the Bible tells us to."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Mirror** (Santi). People of many faiths report a powerful inner confirmation of contradictory claims. Feelings are real, but they cannot all be pointing to truth. So feelings cannot be the final test.
+- **Scripture** (Santi). The Bible warns that "the heart is deceitful above all things" (Jer 17:9) and tells us to "test the spirits" (1 John 4:1). Paul said even "an angel from heaven" preaching a different gospel should be rejected (Gal 1:8). The test is the message, not the feeling.
+- **Analogy** (Santi). Would I need to pray about whether to steal? No, because God has already spoken. In the same way, if a book teaches things about God that contradict the Bible, I do not need a feeling to know which to trust.
+- **Jonathan Edwards**, _A Treatise Concerning Religious Affections_, Part II, sign 1 (exact quote). _Edwards defended heartfelt religion during a revival, and still warned that the strength of a feeling proves nothing by itself._ «It is no sign one way or the other, that religious affections are very great, or raised very high.»
+
+**If they reply…**
+
+- «You haven't prayed about it sincerely.» → Maybe. But if the test is my feeling, how do I tell your feeling apart from a Muslim's or a Hindu's, who report the same? God gave us something firmer to test by.
+- «The Holy Ghost can't be wrong.» → Agreed. The question is whether a feeling is always the Holy Ghost. Scripture says the Spirit never contradicts the Word He inspired.
+
+> **Lower the temperature:** Latter-day Saints value sincerity and family. Affirm their sincerity first: "I can tell this matters deeply to you."
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+- _A Treatise Concerning Religious Affections_ (Jonathan Edwards): Part II: what are "no certain signs".
+
+**Scripture & references:** Jeremiah 17:9 · 1 John 4:1 · Galatians 1:6-9 · Acts 17:11 · Isaiah 8:20
+
+**See also:** The Book of Mormon is the true history of ancient America.
+
+---
+
+### 79. As man now is, God once was; as God now is, man may become.
+
+`Latter-day Saints` · ●○○ calm · Moves: Take the roof off, Just the facts, Clarify
+
+**Ask first**
+
+- If God was once a man, did He have a God?
+- Who was the first God?
+
+**Assumptions they may be making**
+
+- That God has not always been God.
+- That there are many gods, each with a god before him.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: God was once a man, and we can become gods."]
+  N1["You: Then who was God's God? And His God before that?"]
+  N2["They: It goes back forever."]
+  N3["You: So there was never a first God, never an ultimate source of anything?"]
+  N4["You: And in Isaiah 44:8 God asks: 'Is there a God besides me?' and answers: 'I know of none.' Would God not know His own Father?"]
+  N5(["Landing: The God of the Bible is eternal, unchanging, and not a man."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Roof** (Santi). If every god had a god before him, the chain never starts. There is no ultimate explanation for anything, just gods all the way down. An infinite chain of dependent beings explains nothing.
+- **Scripture** (Santi). "From everlasting to everlasting you are God" (Ps 90:2). "God is not man" (Num 23:19). "I am God and not a man" (Hos 11:9). "I the LORD do not change" (Mal 3:6). And God Himself says He knows no other God (Isa 44:8).
+- **Athanasius of Alexandria**, _On the Incarnation_, ch. 54 (exact quote). _Christians have long spoken of "deification". But Athanasius means sharing in God's life by grace, through Christ. He never taught that God was once a man, nor that we become gods alongside Him._ «He was made man that we might be made God.»
+
+**If they reply…**
+
+- «We will become like God, as children become like parents.» → Christians agree we will share God's life and character (2 Pet 1:4), but as creatures, not as new gods. "Before me no god was formed, nor shall there be any after me" (Isa 43:10).
+- «That is a mystery revealed to modern prophets.» → A new revelation cannot contradict the earlier one from the same God. Isaiah and Psalm 90 rule out a God who was once a man.
+
+**Facts & sources**
+
+- "As man now is, God once was: as God now is, man may be." — _Lorenzo Snow, couplet (1840)_
+- "God himself was once as we are now." — _Joseph Smith, King Follett discourse (April 1844)_
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+
+**Scripture & references:** Psalm 90:2 · Numbers 23:19 · Hosea 11:9 · Malachi 3:6 · Isaiah 43:10 · Isaiah 44:8
+
+---
+
+### 80. The church fell into total apostasy and needed to be restored.
+
+`Latter-day Saints` · ●○○ calm · Moves: Clarify, Take the roof off
+
+**Ask first**
+
+- When did the church fall completely?
+- What did Jesus promise about His church?
+
+**Assumptions they may be making**
+
+- That Jesus' promises about the church could fail.
+- That a later restoration would be more secure than the original.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: After the apostles, the church fell away completely."]
+  N1["You: Jesus said the gates of hell would not prevail against His church (Matt 16:18). Did they prevail?"]
+  N2["They: For a time."]
+  N3["You: For about 1,700 years. If Jesus could not keep His church then, why trust that a restored church will last?"]
+  N4(["Landing: Christ kept His promise. His church has always existed, imperfect but never extinguished."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Promise** (Santi). Jesus promised: "I will build my church, and the gates of hell shall not prevail against it" (Matt 16:18), and "I am with you always, to the end of the age" (Matt 28:20). Paul speaks of glory in the church "throughout all generations" (Eph 3:21). A total apostasy would mean these promises failed.
+- **Roof** (Santi). If a church founded by Christ Himself and taught by the apostles could vanish entirely, a church founded later has no stronger guarantee. The argument undermines the restoration it was meant to support.
+- **Irenaeus of Lyon**, _Against Heresies_, III, 3 (paraphrase). _Written around 180, against groups who claimed a secret, truer gospel._ Irenaeus argued that the apostles' teaching had been handed down openly in the churches they founded, and listed the bishops of Rome from the apostles to his own day to show it. The faith had not vanished; anyone could go and check it.
+
+**If they reply…**
+
+- «The early church changed doctrines.» → We can check: the second-century church taught one God, Christ divine and human, salvation through His death and resurrection. That is continuous with the apostles, not a break.
+- «Then why are there so many churches?» → Disagreement on secondary points is not total apostasy. The creeds shared by Christians everywhere show the core was never lost.
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+
+**Scripture & references:** Matthew 16:18 · Matthew 28:20 · Ephesians 3:21 · Jude 3
+
+---
+
+### 81. The Book of Mormon is the true history of ancient America.
+
+`Latter-day Saints` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
+
+**Ask first**
+
+- What evidence outside the book have you seen for its peoples and cities?
+- Would you apply the same test to the Bible?
+
+**Assumptions they may be making**
+
+- That history this large can leave no trace.
+- That a spiritual witness settles historical questions.
+- That the Bible and the Book of Mormon have the same kind of evidence.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Book of Mormon is true history."]
+  N1["You: Can we test it the way we test the Bible, with places and archaeology?"]
+  N2["They: The Spirit confirms it."]
+  N3["You: The Bible invites testing too (Acts 17:11). It names cities and rulers we have dug up. What has been found for Zarahemla?"]
+  N4(["Landing: God works in real history. A faith rooted in real places can be tested, and the Bible welcomes the test."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The Book of Mormon describes millions of people, great cities, wars, steel, chariots and horses in the Americas. No Nephite city has been identified, and horses had died out there long before and were brought back by the Spanish. For civilisations that size, silence is significant.
+- **Contrast** (Santi). The Bible names places and people we can check: Pontius Pilate (inscription found in 1961), the "house of David" (Tel Dan stele, 1993), the pool of Bethesda. That is not proof of every claim, but it is the kind of anchor in history the Book of Mormon lacks.
+
+**If they reply…**
+
+- «Absence of evidence isn't evidence of absence.» → For small things, true. For whole civilisations with cities and metal, absence becomes evidence.
+- «I know it's true because the Spirit told me.» → Your experience matters to me. But the Bible asks us to test the spirits (1 John 4:1), and God does not contradict the history He made.
+
+**Facts & sources**
+
+- The LDS Church acknowledges that the evidence indicates Native Americans carry largely Asian DNA. — _The Church of Jesus Christ of Latter-day Saints, Gospel Topics essay "Book of Mormon and DNA Studies" (2014)_
+- A Latin inscription naming Pontius Pilate was found at Caesarea in 1961. — _The "Pilate Stone", Israel Museum, Jerusalem_
+- The Tel Dan stele (9th c. BC) mentions the "house of David". — _Found at Tel Dan, 1993-1994_
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin): Mormonism: history and doctrine.
+
+**Scripture & references:** Acts 17:11 · 1 John 4:1 · 1 Thessalonians 5:21 · Luke 1:1-4 · Galatians 1:8
+
+---
+
+## Catholics
+
+_Answered from an evangelical Protestant perspective, as a conversation between people who share the creeds. Aim to clarify, not to win._
+
+### 82. Where does the Bible teach "sola Scriptura"?
+
+`Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- What do you understand by sola Scriptura?
+- Where does the Bible teach an infallible magisterium?
+
+**Assumptions they may be making**
+
+- That sola Scriptura means "the Bible is the only source of any truth".
+- That rejecting it leaves a clearer rule than accepting it.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Sola Scriptura isn't in the Bible."]
+  N1["You: What do you understand by it?"]
+  N2["They: That only the Bible has authority."]
+  N3["You: Not quite. It means Scripture is the only infallible rule. Churches and traditions have real but fallible authority, under it."]
+  N4["You: When Jesus met a religious tradition, what did He judge it by?"]
+  N5(["Landing: Jesus judged tradition by Scripture (Mark 7:8-13). That is sola Scriptura in practice."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Clarify** (Santi). Sola Scriptura does not mean tradition, creeds or church councils are worthless. It means Scripture is the only infallible authority, and all others answer to it. Reformers quoted the Fathers constantly.
+- **Jesus' practice** (Santi). In Mark 7:8-13 Jesus rebukes leaders of God's own people for "making void the word of God by your tradition". He judged a recognised religious authority by the written Word. Paul says Scripture makes "the man of God complete, equipped for every good work" (2 Tim 3:16-17).
+- **Mirror** (Santi). Every position has to justify its final authority. If the Church must interpret Scripture infallibly, who interprets the Church's documents infallibly? Somewhere, each of us reads and reasons. The question is which text we stand on.
+- **Martin Luther** (paraphrase). Luther's reply at Worms, as reported: unless he was convinced by the testimony of Scripture or by clear reason, since popes and councils had erred and contradicted each other, his conscience was captive to the Word of God, and he could not recant.
+
+**If they reply…**
+
+- «Then how do you know which books are Scripture?» → The same way the Jews knew the Old Testament before any church council: by recognising the books God had given. The Church recognised the canon; it did not create it.
+- «Sola Scriptura produced thousands of denominations.» → Many share the same core creeds. And churches with a single authority also contain deep disagreements. Division is a human problem, not proof against Scripture's authority.
+
+> **Lower the temperature:** Start from common ground: the Trinity, the deity of Christ, the creeds. This is a family conversation.
+
+**Further reading**
+
+- _Institutes of the Christian Religion_, Book I, ch. 7 (John Calvin): Scripture and the witness of the Spirit.
+- _The Canon of Scripture_ (F. F. Bruce)
+- _The Case for Catholicism: Answers to Classic and Contemporary Protestant Objections_, ch. 1 (Trent Horn): The Catholic case against sola scriptura
+
+**Scripture & references:** Mark 7:8-13 · 2 Timothy 3:15-17 · Acts 17:11 · Isaiah 8:20
+
+**See also:** The Catholic Church gave you the Bible. · Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
+
+---
+
+### 83. The Catholic Church gave you the Bible.
+
+`Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- Did the Church create the authority of the books, or recognise it?
+- Who gave the Old Testament to the world?
+
+**Assumptions they may be making**
+
+- That recognising Scripture gives authority over Scripture.
+- That the canon was unknown until a council defined it.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Without the Church, you wouldn't have a Bible."]
+  N1["You: Who recognised the Old Testament books before Christ?"]
+  N2["They: The Jews."]
+  N3["You: Did that make the Jewish leaders infallible? Did Jesus have to submit to the Sanhedrin?"]
+  N4(["Landing: The Church recognised the Scriptures; it did not create them. A witness to authority is not the source of it."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Mirror** (Santi). The Jews were "entrusted with the oracles of God" (Rom 3:2), yet Jesus rebuked their leaders by those same Scriptures. Recognising God's Word does not make the recogniser infallible. Likewise, Christians gratefully recognise that the early church preserved and identified the books, without concluding the Church stands above them.
+- **History** (Santi). The core of the New Testament (the Gospels, Paul's letters) was received as Scripture long before any council. Peter already calls Paul's letters "Scripture" (2 Pet 3:15-16). Athanasius listed the 27 books in AD 367; regional councils (Hippo 393, Carthage 397) confirmed what the churches already used.
+- **Huldrych Zwingli** (paraphrase). In this sermon Zwingli argued that the Word of God is clear and certain in itself: the Spirit who gave it makes it understood. Its authority does not come from a council or a church approving it; the church is the one that hears it.
+
+**If they reply…**
+
+- «Without the Church, you wouldn't have a Bible.» → Without the Church's faithful copying and recognition, yes, and I am grateful. But a messenger who delivers a letter does not become its author.
+- «The Church existed before the New Testament.» → The apostles' teaching existed before the Church spread, and the Church was built on it (Eph 2:20). The written New Testament is that teaching.
+
+> **Lower the temperature:** Thank God together for faithful believers who copied and preserved the Scriptures for centuries. That is shared heritage.
+
+**Facts & sources**
+
+- Athanasius, 39th Festal Letter (AD 367), lists the 27 NT books. — _Athanasius, Ep. Fest. 39_
+- Councils of Hippo (393) and Carthage (397). — _B. Metzger, The Canon of the New Testament (1987)_
+
+**Further reading**
+
+- _The Canon of Scripture_ (F. F. Bruce): How the canon was recognised.
+
+**Scripture & references:** Romans 3:2 · 2 Peter 3:15-16 · Mark 7:13 · 1 Thessalonians 2:13
+
+---
+
+### 84. Why don't you pray to Mary and the saints? You ask friends to pray for you.
+
+`Catholics` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
+
+**Ask first**
+
+- Is asking a friend on earth the same as praying to someone in heaven?
+- How many prayers can Mary hear at once?
+
+**Assumptions they may be making**
+
+- That the saints in heaven can hear all prayers.
+- That Scripture gives an example of praying to departed saints.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: You ask friends to pray for you. Same thing."]
+  N1["You: Can my friend hear a million people at the same time, in every language, including silent prayers?"]
+  N2["They: No."]
+  N3["You: Then what kind of being could? Only one who is all-knowing and everywhere present."]
+  N4(["Landing: We honour Mary as blessed among women. We pray to God, through the one Mediator, Christ (1 Tim 2:5)."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Roof** (Santi). Asking a living friend to pray is talking to someone present who hears normally. Praying to a saint assumes they can hear countless people at once, including unspoken thoughts. That requires omniscience and omnipresence, which belong only to God.
+- **Scripture** (Santi). Scripture never gives an example of praying to a departed believer, and it forbids seeking the dead (Deut 18:10-11). It invites us to come to God directly: "Let us then with confidence draw near to the throne of grace" (Heb 4:16), through "one mediator between God and men, the man Christ Jesus" (1 Tim 2:5).
+- **Their reply** (Santi). A Catholic may answer that the saints know our prayers because God reveals them (citing Rev 5:8). Then ask, gently: "If God must tell the saint what I prayed, my prayer already reached God. Why not stay with Him?"
+- **Honour** (Santi). This is not disrespect for Mary. She called herself the Lord's servant and pointed away from herself: "Do whatever he tells you" (John 2:5).
+- **Huldrych Zwingli**, _The Sixty-Seven Articles_, arts. 19-21 (paraphrase). _Zwingli did not stop praying for others or asking them to pray: article 21 says believers pray for one another, trusting that all is given through Christ._ Zwingli's articles state that Christ is the only mediator between God and us, and that since God gives us everything through Christ and in His name, we need no other intercessor beyond this life.
+- **Trent Horn**, _The Case for Catholicism: Answers to Classic and Contemporary Protestant Objections_ (paraphrase). _The Catholic case at its strongest, from a Catholic apologist. Weigh it before answering._ Horn defends the intercession of the saints against Protestant objections. The usual Catholic case: those who died in Christ are alive (Mark 12:27), and asking them to pray for us is like asking a fellow believer on earth (James 5:16).
+
+**If they reply…**
+
+- «The saints are alive in Christ, so it's like asking a friend.» → They are alive, yes. But a friend on earth hears me because she is present. Hearing millions of prayers at once would require knowing hearts, which Scripture gives to God alone (1 Kings 8:39).
+- «Revelation 5:8 shows the saints offering prayers.» → It shows elders in heaven holding the prayers of the saints on earth before God. It does not show anyone praying to them.
+
+> **Lower the temperature:** Affirm what you share: Mary is "blessed among women" (Luke 1:42). The question is how we honour her.
+
+**Further reading**
+
+- _Institutes of the Christian Religion_, Book III, ch. 20 (John Calvin): Prayer, including the intercession of the saints.
+
+**Scripture & references:** 1 Timothy 2:5 · Hebrews 4:14-16 · Deuteronomy 18:10-11 · Luke 1:42-48 · John 2:5
+
+---
+
+### 85. James 2:24 says we are justified by works, not by faith alone.
+
+`Catholics` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- What question do you think James is answering? And Paul in Romans 3?
+- Which event in Abraham's life does each one quote?
+
+**Assumptions they may be making**
+
+- That James and Paul use "justify" in the same sense.
+- That "faith alone" means faith without works.
+- That Protestants think works do not matter.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: James says not by faith alone."]
+  N1["You: He does. What kind of faith is he talking about?"]
+  N2["They: Faith without works."]
+  N3["You: A faith that is 'dead'. Paul says we are justified by faith apart from works of the law. Could they be answering different questions?"]
+  N4(["Landing: Faith alone justifies, but the faith that justifies is never alone."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Paul asks how a sinner is put right with God: by faith, apart from works (Rom 3:28). James asks how real faith shows itself: by works, because faith that does nothing is dead (Jas 2:17-18). Paul quotes Genesis 15, when Abraham believed. James quotes Genesis 22, decades later, when that faith was shown. Both agree.
+- **Common ground** (Santi). Catholics and Protestants agree more than they think. In 1999 the Catholic Church and the Lutheran World Federation declared together that "by grace alone, in faith in Christ's saving work and not because of any merit on our part, we are accepted by God". Differences remain, but this is a family conversation.
+- **John Calvin** (paraphrase). Calvin's summary, often quoted: it is faith alone that justifies, but the faith that justifies is not alone. Works do not earn our acceptance; they always come with the faith that receives it.
+
+**If they reply…**
+
+- «Then works don't matter to you.» → They matter a great deal. They are the fruit, not the root: saved by grace through faith, "created in Christ Jesus for good works" (Eph 2:8-10).
+- «"Faith alone" appears only in James 2:24, and it is denied.» → The phrase, yes. The idea comes from Romans 3:28 and Galatians 2:16. James denies a faith that is alone; Paul denies works as the ground.
+
+**Facts & sources**
+
+- Catholics and Lutherans jointly confessed salvation "by grace alone, in faith in Christ's saving work and not because of any merit on our part". — _Joint Declaration on the Doctrine of Justification (1999), §15_
+
+**Further reading**
+
+- _Institutes of the Christian Religion_, Book III, ch. 11 (John Calvin): Justification by faith.
+- _On the Freedom of a Christian_ (Martin Luther)
+
+**Scripture & references:** James 2:14-26 · Romans 3:28 · Romans 4:1-5 · Galatians 2:16 · Ephesians 2:8-10 · Genesis 15:6 · Genesis 22:1-18
+
+---
+
+### 86. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
+
+`Catholics` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- What do you think "this rock" refers to?
+- Where does the text mention successors, or Rome?
+
+**Assumptions they may be making**
+
+- That the rock can only mean Peter himself.
+- That a role given to Peter passes to the bishops of Rome.
+- That the early Church read the verse in one way only.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus made Peter the rock and the first pope."]
+  N1["You: Peter clearly had a leading role. What does 'this rock' mean to you?"]
+  N2["They: Peter himself."]
+  N3["You: Many Protestants agree. But where does the text speak of successors, or of Rome?"]
+  N4(["Landing: Peter was a rock because of the One he confessed: 'You are the Christ, the Son of the living God.'"])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The early Church read "this rock" in more than one way: as Peter, as Peter's confession, or as Christ. Augustine held different views at different times and left the choice to the reader. Even if the rock is Peter, as many Protestant scholars accept, the verse says nothing about successors or Rome.
+- **Peter himself** (Santi). Peter calls himself a "fellow elder" (1 Pet 5:1). Paul opposed him to his face (Gal 2:11). At the Jerusalem council James gave the final word (Acts 15:13-21). Peter was first among the apostles, but the New Testament does not picture him as ruling over them.
+- **Augustine of Hippo**, _Retractations_, I, 21 (paraphrase). Looking back on his own writings, Augustine notes that he once explained the rock as Peter, and later more often as Christ, whom Peter confessed. He leaves it to the reader to choose which is more probable.
+
+**If they reply…**
+
+- «The keys show papal authority (Isaiah 22:22).» → The keys go to Peter, and then the same binding and loosing goes to all the disciples (Matt 18:18). Nothing in the text passes it to a bishop of Rome.
+- «The early Church recognised Rome's primacy.» → Rome was honoured early, as the church of Peter and Paul and of the capital. Honour for a church is not the same as universal jurisdiction for its bishop, which developed over centuries.
+
+**Further reading**
+
+- _Retractations_, I, 21 (Augustine of Hippo)
+- _Institutes of the Christian Religion_, Book IV, ch. 6 (John Calvin): On the primacy of the Roman see.
+
+**Scripture & references:** Matthew 16:13-19 · Matthew 18:18 · 1 Peter 2:4-8 · 1 Peter 5:1 · Galatians 2:11 · Acts 15:13-21 · Ephesians 2:20
+
+---
+
+## Moves glossary
+
+- **Clarify** — "What do you mean by that?" Define terms before engaging. Many objections dissolve once a word is pinned down. (Koukl: Columbo, step 1)
+- **Burden of proof** — "How did you come to that conclusion?" Whoever makes a claim gives the reasons. A slogan is not an argument. (Koukl: Columbo, step 2)
+- **Self-refuting** — The claim fails its own standard. Apply the statement to itself. (Koukl: Suicide)
+- **Take the roof off** — Grant the premise for a moment and follow it to its logical end. If the end is absurd, the premise is suspect. (Koukl)
+- **Mirror** — Apply the same logic to a parallel case. If they reject it there, it was never the real reason.
+- **Just the facts** — Some objections rest on a factual error. Correct the record gently, with sources. (Koukl)
+- **Borrowed ground** — The objection uses concepts (good, evil, reason, rights) that its own worldview cannot ground. It borrows from theism to argue against it. (cf. Turek: Stealing from God)
+- **Bridge** — A question that lowers the temperature before a hard answer: "Do you consider yourself a tolerant person?" Shared ground first, disagreement second.

@@ -1,0 +1,54 @@
+# Ideas backlog
+
+Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom of each section.
+
+## Content
+- [x] Open scope beyond Koukl: thinkers library (Craig, Plantinga, Lewis, Chesterton, Pascal, Augustine, Aquinas, Schaeffer, Habermas, Lennox, Keller, Turek, Wallace, Vitoria, Koukl)
+- [x] Argument maps: Kalam, moral, fine-tuning, contingency, resurrection, Plantinga's EAAN; premises, objections and replies as an interactive graph
+- [x] "Witnesses" library: admissions by critics (Dawkins, Nagel, Huxley, Lewontin, Darwin, Churchland, Hoyle, Nietzsche, Russell, Lüdemann…), each with source and an exact/paraphrase flag
+- [x] Cross-links: a question shows its related witnesses, thinkers and arguments, and each library item links back
+- [x] New questions: "If God showed Himself I'd believe" (Dawkins), religion as a crutch, pagan copycat, universe from nothing, morality is just evolution, euthanasia, meaning you give yourself
+- [x] Spanish-speaking thinkers and voices: Unamuno, Teresa de Jesús, Las Casas (still to do: Julián Marías, Juan Luis Vives)
+- [ ] Pascal's wager map, argument from desire (Lewis), argument from reason (Lewis/Reppert)
+- [ ] More groups: progressive Christians, Oneness Pentecostals, Jewish friends (done: spiritual-not-religious, believers' doubts)
+- [ ] Verified clip timestamps for each witness quote (video link + minute)
+- [x] Book library with quotable passages per question (user's idea): `QA.books` + `read` per question (book + passage)
+- [x] Answers by author (user's idea): default author Santi; famous answers (Aquinas, Lewis, Zacharias…) as `voices`, filter and page per author
+- [x] "If they reply…" comebacks: the 2-3 most common counter-replies per question, each with a short answer
+- [x] 30 more questions: gaps, evolution, lack-of-belief, spaghetti monster, natural evil, extraordinary claims, Inquisition, Galileo, "true for you", religion is private, just animals, sex before marriage, rules/no fun, good person → heaven, never heard, only way is arrogant, grace is unfair, Genesis, Constantine/canon, anonymous Gospels, Paul invented it, written by men, Muhammad foretold, Qur'an challenge, JW Michael, LDS archaeology, James 2, Peter the rock, spiritual-not-religious, reincarnation
+- [x] New group: Salvation; new group: Spiritual, not religious
+- [x] Spanish thinker: Jaime Balmes (Cartas a un escéptico, 1846)
+
+## Content (next)
+- [x] Readings for gender-identity and euthanasia (Pearcey, Trueman)
+- [ ] More voices: Kreeft and Balmes passages with exact locators; Spanish voices (Unamuno, Marías, Teresa of Ávila)
+- [ ] Verify Spanish edition titles in data/books.js against publishers' catalogues
+- [ ] "Author" contributors beyond Santi: per-question `by`, plus a short bio page
+
+## Interaction
+- [x] Quick-find search on the home page; Enter opens the first match
+- [x] Collapsible sidebar groups (78+ questions stay scannable)
+- [x] Copy an answer as plain text (for WhatsApp)
+- [x] Flashcards also reveal the most common comeback
+- [x] Custom graph engine (no deps, offline): animated edges, step-by-step playback, hover highlights the path, zoom/pan, responsive re-layout, printable
+- [x] Practice mode: flashcards (objection → your first question → landing) and "pick the move" quiz
+- [x] Pocket-card print mode (question, first questions, landing) next to the full print
+- [ ] Verse preview on hover (needs a licensed Bible text source or a public-domain one: RV1909 / KJV)
+- [ ] Share-as-image: render a question card to PNG for WhatsApp/Instagram
+- [ ] Role-play mode: the page plays the skeptic, branching on your choices (graph already supports forks)
+- [ ] Offline install (PWA manifest + service worker) once hosted
+- [ ] "Submit a question" form → GitHub issue or shared database when hosted
+- [x] Reading paths (`data/paths.js`, `#/paths`): first steps, sceptical friend, other faiths, doubts
+
+## Design
+- [x] Visual overhaul: blueprint/cyanotype argument canvas, cool paper + navy ink, highlighter for landings; Bricolage Grotesque + Literata
+- [x] Sidebar index + reading pane with hash routes, so every question/argument/thinker has a link
+- [ ] Print stylesheet for argument maps as A4 posters
+
+- [ ] "Next in this path" link on question pages reached from a path
+- [ ] More paths: one per group (culture, Bible, Catholic friends)
+- [x] `ctx` framing line on voices (nearby question, misread quote, non-believer) and `see` related-question links
+- [x] Full misquotation audit (wave 5): fixed Galileo/Baronius, Keller, Lewis progress, Churchland, Chesterton's fence, "liar lunatic Lord", Habermas +1, Unamuno downgraded
+- [x] Wave 6 voices (web-verified books/claims): McLaughlin, Lennox, Ots, McDowell, Sproul, Zwingli, Feser, Craig, Plantinga, Klusendorf, Trueman, Allberry, Qureshi, Metzger, Edwards, Basil, Irenaeus, Packer, Koukl, Keller, Franz, Rhodes
+- [x] Wave 7 (data/voices4.js): Trent Horn (6 books; Catholic case on saints framed in ctx), Turek (Road Runner tactic, CRIMES), NeedGod.net (good person test). Re-audit: all 21 exact quotes in voices2/3 confirmed
+- [ ] Still no voice: muhammad-foretold, lds-archaeology (no verifiable source found yet; candidates: Qureshi *No God but One*, Smithsonian 1996 statement as a fact)

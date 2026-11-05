@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La pregunta correcta</title>
+<meta name="description" content="Apologética y evangelización: las preguntas difíciles que le hacen a un cristiano, respondidas con mejores preguntas. Castellano e inglés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,300..700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var s=localStorage.getItem("trq-theme");if(s)document.documentElement.dataset.theme=s}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
+
+<header class="top">
+  <button type="button" class="tb menu-btn" id="menuBtn" aria-controls="side" aria-expanded="false" data-i18n="index">Índice</button>
+  <a class="brand" href="#/"><svg class="brand-q" width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="1" y="1" width="12" height="7" rx="1.5" fill="currentColor"/><path d="M7 8v5.5" stroke="currentColor" stroke-width="1.6"/><rect x="5" y="13" width="16" height="8" rx="1.5" fill="#ffd84d"/></svg><span data-i18n="title">La pregunta correcta</span></a>
+  <div class="top-act">
+    <button type="button" class="tb" id="printListBtn" disabled><span data-i18n="printList">Imprimir lista</span> <b id="listCount">0</b></button>
+    <div class="lang" role="group" data-i18n-aria="language">
+      <button type="button" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="tb" id="themeBtn" data-i18n="theme">Tema</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="side" id="side">
+    <input type="search" id="search" autocomplete="off">
+    <details class="filters">
+      <summary data-i18n="filters">Filtros</summary>
+      <label><span data-i18n="move">Jugada</span><select id="moveFilter"></select></label>
+      <label><span data-i18n="temperature">Temperatura</span><select id="heatFilter"></select></label>
+      <label><span data-i18n="author">Autor</span><select id="byFilter"></select></label>
+    </details>
+    <nav class="snav" id="snav" aria-label="Índice"></nav>
+  </aside>
+  <main id="main" class="main" tabindex="-1"></main>
+</div>
+
+<div id="printArea" class="print-area" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/core.js"></script>
+<script src="data/q-skeptic.js"></script>
+<script src="data/q-culture.js"></script>
+<script src="data/q-bible.js"></script>
+<script src="data/q-faiths.js"></script>
+<script src="data/q-more.js"></script>
+<script src="data/q-skeptic2.js"></script>
+<script src="data/q-culture2.js"></script>
+<script src="data/q-bible2.js"></script>
+<script src="data/q-salvation.js"></script>
+<script src="data/q-faiths2.js"></script>
+<script src="data/q-doubts.js"></script>
+<script src="data/q-more2.js"></script>
+<script src="data/comebacks.js"></script>
+<script src="data/voices.js"></script>
+<script src="data/reading.js"></script>
+<script src="data/library.js"></script>
+<script src="data/books.js"></script>
+<script src="data/paths.js"></script>
+<script src="data/voices2.js"></script>
+<script src="data/voices3.js"></script>
+<script src="data/voices4.js"></script>
+<script src="assets/graph.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
