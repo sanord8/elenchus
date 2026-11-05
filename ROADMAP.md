@@ -8,25 +8,25 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 
 ## Phase 0 · Foundations
 - [x] S · Local git repo, baseline commit
-- [ ] S · Content pipeline: `build.mjs` → per-language JSON + TS types; static site keeps working
-- [ ] M · Expo shell: router, tabs, theme tokens (blueprint palette, light/dark), fonts, i18n (ES default, device locale, persisted choice)
+- [x] S · Content pipeline: `build.mjs` → per-language JSON + TS types; static site keeps working
+- [x] M · Expo shell: router, tabs, theme tokens (blueprint palette, light/dark), fonts, i18n (ES default, device locale, persisted choice)
 
 ## Phase 1 · Parity with the static site
-- [ ] M · Home: question of the day (date-seeded, same for everyone), search, groups, reading paths
-- [ ] M · Questions: grouped list, filters (move, heat, author), detail (clarify, assumptions, answers, comebacks, voices, reading, facts, refs)
-- [ ] M · Conversation map: graph engine reused as a DOM component (`'use dom'`), native fallback = step list
+- [x] M · Home: question of the day (date-seeded, same for everyone), search, groups, reading paths
+- [x] M · Questions: grouped list, filters (move, heat, author), detail (clarify, assumptions, answers, comebacks, voices, reading, facts, refs)
+- [x] M · Conversation map: graph engine reused as a DOM component (`'use dom'`), native fallback = step list
 - [ ] S · Copy/share answer (native share sheet), deep links `trq://q/<id>` and `/q/<id>` on web
-- [ ] M · Method, argument maps, thinkers, witnesses, paths, practice (cards, quiz)
-- [ ] S · Scripture/Qur'an refs link out (BibleGateway RVR1909/KJV, Quran.com)
+- [x] M · Method, argument maps, thinkers, witnesses, paths, practice (cards, quiz)
+- [x] S · Scripture/Qur'an refs link out (BibleGateway RVR1909/KJV, Quran.com)
 - [ ] S · Print on web (pocket card + full); native = share PDF later
 - [ ] S · Retire `index.html` → `legacy/`
 
 ## Phase 2 · New reference modules
-- [ ] L · Traditions: religions + denominations as a tree (family → tradition → denomination), each with tenets on a shared axis set (God, Jesus, scripture, authority, salvation, afterlife, sacraments/practice), primary sources, "where Christians push back", linked questions
-- [ ] M · Compare: pick 2–3 traditions, side-by-side per axis, differences highlighted
-- [ ] L · Councils and defining events: timeline per tradition (Jerusalem 49, Nicaea … Trent, Vatican I/II; Buddhist councils; Sunni–Shia split; Jewish canon debates), each with summary, key decrees, tension points, sources
+- [x] L · Traditions: religions + denominations as a tree (family → tradition → denomination), each with tenets on a shared axis set (God, Jesus, scripture, authority, salvation, afterlife, sacraments/practice), primary sources, "where Christians push back", linked questions
+- [x] M · Compare: pick 2–3 traditions, side-by-side per axis, differences highlighted
+- [x] L · Councils and defining events: timeline per tradition (Jerusalem 49, Nicaea … Trent, Vatican I/II; Buddhist councils; Sunni–Shia split; Jewish canon debates), each with summary, key decrees, tension points, sources
 - [ ] M · Resources manager: books, videos, articles, sites unified; filter by topic/tradition/language/level; bookmarks (local)
-- [ ] S · Symbols: own SVG icon per tradition (generic symbols, never trademarked logos such as LDS/JW marks; crescent shown with a note that many Muslims reject it as a symbol)
+- [x] S · Symbols: own SVG icon per tradition (generic symbols, never trademarked logos such as LDS/JW marks; crescent shown with a note that many Muslims reject it as a symbol)
 - [ ] S · Glossary (Greek/Hebrew/Arabic terms with transliteration, linking out to lexicons)
 
 ## Phase 3 · Polish
@@ -42,6 +42,12 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [ ] M · Security: row-level security on every table, anon key only on client, rate limits, server-side validation, reports/flags, audit log
 - [ ] M · Legal: privacy policy (GDPR; Spain's digital consent age is 14, youth-group users likely), terms, content licence for contributions, data export/delete
 - [ ] M · Ship: EAS builds, store listings ES/EN, EAS Hosting for web
+
+## Follow-ups noted
+- Place names and source titles in councils/traditions are English-only; add `es` variants (Roma, Constantinopla, Corán).
+- More denominations under Protestant (Lutheran, Reformed, Anglican, Baptist, Pentecostal) and Oriental Orthodox, Sikhism, Bahá'í, Jewish movements, Sunni/Shia split as children.
+- Bundle id `es.lapreguntacorrecta.app` is a placeholder until a domain is chosen.
+- Template images in `client/assets/images` still to replace with a real icon and splash.
 
 ## Risks to watch
 - Accuracy of descriptions of other faiths: each tenet needs a primary source; a believer of that tradition should recognise it.

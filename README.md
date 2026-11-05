@@ -2,7 +2,16 @@
 
 Spanish-first, bilingual apologetics and evangelism tool. Each objection gets the questions worth asking back, hidden assumptions, an animated conversation map, 2–3 answer variants, the replies people usually come back with ("Si te responde…"), famous answers by other authors (Aquinas, Augustine, Lewis, Chesterton, Craig…), further reading with the exact passage, a de-escalation line on heated topics, sources and Scripture. Beyond Koukl's *Tactics*: argument maps (Craig, Plantinga, Habermas…), a thinkers library, and "witnesses" (what critics like Dawkins, Nagel or Darwin have admitted).
 
-## Use
+## App (iOS, Android, web)
+`client/` is an Expo (SDK 58, Expo Router) app that is replacing `index.html`. Content still comes from `data/*.js`: run `node tools/build.mjs`, which writes `client/content/qa.json`.
+```
+cd client && npm install
+npx expo start          # Expo Go on a phone, or press w for web
+npx expo export -p web  # static site in client/dist
+```
+`tools/app-shot.sh` exports and screenshots routes from WSL. Plan and status: `ROADMAP.md`.
+
+## Use (legacy static site)
 Open `index.html` in a browser. No server, no build step, no dependencies (fonts load from Google Fonts when online; system fonts otherwise).
 
 - **Routes**: `#/` home · `#/q/<id>` question · `#/method` (and `#/method/<move>`) · `#/args`, `#/arg/<id>` · `#/thinkers/<id>` · `#/by` and `#/by/<author>` (answers by author) · `#/witnesses/<id>` · `#/books/<id>` (library) · `#/paths`, `#/path/<id>` (reading paths) · `#/practice/cards|quiz`. `?lang=en` forces English.
@@ -25,6 +34,8 @@ data/voices.js         answers by other authors, grouped by author
 data/reading.js        further reading for the first 48 questions
 data/library.js        thinkers, argument maps, witnesses
 data/books.js          book library (titles in both languages)
+data/traditions.js     religions/churches/worldviews: own-terms teaching per axis + evangelical pushback
+data/councils.js       councils and turning points: what was decided, what is argued
 tools/build.mjs        validates everything, writes PREGUNTAS.es.md + QUESTIONS.en.md
 tools/e2e.mjs          browser interaction tests over the DevTools protocol
 tools/shot.sh          screenshot helper (Windows Chrome from WSL)

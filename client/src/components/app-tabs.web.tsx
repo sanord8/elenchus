@@ -34,6 +34,7 @@ export default function AppTabs() {
         <Bar>
             <TabTrigger name="(home)" href="/(home)" asChild><TabButton>{t.tabs.home}</TabButton></TabTrigger>
             <TabTrigger name="(questions)" href="/(questions)/questions" asChild><TabButton>{t.tabs.questions}</TabButton></TabTrigger>
+            <TabTrigger name="(beliefs)" href="/(beliefs)/beliefs" asChild><TabButton>{t.tabs.beliefs}</TabButton></TabTrigger>
             <TabTrigger name="(library)" href="/(library)/library" asChild><TabButton>{t.tabs.library}</TabButton></TabTrigger>
             <TabTrigger name="(more)" href="/(more)/more" asChild><TabButton>{t.tabs.more}</TabButton></TabTrigger>
         </Bar>

@@ -1,0 +1,197 @@
+/* Traditions: religions, families and denominations.
+ * Two layers (see .claude/skills/tactica-qa/SKILL.md, "Traditions and councils"):
+ *   teach = what the tradition teaches, in its own terms, with a primary source a member would accept.
+ *   push  = where evangelical Christians push back; always labelled as such in the UI.
+ * teach.<axis> = [tagEn, tagEs, textEn, textEs, source]. Tags are short; equal tags mean "same on this axis" in Compare. */
+QA.axes = [
+  { id: 'god', en: 'God', es: 'Dios' },
+  { id: 'jesus', en: 'Jesus', es: 'Jesús' },
+  { id: 'scripture', en: 'Scripture', es: 'Escritura' },
+  { id: 'authority', en: 'Authority', es: 'Autoridad' },
+  { id: 'salvation', en: 'Salvation', es: 'Salvación' },
+  { id: 'afterlife', en: 'After death', es: 'Tras la muerte' },
+  { id: 'practice', en: 'Practice', es: 'Práctica' }
+];
+QA.traditions = [];
+function TR(o) { QA.traditions.push(o); }
+
+TR({ id: 'christianity', kind: 'family', sym: 'cross', origin: 'c. 30',
+  en: { name: 'Christianity', sum: 'Followers of Jesus of Nazareth, confessed as the risen Christ and Son of God. About a third of the world.' },
+  es: { name: 'Cristianismo', sum: 'Seguidores de Jesús de Nazaret, confesado como el Cristo resucitado e Hijo de Dios. Alrededor de un tercio del mundo.' },
+  teach: {
+    god: ['Trinity', 'Trinidad', 'One God in three persons: Father, Son and Holy Spirit.', 'Un solo Dios en tres personas: Padre, Hijo y Espíritu Santo.', 'Nicene-Constantinopolitan Creed (381)'],
+    jesus: ['God incarnate', 'Dios encarnado', 'Fully God and fully man, crucified and risen.', 'Plenamente Dios y plenamente hombre, crucificado y resucitado.', 'Council of Chalcedon (451)'],
+    scripture: ['Bible', 'Biblia', 'Old and New Testaments, inspired by God.', 'Antiguo y Nuevo Testamento, inspirados por Dios.', '2 Timothy 3:16'],
+    afterlife: ['Resurrection', 'Resurrección', 'Bodily resurrection and final judgment; eternal life with God or separation from him.', 'Resurrección del cuerpo y juicio final; vida eterna con Dios o separación de él.', "Apostles' Creed"]
+  } });
+
+TR({ id: 'catholic', parent: 'christianity', kind: 'church', sym: 'keys', origin: 'c. 30', g: 'catholic',
+  en: { name: 'Roman Catholic Church', sum: 'The church in communion with the Bishop of Rome. The largest Christian body, and the historic church of Spain.' },
+  es: { name: 'Iglesia católica', sum: 'La iglesia en comunión con el obispo de Roma. La mayor comunidad cristiana y la iglesia histórica de España.' },
+  teach: {
+    scripture: ['Bible + Tradition', 'Biblia + Tradición', 'Scripture (73 books, with the deuterocanonicals) and Sacred Tradition form one deposit of faith, interpreted by the Magisterium.', 'La Escritura (73 libros, con los deuterocanónicos) y la Sagrada Tradición forman un solo depósito de la fe, interpretado por el Magisterio.', 'Dei Verbum 9-10; CCC 80-85'],
+    authority: ['Pope and bishops', 'Papa y obispos', 'The pope, successor of Peter, and the bishops in communion with him teach with Christ\'s authority.', 'El papa, sucesor de Pedro, y los obispos en comunión con él enseñan con la autoridad de Cristo.', 'CCC 880-892; Vatican I, Pastor Aeternus'],
+    salvation: ['Grace, faith, sacraments', 'Gracia, fe, sacramentos', 'Justification is God\'s gift, received in baptism; grace makes the believer truly righteous and he cooperates with it. Mortal sin can lose it.', 'La justificación es don de Dios, recibido en el bautismo; la gracia hace al creyente realmente justo y este coopera con ella. El pecado mortal puede perderla.', 'CCC 1987-2005; Trent, session VI'],
+    afterlife: ['Heaven, purgatory, hell', 'Cielo, purgatorio, infierno', 'Those who die in grace but still imperfectly purified undergo purification (purgatory) before heaven.', 'Quienes mueren en gracia pero aún no del todo purificados pasan por una purificación (purgatorio) antes del cielo.', 'CCC 1030-1037'],
+    practice: ['Seven sacraments', 'Siete sacramentos', 'The Mass is the centre: the Eucharist is the real presence of Christ (transubstantiation). Veneration of Mary and the saints.', 'La misa es el centro: la Eucaristía es presencia real de Cristo (transustanciación). Veneración de María y los santos.', 'CCC 1113, 1376, 971']
+  },
+  push: [
+    { en: 'Scripture alone is the final authority over tradition and councils.', es: 'Solo la Escritura es autoridad final sobre tradiciones y concilios.', qs: ['sola-scriptura', 'church-gave-bible'] },
+    { en: 'Justification is by faith alone, a righteousness counted to us, not infused.', es: 'La justificación es solo por la fe, una justicia atribuida, no infundida.', qs: ['james-faith-works', 'grace-unfair'] },
+    { en: 'Prayer goes to God through Christ, the one mediator (1 Timothy 2:5).', es: 'La oración va a Dios por medio de Cristo, el único mediador (1 Timoteo 2:5).', qs: ['pray-to-saints'] },
+    { en: 'The "rock" of Matthew 16 does not establish a line of popes.', es: 'La «roca» de Mateo 16 no establece una línea de papas.', qs: ['peter-rock'] }
+  ] });
+
+TR({ id: 'orthodox', parent: 'christianity', kind: 'church', sym: 'cross-orthodox', origin: 'c. 30',
+  en: { name: 'Eastern Orthodox Church', sum: 'A communion of self-governing churches (Constantinople, Moscow, Greece, Romania…) that keep the faith of the seven ecumenical councils.' },
+  es: { name: 'Iglesia ortodoxa', sum: 'Comunión de iglesias autocéfalas (Constantinopla, Moscú, Grecia, Rumanía…) que guardan la fe de los siete concilios ecuménicos.' },
+  teach: {
+    god: ['Trinity (no filioque)', 'Trinidad (sin filioque)', 'The Spirit proceeds from the Father; the Western addition "and the Son" is rejected.', 'El Espíritu procede del Padre; se rechaza el añadido occidental «y del Hijo».', 'Nicene Creed (381), original text'],
+    scripture: ['Within Tradition', 'Dentro de la Tradición', 'Scripture is the heart of Holy Tradition, read with the Fathers and the liturgy. The Old Testament follows the Septuagint.', 'La Escritura es el corazón de la Santa Tradición, leída con los Padres y la liturgia. El Antiguo Testamento sigue la Septuaginta.', 'Timothy Ware, The Orthodox Church'],
+    authority: ['Councils and bishops', 'Concilios y obispos', 'Ecumenical councils and the agreement of the bishops; no bishop has universal jurisdiction.', 'Los concilios ecuménicos y el acuerdo de los obispos; ningún obispo tiene jurisdicción universal.', 'Timothy Ware, The Orthodox Church'],
+    salvation: ['Theosis', 'Theosis', 'Salvation is union with God, becoming by grace what God is by nature, with human freedom cooperating (synergy).', 'La salvación es unión con Dios: llegar a ser por gracia lo que Dios es por naturaleza, con la libertad humana cooperando (sinergia).', '2 Peter 1:4; Athanasius, On the Incarnation 54'],
+    afterlife: ['Heaven and hell; prayer for the dead', 'Cielo e infierno; oración por difuntos', 'Prayer for the departed is practised; the Latin doctrine of purgatory is not accepted.', 'Se ora por los difuntos; no se acepta la doctrina latina del purgatorio.', 'Timothy Ware, The Orthodox Church'],
+    practice: ['Liturgy and icons', 'Liturgia e iconos', 'The Divine Liturgy, seven mysteries (sacraments), veneration of icons.', 'La Divina Liturgia, siete misterios (sacramentos), veneración de iconos.', 'Second Council of Nicaea (787)']
+  },
+  push: [
+    { en: 'Councils and Fathers are valuable but fallible; Scripture judges them.', es: 'Concilios y Padres son valiosos pero falibles; la Escritura los juzga.', qs: ['sola-scriptura'] },
+    { en: 'Salvation rests on Christ\'s finished work received by faith, not on a process of synergy.', es: 'La salvación descansa en la obra acabada de Cristo recibida por fe, no en un proceso de sinergia.', qs: ['grace-unfair', 'assurance'] }
+  ] });
+
+TR({ id: 'protestant', parent: 'christianity', kind: 'family', sym: 'open-book', origin: '1517',
+  en: { name: 'Protestant and evangelical churches', sum: 'Churches shaped by the Reformation: Lutheran, Reformed, Anglican, Baptist, Methodist, Pentecostal and independent evangelical. This site writes from here.' },
+  es: { name: 'Iglesias protestantes y evangélicas', sum: 'Iglesias nacidas de la Reforma: luteranas, reformadas, anglicanas, bautistas, metodistas, pentecostales y evangélicas independientes. Esta web se escribe desde aquí.' },
+  teach: {
+    scripture: ['Scripture alone', 'Solo la Escritura', 'The 66 books are the only infallible rule of faith; tradition is valued but subject to Scripture.', 'Los 66 libros son la única regla infalible de fe; la tradición se valora pero queda sujeta a la Escritura.', 'Westminster Confession I; Augsburg Confession'],
+    authority: ['Scripture over the church', 'La Escritura sobre la iglesia', 'Pastors and synods teach under Scripture; every believer may read it.', 'Pastores y sínodos enseñan bajo la Escritura; todo creyente puede leerla.', 'Westminster Confession XXXI.4'],
+    salvation: ['Grace through faith', 'Gracia por medio de la fe', 'Justified by grace alone through faith alone in Christ alone; good works are the fruit, not the root.', 'Justificados solo por gracia, solo por medio de la fe, solo en Cristo; las buenas obras son fruto, no raíz.', 'Ephesians 2:8-10; Westminster Confession XI'],
+    afterlife: ['Heaven or hell', 'Cielo o infierno', 'Believers go to be with Christ at death and await the resurrection; there is no purgatory.', 'El creyente va a estar con Cristo al morir y espera la resurrección; no hay purgatorio.', 'Philippians 1:23; Westminster Confession XXXII'],
+    practice: ['Word and two ordinances', 'Palabra y dos ordenanzas', 'Preaching of the Word; baptism and the Lord\'s Supper; personal conversion and discipleship.', 'Predicación de la Palabra; bautismo y Cena del Señor; conversión personal y discipulado.', 'Lausanne Covenant (1974)']
+  },
+  push: [] });
+
+TR({ id: 'lds', parent: 'christianity', kind: 'church', sym: 'trumpet', origin: '1830', g: 'lds',
+  en: { name: 'The Church of Jesus Christ of Latter-day Saints', sum: 'Founded by Joseph Smith in New York in 1830. Members see it as the restoration of the original church. Often called Mormons.' },
+  es: { name: 'La Iglesia de Jesucristo de los Santos de los Últimos Días', sum: 'Fundada por José Smith en Nueva York en 1830. Sus miembros la ven como la restauración de la iglesia original. A menudo llamados mormones.' },
+  teach: {
+    god: ['Godhead of three beings', 'Trinidad de tres seres', 'The Father, the Son and the Holy Ghost are three distinct beings, one in purpose. The Father has a glorified body of flesh and bones.', 'El Padre, el Hijo y el Espíritu Santo son tres seres distintos, uno en propósito. El Padre tiene un cuerpo glorificado de carne y huesos.', 'Doctrine and Covenants 130:22'],
+    jesus: ['Firstborn Son, Savior', 'Hijo primogénito, Salvador', 'Jesus is the firstborn spirit child of the Father, Jehovah of the Old Testament, and the Savior whose Atonement makes salvation possible.', 'Jesús es el primogénito de los hijos en espíritu del Padre, el Jehová del Antiguo Testamento y el Salvador cuya Expiación hace posible la salvación.', 'Gospel Principles, ch. 2-3'],
+    scripture: ['Bible + three more', 'Biblia y tres más', 'The Bible "as far as it is translated correctly", the Book of Mormon, Doctrine and Covenants, and Pearl of Great Price.', 'La Biblia «hasta donde esté traducida correctamente», el Libro de Mormón, Doctrina y Convenios, y la Perla de Gran Precio.', 'Articles of Faith 8'],
+    authority: ['Living prophet', 'Profeta viviente', 'Priesthood authority was restored to Joseph Smith; a living prophet and twelve apostles lead the church today.', 'La autoridad del sacerdocio fue restaurada a José Smith; hoy dirigen la iglesia un profeta viviente y doce apóstoles.', 'Articles of Faith 5-6'],
+    salvation: ['Atonement + ordinances', 'Expiación + ordenanzas', 'Through Christ\'s Atonement all are resurrected; exaltation requires faith, repentance, baptism, the gift of the Holy Ghost, temple covenants and enduring to the end.', 'Por la Expiación de Cristo todos resucitan; la exaltación requiere fe, arrepentimiento, bautismo, el don del Espíritu Santo, convenios del templo y perseverar hasta el fin.', 'Articles of Faith 3-4; 2 Nephi 25:23'],
+    afterlife: ['Three degrees of glory', 'Tres grados de gloria', 'Almost all inherit a kingdom of glory (celestial, terrestrial, telestial); exaltation in the celestial kingdom with God.', 'Casi todos heredan un reino de gloria (celestial, terrestre, telestial); la exaltación, en el reino celestial con Dios.', 'Doctrine and Covenants 76'],
+    practice: ['Temple and mission', 'Templo y misión', 'Sunday sacrament meeting, temple ordinances (including for the dead), the Word of Wisdom, missionary service.', 'Reunión sacramental dominical, ordenanzas del templo (también por los muertos), la Palabra de Sabiduría, el servicio misional.', 'Doctrine and Covenants 89; 128']
+  },
+  push: [
+    { en: 'There is one God by nature, not exalted beings (Isaiah 43:10; 44:8).', es: 'Hay un solo Dios por naturaleza, no seres exaltados (Isaías 43:10; 44:8).', qs: ['lds-god-was-man'] },
+    { en: 'A feeling cannot settle a historical claim.', es: 'Un sentimiento no puede zanjar una afirmación histórica.', qs: ['lds-burning-bosom'] },
+    { en: 'Jesus promised the church would not fail (Matthew 16:18); no total apostasy.', es: 'Jesús prometió que la iglesia no caería (Mateo 16:18); no hubo apostasía total.', qs: ['lds-great-apostasy'] },
+    { en: 'Book of Mormon peoples and places lack archaeological support.', es: 'Los pueblos y lugares del Libro de Mormón carecen de apoyo arqueológico.', qs: ['lds-archaeology'] }
+  ] });
+
+TR({ id: 'jw', parent: 'christianity', kind: 'church', sym: 'tower', origin: '1870s', g: 'jw',
+  en: { name: "Jehovah's Witnesses", sum: 'Grew from Charles Taze Russell\'s Bible Student movement (1870s); led today by the Governing Body from Warwick, New York.' },
+  es: { name: 'Testigos de Jehová', sum: 'Nacen del movimiento de Estudiantes de la Biblia de Charles Taze Russell (década de 1870); hoy los dirige el Cuerpo Gobernante desde Warwick, Nueva York.' },
+  teach: {
+    god: ['Jehovah alone', 'Solo Jehová', 'Jehovah is the only true God; the Trinity is rejected. The holy spirit is God\'s active force, not a person.', 'Jehová es el único Dios verdadero; se rechaza la Trinidad. El espíritu santo es la fuerza activa de Dios, no una persona.', 'What Can the Bible Teach Us? (2015)'],
+    jesus: ['First creation', 'Primera creación', 'Jesus is God\'s Son, his first creation, identified with Michael the archangel; he died on a stake and was raised as a spirit.', 'Jesús es el Hijo de Dios, su primera creación, identificado con el arcángel Miguel; murió en un madero y resucitó como espíritu.', 'What Can the Bible Teach Us?, ch. 4'],
+    scripture: ['Bible (NWT)', 'Biblia (TNM)', 'The Bible, read in the New World Translation.', 'La Biblia, leída en la Traducción del Nuevo Mundo.', 'New World Translation (2013)'],
+    authority: ['Governing Body', 'Cuerpo Gobernante', 'The Governing Body is "the faithful and discreet slave" that gives spiritual food (Matthew 24:45).', 'El Cuerpo Gobernante es «el esclavo fiel y prudente» que da alimento espiritual (Mateo 24:45).', 'The Watchtower, 15 July 2013'],
+    salvation: ['Faith and obedience', 'Fe y obediencia', 'Faith in Christ\'s ransom plus obedience and loyalty to Jehovah\'s organisation; 144,000 rule in heaven, a great crowd lives forever on a paradise earth.', 'Fe en el rescate de Cristo más obediencia y lealtad a la organización de Jehová; 144.000 gobiernan en el cielo y una gran muchedumbre vive para siempre en una tierra paradisíaca.', 'Revelation 7:4, 9; What Can the Bible Teach Us?'],
+    afterlife: ['No immortal soul', 'Sin alma inmortal', 'The dead are unconscious; there is no hellfire. The wicked are destroyed for ever.', 'Los muertos están inconscientes; no hay fuego del infierno. Los malvados son destruidos para siempre.', 'Ecclesiastes 9:5; What Can the Bible Teach Us?'],
+    practice: ['Preaching and neutrality', 'Predicación y neutralidad', 'House-to-house preaching, the annual Memorial, no blood transfusions, no birthdays or national holidays, political neutrality.', 'Predicación de casa en casa, la Conmemoración anual, rechazo de transfusiones, sin cumpleaños ni fiestas nacionales, neutralidad política.', 'jw.org, "Frequently asked questions"']
+  },
+  push: [
+    { en: 'The New Testament calls Jesus God (John 1:1; 20:28; Titus 2:13).', es: 'El Nuevo Testamento llama Dios a Jesús (Juan 1:1; 20:28; Tito 2:13).', qs: ['jw-a-god', 'jesus-never-claimed-god', 'jw-michael'] },
+    { en: 'The Spirit speaks, teaches and can be grieved: a person (Acts 13:2; Ephesians 4:30).', es: 'El Espíritu habla, enseña y puede ser entristecido: es persona (Hechos 13:2; Efesios 4:30).', qs: ['jw-holy-spirit-force'] },
+    { en: 'No group of men stands between the believer and Christ.', es: 'Ningún grupo de hombres se interpone entre el creyente y Cristo.', qs: ['jw-governing-body'] }
+  ] });
+
+TR({ id: 'judaism', kind: 'religion', sym: 'star-david', origin: 'c. 1800 BC (Abraham)',
+  en: { name: 'Judaism', sum: 'The faith of the people of Israel, living by the covenant at Sinai. Movements include Orthodox, Conservative and Reform.' },
+  es: { name: 'Judaísmo', sum: 'La fe del pueblo de Israel, que vive según la alianza del Sinaí. Corrientes: ortodoxa, conservadora y reformista.' },
+  teach: {
+    god: ['One God', 'Un solo Dios', '"Hear, O Israel: the LORD our God, the LORD is one." God is one, without parts or partners.', '«Escucha, Israel: el SEÑOR nuestro Dios, el SEÑOR uno es». Dios es uno, sin partes ni socios.', 'Deuteronomy 6:4; Maimonides, 13 Principles 1-3'],
+    jesus: ['Not the Messiah', 'No es el Mesías', 'Jesus did not fulfil the messianic promises (peace, a rebuilt Temple, the ingathering of Israel); he is not divine.', 'Jesús no cumplió las promesas mesiánicas (paz, Templo reconstruido, reunión de Israel); no es divino.', 'Maimonides, Mishneh Torah, Kings 11'],
+    scripture: ['Tanakh + Oral Torah', 'Tanaj + Torá oral', 'The Hebrew Bible (Torah, Prophets, Writings), with the Oral Torah written in the Mishnah and Talmud.', 'La Biblia hebrea (Torá, Profetas, Escritos), con la Torá oral recogida en la Mishná y el Talmud.', 'Mishnah, Avot 1:1'],
+    authority: ['Rabbis and halakha', 'Rabinos y halajá', 'Jewish law (halakha) as interpreted by rabbinic tradition; Reform Judaism treats it as non-binding.', 'La ley judía (halajá) según la interpreta la tradición rabínica; el judaísmo reformista no la considera vinculante.', 'Shulchan Aruch'],
+    salvation: ['Covenant and repentance', 'Alianza y arrepentimiento', 'Life with God through the covenant, the commandments and repentance (teshuvah); the righteous of the nations have a share in the world to come.', 'Vida con Dios por la alianza, los mandamientos y el arrepentimiento (teshuvá); los justos de las naciones tienen parte en el mundo venidero.', 'Tosefta Sanhedrin 13:2; Maimonides, Repentance 3:5'],
+    afterlife: ['World to come', 'Mundo venidero', 'Belief in the world to come and the resurrection of the dead; views on details vary widely.', 'Creencia en el mundo venidero y la resurrección de los muertos; las opiniones sobre los detalles varían mucho.', 'Maimonides, 13 Principles 13; Daniel 12:2'],
+    practice: ['Shabbat and mitzvot', 'Shabat y mitsvot', 'Sabbath, kosher food, festivals (Passover, Yom Kippur), prayer and Torah study.', 'El sábado, la comida kosher, las fiestas (Pésaj, Yom Kipur), la oración y el estudio de la Torá.', 'Exodus 20:8; Leviticus 11']
+  },
+  push: [
+    { en: 'Jesus fits the suffering servant and the timing of Daniel 9; the Messiah was to come before the Temple fell.', es: 'Jesús encaja con el siervo sufriente y con la cronología de Daniel 9: el Mesías debía venir antes de caer el Templo.', qs: [] },
+    { en: 'The resurrection is the public evidence that Jesus is who he claimed to be.', es: 'La resurrección es la prueba pública de que Jesús es quien dijo ser.', qs: ['resurrection-impossible'] }
+  ] });
+
+TR({ id: 'islam', kind: 'religion', sym: 'crescent', origin: '610', g: 'islam',
+  symNote: { en: 'Many Muslims do not accept the crescent as a symbol of Islam; it is used here only as a common marker.', es: 'Muchos musulmanes no aceptan la media luna como símbolo del islam; aquí solo se usa como marca habitual.' },
+  en: { name: 'Islam', sum: 'Submission to God as revealed to Muhammad (d. 632). Two main branches: Sunni (about 85-90%) and Shia.' },
+  es: { name: 'Islam', sum: 'Sumisión a Dios según la revelación a Mahoma (m. 632). Dos ramas principales: suníes (alrededor del 85-90 %) y chiíes.' },
+  teach: {
+    god: ['Tawhid', 'Tawhid', 'God (Allah) is absolutely one: he does not beget nor is he begotten, and nothing is comparable to him.', 'Dios (Alá) es absolutamente uno: no engendra ni es engendrado, y nada se le compara.', "Qur'an 112"],
+    jesus: ['Prophet, not God', 'Profeta, no Dios', 'Isa is a great prophet and the Messiah, born of a virgin, a word from God; he is not God\'s son and was not crucified.', 'Isa es un gran profeta y el Mesías, nacido de una virgen, una palabra de Dios; no es hijo de Dios y no fue crucificado.', "Qur'an 4:157; 4:171; 5:116"],
+    scripture: ["Qur'an", 'Corán', "The Qur'an is God's final revelation, given to Muhammad. The Torah and Gospel were earlier revelations. The Hadith record the Prophet's practice.", 'El Corán es la revelación final de Dios, dada a Mahoma. La Torá y el Evangelio fueron revelaciones anteriores. Los hadices recogen la práctica del Profeta.', "Qur'an 5:46-48"],
+    authority: ["Qur'an and Sunnah", 'Corán y Sunna', "Qur'an and the Prophet's example, read by the scholars. Shia Muslims also follow the Imams of Muhammad's family.", 'El Corán y el ejemplo del Profeta, leídos por los ulemas. Los chiíes siguen además a los imanes de la familia de Mahoma.', "Qur'an 4:59"],
+    salvation: ['Faith and deeds', 'Fe y obras', "Belief in God and righteous deeds, weighed on the Day of Judgment; God's mercy is decisive.", 'Creer en Dios y hacer obras justas, que se pesan el Día del Juicio; la misericordia de Dios es decisiva.', "Qur'an 7:8-9; 23:102-103"],
+    afterlife: ['Judgment, paradise, hell', 'Juicio, paraíso, infierno', 'Resurrection and judgment; paradise (Jannah) or hell (Jahannam).', 'Resurrección y juicio; paraíso (Yanna) o infierno (Yahannam).', "Qur'an 99; 101"],
+    practice: ['Five pillars', 'Cinco pilares', 'The confession of faith, five daily prayers, almsgiving, the Ramadan fast, pilgrimage to Mecca.', 'La profesión de fe, las cinco oraciones diarias, la limosna, el ayuno de Ramadán, la peregrinación a La Meca.', 'Sahih al-Bukhari 8']
+  },
+  push: [
+    { en: "The Qur'an affirms the Torah and Gospel; we have manuscripts from before Muhammad that match ours.", es: 'El Corán reconoce la Torá y el Evangelio; tenemos manuscritos anteriores a Mahoma que coinciden con los nuestros.', qs: ['bible-corrupted'] },
+    { en: 'The crucifixion is among the best-attested facts of ancient history.', es: 'La crucifixión es uno de los hechos mejor atestiguados de la historia antigua.', qs: ['not-crucified'] },
+    { en: 'The Trinity is one being, three persons, not three gods.', es: 'La Trinidad es un ser y tres personas, no tres dioses.', qs: ['trinity-math', 'where-jesus-said-god'] },
+    { en: 'Assurance: no scale of deeds can settle our debt; grace can.', es: 'Seguridad: ninguna balanza de obras salda nuestra deuda; la gracia sí.', qs: ['good-person-heaven'] }
+  ] });
+
+TR({ id: 'hinduism', kind: 'religion', sym: 'om', origin: 'c. 1500 BC (Vedas)',
+  en: { name: 'Hinduism', sum: 'A family of traditions from the Indian subcontinent (Sanatana Dharma). Very diverse: Vaishnava, Shaiva, Shakta, Advaita and others.' },
+  es: { name: 'Hinduismo', sum: 'Familia de tradiciones del subcontinente indio (Sanatana Dharma). Muy diversa: vaisnavas, shivaístas, shaktas, advaita y otras.' },
+  teach: {
+    god: ['Brahman, many forms', 'Brahman, muchas formas', 'Ultimate reality is Brahman; the many gods are its forms or servants. Some schools are non-dual (Advaita), others devotional to a personal God (Vishnu, Shiva).', 'La realidad última es Brahman; los muchos dioses son sus formas o servidores. Unas escuelas son no dualistas (Advaita), otras devotas de un Dios personal (Visnú, Shiva).', 'Chandogya Upanishad 6.8.7; Bhagavad Gita 10'],
+    jesus: ['A holy teacher', 'Un maestro santo', 'No official view; many Hindus honour Jesus as a holy man or one divine manifestation among others.', 'No hay una postura oficial; muchos hindúes honran a Jesús como hombre santo o como una manifestación divina entre otras.', 'Swami Vivekananda, "Christ the Messenger" (1900)'],
+    scripture: ['Vedas and Gita', 'Vedas y Gita', 'The Vedas and Upanishads (shruti, "heard"); the epics and the Bhagavad Gita (smriti, "remembered").', 'Los Vedas y Upanishads (shruti, «lo oído»); las epopeyas y la Bhagavad Gita (smriti, «lo recordado»).', 'Bhagavad Gita'],
+    authority: ['Gurus and lineages', 'Gurús y linajes', 'Teachers within lineages (sampradayas); no single central authority.', 'Maestros dentro de linajes (sampradayas); sin una autoridad central.', ''],
+    salvation: ['Moksha', 'Moksha', 'Liberation from the cycle of rebirth by knowledge, devotion or selfless action.', 'Liberación del ciclo de renacimientos por el conocimiento, la devoción o la acción desinteresada.', 'Bhagavad Gita 2-12'],
+    afterlife: ['Reincarnation', 'Reencarnación', 'The self (atman) is reborn according to its karma until liberation.', 'El ser (atman) renace según su karma hasta la liberación.', 'Bhagavad Gita 2:22'],
+    practice: ['Puja and dharma', 'Puja y dharma', 'Worship at home and temple, festivals (Diwali, Holi), pilgrimage, duties according to one\'s stage of life.', 'Culto en casa y en el templo, fiestas (Diwali, Holi), peregrinación, deberes según la etapa de la vida.', '']
+  },
+  push: [
+    { en: 'Karma has no forgiveness; grace does.', es: 'El karma no perdona; la gracia sí.', qs: ['reincarnation', 'grace-unfair'] },
+    { en: 'Not all paths can be true when they contradict each other on God and salvation.', es: 'No todos los caminos pueden ser verdad si se contradicen sobre Dios y la salvación.', qs: ['all-religions-same', 'only-way-arrogant'] }
+  ] });
+
+TR({ id: 'buddhism', kind: 'religion', sym: 'wheel', origin: 'c. 5th century BC',
+  en: { name: 'Buddhism', sum: 'The path taught by Siddhartha Gautama, the Buddha. Main schools: Theravada, Mahayana (including Zen) and Vajrayana.' },
+  es: { name: 'Budismo', sum: 'El camino que enseñó Siddhartha Gautama, el Buda. Escuelas principales: theravada, mahayana (con el zen) y vajrayana.' },
+  teach: {
+    god: ['No creator God', 'Sin Dios creador', 'No creator God is needed; gods may exist but are impermanent beings within the cycle.', 'No hace falta un Dios creador; puede haber dioses, pero son seres impermanentes dentro del ciclo.', 'Brahmajala Sutta (DN 1)'],
+    jesus: ['A wise teacher', 'Un maestro sabio', 'No official view; some Buddhists see Jesus as an enlightened or compassionate teacher.', 'No hay postura oficial; algunos budistas ven a Jesús como un maestro iluminado o compasivo.', ''],
+    scripture: ['Pali Canon, sutras', 'Canon pali, sutras', 'The Pali Canon (Theravada); Mahayana adds sutras such as the Lotus and Heart sutras.', 'El canon pali (theravada); el mahayana añade sutras como el del Loto o el del Corazón.', 'Tipitaka'],
+    authority: ['Dharma and sangha', 'Dharma y sangha', 'The Buddha\'s teaching (dharma) and the community (sangha); one tests it by practice.', 'La enseñanza del Buda (dharma) y la comunidad (sangha); se comprueba con la práctica.', 'Kalama Sutta (AN 3.65)'],
+    salvation: ['Nirvana', 'Nirvana', 'Suffering comes from craving; it ends by following the Noble Eightfold Path to nirvana.', 'El sufrimiento nace del deseo; termina siguiendo el Noble Óctuple Sendero hasta el nirvana.', 'Dhammacakkappavattana Sutta (SN 56.11)'],
+    afterlife: ['Rebirth, no self', 'Renacimiento, sin yo', 'Rebirth driven by karma, without a permanent self (anatta), until nirvana.', 'Renacimiento impulsado por el karma, sin un yo permanente (anatta), hasta el nirvana.', 'Anattalakkhana Sutta (SN 22.59)'],
+    practice: ['Meditation and precepts', 'Meditación y preceptos', 'Refuge in the Buddha, dharma and sangha; five precepts; meditation.', 'Refugio en el Buda, el dharma y la sangha; cinco preceptos; meditación.', '']
+  },
+  push: [
+    { en: 'If there is no self, who is liberated, and who is responsible?', es: 'Si no hay un yo, ¿quién se libera y quién es responsable?', qs: ['reincarnation'] },
+    { en: 'Something cannot come from nothing: the universe points to a cause.', es: 'Algo no puede salir de la nada: el universo apunta a una causa.', qs: ['who-made-god', 'universe-from-nothing'] }
+  ] });
+
+TR({ id: 'secular', kind: 'worldview', sym: 'atom', origin: '18th century (modern form)',
+  en: { name: 'Secular humanism and atheism', sum: 'Life without God or religion, guided by reason, science and human values. In Spain, the largest group after Catholics.' },
+  es: { name: 'Humanismo secular y ateísmo', sum: 'La vida sin Dios ni religión, guiada por la razón, la ciencia y los valores humanos. En España, el mayor grupo tras los católicos.' },
+  teach: {
+    god: ['No God', 'Sin Dios', 'There is no good evidence for God; nature is all there is (or all we can know).', 'No hay buenas pruebas de Dios; la naturaleza es todo lo que hay (o todo lo que podemos conocer).', 'Humanist Manifesto III (2003)'],
+    jesus: ['A man, if historical', 'Un hombre, si existió', 'Most scholars accept a historical Jesus as a Jewish teacher; a minority doubt he existed.', 'La mayoría de los historiadores acepta un Jesús histórico como maestro judío; una minoría duda que existiera.', 'Bart Ehrman, Did Jesus Exist? (2012)'],
+    scripture: ['None', 'Ninguna', 'No sacred text; knowledge comes from reason and the sciences.', 'Ningún texto sagrado; el conocimiento viene de la razón y las ciencias.', 'Humanist Manifesto III'],
+    authority: ['Reason and evidence', 'Razón y evidencia', 'Reason, evidence and conscience.', 'La razón, la evidencia y la conciencia.', 'Humanist Manifesto III'],
+    salvation: ['Human flourishing', 'Florecimiento humano', 'No salvation is needed; the aim is a good life and a better world.', 'No hace falta salvación; el objetivo es una buena vida y un mundo mejor.', 'Humanist Manifesto III'],
+    afterlife: ['None', 'Ninguna', 'Death is the end of the person.', 'La muerte es el final de la persona.', ''],
+    practice: ['Ethics without religion', 'Ética sin religión', 'Moral life, science, art and community without worship.', 'Vida moral, ciencia, arte y comunidad sin culto.', '']
+  },
+  push: [
+    { en: 'Where do objective good, reason and human rights come from in a purely natural world?', es: '¿De dónde vienen el bien objetivo, la razón y los derechos humanos en un mundo puramente natural?', qs: ['good-without-god', 'morality-evolution', 'just-animals'] },
+    { en: 'Lack of belief is still a claim about the world once it is defended.', es: 'La falta de creencia sigue siendo una afirmación sobre el mundo cuando se defiende.', qs: ['atheism-lack-belief', 'science-only'] },
+    { en: 'Meaning you invent is not meaning you discover.', es: 'El sentido que inventas no es un sentido que descubras.', qs: ['meaning-you-give'] }
+  ] });

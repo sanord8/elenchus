@@ -140,3 +140,17 @@ Most readers use the Spanish view. Write and review Spanish first; every UI stri
 - [ ] Ends with a memorable landing
 - [ ] ES reads naturally to a Spaniard; marks and quotes correct
 - [ ] Build passes
+
+## Traditions and councils (data/traditions.js, data/councils.js)
+
+Two layers, never mixed:
+1. **teach** (own terms). Describe each tradition so a thoughtful member would say "yes, that's us". Use its own vocabulary (Tawhid, theosis, exaltation, moksha). One or two sentences per axis. Every cell carries a primary source the tradition itself accepts (CCC §, Qur'an sura:aya, D&C, Watchtower publication, sutta number). No evaluation words ("claims", "so-called").
+2. **push** (evangelical view). Short, fair, and linked to the Q&A (`qs`). The UI labels it as this site's view.
+
+Rules:
+- Axes: `god, jesus, scripture, authority, salvation, afterlife, practice`. Omit an axis to inherit it from `parent` (shown as "shared with").
+- Tags are 1-4 words; identical English tags mean "agree" in Compare, so reuse tags deliberately (`Trinity`, `God incarnate`).
+- Councils: `decided` = what the council itself decided; `tension` = what is argued today, stated so each side recognises its own position. Attribute carefully: "no salvation outside the Church" is Lateran IV (1215) and Florence (Cantate Domino, 1442), not Trent; Trent's flashpoint is justification (session VI). The "Council of Jamnia" closing the Hebrew canon is a disputed theory.
+- Locators: if unsure of a chapter or volume, cite the work without it. Same quotation rules as voices.
+- Symbols: generic marks drawn in `client/src/components/mark.tsx`; never trademarked logos. Add `symNote` when a community rejects the symbol.
+- Run `node tools/build.mjs` (validates parents, axes, cell shape, en/es parity, question links).

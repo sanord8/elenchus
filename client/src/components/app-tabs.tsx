@@ -15,6 +15,10 @@ export default function AppTabs() {
         <NativeTabs.Trigger.Icon sf={{ default: 'questionmark.bubble', selected: 'questionmark.bubble.fill' }} md="forum" />
         <NativeTabs.Trigger.Label>{t.tabs.questions}</NativeTabs.Trigger.Label>
       </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="(beliefs)">
+        <NativeTabs.Trigger.Icon sf={{ default: 'globe', selected: 'globe' }} md="public" />
+        <NativeTabs.Trigger.Label>{t.tabs.beliefs}</NativeTabs.Trigger.Label>
+      </NativeTabs.Trigger>
       <NativeTabs.Trigger name="(library)">
         <NativeTabs.Trigger.Icon sf={{ default: 'books.vertical', selected: 'books.vertical.fill' }} md="local_library" />
         <NativeTabs.Trigger.Label>{t.tabs.library}</NativeTabs.Trigger.Label>

@@ -108,8 +108,33 @@ for (const p of QA.paths || []) {
   for (const s of p.steps || []) { checkQs(w, [s[0]]); if (!!s[1] !== !!s[2]) errs.push(`${w} step ${s[0]}: prompt needs both en and es`); }
 }
 if (new Set((QA.paths || []).map(p => p.id)).size !== (QA.paths || []).length) errs.push('duplicate path id');
+/* traditions + councils */
+const axisIds = new Set((QA.axes || []).map(a => a.id)), tradIds = new Set((QA.traditions || []).map(t => t.id));
+if (tradIds.size !== (QA.traditions || []).length) errs.push('duplicate tradition id');
+for (const t of QA.traditions || []) {
+  const w = `[tradition ${t.id}]`;
+  if (t.parent && !tradIds.has(t.parent)) errs.push(`${w} unknown parent ${t.parent}`);
+  if (t.g && !groups.has(t.g)) errs.push(`${w} unknown group ${t.g}`);
+  for (const L of ['en', 'es']) if (!t[L]?.name || !t[L]?.sum) errs.push(`${w}.${L} missing name/sum`);
+  for (const [k, v] of Object.entries(t.teach || {})) {
+    if (!axisIds.has(k)) errs.push(`${w} unknown axis ${k}`);
+    if (!Array.isArray(v) || v.length !== 5 || v.slice(0, 4).some(x => !x)) errs.push(`${w}.${k} must be [tagEn, tagEs, textEn, textEs, src]`);
+  }
+  for (const p of t.push || []) { if (!p.en || !p.es) errs.push(`${w} push needs en and es`); checkQs(w, p.qs); }
+}
+if (new Set((QA.councils || []).map(c => c.id)).size !== (QA.councils || []).length) errs.push('duplicate council id');
+for (const c of QA.councils || []) {
+  const w = `[council ${c.id}]`;
+  if (!tradIds.has(c.trad)) errs.push(`${w} unknown tradition ${c.trad}`);
+  for (const a of c.accepted || []) if (!tradIds.has(a)) errs.push(`${w} accepted by unknown ${a}`);
+  if (typeof c.year !== 'number' || (c.end && c.end < c.year)) errs.push(`${w} bad year`);
+  for (const L of ['en', 'es']) for (const k of ['name', 'sum', 'decided', 'tension']) if (!c[L]?.[k]?.length) errs.push(`${w}.${L} missing ${k}`);
+  for (const k of ['decided', 'tension']) if (c.en?.[k]?.length !== c.es?.[k]?.length) errs.push(`${w} ${k} length en/es differs`);
+  checkQs(w, c.qs);
+}
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 const nVoices = QA.questions.reduce((n, q) => n + (q.voices?.length || 0), 0), nCb = QA.questions.reduce((n, q) => n + (q.es.comebacks?.length || 0), 0);
+console.log(`traditions: ${QA.traditions?.length || 0}, councils: ${QA.councils?.length || 0}`);
 console.log(`library OK: ${QA.thinkers?.length || 0} thinkers, ${QA.args?.length || 0} arguments, ${QA.witnesses?.length || 0} witnesses, ${QA.books.length} books, ${QA.paths?.length || 0} paths`);
 console.log(`answers: ${nVoices} by other authors, ${nCb} comebacks, ${QA.questions.filter(q => !q.es.comebacks?.length).length} questions without comebacks, ${QA.questions.filter(q => !q.read?.length).length} without reading`);
 

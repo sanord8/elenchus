@@ -49,4 +49,19 @@ export type QA = {
   witnesses: Witness[];
   books: Book[];
   paths: Path[];
+  axes: Axis[];
+  traditions: Tradition[];
+  councils: Council[];
 };
+
+export type Axis = Bi<string> & { id: string };
+export type Cell = [string, string, string, string, string];
+export type Tradition = {
+  id: string; parent?: string; kind: 'family' | 'church' | 'religion' | 'worldview'; sym: string; origin: string; g?: string;
+  symNote?: Bi<string>;
+  en: { name: string; sum: string }; es: { name: string; sum: string };
+  teach: Partial<Record<string, Cell>>;
+  push?: (Bi<string> & { qs: string[] })[];
+};
+type CouncilText = { name: string; sum: string; decided: string[]; tension: string[] };
+export type Council = { id: string; kind: 'council' | 'synod' | 'event'; year: number; end?: number; place: string; trad: string; accepted: string[]; src: string; en: CouncilText; es: CouncilText; qs: string[] };
