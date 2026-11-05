@@ -78,3 +78,24 @@ export const questionOfDay = (d?: Date) => {
   const n = dayIndex(d), i = ((n * 2654435761) >>> 0) % order.length;
   return order[i];
 };
+
+type Who = Record<'them' | 'you' | 'land' | 'fork', string>;
+export const flowSpec = (flow: import('./types').FlowNode[], who: Who) => {
+  const nodes: { id: string; k: string; head: string; text: string; r: number; c: number }[] = [], edges: { from: string; to: string; k: string }[] = [];
+  let prev: string[] = [];
+  flow.forEach((n, r) => {
+    const cur = n[0] === 'fork'
+      ? n[1].map((text, j) => (nodes.push({ id: `n${r}_${j}`, k: 'fork', head: who.fork, text, r, c: j - 0.5 }), `n${r}_${j}`))
+      : (nodes.push({ id: `n${r}`, k: n[0], head: who[n[0]], text: n[1], r, c: 0 }), [`n${r}`]);
+    prev.forEach(from => cur.forEach(to => edges.push({ from, to, k: 'main' })));
+    prev = cur;
+  });
+  return { nodes, edges };
+};
+export const argSpec = (a: import('./types').Arg, l: Lang, kind: Record<string, string>, edge: Record<string, string>) => {
+  const count: Record<string, number> = {};
+  return {
+    nodes: a.nodes.map(n => ({ id: n.id, k: n.k, head: kind[n.k] + (n.k === 'premise' || n.k === 'fact' ? ` ${(count[n.k] = (count[n.k] || 0) + 1)}` : ''), text: n[l], r: n.r, c: n.c })),
+    edges: a.edges.map(([from, to, k]) => ({ from, to, k, label: edge[k] })),
+  };
+};

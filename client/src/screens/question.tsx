@@ -47,10 +47,10 @@ export function QuestionScreen({ id }: { id: string }) {
       <Section title={t.answers}>
         {all.length > 1 && <Row>{all.map((x, i) => <Chip key={i} label={x.voice ? x.label : x.label} on={i === sel} onPress={() => setSel(i)} />)}</Row>}
         <Card>
-          {a.voice && <Txt v="h3">{personName(a.by, lang)}</Txt>}
+          {a.voice && <Link href={`/thinker/${a.by}`}><Txt v="h3">{personName(a.by, lang)}</Txt></Link>}
           {a.ctx && <Txt v="italic" style={{ fontSize: 15 }}>{a.ctx}</Txt>}
           {a.text.split('\n\n').map((p, i) => <Md key={i} v={a.exact ? 'italic' : 'body'}>{a.exact && i === 0 ? quote(p, lang) : p}</Md>)}
-          {a.book && <Txt v="muted" style={{ fontSize: 14 }}>{cite(a)} · {a.exact ? t.exact : t.paraphrase}</Txt>}
+          {a.book && <Link href={`/book/${a.book}`}><Txt v="muted" style={{ fontSize: 14 }}>{cite(a)} · {a.exact ? t.exact : t.paraphrase}</Txt></Link>}
           <Pressable onPress={() => share(a)} accessibilityRole="button" style={{ alignSelf: 'flex-start', marginTop: space.s }}>
             <Txt v="link" style={{ fontFamily: font.display, fontSize: 15 }}>{Platform.OS === 'web' ? t.copy : t.share}</Txt>
           </Pressable>
@@ -115,8 +115,8 @@ export function QuestionScreen({ id }: { id: string }) {
 
       {!!(related.th.length || related.ar.length) && (
         <Section title={`${t.thinkersH} · ${t.argsH}`}>
-          {related.ar.map(x => <Txt key={x.id} v="small">▸ {x[lang].name}</Txt>)}
-          {related.th.map(x => <Txt key={x.id} v="small">▸ {personName(x.id, lang)} — {x[lang].role}</Txt>)}
+          {related.ar.map(x => <Link key={x.id} href={`/arg/${x.id}`}><Txt v="link">{x[lang].name}</Txt></Link>)}
+          {related.th.map(x => <Link key={x.id} href={`/thinker/${x.id}`}><Txt v="link">{personName(x.id, lang)}</Txt></Link>)}
         </Section>
       )}
 

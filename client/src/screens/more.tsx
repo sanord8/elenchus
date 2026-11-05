@@ -6,12 +6,15 @@ export function More() {
   const { t, lang, setLang, theme, setTheme } = usePrefs();
   const themes: [ThemePref, string][] = [['auto', t.themeAuto], ['light', t.themeLight], ['dark', t.themeDark]];
   return (
-    <Screen>
+    <Screen title={t.tabs.more}>
       <Section title={t.settings} style={{ marginTop: 0 }}>
         <Txt v="h3">{t.language}</Txt>
         <Row><Chip label="Español" on={lang === 'es'} onPress={() => setLang('es')} /><Chip label="English" on={lang === 'en'} onPress={() => setLang('en')} /></Row>
         <Txt v="h3">{t.theme}</Txt>
         <Row>{themes.map(([k, l]) => <Chip key={k} label={l} on={theme === k} onPress={() => setTheme(k)} />)}</Row>
+      </Section>
+      <Section title={t.practiceTitle}>
+        <Card href="/practice" accent><Txt v="h3" style={{ color: '#e8eef6' }}>{t.cards} · {t.quiz}</Txt><Txt v="small" style={{ color: '#e8eef6' }}>{t.doors.practice}</Txt></Card>
       </Section>
       <Section title={t.methodTitle}>
         <Txt v="small">{t.methodLede}</Txt>
@@ -19,7 +22,7 @@ export function More() {
       </Section>
       <Section title={t.pathsTitle}>
         <Txt v="small">{t.pathsLede}</Txt>
-        {qa.paths.map(p => <Card key={p.id} href={`/q/${p.steps[0][0]}`}><Txt v="h3">{p[lang].name}</Txt><Txt v="small">{p[lang].sum}</Txt><Txt v="muted" style={{ fontSize: 13 }}>{t.stepsN(p.steps.length)}</Txt></Card>)}
+        {qa.paths.map(p => <Card key={p.id} href={`/path/${p.id}`}><Txt v="h3">{p[lang].name}</Txt><Txt v="small">{p[lang].sum}</Txt><Txt v="muted" style={{ fontSize: 13 }}>{t.stepsN(p.steps.length)}</Txt></Card>)}
       </Section>
       <Section title={t.about}>
         <Txt v="muted" style={{ fontSize: 13 }}>{t.contentVersion}: {qa.version} · {qa.questions.length}</Txt>

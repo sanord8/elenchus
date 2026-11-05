@@ -29,7 +29,7 @@ export function Questions() {
   const groups = qa.groups.map(g => [g, hits.filter(q => q.g === g.id)] as const).filter(([, qs]) => qs.length);
 
   return (
-    <Screen>
+    <Screen title={t.tabs.questions}>
       <SearchField value={text} onChangeText={setText} placeholder={t.search} accessibilityLabel={t.search} />
       <View style={{ gap: space.s, marginTop: space.m }}>
         <Scroller>

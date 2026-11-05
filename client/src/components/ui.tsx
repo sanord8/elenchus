@@ -1,4 +1,4 @@
-import { Link, type Href } from 'expo-router';
+import { Link, Stack, type Href } from 'expo-router';
 import type { ReactNode } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 
@@ -35,12 +35,15 @@ export function Md({ children, v = 'body', style }: { children: string; v?: Vari
   );
 }
 
-export function Screen({ children, header }: { children: ReactNode; header?: ReactNode }) {
+export function Screen({ children, title, h1 }: { children: ReactNode; title?: string; h1?: boolean }) {
   const c = useColors();
   return (
     <ScrollView style={{ backgroundColor: c.paper }} contentInsetAdjustmentBehavior="automatic" keyboardShouldPersistTaps="handled">
-      {header}
-      <View style={s.page}>{children}</View>
+      {title !== undefined && <Stack.Screen options={{ title }} />}
+      <View style={s.page}>
+        {h1 !== false && title && process.env.EXPO_OS === 'web' && <Txt v="h1" accessibilityRole="header" style={{ marginBottom: space.s }}>{title}</Txt>}
+        {children}
+      </View>
     </ScrollView>
   );
 }
