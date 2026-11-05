@@ -1,6 +1,7 @@
 // Validates data/*.js and generates indexed Markdown: QUESTIONS.en.md, PREGUNTAS.es.md
 // Usage: node tools/build.mjs        (exit code 1 on validation errors)
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import vm from 'node:vm';
@@ -111,6 +112,15 @@ if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 const nVoices = QA.questions.reduce((n, q) => n + (q.voices?.length || 0), 0), nCb = QA.questions.reduce((n, q) => n + (q.es.comebacks?.length || 0), 0);
 console.log(`library OK: ${QA.thinkers?.length || 0} thinkers, ${QA.args?.length || 0} arguments, ${QA.witnesses?.length || 0} witnesses, ${QA.books.length} books, ${QA.paths?.length || 0} paths`);
 console.log(`answers: ${nVoices} by other authors, ${nCb} comebacks, ${QA.questions.filter(q => !q.es.comebacks?.length).length} questions without comebacks, ${QA.questions.filter(q => !q.read?.length).length} without reading`);
+
+/* ---------- App content ---------- */
+{
+  const { finish, patches, done, unknown, ...data } = QA;
+  const json = JSON.stringify(data);
+  mkdirSync(join(root, 'client/content'), { recursive: true });
+  writeFileSync(join(root, 'client/content/qa.json'), JSON.stringify({ version: createHash('sha1').update(json).digest('hex').slice(0, 10), ...data }));
+  console.log(`wrote client/content/qa.json (${(json.length / 1024) | 0} KB)`);
+}
 
 /* ---------- Markdown ---------- */
 const L10N = {

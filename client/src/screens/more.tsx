@@ -1,0 +1,29 @@
+import { Card, Chip, Row, Screen, Section, Txt } from '@/components/ui';
+import { qa } from '@/content';
+import { usePrefs, type ThemePref } from '@/i18n';
+
+export function More() {
+  const { t, lang, setLang, theme, setTheme } = usePrefs();
+  const themes: [ThemePref, string][] = [['auto', t.themeAuto], ['light', t.themeLight], ['dark', t.themeDark]];
+  return (
+    <Screen>
+      <Section title={t.settings} style={{ marginTop: 0 }}>
+        <Txt v="h3">{t.language}</Txt>
+        <Row><Chip label="Español" on={lang === 'es'} onPress={() => setLang('es')} /><Chip label="English" on={lang === 'en'} onPress={() => setLang('en')} /></Row>
+        <Txt v="h3">{t.theme}</Txt>
+        <Row>{themes.map(([k, l]) => <Chip key={k} label={l} on={theme === k} onPress={() => setTheme(k)} />)}</Row>
+      </Section>
+      <Section title={t.methodTitle}>
+        <Txt v="small">{t.methodLede}</Txt>
+        {qa.moves.map(m => <Card key={m.id}><Txt v="h3">{m[lang][0]}</Txt><Txt v="small">{m[lang][1]}</Txt></Card>)}
+      </Section>
+      <Section title={t.pathsTitle}>
+        <Txt v="small">{t.pathsLede}</Txt>
+        {qa.paths.map(p => <Card key={p.id} href={`/q/${p.steps[0][0]}`}><Txt v="h3">{p[lang].name}</Txt><Txt v="small">{p[lang].sum}</Txt><Txt v="muted" style={{ fontSize: 13 }}>{t.stepsN(p.steps.length)}</Txt></Card>)}
+      </Section>
+      <Section title={t.about}>
+        <Txt v="muted" style={{ fontSize: 13 }}>{t.contentVersion}: {qa.version} · {qa.questions.length}</Txt>
+      </Section>
+    </Screen>
+  );
+}

@@ -1,0 +1,49 @@
+# Roadmap · La pregunta correcta (app)
+
+Expo (SDK 58, Expo Router, TypeScript) in `client/` renders iOS, Android and web from one codebase and replaces `index.html` once it reaches parity. Curated content stays in `data/*.js`; `tools/build.mjs` validates it and emits `client/content/*.json`.
+
+Decisions (2026-11-05): two-layer voice for other traditions (own terms first, then a labelled "where Christians push back"); Scripture links out (no bundled texts); Supabase for accounts and submissions, built last.
+
+Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
+
+## Phase 0 · Foundations
+- [x] S · Local git repo, baseline commit
+- [ ] S · Content pipeline: `build.mjs` → per-language JSON + TS types; static site keeps working
+- [ ] M · Expo shell: router, tabs, theme tokens (blueprint palette, light/dark), fonts, i18n (ES default, device locale, persisted choice)
+
+## Phase 1 · Parity with the static site
+- [ ] M · Home: question of the day (date-seeded, same for everyone), search, groups, reading paths
+- [ ] M · Questions: grouped list, filters (move, heat, author), detail (clarify, assumptions, answers, comebacks, voices, reading, facts, refs)
+- [ ] M · Conversation map: graph engine reused as a DOM component (`'use dom'`), native fallback = step list
+- [ ] S · Copy/share answer (native share sheet), deep links `trq://q/<id>` and `/q/<id>` on web
+- [ ] M · Method, argument maps, thinkers, witnesses, paths, practice (cards, quiz)
+- [ ] S · Scripture/Qur'an refs link out (BibleGateway RVR1909/KJV, Quran.com)
+- [ ] S · Print on web (pocket card + full); native = share PDF later
+- [ ] S · Retire `index.html` → `legacy/`
+
+## Phase 2 · New reference modules
+- [ ] L · Traditions: religions + denominations as a tree (family → tradition → denomination), each with tenets on a shared axis set (God, Jesus, scripture, authority, salvation, afterlife, sacraments/practice), primary sources, "where Christians push back", linked questions
+- [ ] M · Compare: pick 2–3 traditions, side-by-side per axis, differences highlighted
+- [ ] L · Councils and defining events: timeline per tradition (Jerusalem 49, Nicaea … Trent, Vatican I/II; Buddhist councils; Sunni–Shia split; Jewish canon debates), each with summary, key decrees, tension points, sources
+- [ ] M · Resources manager: books, videos, articles, sites unified; filter by topic/tradition/language/level; bookmarks (local)
+- [ ] S · Symbols: own SVG icon per tradition (generic symbols, never trademarked logos such as LDS/JW marks; crescent shown with a note that many Muslims reject it as a symbol)
+- [ ] S · Glossary (Greek/Hebrew/Arabic terms with transliteration, linking out to lexicons)
+
+## Phase 3 · Polish
+- [ ] M · Offline-first (bundled JSON; web as PWA), fast search index
+- [ ] S · Accessibility pass (screen reader labels, dynamic type, contrast, reduced motion)
+- [ ] S · Content versioning: `content.version` so OTA updates refresh content without store builds (EAS Update)
+- [ ] M · Role-play mode (app plays the skeptic, branches on your choices)
+- [ ] S · Share question as image
+
+## Phase 4 · Community (Supabase)
+- [ ] L · Auth (email magic link, Apple/Google), profiles, roles (reader, contributor, editor)
+- [ ] L · Submit question/answer → moderation queue → editor publishes into curated content
+- [ ] M · Security: row-level security on every table, anon key only on client, rate limits, server-side validation, reports/flags, audit log
+- [ ] M · Legal: privacy policy (GDPR; Spain's digital consent age is 14, youth-group users likely), terms, content licence for contributions, data export/delete
+- [ ] M · Ship: EAS builds, store listings ES/EN, EAS Hosting for web
+
+## Risks to watch
+- Accuracy of descriptions of other faiths: each tenet needs a primary source; a believer of that tradition should recognise it.
+- Quotes: rules in `.claude/skills/tactica-qa/SKILL.md` apply to every new module.
+- Store review: user-generated content requires reporting and blocking (Apple 1.2) before Phase 4 ships.

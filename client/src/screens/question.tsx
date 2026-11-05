@@ -1,0 +1,130 @@
+import * as Clipboard from 'expo-clipboard';
+import { Link, Stack } from 'expo-router';
+import { useState } from 'react';
+import { Platform, Pressable, Share, Text, View } from 'react-native';
+
+import { ExternalLink } from '@/components/external-link';
+import { FlowSteps } from '@/components/flow-steps';
+import { Bullets, Card, Chip, Heat, Md, Row, Screen, Section, Txt } from '@/components/ui';
+import {
+  answersOf, argsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
+} from '@/content';
+import { usePrefs } from '@/i18n';
+import { font, space, useColors } from '@/theme';
+
+export function QuestionScreen({ id }: { id: string }) {
+  const { t, lang } = usePrefs(), c = useColors();
+  const q = qById[id];
+  const [sel, setSel] = useState(0);
+  if (!q) return <Screen><Txt v="h2">{t.notFound}</Txt><Link href="/"><Txt v="link">{t.backHome}</Txt></Link></Screen>;
+  const d = q[lang], all = answersOf(q, lang), a = all[Math.min(sel, all.length - 1)];
+  const cite = (x: Answer) => x.book ? `${bookById[x.book]?.[lang]}${locFmt(x.loc, lang) ? ', ' + locFmt(x.loc, lang) : ''}` : '';
+  const asText = (x: Answer) => `${plain(d.q)}\n\n${x.exact ? quote(plain(x.text), lang) : plain(x.text)}\n\n— ${personName(x.by, lang)}${cite(x) ? ', ' + cite(x) : ''}`;
+  const share = async (x: Answer) => {
+    if (Platform.OS === 'web') { await Clipboard.setStringAsync(asText(x)); return; }
+    Share.share({ message: asText(x) });
+  };
+  const related = { w: witnessesOf[q.id] ?? [], th: thinkersOf[q.id] ?? [], ar: argsOf[q.id] ?? [] };
+
+  return (
+    <Screen>
+      <Stack.Screen options={{ title: groupById[q.g][lang] }} />
+      <Row>
+        <Txt v="label">{groupById[q.g][lang]}</Txt>
+        <Heat h={q.heat} />
+        <Txt v="muted" style={{ fontSize: 13 }}>{t.heat[q.heat]}</Txt>
+      </Row>
+      <Md v="h1" style={{ marginTop: space.s }}>{d.q}</Md>
+      <Row style={{ marginTop: space.m }}>
+        {q.moves.map(m => <Chip key={m} label={moveById[m][lang][0]} />)}
+      </Row>
+      <Txt v="muted" style={{ marginTop: space.s, fontSize: 14 }}>{t.answeredBy}: {authorsOf(q).map(x => personName(x, lang)).join(' · ')}</Txt>
+
+      <Section title={t.askFirst}><Bullets items={d.clarify} mark="?" /></Section>
+      <Section title={t.assume}><Bullets items={d.assume} /></Section>
+      <Section title={t.map}><FlowSteps flow={d.flow} /></Section>
+
+      <Section title={t.answers}>
+        {all.length > 1 && <Row>{all.map((x, i) => <Chip key={i} label={x.voice ? x.label : x.label} on={i === sel} onPress={() => setSel(i)} />)}</Row>}
+        <Card>
+          {a.voice && <Txt v="h3">{personName(a.by, lang)}</Txt>}
+          {a.ctx && <Txt v="italic" style={{ fontSize: 15 }}>{a.ctx}</Txt>}
+          {a.text.split('\n\n').map((p, i) => <Md key={i} v={a.exact ? 'italic' : 'body'}>{a.exact && i === 0 ? quote(p, lang) : p}</Md>)}
+          {a.book && <Txt v="muted" style={{ fontSize: 14 }}>{cite(a)} · {a.exact ? t.exact : t.paraphrase}</Txt>}
+          <Pressable onPress={() => share(a)} accessibilityRole="button" style={{ alignSelf: 'flex-start', marginTop: space.s }}>
+            <Txt v="link" style={{ fontFamily: font.display, fontSize: 15 }}>{Platform.OS === 'web' ? t.copy : t.share}</Txt>
+          </Pressable>
+        </Card>
+      </Section>
+
+      {!!d.comebacks?.length && (
+        <Section title={t.comebacks}>
+          {d.comebacks.map(([they, you], i) => (
+            <Card key={i}>
+              <Txt v="label">{t.theySay}</Txt>
+              <Md v="italic">{quote(they, lang)}</Md>
+              <Txt v="label" style={{ marginTop: space.s }}>{t.youSay}</Txt>
+              <Md>{you}</Md>
+            </Card>
+          ))}
+        </Section>
+      )}
+
+      {d.defuse && (
+        <Section title={t.defuse}>
+          <View style={{ borderLeftWidth: 4, borderLeftColor: c.hi, paddingLeft: space.m }}><Md>{d.defuse}</Md></View>
+        </Section>
+      )}
+
+      {!!d.facts?.length && (
+        <Section title={t.facts}>
+          {d.facts.map(([f, src], i) => <View key={i}><Md>{f}</Md><Txt v="muted" style={{ fontSize: 14 }}>{src}</Txt></View>)}
+        </Section>
+      )}
+
+      {!!q.read?.length && (
+        <Section title={t.read}>
+          {q.read.map(([b, loc, en, es], i) => (
+            <View key={i}>
+              <Text style={{ fontFamily: font.textItalic, fontSize: 16, color: c.ink }}>{bookById[b]?.[lang]}<Text style={{ fontFamily: font.text, color: c.ink2 }}>{locFmt(loc, lang) ? `, ${locFmt(loc, lang)}` : ''} · {bookAuthor(b, lang)}</Text></Text>
+              {(lang === 'es' ? es : en) && <Txt v="small">{lang === 'es' ? es : en}</Txt>}
+            </View>
+          ))}
+        </Section>
+      )}
+
+      {!!d.refs?.length && (
+        <Section title={t.refs}>
+          <Row>{d.refs.map(r => <ExternalLink key={r} href={refUrl(r, lang) as any} accessibilityHint={t.openRef}><Txt v="link" style={{ fontSize: 15 }}>{r}</Txt></ExternalLink>)}</Row>
+        </Section>
+      )}
+
+      {!!related.w.length && (
+        <Section title={t.witnessesH}>
+          {related.w.map(w => (
+            <Card key={w.id}>
+              <Txt v="h3">{w.who}</Txt>
+              <Txt v="muted" style={{ fontSize: 14 }}>{w[lang].role}</Txt>
+              <Md v={w.exact ? 'italic' : 'body'}>{w.exact ? quote(w[lang].text, lang) : w[lang].text}</Md>
+              <Txt v="small">{t.why}: {w[lang].point}</Txt>
+              <Txt v="muted" style={{ fontSize: 13 }}>{t.source}: {w.src} · {w.exact ? t.exact : t.paraphrase}</Txt>
+            </Card>
+          ))}
+        </Section>
+      )}
+
+      {!!(related.th.length || related.ar.length) && (
+        <Section title={`${t.thinkersH} · ${t.argsH}`}>
+          {related.ar.map(x => <Txt key={x.id} v="small">▸ {x[lang].name}</Txt>)}
+          {related.th.map(x => <Txt key={x.id} v="small">▸ {personName(x.id, lang)} — {x[lang].role}</Txt>)}
+        </Section>
+      )}
+
+      {!!seeAlso(q).length && (
+        <Section title={t.seeAlso}>
+          {seeAlso(q).map(o => <Link key={o} href={`/q/${o}`}><Md v="link">{qById[o][lang].q}</Md></Link>)}
+        </Section>
+      )}
+    </Screen>
+  );
+}

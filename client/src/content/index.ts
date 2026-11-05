@@ -1,0 +1,80 @@
+import raw from '../../content/qa.json';
+import type { Lang, Loc, Person, QA, Question } from './types';
+
+export * from './types';
+export const qa = raw as unknown as QA;
+
+const index = <T extends { id: string }>(xs: T[]) => Object.fromEntries(xs.map(x => [x.id, x])) as Record<string, T>;
+
+export const order: Question[] = qa.groups.flatMap(g => qa.questions.filter(q => q.g === g.id));
+export const qById = index(qa.questions);
+export const groupById = index(qa.groups);
+export const moveById = index(qa.moves);
+export const argById = index(qa.args);
+export const thinkerById = index(qa.thinkers);
+export const witnessById = index(qa.witnesses);
+export const bookById = index(qa.books);
+export const pathById = index(qa.paths);
+export const personById: Record<string, Person> = index([...qa.thinkers, ...qa.authors]);
+
+const rev = <T extends { qs?: string[] }>(xs: T[]) => {
+  const m: Record<string, T[]> = {};
+  xs.forEach(x => x.qs?.forEach(q => (m[q] ??= []).push(x)));
+  return m;
+};
+export const witnessesOf = rev(qa.witnesses);
+export const thinkersOf = rev(qa.thinkers);
+export const argsOf = rev(qa.args);
+
+export const personName = (id: string, l: Lang) => { const p = personById[id]; return p ? p[l].name || p.name : id; };
+export const bookAuthor = (id: string, l: Lang) => { const b = bookById[id]; return b?.by ? personName(b.by, l) : b?.author ?? ''; };
+
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+export const locFmt = (loc: Loc, l: Lang) => {
+  const ch = l === 'es' ? 'cap.' : 'ch.', bk = l === 'es' ? 'libro' : 'Book';
+  if (loc == null || loc === '') return '';
+  if (typeof loc === 'number') return `${ch} ${loc}`;
+  if (Array.isArray(loc)) return `${bk} ${ROMAN[loc[0]]}, ${ch} ${loc[1]}`;
+  return typeof loc === 'object' ? loc[l] : loc;
+};
+
+export const quote = (s: string, l: Lang) => (l === 'es' ? `«${s}»` : `“${s}”`);
+export const plain = (s: string) => s.replace(/\*\*?(.+?)\*\*?/g, '$1');
+
+export const refUrl = (ref: string, l: Lang) => {
+  const m = ref.match(/^(?:Qur'an|Corán)\s+(\d+):([\d-]+)/);
+  if (m) return `https://quran.com/${m[1]}/${m[2]}`;
+  return `https://www.biblegateway.com/passage/?search=${encodeURIComponent(ref)}&version=${l === 'es' ? 'RVR1960' : 'ESV'}`;
+};
+
+export type Answer = { label: string; text: string; by: string; voice?: boolean; exact?: boolean; book?: string; loc?: Loc; ctx?: string };
+export const answersOf = (q: Question, l: Lang): Answer[] => [
+  ...q[l].answers.map(([label, text]) => ({ label, text, by: q.by || qa.defaultBy })),
+  ...(q.voices ?? []).map(v => ({ label: personName(v.by, l), text: v[l], by: v.by, voice: true, exact: v.exact, book: v.book, loc: v.loc, ctx: v.ctx?.[l] })),
+];
+export const authorsOf = (q: Question) => [...new Set([q.by || qa.defaultBy, ...(q.voices ?? []).map(v => v.by)])];
+export const seeAlso = (q: Question) => [...new Set([...(q.see ?? []), ...qa.questions.filter(o => o.see?.includes(q.id)).map(o => o.id)])].filter(i => i !== q.id);
+
+export const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const hay: Record<Lang, Record<string, string>> = { es: {}, en: {} };
+const haystack = (q: Question, l: Lang) =>
+  (hay[l][q.id] ??= norm([
+    q[l].q, q[l].clarify, q[l].assume, answersOf(q, l).map(a => `${a.text} ${personName(a.by, l)}`),
+    q[l].comebacks?.flat(), q[l].defuse, q[l].refs, groupById[q.g][l],
+    q.read?.map(r => `${bookById[r[0]]?.[l]} ${bookAuthor(r[0], l)}`),
+  ].flat(2).filter(Boolean).join(' ')));
+
+export type Filter = { text?: string; move?: string; heat?: number; by?: string };
+export const search = ({ text = '', move, heat, by }: Filter, l: Lang) => {
+  const n = norm(text.trim()), words = n.split(/\s+/).filter(Boolean);
+  const r = order.filter(q =>
+    (!move || q.moves.includes(move)) && (!heat || q.heat === heat) && (!by || authorsOf(q).includes(by)) &&
+    words.every(w => haystack(q, l).includes(w)));
+  return n ? [...r.filter(q => norm(q[l].q).includes(n)), ...r.filter(q => !norm(q[l].q).includes(n))] : r;
+};
+
+const dayIndex = (d = new Date()) => Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+export const questionOfDay = (d?: Date) => {
+  const n = dayIndex(d), i = ((n * 2654435761) >>> 0) % order.length;
+  return order[i];
+};
