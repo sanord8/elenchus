@@ -52,11 +52,11 @@ Q({ id: 'jesus-is-the-father', g: 'oneness', heat: 2, moves: ['clarify', 'facts'
 Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts'],
   en: {
     q: 'Baptism must be in Jesus\' name only, as in Acts, not the Trinity formula.',
-    clarify: ['If "in the name of Jesus" means His authority, what does Matthew 28:19 command?', 'How did the very first Christians after the apostles baptise?'],
+    clarify: ['If "in the name of Jesus" means His authority, what did Jesus command at the baptism?', 'How did the very first Christians after the apostles baptise?'],
     assume: ['That Acts 2:38 and Matthew 28:19 contradict each other.', 'That the church lost the original formula for centuries.'],
     flow: [
       ['them', 'The apostles baptised in the name of Jesus (Acts 2:38), not "Father, Son and Holy Spirit".'],
-      ['you', 'Matthew 28:19 records Jesus commanding baptism in the one name of the Father, Son and Spirit. "In the name of Jesus" in Acts means by His authority.'],
+      ['you', 'Jesus Himself commanded baptism in the one name of the Father, Son and Spirit. "In the name of Jesus" in Acts means by His authority.'],
       ['them', 'That is an excuse.'],
       ['you', 'It is also what the very first generations did: the Didache, around 100, prescribes baptising "in the name of the Father and of the Son and of the Holy Spirit".'],
       ['land', 'The formula was never lost; the first Christians baptised in the triune name their Lord commanded.']
@@ -64,22 +64,22 @@ Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts']
     answers: [
       ['The texts', 'Matthew 28:19 commands baptism in the name of the Father, the Son and the Holy Spirit. Acts says people were baptised "in the name of Jesus" (Acts 2:38) — the same phrase used for healing and preaching "in His name": it names the authority, not a formula. One command, one practice.'],
       ['The Didache', 'The Didache, a church manual from around AD 100, instructs: "baptize in the name of the Father and of the Son and of the Holy Spirit" (Didache 7). Within one generation of the apostles, the triune formula was the church\'s practice, in the same generation that wrote Acts.'],
-      ['The name', 'God\'s "name" in the Old Testament is not a syllable; it is His revealed identity (Exod 3:14-15). Jesus places Father, Son and Spirit inside the one name in Matthew 28:19. Baptising in Jesus\' name and in the triune name are the same thing: the name is one.']
+      ['The name', 'God\'s "name" in the Old Testament is not a syllable; it is His revealed identity (Exod 3:14-15). Jesus places Father, Son and Spirit inside the one name in the baptism command. Baptising in Jesus\' name and in the triune name are the same thing: the name is one.']
     ],
     comebacks: [
       ['Matthew 28:19 was added later by trinitarians.', 'No manuscript of Matthew lacks the verse, and the Didache (c. 100) already uses the formula. The claim that the verse was altered has no textual support; it is asserted, not evidenced.'],
-      ['There is no trinitarian baptism in Acts.', 'The only baptism narrative with a formula is Matthew 28:19; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation\'s manual shows which reading the apostles\' churches kept.']
+      ['There is no trinitarian baptism in Acts.', 'The only baptism narrative with a formula is Jesus\' own command; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation\'s manual shows which reading the apostles\' churches kept.']
     ],
-    defuse: 'These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus\' name is central. The question is only what He commanded in Matthew 28:19."',
+    defuse: 'These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus\' name is central. The question is only what He commanded."',
     refs: ['Matthew 28:19', 'Acts 2:38', 'Acts 8:16', 'Acts 10:48', 'Romans 6:3-4']
   },
   es: {
     q: 'El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.',
-    clarify: ['Si «en el nombre de Jesús» significa su autoridad, ¿qué manda Mateo 28:19?', '¿Cómo bautizaban los primeros cristianos después de los apóstoles?'],
+    clarify: ['Si «en el nombre de Jesús» significa su autoridad, ¿qué mandó Jesús al bautizar?', '¿Cómo bautizaban los primeros cristianos después de los apóstoles?'],
     assume: ['Que Hechos 2:38 y Mateo 28:19 se contradicen.', 'Que la iglesia perdió la fórmula original durante siglos.'],
     flow: [
       ['them', 'Los apóstoles bautizaban en el nombre de Jesús (Hch 2:38), no «Padre, Hijo y Espíritu Santo».'],
-      ['you', 'Mateo 28:19 recoge el mandato de Jesús de bautizar en el único nombre del Padre, del Hijo y del Espíritu. «En el nombre de Jesús» en Hechos significa con su autoridad.'],
+      ['you', 'Jesús mismo mandó bautizar en el único nombre del Padre, del Hijo y del Espíritu. «En el nombre de Jesús» en Hechos significa con su autoridad.'],
       ['them', 'Eso es una excusa.'],
       ['you', 'Es también lo que hicieron las primeras generaciones: la Didaché, hacia el año 100, manda bautizar «en el nombre del Padre y del Hijo y del Espíritu Santo».'],
       ['land', 'La fórmula nunca se perdió: los primeros cristianos bautizaban en el nombre trino que su Señor mandó.']
@@ -87,13 +87,13 @@ Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts']
     answers: [
       ['Los textos', 'Mateo 28:19 manda bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. Hechos dice que bautizaban «en el nombre de Jesús» (Hch 2:38), la misma expresión que se usa para sanar y predicar «en su nombre»: nombra la autoridad, no una fórmula. Un mandato, una práctica.'],
       ['La Didaché', 'La Didaché, un manual de la iglesia de hacia el año 100, instruye: «bautizad en el nombre del Padre y del Hijo y del Espíritu Santo» (Didaché 7). A una generación de los apóstoles, la fórmula trina era la práctica de la iglesia, en la misma generación que escribió Hechos.'],
-      ['El nombre', 'El «nombre» de Dios en el Antiguo Testamento no es una sílaba; es su identidad revelada (Éx 3:14-15). Jesús coloca al Padre, al Hijo y al Espíritu dentro del único nombre en Mateo 28:19. Bautizar en el nombre de Jesús y en el nombre trino es lo mismo: el nombre es uno.']
+      ['El nombre', 'El «nombre» de Dios en el Antiguo Testamento no es una sílaba; es su identidad revelada (Éx 3:14-15). Jesús coloca al Padre, al Hijo y al Espíritu dentro del único nombre en el mandato del bautismo. Bautizar en el nombre de Jesús y en el nombre trino es lo mismo: el nombre es uno.']
     ],
     comebacks: [
       ['Mateo 28:19 lo añadieron después los trinitarios.', 'Ningún manuscrito de Mateo carece del versículo, y la Didaché (c. 100) ya usa la fórmula. La afirmación de que el versículo fue alterado no tiene apoyo textual; se afirma, no se evidencia.'],
-      ['En Hechos no hay ningún bautismo trinitario.', 'El único relato de bautismo con fórmula es Mateo 28:19; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.']
+      ['En Hechos no hay ningún bautismo trinitario.', 'El único relato de bautismo con fórmula es el mandato del propio Jesús; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.']
     ],
-    defuse: 'Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él en Mateo 28:19».',
+    defuse: 'Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él al bautizar».',
     refs: ['Mateo 28:19', 'Hechos 2:38', 'Hechos 8:16', 'Hechos 10:48', 'Romanos 6:3-4']
   },
   facts: [['The Didache (c. AD 100) prescribes baptism "in the name of the Father and of the Son and of the Holy Spirit".', 'Didache 7']],

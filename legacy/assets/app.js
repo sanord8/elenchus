@@ -157,9 +157,12 @@
       return { label: seen[v.by] > 1 ? n + ' ' + seen[v.by] : n, text: v[S.lang], by: v.by, book: v.book, loc: v.loc, exact: v.exact, ctx: v.ctx ? v.ctx[S.lang] : '', voice: true };
     }));
   }
-  /* related questions: q.see plus every question that points here */
+  /* related questions: q.see plus every question that points here, deduplicated */
   function seeAlso(q) {
-    var ids = (q.see || []).slice(); QS.forEach(function (o) { if ((o.see || []).indexOf(q.id) >= 0 && ids.indexOf(o.id) < 0) ids.push(o.id); });
+    var ids = [], seen = {};
+    (q.see || []).concat(QS.filter(function (o) { return (o.see || []).indexOf(q.id) >= 0; }).map(function (o) { return o.id; })).forEach(function (i) {
+      if (i !== q.id && !seen[i]) { seen[i] = true; ids.push(i); }
+    });
     return ids.length ? '<h2 class="sh">' + esc(t('seeAlso')) + '</h2><ul class="xlinks see">' + ids.map(function (i) { return '<li>' + qLink(byId[i]) + '</li>'; }).join('') + '</ul>' : '';
   }
   function authorsOf(q) { var a = [q.by || QA.defaultBy]; (q.voices || []).forEach(function (v) { if (a.indexOf(v.by) < 0) a.push(v.by); }); return a; }
@@ -372,7 +375,7 @@
       var b = bookById[r[0]], note = S.lang === 'es' ? r[3] : r[2];
       return '<li>' + bookCite(r[0], r[1]) + '<small>' + esc(bookAuthor(b)) + (note ? '. ' + esc(note) : '') + '</small></li>';
     }).join('') + '</ul>';
-    if (d.refs && d.refs.length) margin += '<h2 class="sh">' + esc(t('refs')) + '</h2><div class="refs">' + d.refs.map(function (r) { return '<a href="' + refUrl(r) + '" target="_blank" rel="noopener">' + esc(r) + '</a>'; }).join('') + '</div>';
+    if (d.refs && d.refs.length) margin += '<h2 class="sh">' + esc(t('refs')) + '</h2><div class="refs">' + d.refs.filter(function (r, i) { return d.refs.indexOf(r) === i; }).map(function (r) { return '<a href="' + refUrl(r) + '" target="_blank" rel="noopener">' + esc(r) + '</a>'; }).join('') + '</div>';
 
     return '<article class="page">' +
       '<div class="crumb"><a href="#/q/' + order.filter(function (x) { return x.g === q.g; })[0].id + '">' + esc(gName(q.g)) + '</a>' + heat(q.heat) +

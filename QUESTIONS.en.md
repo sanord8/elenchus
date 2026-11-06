@@ -2920,7 +2920,7 @@ flowchart TD
 - **Example** (Santi). Matthew mentions one angel at the tomb (Matt 28:2); Luke mentions two (Luke 24:4). That is not a contradiction: if there were two, there was one. Matthew does not say "only one". Police know that independent witnesses always differ in detail; identical testimony is suspicious.
 - **Manuscripts** (Santi). Some "contradictions" are between manuscripts, not verses. In John 1:18 the oldest copies read μονογενὴς θεός ("the only God", ESV); most later ones read ὁ μονογενὴς υἱός ("the only begotten Son", KJV). Your Bible prints the difference in a footnote instead of hiding it. Either way the verse says the same: the unique One in the Father's bosom has made Him known.
 - **J. Warner Wallace**, _Cold-Case Christianity_ (paraphrase). As a detective, Wallace learned that reliable witnesses never tell identical stories. Each notices different details. When accounts match word for word, he suspects collusion. The Gospels look like independent eyewitness accounts: different details, the same core.
-- **Bruce M. Metzger** (paraphrase). On John 1:18, Metzger explains how the committee weighed the manuscripts. The oldest copies (P66, P75, Sinaiticus, Vaticanus) read μονογενὴς θεός, "the only God"; most later ones read "the only Son". A majority of the committee preferred μονογενὴς θεός, impressed by the weight of the external evidence and because it best explains how the other reading arose.
+- **Bruce M. Metzger** (paraphrase). Metzger explains how the committee weighed the manuscripts of this verse. The oldest copies (P66, P75, Sinaiticus, Vaticanus) read μονογενὴς θεός, "the only God"; most later ones read "the only Son". A majority of the committee preferred μονογενὴς θεός, impressed by the weight of the external evidence and because it best explains how the other reading arose.
 
 **If they reply…**
 
@@ -2930,7 +2930,7 @@ flowchart TD
 
 **Facts & sources**
 
-- The oldest manuscripts of John 1:18 read μονογενὴς θεός; most later ones read ὁ μονογενὴς υἱός. — _NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)_
+- The oldest manuscripts read μονογενὴς θεός; most later ones read ὁ μονογενὴς υἱός. — _NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)_
 
 **Further reading**
 
@@ -3968,7 +3968,7 @@ flowchart TD
 
 **Scripture & references:** Luke 23:39-43 · Matthew 20:1-16 · Romans 3:23-26 · Ezekiel 18:23 · 2 Peter 3:9
 
-**See also:** I'm a good person. If there is a God, He'll let me in. · I'm a good person. If there is a God, He'll let me in.
+**See also:** I'm a good person. If there is a God, He'll let me in.
 
 ---
 
@@ -5972,7 +5972,7 @@ flowchart TD
 
 **Ask first**
 
-- If "in the name of Jesus" means His authority, what does Matthew 28:19 command?
+- If "in the name of Jesus" means His authority, what did Jesus command at the baptism?
 - How did the very first Christians after the apostles baptise?
 
 **Assumptions they may be making**
@@ -5985,7 +5985,7 @@ flowchart TD
 ```mermaid
 flowchart TD
   N0["They: The apostles baptised in the name of Jesus (Acts 2:38), not 'Father, Son and Holy Spirit'."]
-  N1["You: Matthew 28:19 records Jesus commanding baptism in the one name of the Father, Son and Spirit. 'In the name of Jesus' in Acts means by His authority."]
+  N1["You: Jesus Himself commanded baptism in the one name of the Father, Son and Spirit. 'In the name of Jesus' in Acts means by His authority."]
   N2["They: That is an excuse."]
   N3["You: It is also what the very first generations did: the Didache, around 100, prescribes baptising 'in the name of the Father and of the Son and of the Holy Spirit'."]
   N4(["Landing: The formula was never lost; the first Christians baptised in the triune name their Lord commanded."])
@@ -5999,14 +5999,14 @@ flowchart TD
 
 - **The texts** (Santi). Matthew 28:19 commands baptism in the name of the Father, the Son and the Holy Spirit. Acts says people were baptised "in the name of Jesus" (Acts 2:38) — the same phrase used for healing and preaching "in His name": it names the authority, not a formula. One command, one practice.
 - **The Didache** (Santi). The Didache, a church manual from around AD 100, instructs: "baptize in the name of the Father and of the Son and of the Holy Spirit" (Didache 7). Within one generation of the apostles, the triune formula was the church's practice, in the same generation that wrote Acts.
-- **The name** (Santi). God's "name" in the Old Testament is not a syllable; it is His revealed identity (Exod 3:14-15). Jesus places Father, Son and Spirit inside the one name in Matthew 28:19. Baptising in Jesus' name and in the triune name are the same thing: the name is one.
+- **The name** (Santi). God's "name" in the Old Testament is not a syllable; it is His revealed identity (Exod 3:14-15). Jesus places Father, Son and Spirit inside the one name in the baptism command. Baptising in Jesus' name and in the triune name are the same thing: the name is one.
 
 **If they reply…**
 
 - «Matthew 28:19 was added later by trinitarians.» → No manuscript of Matthew lacks the verse, and the Didache (c. 100) already uses the formula. The claim that the verse was altered has no textual support; it is asserted, not evidenced.
-- «There is no trinitarian baptism in Acts.» → The only baptism narrative with a formula is Matthew 28:19; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation's manual shows which reading the apostles' churches kept.
+- «There is no trinitarian baptism in Acts.» → The only baptism narrative with a formula is Jesus' own command; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation's manual shows which reading the apostles' churches kept.
 
-> **Lower the temperature:** These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus' name is central. The question is only what He commanded in Matthew 28:19."
+> **Lower the temperature:** These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus' name is central. The question is only what He commanded."
 
 **Further reading**
 

@@ -50,7 +50,12 @@ export const refUrl = (ref: string, l: Lang) => {
 export type Answer = { label: string; text: string; by: string; voice?: boolean; exact?: boolean; book?: string; loc?: Loc; ctx?: string };
 export const answersOf = (q: Question, l: Lang): Answer[] => [
   ...q[l].answers.map(([label, text]) => ({ label, text, by: q.by || qa.defaultBy })),
-  ...(q.voices ?? []).map(v => ({ label: personName(v.by, l), text: v[l], by: v.by, voice: true, exact: v.exact, book: v.book, loc: v.loc, ctx: v.ctx?.[l] })),
+  ...(q.voices ?? []).map(v => {
+    // When one author has several voices on a question, number the tabs so they are not identical.
+    const same = (q.voices ?? []).filter(o => o.by === v.by);
+    const label = same.length > 1 ? `${personName(v.by, l)} ${same.indexOf(v) + 1}` : personName(v.by, l);
+    return { label, text: v[l], by: v.by, voice: true, exact: v.exact, book: v.book, loc: v.loc, ctx: v.ctx?.[l] };
+  }),
 ];
 export const authorsOf = (q: Question) => [...new Set([q.by || qa.defaultBy, ...(q.voices ?? []).map(v => v.by)])];
 export const seeAlso = (q: Question) => [...new Set([...(q.see ?? []), ...qa.questions.filter(o => o.see?.includes(q.id)).map(o => o.id)])].filter(i => i !== q.id);

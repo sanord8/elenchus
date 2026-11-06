@@ -127,7 +127,7 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
 
       {!!d.refs?.length && (
         <Section title={t.refs}>
-          <Row>{d.refs.map(r => <ExternalLink key={r} href={refUrl(r, lang) as any} accessibilityHint={t.openRef}><Txt v="link" style={{ fontSize: 15 }}>{r}</Txt></ExternalLink>)}</Row>
+          <Row>{[...new Set(d.refs)].map(r => <ExternalLink key={r} href={refUrl(r, lang) as any} accessibilityHint={t.openRef}><Txt v="link" style={{ fontSize: 15 }}>{r}</Txt></ExternalLink>)}</Row>
         </Section>
       )}
 

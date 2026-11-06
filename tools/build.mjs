@@ -52,6 +52,7 @@ for (const q of QA.questions) {
     if (s === q.id) errs.push(`${where} sees itself`);
     else if (!QA.questions.some(o => o.id === s)) errs.push(`${where} sees unknown question ${s}`);
   }
+  if (new Set(q.see || []).size !== (q.see || []).length) errs.push(`${where} duplicate see link`);
   for (const r of q.read || []) {
     if (!bookIds.has(r[0])) errs.push(`${where} reads unknown book ${r[0]}`);
     if (badLoc(r[1])) errs.push(`${where} read ${r[0]}: bad loc`);

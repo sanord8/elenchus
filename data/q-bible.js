@@ -98,7 +98,7 @@ Q({ id: 'contradictions', g: 'bible', heat: 1, moves: ['burden', 'clarify'],
       ['Example', 'Matthew mentions one angel at the tomb (Matt 28:2); Luke mentions two (Luke 24:4). That is not a contradiction: if there were two, there was one. Matthew does not say "only one". Police know that independent witnesses always differ in detail; identical testimony is suspicious.'],
       ['Manuscripts', 'Some "contradictions" are between manuscripts, not verses. In John 1:18 the oldest copies read μονογενὴς θεός ("the only God", ESV); most later ones read ὁ μονογενὴς υἱός ("the only begotten Son", KJV). Your Bible prints the difference in a footnote instead of hiding it. Either way the verse says the same: the unique One in the Father\'s bosom has made Him known.']
     ],
-    facts: [['The oldest manuscripts of John 1:18 read μονογενὴς θεός; most later ones read ὁ μονογενὴς υἱός.', 'NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)']],
+    facts: [['The oldest manuscripts read μονογενὴς θεός; most later ones read ὁ μονογενὴς υἱός.', 'NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)']],
     refs: ['Matthew 28:2', 'Luke 24:4', 'John 20:12', 'John 1:18']
   },
   es: {
@@ -117,7 +117,7 @@ Q({ id: 'contradictions', g: 'bible', heat: 1, moves: ['burden', 'clarify'],
       ['Ejemplo', 'Mateo menciona un ángel en el sepulcro (Mt 28:2); Lucas, dos (Lc 24:4). No es contradicción: si había dos, había uno. Mateo no dice «solo uno». La policía sabe que los testigos independientes siempre difieren en detalles; un testimonio idéntico es sospechoso.'],
       ['Manuscritos', 'Algunas «contradicciones» son entre manuscritos, no entre versículos. En Juan 1:18 las copias más antiguas leen μονογενὴς θεός («el Dios unigénito», traducciones recientes); la mayoría de las posteriores leen ὁ μονογενὴς υἱός («el unigénito Hijo», RV1960). Tu Biblia lo indica en una nota al pie en vez de ocultarlo. De una forma u otra, el versículo dice lo mismo: el Único que está en el seno del Padre nos lo ha dado a conocer.']
     ],
-    facts: [['Los manuscritos más antiguos de Juan 1:18 leen μονογενὴς θεός; la mayoría de los posteriores, ὁ μονογενὴς υἱός.', 'NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)']],
+    facts: [['Los manuscritos más antiguos leen μονογενὴς θεός; la mayoría de los posteriores, ὁ μονογενὴς υἱός.', 'NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)']],
     refs: ['Mateo 28:2', 'Lucas 24:4', 'Juan 20:12', 'Juan 1:18']
   }
 });

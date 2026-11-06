@@ -2920,7 +2920,7 @@ flowchart TD
 - **Ejemplo** (Santi). Mateo menciona un ángel en el sepulcro (Mt 28:2); Lucas, dos (Lc 24:4). No es contradicción: si había dos, había uno. Mateo no dice «solo uno». La policía sabe que los testigos independientes siempre difieren en detalles; un testimonio idéntico es sospechoso.
 - **Manuscritos** (Santi). Algunas «contradicciones» son entre manuscritos, no entre versículos. En Juan 1:18 las copias más antiguas leen μονογενὴς θεός («el Dios unigénito», traducciones recientes); la mayoría de las posteriores leen ὁ μονογενὴς υἱός («el unigénito Hijo», RV1960). Tu Biblia lo indica en una nota al pie en vez de ocultarlo. De una forma u otra, el versículo dice lo mismo: el Único que está en el seno del Padre nos lo ha dado a conocer.
 - **J. Warner Wallace**, _Cold-Case Christianity_ (paráfrasis). Como detective, Wallace aprendió que los testigos fiables nunca cuentan historias idénticas. Cada uno se fija en detalles distintos. Cuando los relatos coinciden palabra por palabra, sospecha que se han puesto de acuerdo. Los Evangelios parecen relatos de testigos independientes: detalles distintos, el mismo núcleo.
-- **Bruce M. Metzger** (paráfrasis). Sobre Juan 1:18, Metzger explica cómo sopesó el comité los manuscritos. Las copias más antiguas (P66, P75, Sinaítico, Vaticano) leen μονογενὴς θεός, «el Dios unigénito»; la mayoría de las posteriores, «el Hijo unigénito». La mayoría del comité prefirió μονογενὴς θεός, impresionada por el peso de la evidencia externa y porque explica mejor cómo surgió la otra lectura.
+- **Bruce M. Metzger** (paráfrasis). Metzger explica cómo sopesó el comité los manuscritos de este versículo. Las copias más antiguas (P66, P75, Sinaítico, Vaticano) leen μονογενὴς θεός, «el Dios unigénito»; la mayoría de las posteriores, «el Hijo unigénito». La mayoría del comité prefirió μονογενὴς θεός, impresionada por el peso de la evidencia externa y porque explica mejor cómo surgió la otra lectura.
 
 **Si te responde…**
 
@@ -2930,7 +2930,7 @@ flowchart TD
 
 **Datos y fuentes**
 
-- Los manuscritos más antiguos de Juan 1:18 leen μονογενὴς θεός; la mayoría de los posteriores, ὁ μονογενὴς υἱός. — _NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)_
+- Los manuscritos más antiguos leen μονογενὴς θεός; la mayoría de los posteriores, ὁ μονογενὴς υἱός. — _NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)_
 
 **Para leer más**
 
@@ -3968,7 +3968,7 @@ flowchart TD
 
 **Escritura y referencias:** Lucas 23:39-43 · Mateo 20:1-16 · Romanos 3:23-26 · Ezequiel 18:23 · 2 Pedro 3:9
 
-**Ver también:** Soy buena persona. Si hay Dios, me dejará entrar. · Soy buena persona. Si hay Dios, me dejará entrar.
+**Ver también:** Soy buena persona. Si hay Dios, me dejará entrar.
 
 ---
 
@@ -5972,7 +5972,7 @@ flowchart TD
 
 **Pregunta primero**
 
-- Si «en el nombre de Jesús» significa su autoridad, ¿qué manda Mateo 28:19?
+- Si «en el nombre de Jesús» significa su autoridad, ¿qué mandó Jesús al bautizar?
 - ¿Cómo bautizaban los primeros cristianos después de los apóstoles?
 
 **Supuestos que quizá está haciendo**
@@ -5985,7 +5985,7 @@ flowchart TD
 ```mermaid
 flowchart TD
   N0["Él / ella: Los apóstoles bautizaban en el nombre de Jesús (Hch 2:38), no «Padre, Hijo y Espíritu Santo»."]
-  N1["Tú: Mateo 28:19 recoge el mandato de Jesús de bautizar en el único nombre del Padre, del Hijo y del Espíritu. «En el nombre de Jesús» en Hechos significa con su autoridad."]
+  N1["Tú: Jesús mismo mandó bautizar en el único nombre del Padre, del Hijo y del Espíritu. «En el nombre de Jesús» en Hechos significa con su autoridad."]
   N2["Él / ella: Eso es una excusa."]
   N3["Tú: Es también lo que hicieron las primeras generaciones: la Didaché, hacia el año 100, manda bautizar «en el nombre del Padre y del Hijo y del Espíritu Santo»."]
   N4(["Aterrizaje: La fórmula nunca se perdió: los primeros cristianos bautizaban en el nombre trino que su Señor mandó."])
@@ -5999,14 +5999,14 @@ flowchart TD
 
 - **Los textos** (Santi). Mateo 28:19 manda bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. Hechos dice que bautizaban «en el nombre de Jesús» (Hch 2:38), la misma expresión que se usa para sanar y predicar «en su nombre»: nombra la autoridad, no una fórmula. Un mandato, una práctica.
 - **La Didaché** (Santi). La Didaché, un manual de la iglesia de hacia el año 100, instruye: «bautizad en el nombre del Padre y del Hijo y del Espíritu Santo» (Didaché 7). A una generación de los apóstoles, la fórmula trina era la práctica de la iglesia, en la misma generación que escribió Hechos.
-- **El nombre** (Santi). El «nombre» de Dios en el Antiguo Testamento no es una sílaba; es su identidad revelada (Éx 3:14-15). Jesús coloca al Padre, al Hijo y al Espíritu dentro del único nombre en Mateo 28:19. Bautizar en el nombre de Jesús y en el nombre trino es lo mismo: el nombre es uno.
+- **El nombre** (Santi). El «nombre» de Dios en el Antiguo Testamento no es una sílaba; es su identidad revelada (Éx 3:14-15). Jesús coloca al Padre, al Hijo y al Espíritu dentro del único nombre en el mandato del bautismo. Bautizar en el nombre de Jesús y en el nombre trino es lo mismo: el nombre es uno.
 
 **Si te responde…**
 
 - «Mateo 28:19 lo añadieron después los trinitarios.» → Ningún manuscrito de Mateo carece del versículo, y la Didaché (c. 100) ya usa la fórmula. La afirmación de que el versículo fue alterado no tiene apoyo textual; se afirma, no se evidencia.
-- «En Hechos no hay ningún bautismo trinitario.» → El único relato de bautismo con fórmula es Mateo 28:19; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.
+- «En Hechos no hay ningún bautismo trinitario.» → El único relato de bautismo con fórmula es el mandato del propio Jesús; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.
 
-> **Baja la temperatura:** Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él en Mateo 28:19».
+> **Baja la temperatura:** Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él al bautizar».
 
 **Para leer más**
 
