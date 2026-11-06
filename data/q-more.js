@@ -56,6 +56,7 @@ Q({ id: 'crutch', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify', 'facts'],
       ['Mirror', 'Freud said belief in God is wish-fulfilment. But unbelief can be too. Nagel admitted he hopes there is no God. Aldous Huxley wrote that "the philosophy of meaninglessness" liberated him from a morality that "interfered with our sexual freedom". If motives disprove beliefs, they disprove atheism as well. They disprove neither.'],
       ['Not a wish', 'A God invented to comfort us would not be holy, would not judge, and would not demand that we die to ourselves. The God of the Bible is often the opposite of what people wish for. And a crutch is not an insult if your leg is broken (Mark 2:17).']
     ],
+    facts: [['Freud called religious ideas "illusions, fulfilments of the oldest, strongest and most urgent wishes of mankind".', 'S. Freud, The Future of an Illusion (1927), ch. 6']],
     refs: ['Mark 2:17', 'Romans 1:18', 'John 3:19-20']
   },
   es: {
@@ -73,6 +74,7 @@ Q({ id: 'crutch', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify', 'facts'],
       ['Espejo', 'Freud dijo que creer en Dios es un deseo cumplido. Pero la incredulidad también puede serlo. Nagel admitió que espera que no haya Dios. Aldous Huxley escribió que «la filosofía de la falta de sentido» le liberó de una moral que «interfería con nuestra libertad sexual». Si los motivos refutan creencias, también refutan el ateísmo. No refutan ninguna.'],
       ['No es un deseo', 'Un Dios inventado para consolarnos no sería santo, no juzgaría y no exigiría morir a uno mismo. El Dios de la Biblia es a menudo lo contrario de lo que la gente desea. Y una muleta no es un insulto si tienes la pierna rota (Mc 2:17).']
     ],
+    facts: [['Freud llamó a las ideas religiosas «ilusiones, cumplimientos de los deseos más antiguos, más fuertes y más apremiantes de la humanidad».', 'S. Freud, El porvenir de una ilusión (1927), cap. 6']],
     refs: ['Marcos 2:17', 'Romanos 1:18', 'Juan 3:19-20']
   }
 });
@@ -130,6 +132,7 @@ Q({ id: 'universe-from-nothing', g: 'skeptic', heat: 1, moves: ['clarify', 'suic
       ['Clarify', 'Hawking wrote: "Because there is a law such as gravity, the universe can and will create itself from nothing." But a law of gravity is not nothing. And for the universe to "create itself" it would have to exist before it existed. Nothing has no properties, no laws, no potential. From nothing, nothing comes.'],
       ['Laws', 'Laws describe what happens; they do not make anything happen. The law of addition has never put a coin in my pocket. As John Lennox puts it, nonsense remains nonsense even when talked by world-famous scientists. Philosopher of physics David Albert made a similar point about Lawrence Krauss\'s book.']
     ],
+    facts: [['A universe that is, on average, expanding has a past boundary: it cannot be past-eternal.', 'A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)'], ['Hawking\'s phrase comes from The Grand Design, ch. 8.', 'S. Hawking & L. Mlodinow, The Grand Design (2010)']],
     refs: ['Genesis 1:1', 'Hebrews 11:3', 'Colossians 1:16-17']
   },
   es: {
@@ -147,6 +150,7 @@ Q({ id: 'universe-from-nothing', g: 'skeptic', heat: 1, moves: ['clarify', 'suic
       ['Aclarar', 'Hawking escribió: «Porque existe una ley como la gravedad, el universo puede crearse y se creará a sí mismo de la nada». Pero una ley de la gravedad no es la nada. Y para «crearse a sí mismo» el universo tendría que existir antes de existir. La nada no tiene propiedades, ni leyes, ni potencial. De la nada, nada sale.'],
       ['Leyes', 'Las leyes describen lo que ocurre; no hacen que nada ocurra. La ley de la suma nunca me ha puesto una moneda en el bolsillo. Como dice John Lennox, un sinsentido sigue siéndolo aunque lo digan científicos famosos. El filósofo de la física David Albert dijo algo parecido sobre el libro de Lawrence Krauss.']
     ],
+    facts: [['Un universo que, en promedio, se expande tiene un límite en el pasado: no puede ser eterno.', 'A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)'], ['La frase de Hawking procede de El gran diseño, cap. 8.', 'S. Hawking y L. Mlodinow, El gran diseño (2010)']],
     refs: ['Génesis 1:1', 'Hebreos 11:3', 'Colosenses 1:16-17']
   }
 });
@@ -168,6 +172,7 @@ Q({ id: 'morality-evolution', g: 'skeptic', heat: 1, moves: ['ground', 'roof', '
       ['Roof', 'If morality is only what helped our ancestors survive, then cruelty that helps survival would be good. Nobody believes that. Richard Dawkins himself wrote that a universe without God has "no evil and no good, nothing but blind, pitiless indifference". Nietzsche saw it too: give up the faith and you lose the right to its morality.'],
       ['Reason too', 'The same logic undercuts reason. Darwin felt the "horrid doubt" whether a mind evolved from animals can be trusted. Patricia Churchland: the brain is for "feeding, fleeing, fighting, and reproducing... Truth, whatever that is, definitely takes the hindmost." If so, why trust the theory of naturalism, which that brain produced? (Plantinga)']
     ],
+    facts: [['Two leading evolutionists argue that morality is an illusion put in us by our genes.', 'M. Ruse & E. O. Wilson, "The Evolution of Ethics", New Scientist (1985)']],
     refs: ['Romans 2:14-15', 'Genesis 1:27']
   },
   es: {
@@ -186,6 +191,7 @@ Q({ id: 'morality-evolution', g: 'skeptic', heat: 1, moves: ['ground', 'roof', '
       ['Techo', 'Si la moral es solo lo que ayudó a sobrevivir a nuestros antepasados, la crueldad que ayudara a sobrevivir sería buena. Nadie lo cree. El propio Richard Dawkins escribió que un universo sin Dios no tiene «ni mal, ni bien, nada más que una indiferencia ciega y despiadada». Nietzsche también lo vio: abandona la fe y pierdes el derecho a su moral.'],
       ['También la razón', 'La misma lógica socava la razón. Darwin sentía la «horrible duda» de si una mente evolucionada a partir de animales es fiable. Patricia Churchland: el cerebro sirve para «alimentarse, huir, luchar y reproducirse... La verdad, sea lo que sea, queda decididamente en último lugar». Si es así, ¿por qué fiarse de la teoría naturalista que ese cerebro produjo? (Plantinga)']
     ],
+    facts: [['Dos evolucionistas destacados sostienen que la moral es una ilusión que nos metieron los genes.', 'M. Ruse y E. O. Wilson, «The Evolution of Ethics», New Scientist (1985)']],
     refs: ['Romanos 2:14-15', 'Génesis 1:27']
   }
 });

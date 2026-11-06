@@ -121,7 +121,7 @@ CO({ id: 'vatican-2', kind: 'council', year: 1962, end: 1965, place: 'Rome', tra
     tension: ['Los católicos tradicionalistas sostienen que rompe con Florencia; la mayoría lo lee como desarrollo.', 'Los evangélicos celebran el lugar dado a la Escritura, pero señalan que Trento no se revocó.'] },
   qs: ['never-heard', 'all-religions-same', 'sola-scriptura'] });
 
-CO({ id: 'yavneh', kind: 'event', year: 70, end: 100, place: 'Yavneh (Jamnia)', trad: 'judaism', accepted: ['judaism'], src: 'Mishnah, Yadayim 3:5',
+CO({ id: 'yavneh', kind: 'event', year: 70, end: 100, place: 'Yavneh (Jamnia)', trad: 'judaism', accepted: ['jewish-orthodox', 'jewish-conservative', 'jewish-reform'], src: 'Mishnah, Yadayim 3:5',
   en: { name: 'The rabbis at Yavneh', sum: 'After the Temple fell (AD 70), Yohanan ben Zakkai and the sages rebuild Jewish life around Torah, prayer and the rabbis.',
     decided: ['Rabbinic leadership replaces the Temple priesthood; discussions on books such as the Song of Songs and Ecclesiastes.'],
     tension: ['The "Council of Jamnia" that closed the Hebrew canon is a 19th-century theory most scholars now doubt.'] },
@@ -130,16 +130,16 @@ CO({ id: 'yavneh', kind: 'event', year: 70, end: 100, place: 'Yavneh (Jamnia)', 
     tension: ['El «Concilio de Jamnia» que habría cerrado el canon hebreo es una teoría del siglo XIX que hoy la mayoría de los especialistas pone en duda.'] },
   qs: ['church-gave-bible', 'constantine-canon'] });
 
-CO({ id: 'saqifa', kind: 'event', year: 632, place: 'Medina', trad: 'islam', accepted: ['islam'], src: 'al-Tabari, History',
+CO({ id: 'saqifa', kind: 'event', year: 632, place: 'Medina', trad: 'islam', accepted: ['sunni', 'shia'], src: 'al-Tabari, History',
   en: { name: 'Saqifa and the succession', sum: 'On Muhammad\'s death, leaders in Medina choose Abu Bakr as the first caliph.',
-    decided: ['Abu Bakr becomes caliph; the community is led by elected successors.'],
+    decided: ['The leaders gathered at the Saqifa give allegiance to Abu Bakr as successor (caliph).'],
     tension: ['Shia Muslims hold that Muhammad had designated Ali at Ghadir Khumm; this is the root of the Sunni-Shia division.'] },
   es: { name: 'Saqifa y la sucesión', sum: 'A la muerte de Mahoma, los líderes de Medina eligen a Abu Bakr como primer califa.',
-    decided: ['Abu Bakr es califa; la comunidad la dirigen sucesores elegidos.'],
+    decided: ['Los líderes reunidos en la Saqifa dan su lealtad a Abu Bakr como sucesor (califa).'],
     tension: ['Los chiíes sostienen que Mahoma había designado a Alí en Gadir Jum; es la raíz de la división entre suníes y chiíes.'] },
   qs: [] });
 
-CO({ id: 'mihna', kind: 'event', year: 833, end: 848, place: 'Baghdad', trad: 'islam', accepted: [], src: 'al-Tabari, History',
+CO({ id: 'mihna', kind: 'event', year: 833, end: 848, place: 'Baghdad', trad: 'islam', accepted: ['sunni'], src: 'al-Tabari, History',
   en: { name: 'The Mihna', sum: 'Caliph al-Ma\'mun requires scholars to profess that the Qur\'an is created; Ahmad ibn Hanbal refuses and is flogged.',
     decided: ['The policy is abandoned under al-Mutawakkil; Sunni orthodoxy holds that the Qur\'an is the uncreated speech of God.'],
     tension: ['If God\'s speech is eternal alongside him, how is that different from the Christian Word (John 1:1)? A fruitful question in conversation.'] },
@@ -174,3 +174,94 @@ CO({ id: 'buddhist-3', kind: 'council', year: -250, place: 'Pataliputra', trad: 
     decided: ['El Kathavatthu refuta las opiniones disidentes; se envían misiones al extranjero, entre ellas a Sri Lanka.'],
     tension: ['Solo lo recogen fuentes theravada; otras escuelas no lo registran.'] },
   qs: [] });
+
+/* Defining events (wave 9) */
+CO({ id: 'carthage-canon', kind: 'synod', year: 397, place: 'Carthage', trad: 'christianity', accepted: ['catholic', 'orthodox', 'protestant'], src: 'Council of Carthage (397), list of canonical books',
+  en: { name: 'The canon listed at Carthage', sum: 'An African synod lists the books read in the churches, matching today\'s 27 New Testament books.',
+    decided: ['The 27 books of the New Testament are listed as the canon read in church; the list confirms practice rather than creating it.'],
+    tension: ['It was a regional synod, not an ecumenical council, and Athanasius had listed the same 27 in 367; some regions kept using a few books longer.'] },
+  es: { name: 'El canon enumerado en Cartago', sum: 'Un sínodo africano enumera los libros leídos en las iglesias, coincidiendo con los 27 libros actuales del Nuevo Testamento.',
+    decided: ['Se enumeran los 27 libros del Nuevo Testamento como canon leído en la iglesia; la lista confirma una práctica, no la crea.'],
+    tension: ['Fue un sínodo regional, no un concilio ecuménico, y Atanasio ya había enumerado los mismos 27 en el 367; algunas regiones siguieron usando unos pocos libros durante más tiempo.'] },
+  qs: ['church-gave-bible', 'constantine-canon'] });
+
+CO({ id: 'schism-1054', kind: 'event', year: 1054, place: 'Constantinople and Rome', trad: 'christianity', accepted: ['catholic', 'orthodox'], src: 'Bull of excommunication (16 July 1054); synodal response of Constantinople',
+  en: { name: 'The Great Schism', sum: 'Rome and Constantinople excommunicate each other; the breach has never fully healed.',
+    decided: ['Papal legates excommunicate Patriarch Michael Cerularius; he and his synod answer in kind.'],
+    tension: ['The break grew over centuries (filioque, papal authority, rites); 1054 was one moment in it. The excommunications were lifted by Paul VI and Athenagoras in 1965, but communion remains broken.'] },
+  es: { name: 'El Gran Cisma', sum: 'Roma y Constantinopla se excomulgan mutuamente; la ruptura nunca se ha cerrado del todo.',
+    decided: ['Los legados papales excomulgan al patriarca Miguel Cerulario; él y su sínodo responden del mismo modo.'],
+    tension: ['La ruptura creció durante siglos (filioque, autoridad papal, ritos); 1054 fue un momento dentro de ella. Las excomuniones las levantaron Pablo VI y Atenágoras en 1965, pero la comunión sigue rota.'] },
+  qs: ['peter-rock'] });
+
+CO({ id: 'reformation-1517', kind: 'event', year: 1517, place: 'Wittenberg', trad: 'christianity', accepted: ['catholic', 'protestant', 'lutheran', 'reformed', 'anglican', 'baptist', 'pentecostal'], src: 'Luther, Ninety-Five Theses (31 October 1517)',
+  en: { name: 'The Reformation', sum: 'Luther protests the sale of indulgences; within years the western church splits.',
+    decided: ['Luther publishes ninety-five theses against indulgences; the protest grows into the Protestant Reformation, and communion with Rome is broken.'],
+    tension: ['Catholics see a rupture of the one church; Protestants see a recovery of the gospel. Both recognise the abuses the theses protested.'] },
+  es: { name: 'La Reforma', sum: 'Lutero protesta contra la venta de indulgencias; en pocos años la iglesia occidental se divide.',
+    decided: ['Lutero publica noventa y cinco tesis contra las indulgencias; la protesta crece hasta la Reforma protestante y la ruptura de la comunión con Roma.'],
+    tension: ['Los católicos ven la ruptura de la única iglesia; los protestantes, la recuperación del evangelio. Ambos reconocen los abusos contra los que protestaban las tesis.'] },
+  qs: ['sola-scriptura', 'church-money'] });
+
+CO({ id: 'khalsa', kind: 'event', year: 1699, place: 'Anandpur', trad: 'sikhism', accepted: ['sikhism'], src: 'Sikh Rehat Maryada; tradition of the Vaisakhi of 1699',
+  en: { name: 'The founding of the Khalsa', sum: 'At Vaisakhi, Guru Gobind Singh initiates the Khalsa, the community of committed Sikhs.',
+    decided: ['The Khalsa is initiated with amrit (initiation water), the five Ks, and the names Singh and Kaur; the community gains its lasting form.'],
+    tension: ['Sikhs see the completion of the Gurus\' work; historians debate how quickly the five Ks were fixed as they are kept today.'] },
+  es: { name: 'La fundación del Khalsa', sum: 'En Vaisakhi, el gurú Gobind Singh inicia el Khalsa, la comunidad de sijs comprometidos.',
+    decided: ['El Khalsa se inicia con el amrit (agua de iniciación), las cinco K y los nombres Singh y Kaur; la comunidad recibe su forma duradera.'],
+    tension: ['Los sijs ven la culminación de la obra de los gurús; los historiadores debaten con qué rapidez se fijaron las cinco K tal como se guardan hoy.'] },
+  qs: [] });
+
+CO({ id: 'guru-granth', kind: 'event', year: 1708, place: 'Nanded', trad: 'sikhism', accepted: ['sikhism'], src: 'Sikh tradition (Nanded, 1708)',
+  en: { name: 'The Guru Granth Sahib as eternal Guru', sum: 'Before his death, Guru Gobind Singh ends the line of human Gurus and directs Sikhs to the scripture.',
+    decided: ['The line of ten human Gurus ends; the Guru Granth Sahib is the living Guru for all Sikhs.'],
+    tension: ['Sikhs revere the book as Guru, not merely as a scripture; whether the Granth was formally enthroned in 1708 or in the following decades is discussed among historians.'] },
+  es: { name: 'El Guru Granth Sahib como gurú eterno', sum: 'Antes de morir, el gurú Gobind Singh cierra la línea de gurús humanos y remite a los sijs a la Escritura.',
+    decided: ['Termina la línea de los diez gurús humanos; el Guru Granth Sahib es el gurú vivo de todos los sijs.'],
+    tension: ['Los sijs veneran el libro como Gurú, no solo como una escritura; si el Granth se entronizó formalmente en 1708 o en las décadas siguientes es objeto de discusión entre historiadores.'] },
+  qs: [] });
+
+CO({ id: 'bab-declaration', kind: 'event', year: 1844, place: 'Shiraz', trad: 'bahai', accepted: ['bahai'], src: "Nabíl-i-A'zam, The Dawn-Breakers (1932)",
+  en: { name: 'The declaration of the Báb', sum: 'On 23 May 1844, the Báb tells his first disciple that he is the Gate to the one whom God will make manifest.',
+    decided: ['The Báb announces his mission, beginning the Bábí movement; he is the forerunner of Bahá\'u\'lláh in Bahá\'í faith.'],
+    tension: ['Twelver Shia Islam, the faith of his birth, rejected his claims; the Báb was executed in 1850, and his movement was persecuted.'] },
+  es: { name: 'La declaración del Báb', sum: 'El 23 de mayo de 1844, el Báb dice a su primer discípulo que es la Puerta hacia aquel a quien Dios hará manifiesto.',
+    decided: ['El Báb anuncia su misión y comienza el movimiento babí; en la fe bahá\'í es el precursor de Bahá\'u\'lláh.'],
+    tension: ['El islam chií duodecimano, la fe en la que nació, rechazó sus afirmaciones; el Báb fue ejecutado en 1850 y su movimiento, perseguido.'] },
+  qs: [] });
+
+CO({ id: 'ridvan', kind: 'event', year: 1863, place: 'Baghdad (Garden of Ridván)', trad: 'bahai', accepted: ['bahai'], src: "Nabíl-i-A'zam, The Dawn-Breakers (1932)",
+  en: { name: 'Ridván: the declaration of Bahá\'u\'lláh', sum: 'In the Garden of Ridván, Bahá\'u\'lláh declares that he is the one promised by the Báb; the Bahá\'í Faith begins.',
+    decided: ['Bahá\'u\'lláh declares his station to his followers before leaving Baghdad; the twelve days are the holiest festival of the Bahá\'í year.'],
+    tension: ['Where the faith began, Bahá\'ís have faced persecution as apostates from Islam; Bahá\'ís hold that each revelation is fulfilled and renewed by the next.'] },
+  es: { name: 'Ridván: la declaración de Bahá\'u\'lláh', sum: 'En el jardín de Ridván, Bahá\'u\'lláh declara que él es el prometido por el Báb; comienza la fe bahá\'í.',
+    decided: ['Bahá\'u\'lláh declara su condición a sus seguidores antes de dejar Bagdad; los doce días son la fiesta más santa del año bahá\'í.'],
+    tension: ['Donde nació la fe, los bahá\'ís han sufrido persecución como apóstatas del islam; los bahá\'ís sostienen que cada revelación se cumple y se renueva en la siguiente.'] },
+  qs: [] });
+
+CO({ id: 'shankara', kind: 'event', year: 800, place: 'India', trad: 'hinduism', accepted: ['hinduism'], src: 'Shankara, Brahma Sutra Bhashya',
+  en: { name: 'Shankara and Advaita Vedanta', sum: 'The philosopher Shankara (c. 788–820) consolidates the teaching that Brahman alone is ultimately real.',
+    decided: ['Shankara teaches Advaita (non-dualism): Brahman is the sole reality, and the self is not ultimately separate from it; he writes commentaries on the Upanishads, the Gita and the Brahma Sutras.'],
+    tension: ['Other schools — Ramanuja\'s qualified non-dualism, Madhva\'s dualism, the bhakti movements — reject or modify Advaita; modern Hindu revivalism popularised Shankara in the West, but Hinduism has no single council or creed.'] },
+  es: { name: 'Shankara y el Advaita Vedanta', sum: 'El filósofo Shankara (c. 788-820) consolida la enseñanza de que solo Brahman es en último término real.',
+    decided: ['Shankara enseña el Advaita (no dualidad): Brahman es la única realidad, y el yo no está en último término separado de él; escribe comentarios a los Upanishads, el Gita y los Brahma Sutras.'],
+    tension: ['Otras escuelas —el no dualismo cualificado de Ramanuya, el dualismo de Madhva, los movimientos bhakti— rechazan o matizan el Advaita; el renacimiento hindú moderno popularizó a Shankara en Occidente, pero el hinduismo no tiene un único concilio ni credo.'] },
+  qs: [] });
+
+CO({ id: 'first-vision', kind: 'event', year: 1820, place: 'Palmyra, New York', trad: 'lds', accepted: ['lds'], src: 'Joseph Smith—History 1:15-20',
+  en: { name: 'The First Vision', sum: 'Joseph Smith, a fourteen-year-old, prays about which church to join; God the Father and Jesus Christ appear to him.',
+    decided: ['The Father and the Son appear to Joseph Smith and tell him to join none of the churches; it is the founding event of the Latter-day Saint restoration.'],
+    tension: ['Latter-day Saints see the restoration of the true church; others note that the surviving accounts differ in details and were written down years later, the canonical one in 1838.'] },
+  es: { name: 'La Primera Visión', sum: 'Joseph Smith, con catorce años, ora sobre a qué iglesia unirse; Dios Padre y Jesucristo se le aparecen.',
+    decided: ['El Padre y el Hijo se aparecen a Joseph Smith y le dicen que no se una a ninguna iglesia; es el acontecimiento fundacional de la restauración de los Santos de los Últimos Días.'],
+    tension: ['Los Santos de los Últimos Días ven la restauración de la iglesia verdadera; otros señalan que los relatos conservados difieren en detalles y se escribieron años después, el canónico en 1838.'] },
+  qs: ['lds-great-apostasy'] });
+
+CO({ id: 'watchtower-1879', kind: 'event', year: 1879, place: 'Pittsburgh', trad: 'jw', accepted: ['jw'], src: "Zion's Watch Tower (July 1879); The Watchtower (1931)",
+  en: { name: 'The Watch Tower begins', sum: 'Charles Taze Russell begins publishing Zion\'s Watch Tower; the movement takes the name Jehovah\'s Witnesses in 1931.',
+    decided: ['Russell\'s magazine gathers a movement of Bible Students; in 1931 they adopt the name Jehovah\'s Witnesses.'],
+    tension: ['Critics point to changed teachings and unfulfilled date expectations (1914, 1925); Witnesses speak of progressive light: understanding that grows over time.'] },
+  es: { name: 'Comienza la Watch Tower', sum: 'Charles Taze Russell empieza a publicar Zion\'s Watch Tower; el movimiento adopta el nombre de testigos de Jehová en 1931.',
+    decided: ['La revista de Russell reúne un movimiento de Estudiantes de la Biblia; en 1931 adoptan el nombre de testigos de Jehová.'],
+    tension: ['Los críticos señalan enseñanzas cambiadas y expectativas de fechas no cumplidas (1914, 1925); los testigos hablan de luz progresiva: un entendimiento que crece con el tiempo.'] },
+  qs: ['jw-governing-body'] });

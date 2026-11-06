@@ -111,7 +111,19 @@ QA.thinkers = [
   { id: 'lascasas', name: 'Bartolomé de las Casas', years: 'c. 1484–1566',
     en: { role: 'Dominican friar, "Protector of the Indians"', idea: 'A former colonist who freed his own labourers after reading Ecclesiasticus 34 and spent fifty years denouncing the conquest\'s cruelty, in the name of Christ, before the Spanish court.', use: 'For "Christianity was imposed by colonisers": the fiercest critics of colonial abuse were Christians arguing from the Gospel.' },
     es: { role: 'Fraile dominico, «Protector de los indios»', idea: 'Antiguo encomendero que liberó a sus indios tras leer Eclesiástico 34 y pasó cincuenta años denunciando ante la corte española la crueldad de la conquista, en nombre de Cristo.', use: 'Para «el cristianismo lo impusieron los colonizadores»: los críticos más duros del abuso colonial fueron cristianos que argumentaban desde el Evangelio.' },
-    books: ['Brevísima relación de la destrucción de las Indias (1552)'], args: [], qs: ['christianity-western', 'bible-slavery'] }
+    books: ['Brevísima relación de la destrucción de las Indias (1552)'], args: [], qs: ['christianity-western', 'bible-slavery'] },
+  { id: 'boyarin', name: 'Daniel Boyarin', years: '1946–',
+    en: { role: 'Talmudic scholar, UC Berkeley', idea: 'The idea of a divine Messiah was already present in Jewish tradition before Jesus; the Gospels are a Jewish movement from the start.', use: 'In conversation with Jewish friends who say no Jew could believe in a divine Messiah.', note: 'Boyarin writes as a Jew, not as a Christian.' },
+    es: { role: 'Erudito talmúdico, UC Berkeley', idea: 'La idea de un Mesías divino ya estaba presente en la tradición judía antes de Jesús; los Evangelios son un movimiento judío desde el principio.', use: 'En conversación con amigos judíos que dicen que ningún judío podía creer en un Mesías divino.', note: 'Boyarin escribe como judío, no como cristiano.' },
+    books: ['The Jewish Gospels (2012)'], args: [], qs: ['messiah-not-come'] },
+  { id: 'marias', name: 'Julián Marías', years: '1914–2005',
+    en: { role: 'Philosopher, disciple of Ortega', idea: 'The Christian perspective shaped the West\'s idea of the person: each human being is unique, unrepeatable and loved. Secularised Europe keeps the fruit while cutting the root.', use: 'For "human dignity needs no God": the dignity has a history, and it is Christian.' },
+    es: { role: 'Filósofo, discípulo de Ortega', idea: 'La perspectiva cristiana modeló la idea occidental de persona: cada ser humano es único, irrepetible y amado. La Europa secularizada guarda el fruto mientras corta la raíz.', use: 'Para «la dignidad humana no necesita a Dios»: la dignidad tiene una historia, y es cristiana.' },
+    books: ['La perspectiva cristiana (1999)'], args: [], qs: ['just-animals', 'bible-slavery'] },
+  { id: 'vives', name: 'Juan Luis Vives', years: '1493–1540',
+    en: { role: 'Humanist, tutor to the future Philip II', idea: 'One of Europe\'s great humanists wrote a five-book defence of the Christian faith, arguing that Christianity satisfies both the mind and the affections. Learning and faith were never enemies in him.', use: 'With Spanish-speaking friends who think faith and intellect are opposites.' },
+    es: { role: 'Humanista, preceptor del futuro Felipe II', idea: 'Uno de los grandes humanistas de Europa escribió una defensa de la fe cristiana en cinco libros, sosteniendo que el cristianismo satisface tanto la mente como los afectos. En él, saber y fe nunca fueron enemigos.', use: 'Con amigos hispanohablantes que creen que fe e intelecto son opuestos.' },
+    books: ['De veritate fidei christianae (1543)'], args: [], qs: ['religion-anti-intellectual', 'faith-no-evidence'] }
 ];
 
 /* Argument maps. Grid: r = row, c = column (0 = main line, 1 = objections). k = premise|conclusion|objection|reply|fact */
@@ -212,7 +224,54 @@ QA.args = [
       { id: 'c1', k: 'conclusion', r: 4, c: 0, en: 'Therefore naturalism combined with evolution defeats itself. Theism, where mind comes first, does not.', es: 'Por tanto, el naturalismo unido a la evolución se refuta a sí mismo. El teísmo, donde la mente es lo primero, no.' }
     ],
     edges: [['p1', 'p2', 'and'], ['p2', 'p3', 'so'], ['p3', 'c1', 'therefore'], ['p1', 'o1', 'objection'], ['o1', 'r1', 'reply']],
-    qs: ['morality-evolution', 'science-only'] }
+    qs: ['morality-evolution', 'science-only'] },
+
+  { id: 'wager', thinker: 'pascal',
+    en: { name: 'Pascal\'s wager', sum: 'You cannot avoid betting on God\'s existence. The stakes of one side are infinite, the costs finite. Reason says: bet on God.' },
+    es: { name: 'La apuesta de Pascal', sum: 'No puedes evitar apostar sobre la existencia de Dios. Lo que arriesga un lado es infinito y lo que cuesta es finito. La razón dice: apuesta por Dios.' },
+    nodes: [
+      { id: 'p1', k: 'premise', r: 0, c: 0, en: 'You must bet: you cannot avoid choosing whether to live as if God exists.', es: 'Tienes que apostar: no puedes evitar elegir si vives como si Dios existiera.' },
+      { id: 'o1', k: 'objection', r: 0, c: 1, en: 'You cannot force yourself to believe.', es: 'No puedes obligarte a creer.' },
+      { id: 'r1', k: 'reply', r: 1, c: 1, en: 'Pascal: act as if — take the holy water, live as believers do — and belief will follow. The wager is a start, not the end.', es: 'Pascal: actúa como si creyeras —toma el agua bendita, vive como viven los creyentes— y la fe vendrá. La apuesta es un comienzo, no el final.' },
+      { id: 'p2', k: 'premise', r: 2, c: 0, en: 'If God exists and you bet on Him, the gain is infinite; if not, you lose only finite pleasures.', es: 'Si Dios existe y apuestas por Él, la ganancia es infinita; si no, solo pierdes placeres finitos.' },
+      { id: 'p3', k: 'premise', r: 3, c: 0, en: 'If God does not exist and you bet on Him, you lose little; if He exists and you bet against Him, you lose everything.', es: 'Si Dios no existe y apuestas por Él, pierdes poco; si existe y apuestas contra Él, lo pierdes todo.' },
+      { id: 'c1', k: 'conclusion', r: 4, c: 0, en: 'It is rational to bet on God.', es: 'Es racional apostar por Dios.' },
+      { id: 'o2', k: 'objection', r: 4, c: 1, en: 'Believing for profit is dishonest.', es: 'Creer por interés es deshonesto.' },
+      { id: 'r2', k: 'reply', r: 5, c: 1, en: 'Pascal addresses those not yet convinced; faith itself grows from practice and grace, not from a bet.', es: 'Pascal se dirige a los aún no convencidos; la fe misma crece por la práctica y la gracia, no por una apuesta.' }
+    ],
+    edges: [['p1', 'p2', 'and'], ['p2', 'p3', 'and'], ['p3', 'c1', 'therefore'], ['p1', 'o1', 'objection'], ['o1', 'r1', 'reply'], ['c1', 'o2', 'objection'], ['o2', 'r2', 'reply']],
+    qs: ['faith-no-evidence', 'born-christian'] },
+
+  { id: 'desire', thinker: 'lewis',
+    en: { name: 'The argument from desire', sum: 'Every natural desire has something that satisfies it. There is a desire nothing on earth satisfies. So we were probably made for another world.' },
+    es: { name: 'El argumento del deseo', sum: 'Todo deseo natural tiene algo que lo satisface. Hay un deseo que nada en la tierra satisface. Luego probablemente fuimos hechos para otro mundo.' },
+    nodes: [
+      { id: 'p1', k: 'premise', r: 0, c: 0, en: 'Every natural desire has something that satisfies it: hunger, food; thirst, water.', es: 'Todo deseo natural tiene algo que lo satisface: el hambre, el alimento; la sed, el agua.' },
+      { id: 'o1', k: 'objection', r: 0, c: 1, en: 'Wishful thinking proves nothing.', es: 'Soñar con algo no prueba nada.' },
+      { id: 'r1', k: 'reply', r: 1, c: 1, en: 'A desire does not prove its object, but a universal natural desire is evidence that the object exists — as hunger argues for food.', es: 'Un deseo no prueba su objeto, pero un deseo natural y universal es evidencia de que el objeto existe, como el hambre argumenta a favor del alimento.' },
+      { id: 'p2', k: 'premise', r: 2, c: 0, en: 'There is a desire nothing in this world satisfies: the longing for perfect, lasting joy.', es: 'Hay un deseo que nada en este mundo satisface: el anhelo de una alegría perfecta y duradera.' },
+      { id: 'c1', k: 'conclusion', r: 3, c: 0, en: 'The most probable explanation: we were made for another world.', es: 'La explicación más probable: fuimos hechos para otro mundo.' },
+      { id: 'o2', k: 'objection', r: 3, c: 1, en: 'The desire is just unsatisfied this-worldly wants.', es: 'El deseo no es más que apetitos de este mundo insatisfechos.' },
+      { id: 'r2', k: 'reply', r: 4, c: 1, en: 'The argument uses the deepest longings, not passing cravings. People who get everything they wanted find the longing remains.', es: 'El argumento usa los anhelos más hondos, no los caprichos pasajeros. Quienes consiguen todo lo que querían descubren que el anhelo sigue ahí.' }
+    ],
+    edges: [['p1', 'p2', 'and'], ['p2', 'c1', 'therefore'], ['p1', 'o1', 'objection'], ['o1', 'r1', 'reply'], ['c1', 'o2', 'objection'], ['o2', 'r2', 'reply']],
+    qs: ['meaning-you-give', 'nihilism-fine'] },
+
+  { id: 'reason', thinker: 'lewis',
+    en: { name: 'The argument from reason', sum: 'If every thought is only the blind working of physical causes, no thought is reached by reasoning — including that one. Reason needs something more than matter.' },
+    es: { name: 'El argumento de la razón', sum: 'Si todo pensamiento es solo el funcionamiento ciego de causas físicas, ningún pensamiento se alcanza razonando, incluido ese. La razón necesita algo más que materia.' },
+    nodes: [
+      { id: 'p1', k: 'premise', r: 0, c: 0, en: 'Naturalism: every event, including every thought, is the blind working of physical causes.', es: 'Naturalismo: todo suceso, incluido todo pensamiento, es el funcionamiento ciego de causas físicas.' },
+      { id: 'o1', k: 'objection', r: 0, c: 1, en: 'Brains evolved to be reliable.', es: 'Los cerebros evolucionaron para ser fiables.' },
+      { id: 'r1', k: 'reply', r: 1, c: 1, en: 'Reliability for survival is not reliability for abstract truth; a useful false belief passes on as well as a true one.', es: 'Fiables para sobrevivir no es fiables para la verdad abstracta; una creencia falsa y útil se transmite igual que una verdadera.' },
+      { id: 'p2', k: 'premise', r: 2, c: 0, en: 'Causes are not true or false; only beliefs can be true or false.', es: 'Las causas no son verdaderas ni falsas; solo las creencias pueden serlo.' },
+      { id: 'p3', k: 'premise', r: 3, c: 0, en: 'So if naturalism is true, no one ever reaches a conclusion by reasoning; thoughts are mere events.', es: 'Así que, si el naturalismo es cierto, nadie llega nunca a una conclusión razonando; los pensamientos son meros sucesos.' },
+      { id: 'c1', k: 'conclusion', r: 4, c: 0, en: 'Naturalism, reached "by reasoning", undermines the reasoning that reaches it. If mind came first, reasoning makes sense.', es: 'El naturalismo, alcanzado «razonando», socava el razonamiento que lo alcanza. Si la mente es lo primero, razonar tiene sentido.' },
+      { id: 'o2', k: 'objection', r: 4, c: 1, en: 'Computers prove matter can reason.', es: 'Los ordenadores demuestran que la materia puede razonar.' },
+      { id: 'r2', k: 'reply', r: 5, c: 1, en: 'Computers are designed by minds and only carry the meaning we give their outputs. Blind matter alone never did.', es: 'Los ordenadores los diseñan mentes y solo llevan el sentido que damos a sus resultados. La materia ciega sola nunca lo hizo.' }
+    ],
+    edges: [['p1', 'p2', 'and'], ['p2', 'p3', 'so'], ['p3', 'c1', 'therefore'], ['p1', 'o1', 'objection'], ['o1', 'r1', 'reply'], ['c1', 'o2', 'objection'], ['o2', 'r2', 'reply']],
+    qs: ['science-only', 'free-will-illusion'] }
 ];
 
 /* Witnesses: what critics have said or admitted. exact = verbatim from the source; paraphrase = reported, check wording. */
@@ -273,6 +332,14 @@ QA.witnesses = [
     en: { role: 'New Testament scholar, agnostic', text: 'Ehrman argues at book length that Jesus certainly existed, and that virtually every expert in antiquity agrees.', point: 'The Jesus-myth claim has almost no scholarly support, believing or not.' },
     es: { role: 'Especialista en el Nuevo Testamento, agnóstico', text: 'Ehrman defiende en un libro entero que Jesús existió con certeza, y que prácticamente todos los expertos en la Antigüedad están de acuerdo.', point: 'La tesis del Jesús mítico apenas tiene apoyo académico, creyente o no.' },
     src: 'Did Jesus Exist? (2012)', qs: ['jesus-myth', 'pagan-copycat'] },
+  { id: 'ehrman-variants', who: 'Bart Ehrman', exact: true,
+    en: { role: 'New Testament scholar, agnostic', text: 'Essential Christian beliefs are not affected by textual variants in the manuscript tradition of the New Testament.', point: 'Even the most famous critic of the text grants that no variant touches the core of the faith.' },
+    es: { role: 'Especialista en el Nuevo Testamento, agnóstico', text: 'Las creencias cristianas esenciales no se ven afectadas por las variantes textuales de la tradición manuscrita del Nuevo Testamento.', point: 'Incluso el crítico más famoso del texto concede que ninguna variante toca el núcleo de la fe.' },
+    src: 'Misquoting Jesus (2005), p. 252', qs: ['contradictions', 'telephone-game'] },
+  { id: 'haldane-mind', who: 'J. B. S. Haldane', exact: false,
+    en: { role: 'Geneticist, atheist', text: 'Haldane argued that if his mental processes are determined wholly by the motions of atoms in his brain, he has no reason to suppose his beliefs are true: they may be sound chemically without being sound logically, and so he would have no reason to suppose his brain is made of atoms. If thoughts are only chemistry, the thought "thoughts are only chemistry" proves nothing.', point: 'Pure materialism undercuts the very reasoning that argues for it.' },
+    es: { role: 'Genetista, ateo', text: 'Haldane sostenía que si sus procesos mentales están determinados por completo por los movimientos de los átomos de su cerebro, no tiene razones para suponer que sus creencias sean verdaderas: pueden ser químicamente correctas sin ser lógicamente correctas, y así no tendría motivos para suponer que su cerebro está hecho de átomos. Si los pensamientos son solo química, el pensamiento «los pensamientos son solo química» no demuestra nada.', point: 'El materialismo puro socava el mismo razonamiento que lo defiende.' },
+    src: '"When I Am Dead", Possible Worlds and Other Essays (1927)', qs: ['science-only', 'free-will-illusion'] },
   { id: 'holland-dominion', who: 'Tom Holland', exact: false,
     en: { role: 'Historian', text: 'Holland, who does not describe himself as a believer, argues that the West\'s deepest values (the dignity of the weak, equality, human rights, even secularism) are an inheritance of Christianity.', point: 'Those who criticise Christianity often do so with Christian moral instincts.' },
     es: { role: 'Historiador', text: 'Holland, que no se describe como creyente, sostiene que los valores más profundos de Occidente (la dignidad del débil, la igualdad, los derechos humanos, incluso el laicismo) son herencia del cristianismo.', point: 'Quienes critican el cristianismo a menudo lo hacen con instintos morales cristianos.' },

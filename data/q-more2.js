@@ -175,6 +175,7 @@ Q({ id: 'old-book', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror', 'ground'
       ['Old ideas were sexist and racist.', 'Some were. Some of our ideas will look terrible in a hundred years too. Judge ideas by truth, not by date.'],
       ['We don\'t need ancient rules.', 'Do you think "do not murder" and "love your neighbour" are outdated? Tell me which part, specifically.']
     ],
+    facts: [['The Dead Sea Scrolls (c. 250 BC–AD 68) show the Hebrew text was transmitted with remarkable care for a thousand years.', 'Israel Museum, Shrine of the Book']],
     refs: ['Isaiah 40:8', 'Matthew 24:35', 'Hebrews 13:8', 'Ecclesiastes 1:9']
   },
   es: {
@@ -196,6 +197,7 @@ Q({ id: 'old-book', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror', 'ground'
       ['Las ideas antiguas eran machistas y racistas.', 'Algunas sí. Algunas de las nuestras parecerán terribles dentro de cien años. Juzga las ideas por su verdad, no por su fecha.'],
       ['No necesitamos normas antiguas.', '¿Crees que «no matarás» y «ama a tu prójimo» están desfasados? Dime qué parte, en concreto.']
     ],
+    facts: [['Los manuscritos del mar Muerto (c. 250 a. C.–68 d. C.) muestran que el texto hebreo se transmitió con un cuidado notable durante mil años.', 'Museo de Israel, Santuario del Libro']],
     refs: ['Isaías 40:8', 'Mateo 24:35', 'Hebreos 13:8', 'Eclesiastés 1:9']
   },
   voices: [

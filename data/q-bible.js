@@ -14,9 +14,10 @@ Q({ id: 'telephone-game', g: 'bible', heat: 1, moves: ['facts', 'clarify'],
     answers: [
       ['Facts', 'There are more than 5,800 Greek manuscripts of the New Testament, some from the 2nd century, plus thousands in Latin, Syriac and Coptic. Most ancient works survive in a handful of copies made centuries later. Comparing many independent copies lets scholars reconstruct the original text with high confidence. Most variants are spelling or word order.'],
       ['Old Testament', 'The Dead Sea Scrolls (found 1947) included a complete Isaiah scroll from about 125 BC, a thousand years older than the previous oldest copy. The text is substantially the same.'],
-      ['Translation', 'Your Bible is not a translation of a translation. Translators work directly from the Hebrew and Greek, so every new version starts again from the source.']
+      ['Translation', 'Your Bible is not a translation of a translation. Translators work directly from the Hebrew and Greek, so every new version starts again from the source.'],
+      ['Variants', 'Copies differ because they were copied by hand, so variants are expected. They number in the hundreds of thousands, but the great majority are spelling and word order; very few affect the meaning, and none changes a core Christian teaching. Bart Ehrman, the most famous critic of the text, concedes exactly this in Misquoting Jesus.']
     ],
-    facts: [['More than 5,800 catalogued Greek NT manuscripts.', 'Institute for New Testament Textual Research (INTF), Münster'], ['Great Isaiah Scroll (1QIsa-a), c. 125 BC.', 'Israel Museum, Shrine of the Book']],
+    facts: [['More than 5,800 catalogued Greek NT manuscripts.', 'Institute for New Testament Textual Research (INTF), Münster'], ['Great Isaiah Scroll (1QIsa-a), c. 125 BC.', 'Israel Museum, Shrine of the Book'], ['The variants run into the hundreds of thousands; the great majority are spelling or word order.', 'B. Ehrman, Misquoting Jesus (2005)']],
     refs: ['Isaiah 40:8', 'Matthew 24:35', '2 Peter 1:16-21']
   },
   es: {
@@ -33,9 +34,10 @@ Q({ id: 'telephone-game', g: 'bible', heat: 1, moves: ['facts', 'clarify'],
     answers: [
       ['Hechos', 'Hay más de 5.800 manuscritos griegos del Nuevo Testamento, algunos del siglo II, además de miles en latín, siríaco y copto. La mayoría de las obras antiguas sobreviven en un puñado de copias hechas siglos después. Comparar muchas copias independientes permite reconstruir el texto original con gran seguridad. La mayoría de las variantes son de ortografía u orden de palabras.'],
       ['Antiguo Testamento', 'Los manuscritos del mar Muerto (hallados en 1947) incluían un rollo completo de Isaías de hacia el 125 a. C., mil años más antiguo que la copia más antigua conocida hasta entonces. El texto es sustancialmente el mismo.'],
-      ['Traducción', 'Tu Biblia no es una traducción de otra traducción. Los traductores trabajan directamente con el hebreo y el griego, así que cada versión nueva vuelve a la fuente.']
+      ['Traducción', 'Tu Biblia no es una traducción de otra traducción. Los traductores trabajan directamente con el hebreo y el griego, así que cada versión nueva vuelve a la fuente.'],
+      ['Variantes', 'Las copias difieren porque se copiaban a mano, así que las variantes son esperables. Se cuentan por cientos de miles, pero la gran mayoría son de ortografía y de orden de palabras; muy pocas afectan al sentido, y ninguna cambia una enseñanza cristiana central. Bart Ehrman, el crítico más famoso del texto, lo concede en Misquoting Jesus.']
     ],
-    facts: [['Más de 5.800 manuscritos griegos del NT catalogados.', 'Institut für Neutestamentliche Textforschung (INTF), Münster'], ['Gran rollo de Isaías (1QIsa-a), c. 125 a. C.', 'Museo de Israel, Santuario del Libro']],
+    facts: [['Más de 5.800 manuscritos griegos del NT catalogados.', 'Institut für Neutestamentliche Textforschung (INTF), Münster'], ['Gran rollo de Isaías (1QIsa-a), c. 125 a. C.', 'Museo de Israel, Santuario del Libro'], ['Las variantes se cuentan por cientos de miles; la gran mayoría son de ortografía u orden de palabras.', 'B. Ehrman, Misquoting Jesus (2005)']],
     refs: ['Isaías 40:8', 'Mateo 24:35', '2 Pedro 1:16-21']
   }
 });
@@ -56,7 +58,7 @@ Q({ id: 'jesus-myth', g: 'bible', heat: 1, moves: ['facts', 'burden'],
       ['Facts', 'The Roman historian Tacitus (c. AD 116) writes that "Christus" was executed under Pontius Pilate in Tiberius\'s reign. The Jewish historian Josephus mentions "James, the brother of Jesus who was called Christ". The New Testament itself is a collection of first-century sources, not one book.'],
       ['Scholars', 'Bart Ehrman, an agnostic New Testament scholar and a well-known critic of Christianity, wrote a whole book defending the historical existence of Jesus. The "myth" view has almost no support among specialists, believing or not.']
     ],
-    facts: [['Tacitus on Christus executed under Pilate.', 'Tacitus, Annals 15.44'], ['"James, the brother of Jesus who was called Christ."', 'Josephus, Antiquities 20.200'], ['An agnostic scholar\'s defence of Jesus\'s existence.', 'B. Ehrman, Did Jesus Exist? (2012)']],
+    facts: [['Tacitus on Christus executed under Pilate.', 'Tacitus, Annals 15.44'], ['"James, the brother of Jesus who was called Christ."', 'Josephus, Antiquities 20.200'], ['An agnostic scholar\'s defence of Jesus\'s existence.', 'B. Ehrman, Did Jesus Exist? (2012)'], ['A non-believing historian\'s full-length defence of Jesus\'s existence.', 'M. Casey, Jesus of Nazareth: An Independent Historian\'s Account (2010)']],
     refs: ['Luke 1:1-4', '1 Corinthians 15:3-8', '2 Peter 1:16']
   },
   es: {
@@ -74,7 +76,7 @@ Q({ id: 'jesus-myth', g: 'bible', heat: 1, moves: ['facts', 'burden'],
       ['Hechos', 'El historiador romano Tácito (c. 116 d. C.) escribe que «Cristo» fue ejecutado bajo Poncio Pilato en el reinado de Tiberio. El historiador judío Josefo menciona a «Santiago, hermano de Jesús, llamado el Cristo». El Nuevo Testamento es una colección de fuentes del siglo I, no un solo libro.'],
       ['Expertos', 'Bart Ehrman, especialista agnóstico en el Nuevo Testamento y conocido crítico del cristianismo, escribió un libro entero defendiendo la existencia histórica de Jesús. La tesis del «mito» apenas tiene apoyo entre especialistas, creyentes o no.']
     ],
-    facts: [['Tácito: Cristo ejecutado bajo Pilato.', 'Tácito, Anales 15.44'], ['«Santiago, hermano de Jesús, llamado el Cristo.»', 'Josefo, Antigüedades 20.200'], ['Defensa de la existencia de Jesús por un agnóstico.', 'B. Ehrman, Did Jesus Exist? (2012)']],
+    facts: [['Tácito: Cristo ejecutado bajo Pilato.', 'Tácito, Anales 15.44'], ['«Santiago, hermano de Jesús, llamado el Cristo.»', 'Josefo, Antigüedades 20.200'], ['Defensa de la existencia de Jesús por un agnóstico.', 'B. Ehrman, Did Jesus Exist? (2012)'], ['La defensa de la existencia de Jesús por un historiador no creyente.', 'M. Casey, Jesus of Nazareth: An Independent Historian\'s Account (2010)']],
     refs: ['Lucas 1:1-4', '1 Corintios 15:3-8', '2 Pedro 1:16']
   }
 });
@@ -93,9 +95,11 @@ Q({ id: 'contradictions', g: 'bible', heat: 1, moves: ['burden', 'clarify'],
     ],
     answers: [
       ['Short', 'Ask: "Which one?" Often the person has heard the claim but not checked a case. If they name one, examine it honestly. A real contradiction means two claims cannot both be true. Most alleged cases are differences of perspective or detail.'],
-      ['Example', 'Matthew mentions one angel at the tomb (Matt 28:2); Luke mentions two (Luke 24:4). That is not a contradiction: if there were two, there was one. Matthew does not say "only one". Police know that independent witnesses always differ in detail; identical testimony is suspicious.']
+      ['Example', 'Matthew mentions one angel at the tomb (Matt 28:2); Luke mentions two (Luke 24:4). That is not a contradiction: if there were two, there was one. Matthew does not say "only one". Police know that independent witnesses always differ in detail; identical testimony is suspicious.'],
+      ['Manuscripts', 'Some "contradictions" are between manuscripts, not verses. In John 1:18 the oldest copies read μονογενὴς θεός ("the only God", ESV); most later ones read ὁ μονογενὴς υἱός ("the only begotten Son", KJV). Your Bible prints the difference in a footnote instead of hiding it. Either way the verse says the same: the unique One in the Father\'s bosom has made Him known.']
     ],
-    refs: ['Matthew 28:2', 'Luke 24:4', 'John 20:12']
+    facts: [['The oldest manuscripts of John 1:18 read μονογενὴς θεός; most later ones read ὁ μονογενὴς υἱός.', 'NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)']],
+    refs: ['Matthew 28:2', 'Luke 24:4', 'John 20:12', 'John 1:18']
   },
   es: {
     q: 'La Biblia está llena de contradicciones.',
@@ -110,9 +114,11 @@ Q({ id: 'contradictions', g: 'bible', heat: 1, moves: ['burden', 'clarify'],
     ],
     answers: [
       ['Breve', 'Pregunta: «¿Cuál?». A menudo la persona ha oído la afirmación pero no ha comprobado ningún caso. Si nombra uno, examínalo con honestidad. Una contradicción real significa que dos afirmaciones no pueden ser ciertas a la vez. La mayoría de los casos alegados son diferencias de perspectiva o de detalle.'],
-      ['Ejemplo', 'Mateo menciona un ángel en el sepulcro (Mt 28:2); Lucas, dos (Lc 24:4). No es contradicción: si había dos, había uno. Mateo no dice «solo uno». La policía sabe que los testigos independientes siempre difieren en detalles; un testimonio idéntico es sospechoso.']
+      ['Ejemplo', 'Mateo menciona un ángel en el sepulcro (Mt 28:2); Lucas, dos (Lc 24:4). No es contradicción: si había dos, había uno. Mateo no dice «solo uno». La policía sabe que los testigos independientes siempre difieren en detalles; un testimonio idéntico es sospechoso.'],
+      ['Manuscritos', 'Algunas «contradicciones» son entre manuscritos, no entre versículos. En Juan 1:18 las copias más antiguas leen μονογενὴς θεός («el Dios unigénito», traducciones recientes); la mayoría de las posteriores leen ὁ μονογενὴς υἱός («el unigénito Hijo», RV1960). Tu Biblia lo indica en una nota al pie en vez de ocultarlo. De una forma u otra, el versículo dice lo mismo: el Único que está en el seno del Padre nos lo ha dado a conocer.']
     ],
-    refs: ['Mateo 28:2', 'Lucas 24:4', 'Juan 20:12']
+    facts: [['Los manuscritos más antiguos de Juan 1:18 leen μονογενὴς θεός; la mayoría de los posteriores, ὁ μονογενὴς υἱός.', 'NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)']],
+    refs: ['Mateo 28:2', 'Lucas 24:4', 'Juan 20:12', 'Juan 1:18']
   }
 });
 
@@ -266,7 +272,8 @@ Q({ id: 'jesus-never-claimed-god', g: 'bible', heat: 1, moves: ['facts', 'clarif
       ['Words', 'At His trial, Jesus called Himself the Son of Man "coming with the clouds of heaven" (Mark 14:62), applying Daniel 7 to Himself. The high priest tore his robes: blasphemy. In John 8:58 He said "before Abraham was, I am", and they picked up stones.'],
       ['Trilemma', 'Someone who says what Jesus said is either lying, deluded, or telling the truth. "Just a good teacher" is not an option He left open. (C. S. Lewis)']
     ],
-    refs: ['Mark 2:5-12', 'Mark 14:61-64', 'Daniel 7:13-14', 'John 8:58-59', 'John 10:30-33', 'John 20:28']
+    facts: [['The oldest manuscripts of John 1:18 call Jesus μονογενὴς θεός, "the only God".', 'NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)']],
+    refs: ['Mark 2:5-12', 'Mark 14:61-64', 'Daniel 7:13-14', 'John 8:58-59', 'John 10:30-33', 'John 20:28', 'John 1:18']
   },
   es: {
     q: 'Jesús nunca dijo ser Dios. Eso se inventó después.',
@@ -284,7 +291,8 @@ Q({ id: 'jesus-never-claimed-god', g: 'bible', heat: 1, moves: ['facts', 'clarif
       ['Palabras', 'En su juicio, Jesús se llamó el Hijo del Hombre «que viene con las nubes del cielo» (Mc 14:62), aplicándose Daniel 7. El sumo sacerdote rasgó sus vestiduras: blasfemia. En Juan 8:58 dijo «antes que Abraham fuese, yo soy», y tomaron piedras.'],
       ['Trilema', 'Quien dice lo que dijo Jesús o miente, o delira, o dice la verdad. «Solo un buen maestro» no es una opción que Él dejara abierta. (C. S. Lewis)']
     ],
-    refs: ['Marcos 2:5-12', 'Marcos 14:61-64', 'Daniel 7:13-14', 'Juan 8:58-59', 'Juan 10:30-33', 'Juan 20:28']
+    facts: [['Los manuscritos más antiguos de Juan 1:18 llaman a Jesús μονογενὴς θεός, «el Dios unigénito».', 'NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)']],
+    refs: ['Marcos 2:5-12', 'Marcos 14:61-64', 'Daniel 7:13-14', 'Juan 8:58-59', 'Juan 10:30-33', 'Juan 20:28', 'Juan 1:18']
   }
 });
 

@@ -28,78 +28,101 @@
   - [21. La oración no funciona. Hay estudios que lo demuestran.](#21-la-oracion-no-funciona-hay-estudios-que-lo-demuestran)
   - [22. La Biblia es un libro antiguo. Ya lo hemos superado.](#22-la-biblia-es-un-libro-antiguo-ya-lo-hemos-superado)
   - [23. Me da igual si Dios existe. No afecta a mi vida.](#23-me-da-igual-si-dios-existe-no-afecta-a-mi-vida)
+  - [24. El libre albedrío es una ilusión. El cerebro decide antes de que tú lo sepas.](#24-el-libre-albedrio-es-una-ilusion-el-cerebro-decide-antes-de-que-tu-lo-sepas)
+  - [25. La religión es antiintelectual. La fe significa dejar el cerebro en la puerta.](#25-la-religion-es-antiintelectual-la-fe-significa-dejar-el-cerebro-en-la-puerta)
+  - [26. Si nada importa, no pasa nada. Disfrutaré de la vida mientras pueda.](#26-si-nada-importa-no-pasa-nada-disfrutare-de-la-vida-mientras-pueda)
 - **Cultura y ética**
-  - [24. ¿Quién eres tú para juzgar? Jesús dijo «no juzguéis».](#24-quien-eres-tu-para-juzgar-jesus-dijo-no-juzgueis)
-  - [25. Eres un intolerante.](#25-eres-un-intolerante)
-  - [26. Aborto: mi cuerpo, mi decisión.](#26-aborto-mi-cuerpo-mi-decision)
-  - [27. ¿Y si el embarazo es fruto de una violación?](#27-y-si-el-embarazo-es-fruto-de-una-violacion)
-  - [28. El género es una construcción social. Soy lo que siento que soy.](#28-el-genero-es-una-construccion-social-soy-lo-que-siento-que-soy)
-  - [29. El amor es amor. ¿Por qué oponerse al matrimonio homosexual?](#29-el-amor-es-amor-por-que-oponerse-al-matrimonio-homosexual)
-  - [30. Jesús nunca dijo nada sobre la homosexualidad.](#30-jesus-nunca-dijo-nada-sobre-la-homosexualidad)
-  - [31. El cristianismo oprime a la mujer.](#31-el-cristianismo-oprime-a-la-mujer)
-  - [32. La iglesia está llena de hipócritas.](#32-la-iglesia-esta-llena-de-hipocritas)
-  - [33. Eutanasia: mi vida, mi decisión. Es compasión.](#33-eutanasia-mi-vida-mi-decision-es-compasion)
-  - [34. La vida no tiene un sentido propio. Significa lo que tú decidas.](#34-la-vida-no-tiene-un-sentido-propio-significa-lo-que-tu-decidas)
-  - [35. ¿Y la Inquisición? Mira lo que hicieron los cristianos.](#35-y-la-inquisicion-mira-lo-que-hicieron-los-cristianos)
-  - [36. La Iglesia siempre ha estado contra la ciencia. Mira a Galileo.](#36-la-iglesia-siempre-ha-estado-contra-la-ciencia-mira-a-galileo)
-  - [37. Eso será verdad para ti, pero no para mí.](#37-eso-sera-verdad-para-ti-pero-no-para-mi)
-  - [38. La religión debe quedarse en lo privado. Fuera de la política y de los colegios.](#38-la-religion-debe-quedarse-en-lo-privado-fuera-de-la-politica-y-de-los-colegios)
-  - [39. Los humanos solo somos animales.](#39-los-humanos-solo-somos-animales)
-  - [40. Si nos queremos, ¿por qué tenemos que esperar al matrimonio?](#40-si-nos-queremos-por-que-tenemos-que-esperar-al-matrimonio)
-  - [41. El cristianismo es solo una lista de normas. Le quita la gracia a la vida.](#41-el-cristianismo-es-solo-una-lista-de-normas-le-quita-la-gracia-a-la-vida)
-  - [42. El cristianismo es una religión blanca y occidental, impuesta por los colonizadores.](#42-el-cristianismo-es-una-religion-blanca-y-occidental-impuesta-por-los-colonizadores)
-  - [43. La Iglesia solo quiere tu dinero.](#43-la-iglesia-solo-quiere-tu-dinero)
+  - [27. ¿Quién eres tú para juzgar? Jesús dijo «no juzguéis».](#27-quien-eres-tu-para-juzgar-jesus-dijo-no-juzgueis)
+  - [28. Eres un intolerante.](#28-eres-un-intolerante)
+  - [29. Aborto: mi cuerpo, mi decisión.](#29-aborto-mi-cuerpo-mi-decision)
+  - [30. ¿Y si el embarazo es fruto de una violación?](#30-y-si-el-embarazo-es-fruto-de-una-violacion)
+  - [31. El género es una construcción social. Soy lo que siento que soy.](#31-el-genero-es-una-construccion-social-soy-lo-que-siento-que-soy)
+  - [32. El amor es amor. ¿Por qué oponerse al matrimonio homosexual?](#32-el-amor-es-amor-por-que-oponerse-al-matrimonio-homosexual)
+  - [33. Jesús nunca dijo nada sobre la homosexualidad.](#33-jesus-nunca-dijo-nada-sobre-la-homosexualidad)
+  - [34. El cristianismo oprime a la mujer.](#34-el-cristianismo-oprime-a-la-mujer)
+  - [35. La iglesia está llena de hipócritas.](#35-la-iglesia-esta-llena-de-hipocritas)
+  - [36. Eutanasia: mi vida, mi decisión. Es compasión.](#36-eutanasia-mi-vida-mi-decision-es-compasion)
+  - [37. La vida no tiene un sentido propio. Significa lo que tú decidas.](#37-la-vida-no-tiene-un-sentido-propio-significa-lo-que-tu-decidas)
+  - [38. ¿Y la Inquisición? Mira lo que hicieron los cristianos.](#38-y-la-inquisicion-mira-lo-que-hicieron-los-cristianos)
+  - [39. La Iglesia siempre ha estado contra la ciencia. Mira a Galileo.](#39-la-iglesia-siempre-ha-estado-contra-la-ciencia-mira-a-galileo)
+  - [40. Eso será verdad para ti, pero no para mí.](#40-eso-sera-verdad-para-ti-pero-no-para-mi)
+  - [41. La religión debe quedarse en lo privado. Fuera de la política y de los colegios.](#41-la-religion-debe-quedarse-en-lo-privado-fuera-de-la-politica-y-de-los-colegios)
+  - [42. Los humanos solo somos animales.](#42-los-humanos-solo-somos-animales)
+  - [43. Si nos queremos, ¿por qué tenemos que esperar al matrimonio?](#43-si-nos-queremos-por-que-tenemos-que-esperar-al-matrimonio)
+  - [44. El cristianismo es solo una lista de normas. Le quita la gracia a la vida.](#44-el-cristianismo-es-solo-una-lista-de-normas-le-quita-la-gracia-a-la-vida)
+  - [45. El cristianismo es una religión blanca y occidental, impuesta por los colonizadores.](#45-el-cristianismo-es-una-religion-blanca-y-occidental-impuesta-por-los-colonizadores)
+  - [46. La Iglesia solo quiere tu dinero.](#46-la-iglesia-solo-quiere-tu-dinero)
 - **La Biblia y Jesús**
-  - [44. La Biblia se ha traducido y cambiado tantas veces que no podemos saber qué decía.](#44-la-biblia-se-ha-traducido-y-cambiado-tantas-veces-que-no-podemos-saber-que-decia)
-  - [45. Jesús nunca existió.](#45-jesus-nunca-existio)
-  - [46. La Biblia está llena de contradicciones.](#46-la-biblia-esta-llena-de-contradicciones)
-  - [47. La Biblia apoya la esclavitud.](#47-la-biblia-apoya-la-esclavitud)
-  - [48. El Dios del Antiguo Testamento es un monstruo moral.](#48-el-dios-del-antiguo-testamento-es-un-monstruo-moral)
-  - [49. Todas las religiones son básicamente iguales. ¿No es arrogante decir que Jesús es el único camino?](#49-todas-las-religiones-son-basicamente-iguales-no-es-arrogante-decir-que-jesus-es-el-unico-camino)
-  - [50. Jesús nunca dijo ser Dios. Eso se inventó después.](#50-jesus-nunca-dijo-ser-dios-eso-se-invento-despues)
-  - [51. Los muertos no resucitan. La resurrección es imposible.](#51-los-muertos-no-resucitan-la-resurreccion-es-imposible)
-  - [52. Jesús es una copia de Horus, Mitra y otros dioses paganos.](#52-jesus-es-una-copia-de-horus-mitra-y-otros-dioses-paganos)
-  - [53. ¿De verdad crees en una serpiente que habla y en un mundo hecho en seis días?](#53-de-verdad-crees-en-una-serpiente-que-habla-y-en-un-mundo-hecho-en-seis-dias)
-  - [54. Constantino eligió qué libros entraban en la Biblia en el Concilio de Nicea.](#54-constantino-eligio-que-libros-entraban-en-la-biblia-en-el-concilio-de-nicea)
-  - [55. Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús.](#55-los-evangelios-son-anonimos-escritos-decadas-despues-por-gente-que-nunca-conocio-a-jesus)
-  - [56. Pablo inventó el cristianismo. Jesús era solo un maestro judío.](#56-pablo-invento-el-cristianismo-jesus-era-solo-un-maestro-judio)
-  - [57. La Biblia la escribieron hombres.](#57-la-biblia-la-escribieron-hombres)
+  - [47. La Biblia se ha traducido y cambiado tantas veces que no podemos saber qué decía.](#47-la-biblia-se-ha-traducido-y-cambiado-tantas-veces-que-no-podemos-saber-que-decia)
+  - [48. Jesús nunca existió.](#48-jesus-nunca-existio)
+  - [49. La Biblia está llena de contradicciones.](#49-la-biblia-esta-llena-de-contradicciones)
+  - [50. La Biblia apoya la esclavitud.](#50-la-biblia-apoya-la-esclavitud)
+  - [51. El Dios del Antiguo Testamento es un monstruo moral.](#51-el-dios-del-antiguo-testamento-es-un-monstruo-moral)
+  - [52. Todas las religiones son básicamente iguales. ¿No es arrogante decir que Jesús es el único camino?](#52-todas-las-religiones-son-basicamente-iguales-no-es-arrogante-decir-que-jesus-es-el-unico-camino)
+  - [53. Jesús nunca dijo ser Dios. Eso se inventó después.](#53-jesus-nunca-dijo-ser-dios-eso-se-invento-despues)
+  - [54. Los muertos no resucitan. La resurrección es imposible.](#54-los-muertos-no-resucitan-la-resurreccion-es-imposible)
+  - [55. Jesús es una copia de Horus, Mitra y otros dioses paganos.](#55-jesus-es-una-copia-de-horus-mitra-y-otros-dioses-paganos)
+  - [56. ¿De verdad crees en una serpiente que habla y en un mundo hecho en seis días?](#56-de-verdad-crees-en-una-serpiente-que-habla-y-en-un-mundo-hecho-en-seis-dias)
+  - [57. Constantino eligió qué libros entraban en la Biblia en el Concilio de Nicea.](#57-constantino-eligio-que-libros-entraban-en-la-biblia-en-el-concilio-de-nicea)
+  - [58. Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús.](#58-los-evangelios-son-anonimos-escritos-decadas-despues-por-gente-que-nunca-conocio-a-jesus)
+  - [59. Pablo inventó el cristianismo. Jesús era solo un maestro judío.](#59-pablo-invento-el-cristianismo-jesus-era-solo-un-maestro-judio)
+  - [60. La Biblia la escribieron hombres.](#60-la-biblia-la-escribieron-hombres)
+  - [61. Las profecías se escribieron después de los hechos que «predicen».](#61-las-profecias-se-escribieron-despues-de-los-hechos-que-predicen)
+  - [62. La Biblia se equivoca en datos: dice que el murciélago es un ave, que pi vale 3 y que la semilla de mostaza es la más pequeña.](#62-la-biblia-se-equivoca-en-datos-dice-que-el-murcielago-es-un-ave-que-pi-vale-3-y-que-la-semilla-de-mostaza-es-la-mas-pequena)
 - **La salvación y el evangelio**
-  - [58. ¿Cómo puede un Dios de amor mandar a alguien al infierno?](#58-como-puede-un-dios-de-amor-mandar-a-alguien-al-infierno)
-  - [59. Soy buena persona. Si hay Dios, me dejará entrar.](#59-soy-buena-persona-si-hay-dios-me-dejara-entrar)
-  - [60. ¿Y los que nunca han oído hablar de Jesús? ¿Van al infierno?](#60-y-los-que-nunca-han-oido-hablar-de-jesus-van-al-infierno)
-  - [61. Es arrogante decir que Jesús es el único camino.](#61-es-arrogante-decir-que-jesus-es-el-unico-camino)
-  - [62. ¿Así que un asesino puede arrepentirse en su lecho de muerte e ir al cielo? Eso es injusto.](#62-asi-que-un-asesino-puede-arrepentirse-en-su-lecho-de-muerte-e-ir-al-cielo-eso-es-injusto)
+  - [63. ¿Cómo puede un Dios de amor mandar a alguien al infierno?](#63-como-puede-un-dios-de-amor-mandar-a-alguien-al-infierno)
+  - [64. Soy buena persona. Si hay Dios, me dejará entrar.](#64-soy-buena-persona-si-hay-dios-me-dejara-entrar)
+  - [65. ¿Y los que nunca han oído hablar de Jesús? ¿Van al infierno?](#65-y-los-que-nunca-han-oido-hablar-de-jesus-van-al-infierno)
+  - [66. Es arrogante decir que Jesús es el único camino.](#66-es-arrogante-decir-que-jesus-es-el-unico-camino)
+  - [67. ¿Así que un asesino puede arrepentirse en su lecho de muerte e ir al cielo? Eso es injusto.](#67-asi-que-un-asesino-puede-arrepentirse-en-su-lecho-de-muerte-e-ir-al-cielo-eso-es-injusto)
 - **Espirituales sin religión**
-  - [63. Soy espiritual, pero no religioso.](#63-soy-espiritual-pero-no-religioso)
-  - [64. Yo creo en la reencarnación y en el karma. Lo que das, vuelve.](#64-yo-creo-en-la-reencarnacion-y-en-el-karma-lo-que-das-vuelve)
+  - [68. Soy espiritual, pero no religioso.](#68-soy-espiritual-pero-no-religioso)
+  - [69. Yo creo en la reencarnación y en el karma. Lo que das, vuelve.](#69-yo-creo-en-la-reencarnacion-y-en-el-karma-lo-que-das-vuelve)
 - **Dudas de creyentes**
-  - [65. Tengo dudas. Quizá no soy un cristiano de verdad.](#65-tengo-dudas-quiza-no-soy-un-cristiano-de-verdad)
-  - [66. Oro y no siento nada. Quizá Dios no está.](#66-oro-y-no-siento-nada-quiza-dios-no-esta)
-  - [67. ¿Cómo puedo saber que de verdad soy salvo?](#67-como-puedo-saber-que-de-verdad-soy-salvo)
+  - [70. Tengo dudas. Quizá no soy un cristiano de verdad.](#70-tengo-dudas-quiza-no-soy-un-cristiano-de-verdad)
+  - [71. Oro y no siento nada. Quizá Dios no está.](#71-oro-y-no-siento-nada-quiza-dios-no-esta)
+  - [72. ¿Cómo puedo saber que de verdad soy salvo?](#72-como-puedo-saber-que-de-verdad-soy-salvo)
 - **Musulmanes**
-  - [68. La Biblia ha sido corrompida.](#68-la-biblia-ha-sido-corrompida)
-  - [69. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.](#69-como-puede-dios-ser-tres-1-1-1-3)
-  - [70. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».](#70-muestrame-donde-dijo-jesus-yo-soy-dios-adoradme)
-  - [71. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).](#71-jesus-no-fue-crucificado-solo-lo-parecio-coran-4157)
-  - [72. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.](#72-la-biblia-anuncia-a-mahoma-el-profeta-como-moises-y-el-consolador-que-prometio-jesus)
-  - [73. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.](#73-nadie-puede-escribir-una-sura-como-las-del-coran-eso-prueba-que-viene-de-dios)
+  - [73. La Biblia ha sido corrompida.](#73-la-biblia-ha-sido-corrompida)
+  - [74. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.](#74-como-puede-dios-ser-tres-1-1-1-3)
+  - [75. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».](#75-muestrame-donde-dijo-jesus-yo-soy-dios-adoradme)
+  - [76. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).](#76-jesus-no-fue-crucificado-solo-lo-parecio-coran-4157)
+  - [77. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.](#77-la-biblia-anuncia-a-mahoma-el-profeta-como-moises-y-el-consolador-que-prometio-jesus)
+  - [78. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.](#78-nadie-puede-escribir-una-sura-como-las-del-coran-eso-prueba-que-viene-de-dios)
 - **Testigos de Jehová**
-  - [74. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».](#74-jesus-es-un-ser-creado-juan-11-dice-la-palabra-era-un-dios)
-  - [75. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».](#75-el-cuerpo-gobernante-es-el-canal-de-dios-el-esclavo-fiel-y-prudente)
-  - [76. El espíritu santo es la fuerza activa de Dios, no una persona.](#76-el-espiritu-santo-es-la-fuerza-activa-de-dios-no-una-persona)
-  - [77. Jesús es el arcángel Miguel.](#77-jesus-es-el-arcangel-miguel)
+  - [79. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».](#79-jesus-es-un-ser-creado-juan-11-dice-la-palabra-era-un-dios)
+  - [80. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».](#80-el-cuerpo-gobernante-es-el-canal-de-dios-el-esclavo-fiel-y-prudente)
+  - [81. El espíritu santo es la fuerza activa de Dios, no una persona.](#81-el-espiritu-santo-es-la-fuerza-activa-de-dios-no-una-persona)
+  - [82. Jesús es el arcángel Miguel.](#82-jesus-es-el-arcangel-miguel)
 - **Santos de los Últimos Días**
-  - [78. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.](#78-ora-sobre-el-libro-de-mormon-y-dios-te-lo-confirmara-con-un-sentimiento)
-  - [79. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.](#79-como-el-hombre-es-dios-fue-como-dios-es-el-hombre-puede-llegar-a-ser)
-  - [80. La iglesia cayó en una apostasía total y tuvo que ser restaurada.](#80-la-iglesia-cayo-en-una-apostasia-total-y-tuvo-que-ser-restaurada)
-  - [81. El Libro de Mormón es la verdadera historia de la América antigua.](#81-el-libro-de-mormon-es-la-verdadera-historia-de-la-america-antigua)
+  - [83. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.](#83-ora-sobre-el-libro-de-mormon-y-dios-te-lo-confirmara-con-un-sentimiento)
+  - [84. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.](#84-como-el-hombre-es-dios-fue-como-dios-es-el-hombre-puede-llegar-a-ser)
+  - [85. La iglesia cayó en una apostasía total y tuvo que ser restaurada.](#85-la-iglesia-cayo-en-una-apostasia-total-y-tuvo-que-ser-restaurada)
+  - [86. El Libro de Mormón es la verdadera historia de la América antigua.](#86-el-libro-de-mormon-es-la-verdadera-historia-de-la-america-antigua)
 - **Católicos**
-  - [82. ¿Dónde enseña la Biblia la «sola Scriptura»?](#82-donde-ensena-la-biblia-la-sola-scriptura)
-  - [83. La Iglesia católica te dio la Biblia.](#83-la-iglesia-catolica-te-dio-la-biblia)
-  - [84. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.](#84-por-que-no-rezas-a-maria-y-a-los-santos-tu-pides-a-tus-amigos-que-oren-por-ti)
-  - [85. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.](#85-santiago-224-dice-que-somos-justificados-por-las-obras-no-solo-por-la-fe)
-  - [86. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).](#86-jesus-hizo-a-pedro-la-roca-de-la-iglesia-y-el-primer-papa-mateo-1618)
+  - [87. ¿Dónde enseña la Biblia la «sola Scriptura»?](#87-donde-ensena-la-biblia-la-sola-scriptura)
+  - [88. La Iglesia católica te dio la Biblia.](#88-la-iglesia-catolica-te-dio-la-biblia)
+  - [89. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.](#89-por-que-no-rezas-a-maria-y-a-los-santos-tu-pides-a-tus-amigos-que-oren-por-ti)
+  - [90. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.](#90-santiago-224-dice-que-somos-justificados-por-las-obras-no-solo-por-la-fe)
+  - [91. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).](#91-jesus-hizo-a-pedro-la-roca-de-la-iglesia-y-el-primer-papa-mateo-1618)
+- **Dificultades bíblicas**
+  - [92. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.](#92-judas-murio-dos-veces-ahorcado-en-mateo-reventado-en-hechos)
+  - [93. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.](#93-ocozias-tenia-22-anos-en-reyes-y-42-en-cronicas-error-claro)
+  - [94. El censo de Lucas bajo Quirinio es históricamente imposible.](#94-el-censo-de-lucas-bajo-quirinio-es-historicamente-imposible)
+  - [95. La historia de la mujer adúltera se añadió a la Biblia después.](#95-la-historia-de-la-mujer-adultera-se-anadio-a-la-biblia-despues)
+  - [96. El final de Marcos se añadió después. La resurrección no está en el original.](#96-el-final-de-marcos-se-anadio-despues-la-resurreccion-no-esta-en-el-original)
+  - [97. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.](#97-1-juan-57-se-invento-para-demostrar-la-trinidad-hasta-vuestras-propias-biblias-lo-quitaron)
+- **Cristianismo progresista**
+  - [98. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.](#98-jesus-fue-solo-un-revolucionario-social-la-iglesia-lo-convirtio-en-una-religion)
+  - [99. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.](#99-la-moral-de-la-biblia-evoluciona-asi-que-sigamos-evolucionando-mas-alla-de-ella-el-amor-gana-a-las-viejas-reglas)
+  - [100. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.](#100-el-infierno-lo-invento-la-iglesia-para-controlar-a-la-gente-un-dios-de-amor-no-haria-eso)
+- **Amigos judíos**
+  - [101. Isaías 53 habla de Israel, no de un Mesías.](#101-isaias-53-habla-de-israel-no-de-un-mesias)
+  - [102. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?](#102-jesus-no-abolio-la-ley-por-que-los-cristianos-no-guardan-lo-kosher-ni-el-sabado)
+  - [103. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.](#103-el-mesias-no-ha-venido-no-hay-paz-mundial-ni-templo-reconstruido-asi-que-jesus-no-fue-el-mesias)
+- **Pentecostales unicitarios**
+  - [104. Jesús es el Padre. Dios es una sola Persona, no tres.](#104-jesus-es-el-padre-dios-es-una-sola-persona-no-tres)
+  - [105. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.](#105-el-bautismo-debe-ser-solo-en-el-nombre-de-jesus-como-en-hechos-no-con-la-formula-trinitaria)
 - [Glosario de jugadas](#glosario-de-jugadas)
 
 ## Escépticos y ateos
@@ -201,6 +224,10 @@ flowchart TD
 
 - «Pero Hebreos 11:1 dice que la fe es de lo que no se ve.» → No visto no es lo mismo que sin pruebas. No he visto a mis bisabuelos, pero tengo buenas razones para pensar que existieron. Hebreos 11 está lleno de gente que confió en Dios por lo que ya había hecho.
 - «Entonces, ¿por qué llamarlo fe y no conocimiento?» → Porque es confianza en una persona, no solo un dato. Puedo saber que mi mujer es fiel y aun así necesitar confiar en ella. La fe añade compromiso a las pruebas; no las sustituye.
+
+**Datos y fuentes**
+
+- En el Nuevo Testamento, fe (pistis) significa confianza, seguridad o fidelidad, no creencia ciega. — _BDAG, A Greek-English Lexicon of the New Testament (3.ª ed., 2000), s.v. πίστις_
 
 **Para leer más**
 
@@ -313,6 +340,11 @@ flowchart TD
 
 - «Entonces, ¿por qué no puede ser eterno el universo?» → Buena pregunta. Las pruebas apuntan en otra dirección: la expansión del universo y la segunda ley de la termodinámica sugieren un comienzo. Lo que empieza necesita una causa; lo eterno no.
 - «Has definido a Dios a tu medida para ganar.» → Toda explicación debe pararse en algo que no esté causado por otra cosa. La única pregunta es si ese punto final es una mente o materia ciega. Comparémoslos.
+
+**Datos y fuentes**
+
+- Un universo que, en promedio, se expande no puede ser eterno hacia el pasado: tiene un límite. — _A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)_
+- «Las partículas cuánticas surgen de la nada» no es la nada: un vacío cuántico es un campo de energía regido por leyes. — _Cosmología estándar; véase también L. Krauss, A Universe from Nothing (2012)_
 
 **Para leer más**
 
@@ -488,6 +520,10 @@ flowchart TD
 
 - «Pero reconoce que es mucha casualidad.» → Lo sería si la creencia acabara ahí. Mucha gente deja la fe en la que se crió, y muchos llegan a Cristo desde fuera. La pregunta no es dónde empecé, sino si tengo razones ahora.
 - «¿Entonces nunca lo has cuestionado?» → Sí lo he hecho, y creo que todos deberían. Cuestionar no es lo contrario de la fe; es como la fe se hace tuya.
+
+**Datos y fuentes**
+
+- El cristianismo retrocede en partes de Europa mientras crece en África, Asia y América Latina: lo que heredas depende de dónde naces. — _Pew Research Center, The Future of World Religions (2015)_
 
 **Para leer más**
 
@@ -778,6 +814,10 @@ flowchart TD
 - «Necesitas a Dios porque no puedes afrontar la realidad.» → Quizá. Pero eso no demostraría que Dios no existe. Quien tiene una pierna rota necesita una muleta porque la pierna está rota de verdad.
 - «Yo soy más fuerte: no necesito nada.» → Todos nos apoyamos en algo: el trabajo, la aprobación, el amor, el control. La pregunta es si aquello en lo que te apoyas aguanta el peso.
 
+**Datos y fuentes**
+
+- Freud llamó a las ideas religiosas «ilusiones, cumplimientos de los deseos más antiguos, más fuertes y más apremiantes de la humanidad». — _S. Freud, El porvenir de una ilusión (1927), cap. 6_
+
 **Para leer más**
 
 - _Pensamientos_ (Blaise Pascal)
@@ -831,6 +871,11 @@ flowchart TD
 
 - «Las partículas cuánticas surgen de la nada.» → Surgen del vacío cuántico, que es un campo lleno de energía regido por leyes. Eso es algo, no la nada.
 - «El multiverso lo explica.» → Entonces, ¿qué explica el multiverso y las leyes que generan universos? Retrasa la pregunta un paso sin responderla.
+
+**Datos y fuentes**
+
+- Un universo que, en promedio, se expande tiene un límite en el pasado: no puede ser eterno. — _A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)_
+- La frase de Hawking procede de El gran diseño, cap. 8. — _S. Hawking y L. Mlodinow, El gran diseño (2010)_
 
 **Para leer más**
 
@@ -889,6 +934,10 @@ flowchart TD
 
 - «La evolución explica por qué sentimos que la moral es real.» → Explicar por qué tenemos una creencia no demuestra que sea falsa. La evolución también explica por qué confiamos en los ojos, y los ojos suelen acertar.
 - «Los animales también tienen moral.» → Los animales muestran cooperación y cuidado, y es precioso. Pero ningún animal es culpable ni digno de elogio. La moral, en sentido pleno, necesita un «deber».
+
+**Datos y fuentes**
+
+- Dos evolucionistas destacados sostienen que la moral es una ilusión que nos metieron los genes. — _M. Ruse y E. O. Wilson, «The Evolution of Ethics», New Scientist (1985)_
 
 **Para leer más**
 
@@ -1339,6 +1388,10 @@ flowchart TD
 - «Las ideas antiguas eran machistas y racistas.» → Algunas sí. Algunas de las nuestras parecerán terribles dentro de cien años. Juzga las ideas por su verdad, no por su fecha.
 - «No necesitamos normas antiguas.» → ¿Crees que «no matarás» y «ama a tu prójimo» están desfasados? Dime qué parte, en concreto.
 
+**Datos y fuentes**
+
+- Los manuscritos del mar Muerto (c. 250 a. C.–68 d. C.) muestran que el texto hebreo se transmitió con un cuidado notable durante mil años. — _Museo de Israel, Santuario del Libro_
+
 **Para leer más**
 
 - _Dominio_ (Tom Holland): Cómo las ideas cristianas moldearon los valores que Occidente da hoy por supuestos.
@@ -1401,9 +1454,167 @@ flowchart TD
 
 ---
 
+### 24. El libre albedrío es una ilusión. El cerebro decide antes de que tú lo sepas.
+
+`Escépticos y ateos` · ●○○ tranquila · Jugadas: Espejo, Solo los hechos, Terreno prestado
+
+**Pregunta primero**
+
+- ¿Consideras a las personas responsables de sus decisiones?
+- Si tu cerebro «te hizo» decir eso, ¿debo creerlo?
+
+**Supuestos que quizá está haciendo**
+
+- Que los experimentos con movimientos pequeños zanjan el debate del libre albedrío.
+- Que el determinismo se puede vivir de forma coherente.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: El libre albedrío es una ilusión: las neuronas se disparan antes de que decidas."]
+  N1["Tú: Entonces, ¿por qué culpas a alguien de algo, incluidos los que no piensan como tú?"]
+  N2["Él / ella: Porque la sociedad lo necesita."]
+  N3["Tú: Eso es pragmatismo, no verdad. Y si tu conclusión estaba determinada, no es una conclusión razonada; es un suceso."]
+  N4(["Aterrizaje: Si no somos libres para pensar, no podemos fiarnos de ninguno de nuestros pensamientos, ni siquiera de «el libre albedrío es una ilusión»."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Espejo** (Santi). Si el cerebro decide antes que tú, el elogio, la culpa y la justicia son ficciones, incluida tu indignación con Dios. Pero no puedes vivir así ni cinco minutos. La objeción toma prestado el libre albedrío en cuanto culpa a alguien.
+- **Hechos** (Santi). Los experimentos famosos (Libet, 1983; Soon et al., 2008) medían la disposición a mover un dedo, no decisiones morales. El sujeto aún podía vetar el movimiento, y estudios posteriores con mejores métodos cuestionan la conclusión. Decidir casarse, perdonar o creer no es mover un dedo.
+- **Fundamento** (Santi). Una cadena determinada de causas físicas no produce razones, solo causas. Si tus neuronas te hicieron decir «no hay libre albedrío», no tengo motivo para pensar que sea verdad. La razón misma requiere libertad.
+
+**Si te responde…**
+
+- «La ciencia lo ha demostrado. Zanjado.» → La ciencia no puede demostrar que no hay razones, porque el propio experimento asume que sus resultados se creen por razones. «Zanjado» es una afirmación que necesita una mente libre para valer algo.
+- «A mí el determinismo no me incomoda.» → Entonces la objeción «Dios no debería juzgarnos» se muere: si todo está determinado, nada es culpa de nadie. El determinismo cuesta más de lo que parece.
+
+**Datos y fuentes**
+
+- El experimento de Libet y sus límites. — _B. Libet et al., Brain (1983); A. Schurger et al., PNAS (2012)_
+
+**Para leer más**
+
+- _Los milagros_, cap. 3 (C. S. Lewis): La dificultad cardinal del naturalismo.
+
+**Escritura y referencias:** Deuteronomio 30:19 · Josué 24:15 · Romanos 7:15-19
+
+---
+
+### 25. La religión es antiintelectual. La fe significa dejar el cerebro en la puerta.
+
+`Escépticos y ateos` · ●○○ tranquila · Jugadas: Solo los hechos, Autorrefutación
+
+**Pregunta primero**
+
+- ¿De qué creyentes hablas?
+- ¿Significa la fe creer sin razones?
+
+**Supuestos que quizá está haciendo**
+
+- Que los fundadores de la ciencia moderna no eran creyentes.
+- Que fe y razón son opuestas.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: La religión es antiintelectual."]
+  N1["Tú: ¿Era Kepler antiintelectual? Llamaba a su astronomía «pensar los pensamientos de Dios después de Él»."]
+  N2["Él / ella: Esos eran excepciones. La Iglesia luchó contra la ciencia."]
+  N3["Tú: La universidad creció desde la Iglesia medieval, y los primeros científicos trabajaron dentro de la fe, no contra ella."]
+  N4(["Aterrizaje: La fe no sustituye a la razón; le da un lugar donde apoyarse."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Hechos** (Santi). Kepler describía su trabajo como «pensar los pensamientos de Dios después de Él»; Newton escribió muchísimo sobre teología además de física; Pascal y Leibniz fueron creyentes de primera fila en matemáticas; Mendel era monje. La propia universidad nació de instituciones cristianas medievales. La guerra entre fe y ciencia es un mito tardío, no la historia.
+- **Autorrefutación** (Santi). «Solo la razón, nunca la fe» es en sí un compromiso de fe: no se puede demostrar con la razón. Todos razonamos desde puntos de partida que no hemos demostrado. La pregunta no es si tienes fe, sino en qué.
+- **Jaime Balmes**, _Cartas a un escéptico en materia de religión_ (paráfrasis). Balmes, filósofo y sacerdote, sale al encuentro del escéptico en su propio terreno: nunca le pide que deje la razón, solo que la siga hasta el final. La religión, sostiene, no es enemiga del pensamiento, sino su conclusión plena.
+- **Juan Luis Vives**, _De veritate fidei christianae_ (paráfrasis). Vives, el humanista, escribió sus cinco libros De la verdad de la fe cristiana convencido de que el cristianismo satisface tanto la mente como los afectos. Para él la cuestión nunca fue si pensar, sino si pensar hasta el final.
+
+**Si te responde…**
+
+- «La Iglesia quemó a Giordano Bruno.» → Lo hizo, en 1600, y estuvo mal. Pero su juicio fue sobre todo por teología, no por astronomía, y quemar a alguien por sus ideas contradice el Evangelio. Los abusos de creyentes no hacen antiintelectual a la fe.
+- «La fe es creer sin pruebas.» → Esa es una definición moderna, no la bíblica. La Biblia llama a examinar, probar y dar razones (1 Ts 5:21; 1 Pe 3:15). La confianza en una persona, edificada sobre pruebas, no es un salto al vacío.
+
+**Datos y fuentes**
+
+- Los escritos religiosos y teológicos de Newton, catalogados. — _The Newton Project, Universidad de Oxford_
+- La frase de Kepler sobre pensar los pensamientos de Dios. — _J. Kepler, carta a Herwart von Hohenburg (1599)_
+
+**Para leer más**
+
+- _Cartas a un escéptico en materia de religión_ (Jaime Balmes): Balmes sale al encuentro del escéptico con la razón.
+
+**Escritura y referencias:** 1 Pedro 3:15 · Proverbios 1:7 · 1 Tesalonicenses 5:21 · Romanos 12:2
+
+---
+
+### 26. Si nada importa, no pasa nada. Disfrutaré de la vida mientras pueda.
+
+`Escépticos y ateos` · ●○○ tranquila · Jugadas: Quitar el techo, Terreno prestado
+
+**Pregunta primero**
+
+- ¿No pasa nada según qué criterio?
+- ¿Sigue significando algo «disfrutar» si nada importa?
+
+**Supuestos que quizá está haciendo**
+
+- Que el disfrute tiene valor en un universo sin valores.
+- Que una vida sin sentido puede aun así considerarse buena.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Si no hay Dios, nada importa, y no pasa nada. Disfrutaré de la vida."]
+  N1["Tú: Si nada importa, ¿qué significa «no pasa nada»?"]
+  N2["Él / ella: Que me parece bien."]
+  N3["Tú: Pero «me parece bien» es un juicio de valor. El nihilismo dice que no los hay."]
+  N4(["Aterrizaje: El nihilismo no puede pagar su propio consuelo. Para decir que la vida es buena, aunque sea la tuya, pides prestado el sentido."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Techo** (Santi). Si nada importa, tampoco importa nada de lo que disfrutas: ni la puesta de sol, ni la amistad, ni el propio disfrute. «No pasa nada» introduce de contrabando un juicio de valor que el nihilismo no puede pagar. No puedes vivir ni una hora como si nada importara.
+- **Fundamento** (Santi). La alegría que quieres conservar es real. Los cristianos coincidimos: es real, y apunta a algún sitio. Lewis sostenía que si encontramos deseos que nada en la tierra satisface, la explicación probable es que fuimos hechos para otro mundo.
+
+**Si te responde…**
+
+- «No necesito «sentido». El sentido es una palabra religiosa.» → Entonces no lo necesitas como no se necesita el agua en un sueño. Pero en cuanto llamas buena a tu vida, estás usando lo que negaste.
+- «La honestidad vale más que el consuelo. Prefiero la verdad fría.» → Entonces prefíerela hasta el final: la verdad fría no tiene «preferir» ni «mejor». Estás comparando dos opciones como si una mereciera más la pena. Eso es sentido.
+
+**Datos y fuentes**
+
+- El argumento de que un deseo que nada en la tierra satisface apunta más allá de este mundo. — _C. S. Lewis, Mere Christianity, libro III, cap. 10_
+
+**Para leer más**
+
+- _Mero cristianismo_, libro III, cap. 10 (C. S. Lewis): «La esperanza».
+- _El gran divorcio_ (C. S. Lewis)
+
+**Escritura y referencias:** Eclesiastés 2:10-11 · Romanos 8:20-21
+
+---
+
 ## Cultura y ética
 
-### 24. ¿Quién eres tú para juzgar? Jesús dijo «no juzguéis».
+### 27. ¿Quién eres tú para juzgar? Jesús dijo «no juzguéis».
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Autorrefutación, Aclarar, Solo los hechos
 
@@ -1456,7 +1667,7 @@ flowchart TD
 
 ---
 
-### 25. Eres un intolerante.
+### 28. Eres un intolerante.
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Aclarar, Espejo, Puente
 
@@ -1511,7 +1722,7 @@ flowchart TD
 
 ---
 
-### 26. Aborto: mi cuerpo, mi decisión.
+### 29. Aborto: mi cuerpo, mi decisión.
 
 `Cultura y ética` · ●●● delicada · Jugadas: Aclarar, Quitar el techo, Puente
 
@@ -1577,7 +1788,7 @@ flowchart TD
 
 ---
 
-### 27. ¿Y si el embarazo es fruto de una violación?
+### 30. ¿Y si el embarazo es fruto de una violación?
 
 `Cultura y ética` · ●●● delicada · Jugadas: Puente, Aclarar, Espejo
 
@@ -1630,7 +1841,7 @@ flowchart TD
 
 ---
 
-### 28. El género es una construcción social. Soy lo que siento que soy.
+### 31. El género es una construcción social. Soy lo que siento que soy.
 
 `Cultura y ética` · ●●● delicada · Jugadas: Puente, Espejo, Aclarar
 
@@ -1692,7 +1903,7 @@ flowchart TD
 
 ---
 
-### 29. El amor es amor. ¿Por qué oponerse al matrimonio homosexual?
+### 32. El amor es amor. ¿Por qué oponerse al matrimonio homosexual?
 
 `Cultura y ética` · ●●● delicada · Jugadas: Aclarar, Quitar el techo, Puente
 
@@ -1751,7 +1962,7 @@ flowchart TD
 
 ---
 
-### 30. Jesús nunca dijo nada sobre la homosexualidad.
+### 33. Jesús nunca dijo nada sobre la homosexualidad.
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -1805,7 +2016,7 @@ flowchart TD
 
 ---
 
-### 31. El cristianismo oprime a la mujer.
+### 34. El cristianismo oprime a la mujer.
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Solo los hechos, Aclarar
 
@@ -1867,7 +2078,7 @@ flowchart TD
 
 ---
 
-### 32. La iglesia está llena de hipócritas.
+### 35. La iglesia está llena de hipócritas.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Espejo, Aclarar
 
@@ -1920,7 +2131,7 @@ flowchart TD
 
 ---
 
-### 33. Eutanasia: mi vida, mi decisión. Es compasión.
+### 36. Eutanasia: mi vida, mi decisión. Es compasión.
 
 `Cultura y ética` · ●●● delicada · Jugadas: Puente, Aclarar, Quitar el techo, Solo los hechos
 
@@ -1980,7 +2191,7 @@ flowchart TD
 
 ---
 
-### 34. La vida no tiene un sentido propio. Significa lo que tú decidas.
+### 37. La vida no tiene un sentido propio. Significa lo que tú decidas.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Quitar el techo, Aclarar, Espejo
 
@@ -2036,7 +2247,7 @@ flowchart TD
 
 ---
 
-### 35. ¿Y la Inquisición? Mira lo que hicieron los cristianos.
+### 38. ¿Y la Inquisición? Mira lo que hicieron los cristianos.
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Solo los hechos, Espejo, Aclarar
 
@@ -2094,7 +2305,7 @@ flowchart TD
 
 ---
 
-### 36. La Iglesia siempre ha estado contra la ciencia. Mira a Galileo.
+### 39. La Iglesia siempre ha estado contra la ciencia. Mira a Galileo.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -2154,7 +2365,7 @@ flowchart TD
 
 ---
 
-### 37. Eso será verdad para ti, pero no para mí.
+### 40. Eso será verdad para ti, pero no para mí.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Aclarar, Autorrefutación, Espejo
 
@@ -2206,7 +2417,7 @@ flowchart TD
 
 ---
 
-### 38. La religión debe quedarse en lo privado. Fuera de la política y de los colegios.
+### 41. La religión debe quedarse en lo privado. Fuera de la política y de los colegios.
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Aclarar, Espejo, Autorrefutación
 
@@ -2265,7 +2476,7 @@ flowchart TD
 
 ---
 
-### 39. Los humanos solo somos animales.
+### 42. Los humanos solo somos animales.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Terreno prestado
 
@@ -2301,6 +2512,7 @@ flowchart TD
 - **El techo** (Santi). Llévalo hasta el final. Si los humanos no tienen un valor especial, no hay razón de principio para preferir un niño a un cerdo. Algunos filósofos, como Peter Singer, han aceptado esa conclusión. A casi todos nos parece monstruosa, lo que sugiere que sí creemos que somos más que animales.
 - **G. K. Chesterton**, _El hombre eterno_, parte I, cap. 1 (paráfrasis). Chesterton mira las pinturas rupestres y saca la lección contraria a la esperada: cuanto más sabemos de los primeros humanos, más claro está que el hombre no es simplemente un animal más listo. El arte, dice, es la firma del hombre.
 - **C. S. Lewis**, _El peso de la gloria_ (cita literal). «No hay gente corriente. Nunca has hablado con un simple mortal.»
+- **Julián Marías**, _La perspectiva cristiana_ (paráfrasis). Marías sostiene que la dignidad de la persona —cada ser humano único, irrepetible y amado— no es un hallazgo neutral, sino una herencia cristiana. Europa sigue afirmando la dignidad mientras sierra la rama en la que está sentada.
 
 **Si te responde…**
 
@@ -2320,7 +2532,7 @@ flowchart TD
 
 ---
 
-### 40. Si nos queremos, ¿por qué tenemos que esperar al matrimonio?
+### 43. Si nos queremos, ¿por qué tenemos que esperar al matrimonio?
 
 `Cultura y ética` · ●●● delicada · Jugadas: Aclarar, Espejo
 
@@ -2381,7 +2593,7 @@ flowchart TD
 
 ---
 
-### 41. El cristianismo es solo una lista de normas. Le quita la gracia a la vida.
+### 44. El cristianismo es solo una lista de normas. Le quita la gracia a la vida.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Quitar el techo
 
@@ -2437,7 +2649,7 @@ flowchart TD
 
 ---
 
-### 42. El cristianismo es una religión blanca y occidental, impuesta por los colonizadores.
+### 45. El cristianismo es una religión blanca y occidental, impuesta por los colonizadores.
 
 `Cultura y ética` · ●●○ tensa · Jugadas: Solo los hechos, Aclarar
 
@@ -2497,7 +2709,7 @@ flowchart TD
 
 ---
 
-### 43. La Iglesia solo quiere tu dinero.
+### 46. La Iglesia solo quiere tu dinero.
 
 `Cultura y ética` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -2548,7 +2760,7 @@ flowchart TD
 
 ## La Biblia y Jesús
 
-### 44. La Biblia se ha traducido y cambiado tantas veces que no podemos saber qué decía.
+### 47. La Biblia se ha traducido y cambiado tantas veces que no podemos saber qué decía.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -2583,6 +2795,7 @@ flowchart TD
 - **Hechos** (Santi). Hay más de 5.800 manuscritos griegos del Nuevo Testamento, algunos del siglo II, además de miles en latín, siríaco y copto. La mayoría de las obras antiguas sobreviven en un puñado de copias hechas siglos después. Comparar muchas copias independientes permite reconstruir el texto original con gran seguridad. La mayoría de las variantes son de ortografía u orden de palabras.
 - **Antiguo Testamento** (Santi). Los manuscritos del mar Muerto (hallados en 1947) incluían un rollo completo de Isaías de hacia el 125 a. C., mil años más antiguo que la copia más antigua conocida hasta entonces. El texto es sustancialmente el mismo.
 - **Traducción** (Santi). Tu Biblia no es una traducción de otra traducción. Los traductores trabajan directamente con el hebreo y el griego, así que cada versión nueva vuelve a la fuente.
+- **Variantes** (Santi). Las copias difieren porque se copiaban a mano, así que las variantes son esperables. Se cuentan por cientos de miles, pero la gran mayoría son de ortografía y de orden de palabras; muy pocas afectan al sentido, y ninguna cambia una enseñanza cristiana central. Bart Ehrman, el crítico más famoso del texto, lo concede en Misquoting Jesus.
 - **Josh McDowell**, _Evidencia que exige un veredicto_ (paráfrasis). _McDowell empezó como escéptico que en la universidad se propuso refutar el cristianismo, y acabó convencido._ McDowell aplica al Nuevo Testamento la «prueba bibliográfica» que se usa con cualquier texto antiguo: ¿cuántos manuscritos se conservan y cuánto se acercan al original? La Guerra de las Galias de César se conserva en unos diez manuscritos buenos, el más antiguo unos 900 años posterior a César. El Nuevo Testamento se conserva en miles, algunos a pocas generaciones de su redacción.
 
 **Si te responde…**
@@ -2594,6 +2807,7 @@ flowchart TD
 
 - Más de 5.800 manuscritos griegos del NT catalogados. — _Institut für Neutestamentliche Textforschung (INTF), Münster_
 - Gran rollo de Isaías (1QIsa-a), c. 125 a. C. — _Museo de Israel, Santuario del Libro_
+- Las variantes se cuentan por cientos de miles; la gran mayoría son de ortografía u orden de palabras. — _B. Ehrman, Misquoting Jesus (2005)_
 
 **Para leer más**
 
@@ -2608,7 +2822,7 @@ flowchart TD
 
 ---
 
-### 45. Jesús nunca existió.
+### 48. Jesús nunca existió.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Carga de la prueba
 
@@ -2655,6 +2869,7 @@ flowchart TD
 - Tácito: Cristo ejecutado bajo Pilato. — _Tácito, Anales 15.44_
 - «Santiago, hermano de Jesús, llamado el Cristo.» — _Josefo, Antigüedades 20.200_
 - Defensa de la existencia de Jesús por un agnóstico. — _B. Ehrman, Did Jesus Exist? (2012)_
+- La defensa de la existencia de Jesús por un historiador no creyente. — _M. Casey, Jesus of Nazareth: An Independent Historian's Account (2010)_
 
 **Para leer más**
 
@@ -2667,7 +2882,7 @@ flowchart TD
 
 ---
 
-### 46. La Biblia está llena de contradicciones.
+### 49. La Biblia está llena de contradicciones.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Carga de la prueba, Aclarar
 
@@ -2703,24 +2918,32 @@ flowchart TD
 
 - **Breve** (Santi). Pregunta: «¿Cuál?». A menudo la persona ha oído la afirmación pero no ha comprobado ningún caso. Si nombra uno, examínalo con honestidad. Una contradicción real significa que dos afirmaciones no pueden ser ciertas a la vez. La mayoría de los casos alegados son diferencias de perspectiva o de detalle.
 - **Ejemplo** (Santi). Mateo menciona un ángel en el sepulcro (Mt 28:2); Lucas, dos (Lc 24:4). No es contradicción: si había dos, había uno. Mateo no dice «solo uno». La policía sabe que los testigos independientes siempre difieren en detalles; un testimonio idéntico es sospechoso.
+- **Manuscritos** (Santi). Algunas «contradicciones» son entre manuscritos, no entre versículos. En Juan 1:18 las copias más antiguas leen μονογενὴς θεός («el Dios unigénito», traducciones recientes); la mayoría de las posteriores leen ὁ μονογενὴς υἱός («el unigénito Hijo», RV1960). Tu Biblia lo indica en una nota al pie en vez de ocultarlo. De una forma u otra, el versículo dice lo mismo: el Único que está en el seno del Padre nos lo ha dado a conocer.
 - **J. Warner Wallace**, _Cold-Case Christianity_ (paráfrasis). Como detective, Wallace aprendió que los testigos fiables nunca cuentan historias idénticas. Cada uno se fija en detalles distintos. Cuando los relatos coinciden palabra por palabra, sospecha que se han puesto de acuerdo. Los Evangelios parecen relatos de testigos independientes: detalles distintos, el mismo núcleo.
+- **Bruce M. Metzger** (paráfrasis). Sobre Juan 1:18, Metzger explica cómo sopesó el comité los manuscritos. Las copias más antiguas (P66, P75, Sinaítico, Vaticano) leen μονογενὴς θεός, «el Dios unigénito»; la mayoría de las posteriores, «el Hijo unigénito». La mayoría del comité prefirió μονογενὴς θεός, impresionada por el peso de la evidencia externa y porque explica mejor cómo surgió la otra lectura.
 
 **Si te responde…**
 
 - «Hay tantas que no tengo tiempo de enumerarlas.» → Entonces elige la que más te inquiete. Si la más fuerte tiene una respuesta razonable, merece la pena mirar el resto con más cuidado.
 - «Si los detalles cambian, las historias son inventadas.» → Los detectives esperan lo contrario: las historias idénticas sugieren que se han puesto de acuerdo. Los testigos independientes difieren en detalles y coinciden en lo esencial.
+- «Ni siquiera se ponen de acuerdo en Juan 1:18.» → Eso es una diferencia entre copias, indicada con honestidad en una nota de tu Biblia, no una contradicción entre versículos. Y sea cual sea la lectura original, ninguna creencia esencial depende de ello.
+
+**Datos y fuentes**
+
+- Los manuscritos más antiguos de Juan 1:18 leen μονογενὴς θεός; la mayoría de los posteriores, ὁ μονογενὴς υἱός. — _NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)_
 
 **Para leer más**
 
 - _Cold-Case Christianity_ (J. Warner Wallace): Cómo leen los detectives declaraciones que difieren.
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): Cientos de supuestas contradicciones examinadas una a una.
 
-**Escritura y referencias:** Mateo 28:2 · Lucas 24:4 · Juan 20:12
+**Escritura y referencias:** Mateo 28:2 · Lucas 24:4 · Juan 20:12 · Juan 1:18
 
-**Ver también:** Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús. · La Biblia la escribieron hombres.
+**Ver también:** Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús. · La Biblia la escribieron hombres. · La Biblia se ha traducido y cambiado tantas veces que no podemos saber qué decía.
 
 ---
 
-### 47. La Biblia apoya la esclavitud.
+### 50. La Biblia apoya la esclavitud.
 
 `La Biblia y Jesús` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos, Terreno prestado
 
@@ -2785,7 +3008,7 @@ flowchart TD
 
 ---
 
-### 48. El Dios del Antiguo Testamento es un monstruo moral.
+### 51. El Dios del Antiguo Testamento es un monstruo moral.
 
 `La Biblia y Jesús` · ●●○ tensa · Jugadas: Terreno prestado, Solo los hechos, Aclarar
 
@@ -2848,7 +3071,7 @@ flowchart TD
 
 ---
 
-### 49. Todas las religiones son básicamente iguales. ¿No es arrogante decir que Jesús es el único camino?
+### 52. Todas las religiones son básicamente iguales. ¿No es arrogante decir que Jesús es el único camino?
 
 `La Biblia y Jesús` · ●●○ tensa · Jugadas: Aclarar, Autorrefutación, Solo los hechos
 
@@ -2909,7 +3132,7 @@ flowchart TD
 
 ---
 
-### 50. Jesús nunca dijo ser Dios. Eso se inventó después.
+### 53. Jesús nunca dijo ser Dios. Eso se inventó después.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -2950,18 +3173,22 @@ flowchart TD
 - «Esas afirmaciones se añadieron a los Evangelios después.» → Están en Marcos, nuestro Evangelio más antiguo, y en las cartas de Pablo, escritas unos veinte años después de Jesús. No hay una capa antigua con un Jesús meramente humano.
 - ««Hijo de Dios» solo significa una buena persona.» → No para el sumo sacerdote. Cuando Jesús aceptó el título y habló de sentarse a la diestra de Dios, rasgó sus vestiduras y lo llamó blasfemia (Mc 14:61-64).
 
+**Datos y fuentes**
+
+- Los manuscritos más antiguos de Juan 1:18 llaman a Jesús μονογενὴς θεός, «el Dios unigénito». — _NA28, Juan 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994)_
+
 **Para leer más**
 
 - _Mero cristianismo_, libro II, cap. 3 (C. S. Lewis): «La alternativa escandalosa».
 - _Más que un carpintero_ (Josh McDowell)
 
-**Escritura y referencias:** Marcos 2:5-12 · Marcos 14:61-64 · Daniel 7:13-14 · Juan 8:58-59 · Juan 10:30-33 · Juan 20:28
+**Escritura y referencias:** Marcos 2:5-12 · Marcos 14:61-64 · Daniel 7:13-14 · Juan 8:58-59 · Juan 10:30-33 · Juan 20:28 · Juan 1:18
 
 **Ver también:** Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme». · Pablo inventó el cristianismo. Jesús era solo un maestro judío. · Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
 
 ---
 
-### 51. Los muertos no resucitan. La resurrección es imposible.
+### 54. Los muertos no resucitan. La resurrección es imposible.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Carga de la prueba
 
@@ -3021,7 +3248,7 @@ flowchart TD
 
 ---
 
-### 52. Jesús es una copia de Horus, Mitra y otros dioses paganos.
+### 55. Jesús es una copia de Horus, Mitra y otros dioses paganos.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Carga de la prueba, Solo los hechos
 
@@ -3073,7 +3300,7 @@ flowchart TD
 
 ---
 
-### 53. ¿De verdad crees en una serpiente que habla y en un mundo hecho en seis días?
+### 56. ¿De verdad crees en una serpiente que habla y en un mundo hecho en seis días?
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -3130,7 +3357,7 @@ flowchart TD
 
 ---
 
-### 54. Constantino eligió qué libros entraban en la Biblia en el Concilio de Nicea.
+### 57. Constantino eligió qué libros entraban en la Biblia en el Concilio de Nicea.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -3186,7 +3413,7 @@ flowchart TD
 
 ---
 
-### 55. Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús.
+### 58. Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -3242,7 +3469,7 @@ flowchart TD
 
 ---
 
-### 56. Pablo inventó el cristianismo. Jesús era solo un maestro judío.
+### 59. Pablo inventó el cristianismo. Jesús era solo un maestro judío.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -3296,7 +3523,7 @@ flowchart TD
 
 ---
 
-### 57. La Biblia la escribieron hombres.
+### 60. La Biblia la escribieron hombres.
 
 `La Biblia y Jesús` · ●○○ tranquila · Jugadas: Aclarar, Espejo
 
@@ -3346,9 +3573,121 @@ flowchart TD
 
 ---
 
+### 61. Las profecías se escribieron después de los hechos que «predicen».
+
+`La Biblia y Jesús` · ●○○ tranquila · Jugadas: Solo los hechos, Carga de la prueba
+
+**Pregunta primero**
+
+- ¿En qué profecía piensas?
+- ¿Cómo de tardío tendría que ser el texto para que la objeción funcionara?
+
+**Supuestos que quizá está haciendo**
+
+- Que todo texto predictivo se escribió a posteriori.
+- Que la profecía es la única razón por la que los cristianos confían en la Biblia.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Las profecías se escribieron después de los hechos."]
+  N1["Tú: ¿Cuál? ¿Isaías 53, o Daniel 9?"]
+  N2["Él / ella: Las dos, seguro."]
+  N3["Tú: El gran rollo de Isaías de Qumrán está datado hacia el 125 a. C.: un siglo antes de Jesús. Y ya contiene Isaías 53."]
+  N4["Tú: Y Daniel 9 cuenta un plazo para un «ungido» que es cortado; incluso los críticos fechan Daniel siglo y medio antes de la caída del templo."]
+  N5(["Aterrizaje: O las predicciones llegaron temprano y se cumplieron, o el texto sigue apuntando a alguien que vendrá. La objeción no explica ninguna de las dos cosas."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Respuestas**
+
+- **Isaías 53** (Santi). El gran rollo de Isaías (1QIsaa) se copió hacia el 125 a. C. y ya contiene Isaías 53: un siervo que sufre y muere por los pecados de otros. Eso es al menos un siglo antes de Jesús. Signifique lo que signifique Isaías 53, no pudo escribirse después de su muerte.
+- **Daniel 9** (Santi). Incluso la fecha crítica habitual para Daniel ronda el 165 a. C. Y sin embargo Daniel 9 cuenta «setenta semanas» desde el decreto de reconstruir Jerusalén hasta un «ungido» que es cortado, con la ciudad y el santuario destruidos después (Dn 9:25-26). Con cualquier fecha, el pasaje apunta más allá de su propia escritura, a alguien que vendrá.
+- **Honestidad** (Santi). Algunas profecías se pueden fechar tardías con facilidad, y los críticos lo aprovechan. Es justo. Di cuándo una profecía está en debate, en vez de exagerar. Las que superan la prueba —Isaías 53 en un rollo anterior a Jesús, la cuenta de Daniel— devuelven la carga: si esto es casualidad, es una casualidad extraña.
+
+**Si te responde…**
+
+- «Isaías 53 habla de Israel, no de Jesús.» → El siervo muere por los pecados de «nosotros», y el «nosotros» por el que muere es Israel; el texto los distingue (Is 53:8, 11). Y el rollo es un siglo anterior a Jesús. La cuestión es quién es el siervo, no cuándo se escribió el texto.
+- «Daniel se escribió en el siglo II a. C.» → Entonces las visiones de los imperios son historia, pero la cuenta de Daniel 9 sigue corriendo más allá del 165 a. C. hasta un ungido cortado antes de la caída del santuario (Dn 9:26). Una fecha tardía no borra la predicción; la recoloca.
+
+**Datos y fuentes**
+
+- El gran rollo de Isaías (1QIsaa), datado hacia el 125 a. C., contiene Isaías 53. — _Museo de Israel, Santuario del Libro_
+- La crítica fecha Daniel hacia el 165 a. C.; Daniel 9:26 sitúa al ungido cortado antes de la destrucción del santuario. — _J. J. Collins, Daniel (Hermeneia, 1993)_
+
+**Para leer más**
+
+- _Evidencia que exige un veredicto_ (Josh McDowell): La profecía cumplida, pasaje a pasaje.
+
+**Escritura y referencias:** Isaías 53:5-6 · Daniel 9:24-26 · 2 Pedro 1:19-21
+
+---
+
+### 62. La Biblia se equivoca en datos: dice que el murciélago es un ave, que pi vale 3 y que la semilla de mostaza es la más pequeña.
+
+`La Biblia y Jesús` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- ¿Lees los textos antiguos con sus categorías, o con las nuestras?
+- ¿Cuál de estos casos te molesta más?
+
+**Supuestos que quizá está haciendo**
+
+- Que las categorías antiguas deben coincidir con la taxonomía moderna.
+- Que el lenguaje proverbial o redondeado es un error.
+- Que la Biblia pretende ser un libro de ciencias.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: La Biblia dice que los murciélagos son aves y que pi es 3. Mal."]
+  N1["Tú: ¿Qué significa «ave» en Levítico 11?"]
+  N2["Él / ella: Un animal con plumas, supongo."]
+  N3["Tú: La palabra hebrea significa «seres voladores»: una categoría de movimiento, no la zoología moderna. Y «pi es 3» es un número redondeado, normal en la Antigüedad."]
+  N4["Tú: La cuestión es qué quiere decir el texto, en sus propias categorías."]
+  N5(["Aterrizaje: La Biblia nunca fue un libro de ciencias. Léela como lo que afirma ser, y la mayoría de los «errores» se evaporan."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Respuestas**
+
+- **Categorías** (Santi). Levítico 11 enumera al murciélago entre los «seres voladores» (hebreo ôph): la categoría es la locomoción, no la zoología. Las listas antiguas agrupan por hábitat y movimiento, como nosotros agrupamos el «marisco». Es una clasificación distinta, no un error.
+- **Números** (Santi). 1 Reyes 7:23 da para la pila diez codos de diámetro y treinta de circunferencia: pi como 3, no como 3,14. Los escritores antiguos redondeaban todo el tiempo, como hacemos nosotros («el estadio tiene 50.000 plazas»). El texto da medidas para construir, no una lección de geometría. Ningún lector antiguo lo tomó por una.
+- **Proverbios** (Santi). Jesús llama a la semilla de mostaza «la más pequeña de todas las semillas» (Mc 4:31). Botánicamente hay semillas menores; retóricamente, la de mostaza era proverbial en el habla judía para lo más diminuto. La hipérbole y el proverbio no son errores. Solo una lectura de madera los convierte en uno.
+
+**Si te responde…**
+
+- «Si no es un libro de ciencias, ¿por qué fiarse de su historia?» → Cada género se lee con sus reglas: el poema como poesía, el periódico como noticia. Los Evangelios se leen como historia antigua, con lugares, gobernantes y fechas (Lc 3:1-2). Ponlos a prueba con los criterios de la historia, no con una categoría que nunca reclamaron.
+- «Un libro de Dios sería más preciso.» → Entonces Dios tendría que escribir un manual moderno que ningún lector antiguo pudiera entender. Habla a un pueblo, en su lengua, con sus categorías, que es lo que hace todo buen maestro.
+
+**Datos y fuentes**
+
+- La palabra hebrea de Levítico 11 significa «seres voladores», no la clase zoológica Aves. — _G. Archer, Encyclopedia of Bible Difficulties (1982)_
+- El pi de 3 en 1 Reyes 7:23 refleja la costumbre antigua de los números redondos. — _J. Haley, An Examination of the Alleged Discrepancies of the Bible (1874)_
+
+**Para leer más**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): Decenas de casos así, examinados uno a uno.
+- _An Examination of the Alleged Discrepancies of the Bible_ (John W. Haley)
+
+**Escritura y referencias:** Levítico 11:13-19 · 1 Reyes 7:23 · 2 Crónicas 4:2 · Marcos 4:30-32
+
+---
+
 ## La salvación y el evangelio
 
-### 58. ¿Cómo puede un Dios de amor mandar a alguien al infierno?
+### 63. ¿Cómo puede un Dios de amor mandar a alguien al infierno?
 
 `La salvación y el evangelio` · ●●○ tensa · Jugadas: Aclarar, Quitar el techo, Terreno prestado
 
@@ -3412,7 +3751,7 @@ flowchart TD
 
 ---
 
-### 59. Soy buena persona. Si hay Dios, me dejará entrar.
+### 64. Soy buena persona. Si hay Dios, me dejará entrar.
 
 `La salvación y el evangelio` · ●●○ tensa · Jugadas: Aclarar, Espejo, Terreno prestado
 
@@ -3474,7 +3813,7 @@ flowchart TD
 
 ---
 
-### 60. ¿Y los que nunca han oído hablar de Jesús? ¿Van al infierno?
+### 65. ¿Y los que nunca han oído hablar de Jesús? ¿Van al infierno?
 
 `La salvación y el evangelio` · ●●○ tensa · Jugadas: Aclarar, Terreno prestado
 
@@ -3526,7 +3865,7 @@ flowchart TD
 
 ---
 
-### 61. Es arrogante decir que Jesús es el único camino.
+### 66. Es arrogante decir que Jesús es el único camino.
 
 `La salvación y el evangelio` · ●●○ tensa · Jugadas: Aclarar, Autorrefutación, Espejo
 
@@ -3580,7 +3919,7 @@ flowchart TD
 
 ---
 
-### 62. ¿Así que un asesino puede arrepentirse en su lecho de muerte e ir al cielo? Eso es injusto.
+### 67. ¿Así que un asesino puede arrepentirse en su lecho de muerte e ir al cielo? Eso es injusto.
 
 `La salvación y el evangelio` · ●●○ tensa · Jugadas: Aclarar, Espejo, Terreno prestado
 
@@ -3635,7 +3974,7 @@ flowchart TD
 
 ## Espirituales sin religión
 
-### 63. Soy espiritual, pero no religioso.
+### 68. Soy espiritual, pero no religioso.
 
 `Espirituales sin religión` · ●○○ tranquila · Jugadas: Aclarar, Espejo
 
@@ -3687,7 +4026,7 @@ flowchart TD
 
 ---
 
-### 64. Yo creo en la reencarnación y en el karma. Lo que das, vuelve.
+### 69. Yo creo en la reencarnación y en el karma. Lo que das, vuelve.
 
 `Espirituales sin religión` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -3740,7 +4079,7 @@ flowchart TD
 
 _Preguntas que se hacen los propios cristianos. Responde como amigo, no como polemista._
 
-### 65. Tengo dudas. Quizá no soy un cristiano de verdad.
+### 70. Tengo dudas. Quizá no soy un cristiano de verdad.
 
 `Dudas de creyentes` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -3798,7 +4137,7 @@ flowchart TD
 
 ---
 
-### 66. Oro y no siento nada. Quizá Dios no está.
+### 71. Oro y no siento nada. Quizá Dios no está.
 
 `Dudas de creyentes` · ●●○ tensa · Jugadas: Aclarar, Espejo
 
@@ -3858,7 +4197,7 @@ flowchart TD
 
 ---
 
-### 67. ¿Cómo puedo saber que de verdad soy salvo?
+### 72. ¿Cómo puedo saber que de verdad soy salvo?
 
 `Dudas de creyentes` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -3912,7 +4251,7 @@ flowchart TD
 
 ## Musulmanes
 
-### 68. La Biblia ha sido corrompida.
+### 73. La Biblia ha sido corrompida.
 
 `Musulmanes` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos, Quitar el techo
 
@@ -3974,7 +4313,7 @@ flowchart TD
 
 ---
 
-### 69. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.
+### 74. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Terreno prestado
 
@@ -4029,7 +4368,7 @@ flowchart TD
 
 ---
 
-### 70. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».
+### 75. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Espejo, Aclarar, Solo los hechos
 
@@ -4079,7 +4418,7 @@ flowchart TD
 
 ---
 
-### 71. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).
+### 76. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).
 
 `Musulmanes` · ●●○ tensa · Jugadas: Solo los hechos, Quitar el techo
 
@@ -4136,7 +4475,7 @@ flowchart TD
 
 ---
 
-### 72. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.
+### 77. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -4190,7 +4529,7 @@ flowchart TD
 
 ---
 
-### 73. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.
+### 78. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Carga de la prueba
 
@@ -4246,7 +4585,7 @@ flowchart TD
 
 ## Testigos de Jehová
 
-### 74. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
+### 79. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -4301,7 +4640,7 @@ flowchart TD
 
 ---
 
-### 75. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».
+### 80. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».
 
 `Testigos de Jehová` · ●●○ tensa · Jugadas: Carga de la prueba, Espejo, Puente, Solo los hechos
 
@@ -4361,7 +4700,7 @@ flowchart TD
 
 ---
 
-### 76. El espíritu santo es la fuerza activa de Dios, no una persona.
+### 81. El espíritu santo es la fuerza activa de Dios, no una persona.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -4409,7 +4748,7 @@ flowchart TD
 
 ---
 
-### 77. Jesús es el arcángel Miguel.
+### 82. Jesús es el arcángel Miguel.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -4460,7 +4799,7 @@ flowchart TD
 
 ## Santos de los Últimos Días
 
-### 78. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.
+### 83. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Puente
 
@@ -4514,7 +4853,7 @@ flowchart TD
 
 ---
 
-### 79. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.
+### 84. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Quitar el techo, Solo los hechos, Aclarar
 
@@ -4569,7 +4908,7 @@ flowchart TD
 
 ---
 
-### 80. La iglesia cayó en una apostasía total y tuvo que ser restaurada.
+### 85. La iglesia cayó en una apostasía total y tuvo que ser restaurada.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo
 
@@ -4617,7 +4956,7 @@ flowchart TD
 
 ---
 
-### 81. El Libro de Mormón es la verdadera historia de la América antigua.
+### 86. El Libro de Mormón es la verdadera historia de la América antigua.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -4675,7 +5014,7 @@ flowchart TD
 
 _Respondido desde una perspectiva protestante evangélica, como conversación entre quienes comparten los credos. El objetivo es aclarar, no ganar._
 
-### 82. ¿Dónde enseña la Biblia la «sola Scriptura»?
+### 87. ¿Dónde enseña la Biblia la «sola Scriptura»?
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -4732,7 +5071,7 @@ flowchart TD
 
 ---
 
-### 83. La Iglesia católica te dio la Biblia.
+### 88. La Iglesia católica te dio la Biblia.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -4787,7 +5126,7 @@ flowchart TD
 
 ---
 
-### 84. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.
+### 89. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -4840,7 +5179,7 @@ flowchart TD
 
 ---
 
-### 85. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.
+### 90. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -4894,7 +5233,7 @@ flowchart TD
 
 ---
 
-### 86. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).
+### 91. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -4941,6 +5280,739 @@ flowchart TD
 - _Institución de la religión cristiana_, libro IV, cap. 6 (Juan Calvino): Sobre la primacía de la sede romana.
 
 **Escritura y referencias:** Mateo 16:13-19 · Mateo 18:18 · 1 Pedro 2:4-8 · 1 Pedro 5:1 · Gálatas 2:11 · Hechos 15:13-21 · Efesios 2:20
+
+---
+
+## Dificultades bíblicas
+
+_Contradicciones aparentes famosas, resueltas con honestidad: qué dice el texto, qué dicen los manuscritos y qué diferencia real supone._
+
+### 92. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.
+
+`Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
+
+**Pregunta primero**
+
+- ¿Por qué no puede describirse la misma muerte dos veces, desde momentos distintos?
+- ¿Qué afirman exactamente los dos versículos?
+
+**Supuestos que quizá está haciendo**
+
+- Que dos descripciones de una muerte son dos muertes.
+- Que los relatos se escribieron para coincidir palabra por palabra.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Mateo dice que Judas se ahorcó; Hechos, que cayó y se reventó. Contradicción."]
+  N1["Tú: Mateo dice que murió ahorcado (Mt 27:5). Hechos describe lo que le pasó al cuerpo (Hch 1:18)."]
+  N2["Él / ella: ¿Cómo pasas de ahorcarse a reventarse?"]
+  N3["Tú: Un cuerpo ahorcado que cae —de una rama o por un despeñadero— se estrella «de cabeza» y se abre. Dos momentos, una sola muerte."]
+  N4(["Aterrizaje: La pregunta más difícil es por qué los relatos difieren: los testigos independientes rara vez coinciden en los detalles."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Dos momentos** (Santi). Mateo recoge la forma de morir: Judas se ahorcó (Mt 27:5). Hechos recoge lo que fue del cuerpo: cayó de cabeza y se reventó en el campo comprado con el dinero de la traición (Hch 1:18). Un cadáver ahorcado que cae puede quedar exactamente como describe Hechos. Una muerte, descrita en dos momentos.
+- **El campo** (Santi). Los dos textos unen el campo al dinero de sangre: Mateo hace que los sacerdotes compren con él el campo del alfarero (Mt 27:7); Hechos lo llama «Campo de Sangre» porque Judas lo adquirió con su salario (Hch 1:18-19). Dos ángulos de la misma compra, como la contarían dos testigos.
+- **Gleason L. Archer**, _Encyclopedia of Bible Difficulties_ (paráfrasis). Archer trata cada supuesta contradicción como un expediente: qué afirma en realidad cada versículo, qué permiten las lenguas originales y qué dice la evidencia externa. Su regla: un conflicto aparente no es una contradicción probada hasta que falla toda explicación razonable.
+
+**Si te responde…**
+
+- «Eso es hacer trampa. Así armonizas cualquier cosa.» → La prueba no es si una armonía es posible, sino si encaja con las palabras sin retorcerlas. «Murió ahorcado» y «su cuerpo cayó y se reventó» son afirmaciones distintas que pueden ser ciertas a la vez. Eso no es trampa; es leer.
+- «Las historias del campo también se contradicen.» → Ambas dicen que el dinero compró el campo y ambas lo llaman campo de sangre (Mt 27:7-8; Hch 1:18-19). Difieren en quién hizo la compra —los sacerdotes o el dinero de Judas—, la variación normal entre testigos independientes.
+
+**Datos y fuentes**
+
+- Una armonización de los dos relatos, con las opciones léxicas de «de cabeza» (πρηνής). — _G. Archer, Encyclopedia of Bible Difficulties (1982)_
+
+**Para leer más**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer)
+
+**Escritura y referencias:** Mateo 27:3-8 · Hechos 1:18-19
+
+---
+
+### 93. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.
+
+`Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
+
+**Pregunta primero**
+
+- Si es un desliz de copista en un versículo, ¿hace eso que la Biblia esté «llena de errores»?
+- ¿Cómo tratamos normalmente las variantes numéricas en manuscritos antiguos?
+
+**Supuestos que quizá está haciendo**
+
+- Que un desliz de número en una copia hace poco fiable todo el texto.
+- Que los dos versículos no se pueden conciliar.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: 2 Reyes 8:26 dice que Ocozías tenía 22 años; 2 Crónicas 22:2, que 42. Uno de los dos se equivoca."]
+  N1["Tú: Probablemente. La cuestión es cuál, y por qué."]
+  N2["Él / ella: ¿Entonces la Biblia sí contiene errores?"]
+  N3["Tú: Un copista escribió mal una letra hebrea. Podemos demostrarlo: las versiones griega y siriaca antiguas leen 22."]
+  N4(["Aterrizaje: Un desliz de copista conocido, detectado comparando copias, es precisamente cómo funciona una transmisión cuidadosa, no un motivo para desconfiar del todo."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **El desliz** (Santi). 2 Reyes 8:26 da a Ocozías 22 años; 2 Crónicas 22:2, en el texto hebreo estándar, dice 42. Su padre murió con 40 (2 Cr 21:20), así que 42 es imposible para el hijo. Un copista confundió dos letras hebreas parecidas. Las traducciones griega (Septuaginta) y siriaca antiguas de Crónicas leen 22, conservando el original.
+- **Por qué importa** (Santi). No podríamos detectar el desliz si solo tuviéramos una copia. Miles de manuscritos permiten comparar y localizar exactamente este tipo de error. Ninguna doctrina, ningún hecho, ninguna enseñanza depende de la edad de Ocozías. El sistema de transmisión se corrige a sí mismo.
+
+**Si te responde…**
+
+- «Entonces la Biblia original está perdida. Solo quedan copias con errores.» → Todo libro antiguo sobrevive en copias con deslices. La diferencia es que las copias de la Biblia son miles y cercanas en el tiempo, así que los deslices se ven y se corrigen. Por eso tu Biblia los indica en nota al pie en vez de ocultarlos.
+- «Si Dios la inspiró, habría evitado los deslices.» → La inspiración habla del mensaje que Dios comunica por medio de autores humanos; la Biblia nunca dice que Dios dictara cada copia. El mensaje que podemos reconstruir es fiable, como muestra este mismo caso.
+
+**Datos y fuentes**
+
+- La Septuaginta y la Peshitta leen 22 como edad de Ocozías en 2 Crónicas 22:2. — _Septuaginta (LXX) y Peshitta, 2 Crónicas 22:2_
+- Su padre Joram murió con 40 años, lo que hace imposible un Ocozías de 42. — _2 Crónicas 21:5, 20_
+
+**Para leer más**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): Los números en los manuscritos.
+
+**Escritura y referencias:** 2 Reyes 8:26 · 2 Crónicas 22:2 · 2 Crónicas 21:5, 20
+
+---
+
+### 94. El censo de Lucas bajo Quirinio es históricamente imposible.
+
+`Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
+
+**Pregunta primero**
+
+- ¿Qué sabemos exactamente de la carrera de Quirinio?
+- Si Lucas acierta en decenas de detalles, ¿debe hundirle una fecha discutida?
+
+**Supuestos que quizá está haciendo**
+
+- Que solo hubo un censo bajo Quirinio.
+- Que a Lucas no le importaba la exactitud histórica.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Lucas 2:2 menciona un censo bajo Quirinio, pero ese censo fue en el año 6 d. C., después de morir Herodes."]
+  N1["Tú: El censo famoso fue en el 6 d. C. Pero «primero» también puede significar «antes», y Quirinio tuvo una carrera anterior en Siria."]
+  N2["Él / ella: Eso suena a estirar las cosas."]
+  N3["Tú: Hay una inscripción, el Lapis Tiburtinus, que encaja con un mando sirio anterior de Quirinio. Y Lucas acierta en decenas de lugares y funcionarios."]
+  N4(["Aterrizaje: Un versículo discutido, frente a un historiador que acierta en el resto, merece el beneficio de la duda."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **La fecha** (Santi). El censo conocido bajo Quirinio fue en el 6 d. C., cuando Judea pasó a ser provincia romana. Lucas 2:2 dice que Jesús nació en «el primer» empadronamiento bajo Quirinio, y el griego (πρώτη) puede significar «antes» del famoso. Lucas también escribió Hechos, y allí menciona correctamente el censo del 6 d. C. y su revuelta (Hch 5:37): conocía la diferencia.
+- **Quirinio** (Santi). Una inscripción hallada cerca de Tívoli (el Lapis Tiburtinus) registra a un gobernador de Siria que ejerció el cargo dos veces. Si se trata de Quirinio, como sostienen muchos especialistas, es posible un mando sirio anterior al 4 a. C., que encaja con Lucas. El asunto se debate con honestidad; no es la prueba aplastante que suele presentarse.
+- **Historial** (Santi). Lucas acierta con emperadores, gobernadores, provincias, rutas y títulos. La arqueología no deja de confirmarle: el estanque de Betesda, los «politarcas» de Tesalónica, Sergio Paulo en Chipre. Con cualquier baremo justo, es un historiador cuidadoso.
+
+**Si te responde…**
+
+- «Incluso eruditos cristianos admiten que Lucas se equivocó.» → Algunos sí. Otros, igual de serios, defienden un empadronamiento anterior. Lo que nadie niega es que Lucas acierta en muchísimas cosas más. A un testigo se le juzga por todo su historial, no por un versículo discutido.
+- «Es gimnasia apologética.» → Entonces explica por qué Lucas también registra bien el censo del 6 d. C. en Hechos 5:37. Quien conoce ambos no puede haber confundido uno con otro por accidente.
+
+**Datos y fuentes**
+
+- El Lapis Tiburtinus registra a un gobernador de Siria que ejerció el cargo dos veces, usado por los especialistas para un mando anterior de Quirinio. — _ILS 918 (Lapis Tiburtinus); discutido en F. F. Bruce, The New Testament Documents (1943)_
+
+**Para leer más**
+
+- _¿Son fidedignos los documentos del Nuevo Testamento?_ (F. F. Bruce): El censo y la exactitud de Lucas.
+
+**Escritura y referencias:** Lucas 2:1-3 · Hechos 5:37 · Mateo 2:1
+
+---
+
+### 95. La historia de la mujer adúltera se añadió a la Biblia después.
+
+`Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
+
+**Pregunta primero**
+
+- ¿Qué significa «añadida después»: que no la escribió Juan, o que se inventó?
+- ¿Tu Biblia oculta la cuestión, o la indica en nota?
+
+**Supuestos que quizá está haciendo**
+
+- Que un pasaje no original de Juan debe ser una invención posterior.
+- Que cualquier cuestión textual destruye la fiabilidad de la Biblia.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Juan 7:53-8:11 no está en los manuscritos más antiguos. Lo añadieron después."]
+  N1["Tú: Correcto: las copias más antiguas de Juan no lo tienen, y las Biblias modernas lo dicen en una nota al pie."]
+  N2["Él / ella: ¡Entonces no es Escritura!"]
+  N3["Tú: Eso es justo lo que te dice la nota, para que nadie sea engañado. La cuestión interesante es de dónde salió la historia."]
+  N4(["Aterrizaje: Las Biblias honestas señalan la diferencia en vez de ocultarla. Eso es un motivo para fiarse de ellas, no para descartarlas."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Los hechos** (Santi). El pasaje falta en los manuscritos griegos más antiguos de Juan y en muchas versiones y Padres tempranos. Algunas copias posteriores lo ponen después de Lucas 21:38, o en otro lugar. La mayoría de los especialistas concluye que no formaba parte del Juan original, y las Biblias modernas lo imprimen entre corchetes con una nota. No se oculta nada.
+- **La historia** (Santi). La historia en sí es muy antigua: encaja exactamente con el modo de Jesús, y Jerónimo (c. 400) decía que se encontraba «en muchas copias griegas y latinas». La escribiera Juan o la conservara la iglesia primitiva como memoria genuina, la decisión se toma abiertamente, en las notas, a la vista de todo lector.
+- **Bruce M. Metzger** (paráfrasis). Metzger explica cómo sopesó el comité la evidencia: el pasaje falta en los manuscritos más antiguos y mejores, aparece en lugares distintos según la copia, y su estilo no coincide con el de Juan. Lo mantuvieron en el texto entre corchetes, señalando que no forma parte del texto original de Juan.
+
+**Si te responde…**
+
+- «No puedes tener las dos cosas: o es Escritura o no lo es.» → Los cristianos vivimos con esa pregunta, en público, en cada edición: corchetes y notas al pie. Lo que nunca hacemos es colar o quitar un versículo a escondidas. La honestidad sobre un pasaje no es inestabilidad; es la razón por la que podemos fiarnos del resto.
+- «Entonces la Biblia sí cambia de una edición a otra.» → Las ediciones difieren en cómo presentar este pasaje, y te lo dicen. El texto central —el testimonio de los Evangelios sobre Jesús— es idéntico en todas. Un corchete señalado no es una religión cambiada.
+
+**Datos y fuentes**
+
+- La perícopa falta en los manuscritos más antiguos y aparece en lugares distintos en los posteriores. — _B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994), Juan 7:53_
+- Jerónimo conocía el pasaje y decía que se hallaba en muchas copias griegas y latinas. — _Jerónimo, Contra los pelagianos II.17 (c. 415)_
+
+**Para leer más**
+
+- _The Text of the New Testament (4.ª ed.)_ (Bruce M. Metzger, Bart D. Ehrman): Cómo decide la crítica textual.
+
+**Escritura y referencias:** Juan 7:53-8:11 · Lucas 21:37-38
+
+---
+
+### 96. El final de Marcos se añadió después. La resurrección no está en el original.
+
+`Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
+
+**Pregunta primero**
+
+- ¿Informa Marcos de la resurrección en el capítulo 16, antes de los versículos discutidos?
+- ¿Qué dicen los demás Evangelios?
+
+**Supuestos que quizá está haciendo**
+
+- Que la resurrección depende de Marcos 16:9-20.
+- Que un final discutido significa una resurrección discutida.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Marcos 16:9-20 falta en los manuscritos más antiguos. El original termina en el versículo 8, con las mujeres asustadas."]
+  N1["Tú: Cierto: las copias más antiguas terminan en 16:8, y las Biblias modernas señalan el final largo en una nota."]
+  N2["Él / ella: Entonces la resurrección se inventó después."]
+  N3["Tú: No: incluso terminando en el versículo 8, la tumba está vacía y el ángel dice que ha resucitado. Y Mateo, Lucas, Juan y Pablo relatan apariciones, en los textos más antiguos que tenemos."]
+  N4(["Aterrizaje: La resurrección nunca dependió de los últimos doce versículos de Marcos."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Los hechos** (Santi). El Sinaítico y el Vaticano terminan Marcos en 16:8: las mujeres huyen asustadas de la tumba vacía. Muchos manuscritos posteriores añaden 16:9-20, que Ireneo ya conocía hacia el 180. Las Biblias modernas imprimen el final largo con una nota. El debate es sobre esos versículos, no sobre la tumba vacía, que el versículo 6 afirma con claridad.
+- **La resurrección** (Santi). La resurrección no depende del final discutido de Marcos. A los pocos años de los hechos, Pablo transmite la lista de apariciones que recibió (1 Cor 15:3-8), y Mateo, Lucas y Juan las relatan cada uno. Quita los últimos doce versículos de Marcos y no pierdes nada de la afirmación central.
+
+**Si te responde…**
+
+- «El Evangelio más antiguo no tiene apariciones de la resurrección. Eso es demoledor.» → Tiene la tumba vacía y el anuncio del ángel (Mc 16:6). Marcos escribe como testigo de la predicación de Pedro; si quieres las apariciones a las que apunta, están en los otros tres Evangelios y en Pablo, todos del siglo I.
+- «Si Marcos pudo perder su final, ¿qué más se perdió?» → Nada que no podamos comprobar: los otros Evangelios y Pablo llevan el mismo mensaje de forma independiente. El texto sobrevivió en miles de copias precisamente para que preguntas como esta puedan hacerse y responderse.
+
+**Datos y fuentes**
+
+- El Códice Sinaítico y el Vaticano terminan Marcos en 16:8; el final largo es antiguo pero falta en ellos. — _B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994), Marcos 16:9_
+- Ireneo (c. 180) ya conocía el final largo. — _Ireneo, Contra las herejías III.10.6_
+
+**Para leer más**
+
+- _The Text of the New Testament (4.ª ed.)_ (Bruce M. Metzger, Bart D. Ehrman): El final de Marcos en los manuscritos.
+
+**Escritura y referencias:** Marcos 16:1-8 · 1 Corintios 15:3-8 · Lucas 24:1-49
+
+---
+
+### 97. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.
+
+`Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
+
+**Pregunta primero**
+
+- ¿En qué traducción lo encuentras, y cuál lo quita?
+- ¿La Trinidad depende de un solo versículo?
+
+**Supuestos que quizá está haciendo**
+
+- Que la Trinidad descansa en 1 Juan 5:7.
+- Que los editores de la Biblia borran en silencio lo que les molesta.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: El versículo de los «tres testigos» de 1 Juan 5:7 se inventó para demostrar la Trinidad. Las Biblias modernas lo borraron."]
+  N1["Tú: Las palabras están en la Reina-Valera, y entraron por la tradición latina, no por el griego más antiguo."]
+  N2["Él / ella: Entonces la Iglesia añadió doctrina a la Biblia."]
+  N3["Tú: No se añadió ninguna doctrina: la Trinidad se enseña en decenas de textos sin disputa. Lo que pasó es que una frase latina tardía entró en una edición griega, y los editores posteriores la volvieron a sacar."]
+  N4(["Aterrizaje: La Trinidad no descansa en un versículo discutido, y los editores honestos enseñan su trabajo."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **La historia** (Santi). Los «tres testigos celestiales» (la coma joánica) no aparecen en ningún manuscrito griego anterior a la baja Edad Media, y en la mayoría ni siquiera entonces. La frase circuló en latín, y cuando Erasmo preparó su Nuevo Testamento griego primero la dejó fuera; presionado por sus críticos, la incluyó en su tercera edición (1522) al aparecer una copia griega. La Reina-Valera siguió ese texto.
+- **La doctrina** (Santi). Quitar la frase no cambia ninguna enseñanza cristiana. La Trinidad se enseña donde no hay disputa de manuscritos: el Verbo era Dios (Jn 1:1), Tomás llama a Jesús «Señor mío y Dios mío» (Jn 20:28), Pablo llama a Cristo «nuestro gran Dios y Salvador» (Tit 2:13) y el bautismo es en el único nombre del Padre, del Hijo y del Espíritu (Mt 28:19).
+- **El principio** (Santi). Los editores modernos no «borraron» una doctrina: siguieron la evidencia hasta los manuscritos más antiguos y te lo contaron en una nota al pie. Eso es lo contrario de manipular. Una Biblia que puedes comprobar es una Biblia en la que puedes confiar.
+
+**Si te responde…**
+
+- «Entonces la Reina-Valera estaba equivocada y las modernas tienen razón?» → En este versículo, la evidencia dice que la Reina-Valera lleva una adición latina posterior, y las versiones modernas lo indican con razón en nota al pie. Quien defienda solo la Reina-Valera puede argumentar lo contrario, pero con manuscritos, no con tradición.
+- «Si un versículo se inventó, toda la Biblia es sospechosa.» → El versículo no se inventó: fue una nota marginal de la tradición latina que entró en el griego impreso. Y precisamente porque la evidencia de manuscritos es tan amplia, los especialistas pudieron rastrearlo. Una religión que puede auditar su propio texto es lo contrario de sospechosa.
+
+**Datos y fuentes**
+
+- La coma joánica no aparece en ningún manuscrito griego anterior a la baja Edad Media; Erasmo la añadió en su tercera edición (1522). — _B. Metzger, A Textual Commentary on the Greek New Testament (2.ª ed., 1994), 1 Juan 5:7-8_
+- La Trinidad se enseña en textos sin disputa. — _Juan 1:1; Juan 20:28; Tito 2:13; Mateo 28:19_
+
+**Para leer más**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): La evidencia de manuscritos detrás de la coma, paso a paso.
+
+**Escritura y referencias:** 1 Juan 5:7-8 · Juan 1:1 · Juan 20:28 · Tito 2:13 · Mateo 28:19
+
+---
+
+## Cristianismo progresista
+
+_Objeciones de amigos que conservan el nombre de Cristo pero quieren ir más allá de la enseñanza de la Biblia. Concede lo que haya de verdad en su inquietud antes de discrepar._
+
+### 98. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.
+
+`Cristianismo progresista` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- ¿Revolucionario contra quién: Roma, los líderes religiosos, o el pecado?
+- ¿Qué afirmaciones del propio Jesús te cuesta aceptar?
+
+**Supuestos que quizá está haciendo**
+
+- Que la misión de Jesús era sobre todo política.
+- Que la Iglesia inventó después las afirmaciones divinas.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Jesús fue un revolucionario social. La religión la inventó la Iglesia."]
+  N1["Tú: ¿Contra qué era la revolución?"]
+  N2["Él / ella: Contra los poderosos. Contra el sistema."]
+  N3["Tú: Sí que se enfrentó a los poderosos. Pero dijo que su reino «no es de este mundo» (Jn 18:36), y perdonó pecados y aceptó adoración: cosas que ningún reformador político reclama."]
+  N4(["Aterrizaje: Jesús no vino a tomar el trono; vino a ser el rey que muere por su pueblo."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Concede** (Santi). La inquietud es justa: Jesús estuvo con los pobres, los enfermos y los excluidos, y se enfrentó a los poderosos. La Iglesia lo ha traicionado muchas veces ahí. Concédelo antes de discrepar: la cuestión es si eso era todo lo que Él fue.
+- **Sus palabras** (Santi). Un reformador social no dice «tus pecados te son perdonados» (Mc 2:5), no acepta un «Señor mío y Dios mío» (Jn 20:28) ni afirma que juzgará al mundo (Mt 25:31-32). Tómate en serio la política y la misericordia, y después lee lo que Él afirmó de sí mismo.
+- **La cruz** (Santi). Si Jesús solo quería cambiar la sociedad, la cruz es un fracaso: el movimiento perdió a su líder. Los primeros cristianos dijeron lo contrario: la cruz era el plan, el rey reinando desde una cruz. Eso es una religión, y es la que Jesús predicó.
+
+**Si te responde…**
+
+- «Las afirmaciones divinas se añadieron después.» → Están en Marcos, el Evangelio más antiguo (Mc 2:5-7; 14:61-64), y en las cartas de Pablo, de unos veinte años después. No hay una capa antigua de un Jesús meramente político.
+- «A la Iglesia le importa la doctrina, no los pobres.» → Ahí donde ocurre es un fracaso real, y merece arrepentimiento. Pero el mismo Evangelio que da la doctrina da también el motivo para alimentar al pobre: está hecho a imagen de Dios y es amado por el Rey que sirvió.
+
+> **Baja la temperatura:** Empieza concediendo: «Eso me encanta de Jesús. De verdad estuvo con los pobres y contra la hipocresía. Por eso importa tanto lo que Él afirmó de sí mismo».
+
+**Para leer más**
+
+- _Christianity and Liberalism_ (J. Gresham Machen): La respuesta clásica de 1923 al Jesús liberal.
+
+**Escritura y referencias:** Marcos 2:5-7 · Juan 18:36 · Juan 20:28 · Mateo 25:31-46 · Lucas 4:18-21
+
+---
+
+### 99. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.
+
+`Cristianismo progresista` · ●●○ tensa · Jugadas: Terreno prestado, Aclarar
+
+**Pregunta primero**
+
+- ¿Evoluciona hacia qué criterio?
+- ¿Quién decide qué partes están anticuadas?
+
+**Supuestos que quizá está haciendo**
+
+- Que hay un arco moral independiente de la Biblia que juzga a la Biblia.
+- Que «el amor gana» es un criterio que se encuentra fuera de la Biblia.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: La moral de la Biblia evoluciona, así que sigamos. El amor gana a las viejas reglas."]
+  N1["Tú: ¿Evoluciona hacia qué? ¿Cuál es el criterio de «mejor»?"]
+  N2["Él / ella: El amor. La inclusión. El florecimiento humano."]
+  N3["Tú: ¿De dónde sale «el amor gana»? Es la cumbre de la propia Biblia: «Dios es amor» (1 Jn 4:8), y el amor es el mandamiento mayor (Mc 12:31)."]
+  N4(["Aterrizaje: El arco moral en el que confías es un arco bíblico. La cuestión no es si el texto importa, sino quién lo lee bien."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Fundamento** (Santi). Para juzgar la moral de la Biblia como atrasada necesitas un criterio del bien. El que casi todos usan —amar al prójimo, defender al débil, los últimos serán los primeros— es de la propia Biblia. No estás fuera del texto juzgándolo; estás sobre una parte de él juzgando el resto.
+- **Caridad** (Santi). Los cristianos sí leemos partes de la ley como cumplidas en Cristo (alimentos, sacrificios; ver Hch 15; Hebreos). La diferencia es quién decide: el movimiento del propio texto hacia Cristo, o el estado de ánimo del año en curso. Si el criterio es la cultura, dentro de cincuenta años alguien llamará atrasados también a los valores de hoy.
+- **Bifurcación** (Santi). Si «el amor gana» es solo una preferencia, no puede juzgar nada. Si es una verdad moral real, necesita un fundamento real, y es la Biblia donde Occidente la aprendió. De cualquiera de las dos formas, el eslogan no puede hacer el trabajo que se le pide.
+- **J. Gresham Machen**, _Christianity and Liberalism_ (paráfrasis). Machen sostenía en 1923 que el «cristianismo liberal» no es un cristianismo más suave y moderno, sino otra religión: conserva el nombre de Cristo mientras cambia el evangelio por el espíritu de la época. La verdadera pregunta, decía, no es si la iglesia avanza con los tiempos, sino si conserva el mensaje que recibió.
+
+**Si te responde…**
+
+- «La Biblia tolera la esclavitud y el genocidio. Eso no puedo amarlo.» → Ni debes. Pero tu horror toma prestada la premisa de la Biblia: los humanos tienen igual dignidad porque llevan la imagen de Dios. Los esclavistas citaron la Biblia a su favor; los abolicionistas la citaron con fidelidad. La pregunta es a qué lectura apoya el propio texto.
+- «Entonces, ¿nos congelamos en el siglo I?» → No: la iglesia siempre ha aplicado el texto fijo a situaciones nuevas. Esa es la diferencia entre una brújula y una veleta. La brújula no se mueve; por eso sirve.
+
+> **Baja la temperatura:** Di lo que hay de verdad: «Yo también quiero una fe del lado de los pobres y los maltratados. La discrepancia es solo sobre de dónde sale el criterio».
+
+**Para leer más**
+
+- _¿Es razonable creer en Dios?_, cap. 7 (Timothy Keller): «No se puede tomar la Biblia al pie de la letra».
+
+**Escritura y referencias:** 1 Juan 4:8 · Marcos 12:28-31 · Hechos 15 · Hebreos 8:13 · Gálatas 3:28
+
+---
+
+### 100. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.
+
+`Cristianismo progresista` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos, Terreno prestado
+
+**Pregunta primero**
+
+- ¿Qué dijo Jesús sobre el juicio?
+- ¿Según qué criterio sabes lo que haría un Dios de amor?
+
+**Supuestos que quizá está haciendo**
+
+- Que Jesús no enseñó el juicio.
+- Que «amoroso» significa no pedir cuentas a nadie nunca.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: El infierno se inventó para controlar a la gente. Un Dios de amor no haría eso."]
+  N1["Tú: ¿Quién habla más de juicio en los Evangelios?"]
+  N2["Él / ella: ¿La Iglesia?"]
+  N3["Tú: Jesús. Gehena, tinieblas de afuera, «nunca os conocí»: las advertencias más fuertes salen de su boca."]
+  N4(["Aterrizaje: Si queremos un Jesús sin juicio, tenemos que recortar al Jesús que de verdad encontramos."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Hechos** (Santi). El lenguaje más fuerte de juicio en la Biblia está en labios de Jesús: la gehena (Mc 9:43), las tinieblas de afuera (Mt 25:30), el castigo eterno (Mt 25:46). Si la Iglesia inventó el infierno para controlar a la gente, eligió el peor modo: quien más habló de él también murió por rescatar a la gente de él.
+- **Amor** (Santi). Un Dios que nunca juzga no es más amoroso, solo más indiferente. Si un hombre abusa de un niño y nadie lo llama mal ni hace nada, ¿eso es amor? Amor y justicia no son opuestos en la Biblia; se encuentran en la cruz, donde Dios cargó Él mismo con el juicio.
+- **La puerta** (Santi). Lewis imaginaba la puerta del infierno cerrada por dentro: Dios dice al que lo rechaza «hágase tu voluntad». El infierno no es la rabieta de Dios, sino el último y terrible regalo de la libertad: el alma que no quiere a Dios recibe lo que eligió.
+
+**Si te responde…**
+
+- «Un castigo eterno por pecados finitos es injusto.» → La gravedad de una falta depende de contra quién se comete, no solo de cuánto duró. Y la puerta, como decía Lewis, está cerrada por dentro: la Escritura sugiere que los del infierno siguen eligiendo contra Dios.
+- «El universalismo es más bondadoso. Dios salvará a todos al final.» → Entonces salvaría a la gente contra su voluntad, y eso no es amor, es fuerza. Y convertiría en mentira cada advertencia de la Escritura. Una bondad que tiene que ser verdad por la fuerza de nuestros deseos no es honestidad.
+
+> **Baja la temperatura:** La objeción no suele ser un silogismo; es una herida o un temor por alguien querido. Pregunta: «¿Hay alguien por quien tienes miedo?» antes de argumentar.
+
+**Para leer más**
+
+- _¿Es razonable creer en Dios?_, cap. 5 (Timothy Keller): «¿Cómo puede un Dios de amor mandar gente al infierno?»
+- _El gran divorcio_ (C. S. Lewis)
+
+**Escritura y referencias:** Marcos 9:43-48 · Mateo 25:31-46 · Mateo 25:46 · 2 Pedro 3:9 · Juan 3:16-18
+
+---
+
+## Amigos judíos
+
+_Objeciones antiguas de un pueblo que lee las mismas Escrituras. Habla de amigo a amigo; recuerda la historia de persecución cristiana contra los judíos._
+
+### 101. Isaías 53 habla de Israel, no de un Mesías.
+
+`Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- ¿Puedo mostrarte cómo lo leemos los cristianos, no para ganar, sino para que veas de dónde venimos?
+- ¿Cómo leen al siervo los maestros judíos que tú respetas?
+
+**Supuestos que quizá está haciendo**
+
+- Que solo los cristianos leen al siervo como un individuo.
+- Que la cuestión se resuelve con un solo versículo.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Isaías 53 habla de Israel sufriendo entre las naciones."]
+  N1["Tú: Sé que buenos lectores judíos lo dicen. Pero fíjate por quién sufre el siervo: por los pecados de «nosotros», las iniquidades de «nosotros». La nación es el «nosotros», no el siervo."]
+  N2["Él / ella: Entonces, ¿quién es?"]
+  N3["Tú: Esa es la pregunta que nos deja el texto. Algunos de vuestros propios sabios lo leyeron como el Mesías."]
+  N4(["Aterrizaje: Sea quien sea el siervo, muere por los pecados del pueblo y es vindicado. Los cristianos solo decimos: es Jesús, y es la lectura más profunda del texto."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **El texto** (Santi). En Isaías 53 el siervo sufre por las transgresiones de «nosotros» y es cortado de la tierra de los vivientes (Is 53:5, 8). Si el siervo fuera Israel, Israel moriría por los pecados de Israel y resucitaría como premio para otros, algo que nadie sostiene. El capítulo distingue al siervo del pueblo al que salva.
+- **Vuestros propios sabios** (Santi). El Targum de Isaías presenta al siervo de 52:13 como «mi siervo el Mesías», y comentaristas posteriores, de Rashi a los modernos, debatieron aquí un Mesías individual. Los cristianos no inventaron la lectura mesiánica; la encontraron en textos judíos.
+- **La esperanza** (Santi). La afirmación cristiana no es que los lectores judíos estén ciegos, sino que el siervo es el Mesías, y que su modo de vencer es sufrir por otros. Es un rey extraño. Pero es exactamente el rey que los profetas siguen describiendo (Zac 12:10; Sal 22).
+
+**Si te responde…**
+
+- «El «nosotros» de Isaías 53 son las naciones, no Israel.» → Léelo así, y el sentido se mantiene: el siervo, sea quien sea, sufre por los pecados de otros y es vindicado. La pregunta sigue siendo quién es ese sufriente vicario.
+- «El Mesías debía traer la paz. Jesús no la trajo.» → Los cristianos decimos: un Mesías, dos venidas. Primero el siervo sufriente (Is 53), al final el rey que reina (Is 11). Los profetas muestran las dos; el orden sorprendió a todos.
+
+> **Baja la temperatura:** Recuerda la historia: los judíos fueron perseguidos durante siglos por gente con una cruz. Di con claridad: «No estoy aquí para demostrar que te equivocas, sino para mostrarte por qué le sigo».
+
+**Para leer más**
+
+- _Evidencia que exige un veredicto_ (Josh McDowell): Las profecías mesiánicas y cómo se entendieron.
+
+**Escritura y referencias:** Isaías 52:13-53:12 · Zacarías 12:10 · Salmo 22 · Hechos 8:26-35
+
+---
+
+### 102. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?
+
+`Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- ¿Te encajaría mejor si la Ley estuviera cumplida en vez de tirada?
+- ¿Qué decidieron los primeros seguidores de Jesús, todos judíos?
+
+**Supuestos que quizá está haciendo**
+
+- Que los cristianos dicen que la Ley era mala.
+- Que la iglesia primitiva no era judía.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Jesús dijo que no venía a abolir la Ley. Entonces, ¿por qué no la guardáis?"]
+  N1["Tú: No la abolió; dijo que venía a cumplirla (Mt 5:17). La cuestión es qué aspecto tiene el cumplimiento."]
+  N2["Él / ella: A mí me parece comodidad."]
+  N3["Tú: Los primeros creyentes eran todos judíos, y debatieron esto con los apóstoles. La decisión está en Hechos 15, y no es comodidad."]
+  N4(["Aterrizaje: La Ley fue ayo hasta Cristo (Gál 3:24). Al ayo se le honra; no se le sigue siguiendo por la casa para siempre."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Jesús primero** (Santi). Jesús guardó la Ley, y también declaró limpios todos los alimentos (Mc 7:19) y dijo ser Señor del sábado (Mc 2:28). El cambio no vino de Pablo ni de gentiles posteriores; empieza con el propio Jesús redefiniendo la Ley en torno a su persona.
+- **El concilio** (Santi). La primera iglesia era enteramente judía, y la cuestión de la Ley la decidieron judíos: los apóstoles y ancianos, con Santiago presidiendo, resolvieron que los creyentes gentiles no tenían que circuncidarse ni guardar las leyes de alimentos (Hch 15). Fuera lo que fuera, no fueron gentiles ignorando la Torá.
+- **Cumplimiento** (Santi). El corazón moral de la Ley sigue en pie: amar a Dios y al prójimo (Rom 13:8-10). Sus formas ceremoniales —sacrificio, alimentos, calendario— apuntan hacia delante, y Hebreos sostiene que eran sombras cuya sustancia es Cristo (Heb 10:1). A una sombra no se la desprecia cuando llega lo real.
+
+**Si te responde…**
+
+- «Eso es teología del reemplazo.» → Es cumplimiento, no reemplazo: el Dios de Israel cumple sus promesas por medio del Mesías de Israel, y los gentiles se injertan en el mismo árbol (Rom 11:17-24). La iglesia no es un nuevo Israel que descarta al antiguo; son las promesas antiguas abriéndose hacia fuera.
+- «Pablo contradijo a Jesús.» → Pablo cita la enseñanza de Jesús (1 Cor 7:10; 9:14) y coincide en que la ley es buena (Rom 7:12); sostiene que está cumplida, no abolida. Y Pedro, que vivió con Jesús, estaba de acuerdo con él (Gál 2).
+
+> **Baja la temperatura:** Trata la Ley como un don, no como una carga: «Sé que la Torá es sabiduría de Dios. Estamos hablando de cómo se relaciona con ella el Mesías de Israel, y esa es una pregunta judía que quiero responder como tal».
+
+**Para leer más**
+
+- _El verdadero pensamiento de Pablo_ (N. T. Wright): Pablo como pensador judío, no como apóstata.
+
+**Escritura y referencias:** Mateo 5:17-19 · Marcos 7:19 · Marcos 2:27-28 · Hechos 15:1-29 · Gálatas 3:24-25 · Hebreos 10:1
+
+---
+
+### 103. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.
+
+`Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- Si en los profetas hay dos retratos del Mesías —un sufriente y un rey—, ¿podrían ser una persona en dos venidas?
+- ¿Cómo lees la cuenta de Daniel 9?
+
+**Supuestos que quizá está haciendo**
+
+- Que los profetas solo muestran un Mesías triunfante.
+- Que el cómputo de Daniel 9 es irrelevante.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: El Mesías trae la paz y reconstruye el templo. Nada de eso ocurrió."]
+  N1["Tú: Justo: ese es el retrato de Isaías 11. Pero los profetas también muestran a un siervo que sufre y muere por los pecados (Is 53), y a un traspasado al que llora la casa de David (Zac 12:10)."]
+  N2["Él / ella: Quizá son dos personas distintas."]
+  N3["Tú: O un Mesías en dos venidas. Y mira el calendario: Daniel 9 tiene al ungido cortado antes de la destrucción del templo, y el templo lleva diecinueve siglos sin existir."]
+  N4(["Aterrizaje: Si el Mesías debía venir antes de la caída del templo, o vino y no lo vimos, o la cuenta falla. Los cristianos decimos: vino."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **El calendario** (Santi). Daniel 9:24-26 cuenta «setenta semanas» hasta «un ungido» que es cortado, con la ciudad y el santuario destruidos después. El santuario cayó en el 70 d. C. Si la cuenta significa algo, el Mesías tenía que aparecer antes de entonces, que es exactamente cuando vino Jesús.
+- **Dos retratos** (Santi). Los profetas muestran a un rey que reina en paz (Is 11; 9:6-7) y a un siervo que sufre y muere (Is 53; Sal 22; Zac 12:10). La tradición judía sostuvo ambos, a veces como dos figuras, a veces como una. Los cristianos decimos: un Mesías, dos venidas. Vino como el sufriente; vuelve como el rey.
+- **Honestidad** (Santi). La objeción tiene fuerza real si el Mesías viene solo una vez. Dilo. La respuesta cristiana no es una escapatoria, sino una lectura: los mismos profetas que prometieron la paz prometieron también al traspasado, y el calendario de Daniel 9 cierra la brecha.
+- **Daniel Boyarin**, _The Jewish Gospels: The Story of the Jewish Christ_ (paráfrasis). _Daniel Boyarin es un erudito talmúdico; escribe como judío, no como cristiano._ Boyarin sostiene que la idea de un Mesías divino ya estaba presente en la tradición judía antes de Jesús, y que los Evangelios se entienden mejor como un movimiento judío desde el principio. La afirmación «ningún judío podía creer eso» es, dice, un supuesto moderno, no lo que muestran los textos antiguos.
+
+**Si te responde…**
+
+- «Daniel 9 se escribió después de los hechos; la cuenta está trucada.» → Incluso la fecha crítica habitual, hacia el 165 a. C., es dos siglos anterior a Jesús y tres a la destrucción del templo. La cuenta corre más allá de la escritura del libro en cualquier caso.
+- «Lo de las dos venidas es un invento cristiano.» → Nace de los propios textos: ¿cómo sostener juntos Isaías 53 e Isaías 11 de otro modo? La sorpresa no fueron los dos retratos; fue su orden.
+
+> **Baja la temperatura:** Nada de triunfalismo: los judíos han pagado con sangre ser el pueblo de estas promesas. Di: «No vengo a reclamar tu herencia, sino a decirte que creo que vuestro Rey ha venido, y quiero que lo examines».
+
+**Para leer más**
+
+- _The Jewish Gospels: The Story of the Jewish Christ_ (Daniel Boyarin): Un erudito judío sobre el Jesús judío.
+
+**Escritura y referencias:** Daniel 9:24-27 · Isaías 53 · Isaías 11:1-9 · Zacarías 12:10 · Salmo 22 · Lucas 24:25-27
+
+---
+
+## Pentecostales unicitarios
+
+_Iglesias pentecostales que bautizan en el nombre de Jesús y confiesan una sola persona divina. Conversación de familia: compartimos mucho y discrepamos en cómo el único Dios es tres._
+
+### 104. Jesús es el Padre. Dios es una sola Persona, no tres.
+
+`Pentecostales unicitarios` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- Coincidimos en que Dios es uno. La cuestión es cómo el único Dios es Padre, Hijo y Espíritu. ¿Qué haces con el Hijo hablando con el Padre?
+- Si el Padre y el Hijo son la misma persona, ¿a quién ora Jesús?
+
+**Supuestos que quizá está haciendo**
+
+- Que «un solo Dios» debe significar «una sola persona».
+- Que la Trinidad enseña tres dioses.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Dios es uno, no tres. Jesús ES el Padre."]
+  N1["Tú: Coincido con la primera frase, y sé por qué la defiendes. Déjame preguntar: en los Evangelios, el Hijo habla con el Padre. ¿Es una persona hablando consigo misma?"]
+  N2["Él / ella: El Hijo es la parte humana; el Padre, la parte divina."]
+  N3["Tú: Pero el Hijo «estaba con Dios» y «era Dios» desde el principio (Jn 1:1), y ora al Padre pidiendo la gloria que tenía «antes de que el mundo existiera» (Jn 17:5). Eso no es un hombre hablando; es el Hijo eterno."]
+  N4(["Aterrizaje: Un solo Dios, eternamente tres personas: el Padre, el Hijo y el Espíritu se relacionan entre sí antes de que existiera mundo alguno."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Concede** (Santi). Los unicitarios no son politeístas; defienden el Shemá con todo lo que tienen (Dt 6:4). Empieza ahí: estamos del mismo lado. La cuestión es si «uno» describe el ser de Dios o también sus personas.
+- **Los textos** (Santi). La Escritura muestra a las personas relacionándose: el Verbo «estaba con Dios» y era Dios (Jn 1:1); el Hijo ora al Padre y pide la gloria que tenía «antes de que el mundo existiera» (Jn 17:5); en el bautismo, el Padre habla desde el cielo mientras el Hijo está en el agua y el Espíritu desciende (Mt 3:16-17). Eso no es una persona en tres modos; son tres que comparten un solo ser.
+- **La distinción** (Santi). Una contradicción sería un ser y tres seres. La Trinidad dice un ser, tres personas; igual que un matrimonio puede ser dos personas, y una empresa, tres socios. Si Dios es amor, amaba antes de crear; el amor necesita otro. La Trinidad dice que Dios siempre ha tenido a quién amar.
+
+**Si te responde…**
+
+- «La palabra «Trinidad» no está en la Biblia.» → Tampoco «encarnación» ni «omnipotencia»; las palabras pueden nombrar lo que los textos enseñan. La cuestión es si los textos muestran al Padre, al Hijo y al Espíritu como personas distintas que son cada uno Dios, y lo hacen (Jn 1:1; 20:28; Hch 5:3-4).
+- ««Un Dios en tres personas» es una contradicción.» → Solo si persona y ser son la misma palabra. El credo dice un qué, tres quiénes. El modalismo dice un quién en tres modos, pero los modos no son simultáneos: el Hijo no puede orar al Padre en su bautismo si Él es el Padre.
+
+> **Baja la temperatura:** Honra su celo por la unidad de Dios: «Estás defendiendo el versículo más importante de la Biblia (Dt 6:4). Yo también lo defiendo. Veamos juntos cómo se relaciona el Hijo con el Padre».
+
+**Para leer más**
+
+- _El reino de las sectas_ (Walter Martin): El movimiento unicista, explicado y respondido.
+
+**Escritura y referencias:** Deuteronomio 6:4 · Juan 1:1-2 · Juan 17:5 · Mateo 3:16-17 · Juan 20:28 · Hechos 5:3-4
+
+---
+
+### 105. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.
+
+`Pentecostales unicitarios` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
+
+**Pregunta primero**
+
+- Si «en el nombre de Jesús» significa su autoridad, ¿qué manda Mateo 28:19?
+- ¿Cómo bautizaban los primeros cristianos después de los apóstoles?
+
+**Supuestos que quizá está haciendo**
+
+- Que Hechos 2:38 y Mateo 28:19 se contradicen.
+- Que la iglesia perdió la fórmula original durante siglos.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Los apóstoles bautizaban en el nombre de Jesús (Hch 2:38), no «Padre, Hijo y Espíritu Santo»."]
+  N1["Tú: Mateo 28:19 recoge el mandato de Jesús de bautizar en el único nombre del Padre, del Hijo y del Espíritu. «En el nombre de Jesús» en Hechos significa con su autoridad."]
+  N2["Él / ella: Eso es una excusa."]
+  N3["Tú: Es también lo que hicieron las primeras generaciones: la Didaché, hacia el año 100, manda bautizar «en el nombre del Padre y del Hijo y del Espíritu Santo»."]
+  N4(["Aterrizaje: La fórmula nunca se perdió: los primeros cristianos bautizaban en el nombre trino que su Señor mandó."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Los textos** (Santi). Mateo 28:19 manda bautizar en el nombre del Padre, del Hijo y del Espíritu Santo. Hechos dice que bautizaban «en el nombre de Jesús» (Hch 2:38), la misma expresión que se usa para sanar y predicar «en su nombre»: nombra la autoridad, no una fórmula. Un mandato, una práctica.
+- **La Didaché** (Santi). La Didaché, un manual de la iglesia de hacia el año 100, instruye: «bautizad en el nombre del Padre y del Hijo y del Espíritu Santo» (Didaché 7). A una generación de los apóstoles, la fórmula trina era la práctica de la iglesia, en la misma generación que escribió Hechos.
+- **El nombre** (Santi). El «nombre» de Dios en el Antiguo Testamento no es una sílaba; es su identidad revelada (Éx 3:14-15). Jesús coloca al Padre, al Hijo y al Espíritu dentro del único nombre en Mateo 28:19. Bautizar en el nombre de Jesús y en el nombre trino es lo mismo: el nombre es uno.
+
+**Si te responde…**
+
+- «Mateo 28:19 lo añadieron después los trinitarios.» → Ningún manuscrito de Mateo carece del versículo, y la Didaché (c. 100) ya usa la fórmula. La afirmación de que el versículo fue alterado no tiene apoyo textual; se afirma, no se evidencia.
+- «En Hechos no hay ningún bautismo trinitario.» → El único relato de bautismo con fórmula es Mateo 28:19; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.
+
+> **Baja la temperatura:** Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él en Mateo 28:19».
+
+**Para leer más**
+
+- _El reino de las sectas_ (Walter Martin)
+
+**Escritura y referencias:** Mateo 28:19 · Hechos 2:38 · Hechos 8:16 · Hechos 10:48 · Romanos 6:3-4
 
 ---
 

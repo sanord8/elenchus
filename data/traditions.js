@@ -334,3 +334,40 @@ TR({ id: 'bahai', kind: 'religion', sym: 'star-nine', origin: '1863 (Bahá\'u\'l
     { en: 'Religions that contradict each other on who Jesus is cannot all be revelations of one God.', es: 'Religiones que se contradicen sobre quién es Jesús no pueden ser todas revelación del mismo Dios.', qs: ['all-religions-same', 'only-way-arrogant'] },
     { en: 'The resurrection is presented as a historical fact, not a symbol.', es: 'La resurrección se presenta como hecho histórico, no como símbolo.', qs: ['resurrection-impossible'] }
   ] });
+
+TR({ id: 'adventist', parent: 'christianity', kind: 'church', sym: 'bush', origin: '1863',
+  en: { name: 'Seventh-day Adventists', sum: 'A Protestant church shaped by the expectation of Christ\'s soon return, the seventh-day Sabbath, health teaching and the writings of Ellen G. White.' },
+  es: { name: 'Iglesia Adventista del Séptimo Día', sum: 'Iglesia protestante marcada por la espera del pronto regreso de Cristo, el sábado como día de reposo, la enseñanza sobre la salud y los escritos de Elena G. de White.' },
+  teach: {
+    god: ['Trinity', 'Trinidad', 'One God in three persons: Father, Son and Holy Spirit.', 'Un solo Dios en tres personas: Padre, Hijo y Espíritu Santo.', 'Adventist Fundamental Beliefs, #2'],
+    jesus: ['God incarnate', 'Dios encarnado', 'Fully God and fully man; His death, resurrection and High-Priestly ministry in the heavenly sanctuary are central.', 'Plenamente Dios y plenamente hombre; su muerte, su resurrección y su ministerio como Sumo Sacerdote en el santuario celestial son centrales.', 'Adventist Fundamental Beliefs, #4, #24'],
+    scripture: ['Bible + Ellen G. White', 'Biblia + Elena G. de White', 'The Bible is the only creed. Ellen G. White received the gift of prophecy; her writings are a lesser light that points to the greater light of Scripture.', 'La Biblia es el único credo. Elena G. de White recibió el don de profecía; sus escritos son una luz menor que señala a la luz mayor de la Escritura.', 'Adventist Fundamental Beliefs, #1, #18'],
+    authority: ['General Conference', 'Asociación General', 'A worldwide representative body; local conferences and the General Conference guide the church.', 'Un cuerpo representativo mundial; las asociaciones locales y la Asociación General guían a la iglesia.', 'Adventist Fundamental Beliefs, #14'],
+    salvation: ['Grace + investigative judgment', 'Gracia + juicio investigador', 'Saved by grace through faith. Since 1844 Christ has been examining the books in the heavenly sanctuary, vindicating His people before His return.', 'Salvos por gracia mediante la fe. Desde 1844 Cristo examina los libros en el santuario celestial, vindicando a su pueblo antes de su regreso.', 'Adventist Fundamental Beliefs, #10, #24'],
+    afterlife: ['Soul sleep, no eternal torment', 'Sueño del alma, sin tormento eterno', 'The dead sleep unconscious until the resurrection; the wicked are finally destroyed, not tormented forever.', 'Los muertos duermen inconscientes hasta la resurrección; los impíos son finalmente destruidos, no atormentados para siempre.', 'Adventist Fundamental Beliefs, #26, #27'],
+    practice: ['Seventh-day Sabbath', 'Sábado, el séptimo día', 'The Sabbath (Saturday) is God\'s perpetual sign of creation and redemption; a health message of temperance and clean living accompanies it.', 'El sábado es la señal perpetua de la creación y la redención; lo acompaña un mensaje de salud de templanza y vida limpia.', 'Adventist Fundamental Beliefs, #20, #22']
+  },
+  push: [
+    { en: 'The New Testament does not bind gentile believers to the seventh-day Sabbath: "let no one judge you" over sabbaths (Col 2:16-17).', es: 'El Nuevo Testamento no ata a los creyentes gentiles al sábado: «nadie os juzgue» por los sábados (Col 2:16-17).', qs: ['why-not-torah'] },
+    { en: 'Christ\'s work was finished at the cross; Hebrews pictures Him seated, not engaged in a judgment begun in 1844 (Heb 10:12-14).', es: 'La obra de Cristo quedó consumada en la cruz; Hebreos lo presenta sentado, no inmerso en un juicio iniciado en 1844 (Heb 10:12-14).', qs: ['assurance'] },
+    { en: 'Scripture pictures the dead with Christ now, not sleeping (2 Cor 5:8; Phil 1:23).', es: 'La Escritura presenta a los muertos con Cristo ya, no dormidos (2 Cor 5:8; Flp 1:23).', qs: [] },
+    { en: 'Prophets are tested by Scripture, and no writer can stand above it (1 Thess 5:20-21).', es: 'A los profetas se les examina por la Escritura, y ningún escritor puede estar por encima de ella (1 Ts 5:20-21).', qs: ['sola-scriptura'] }
+  ] });
+
+TR({ id: 'messianic', parent: 'christianity', kind: 'church', sym: 'menorah', origin: 'c. 1970',
+  en: { name: 'Messianic Judaism', sum: 'Jewish believers in Yeshua (Jesus) who keep a Jewish way of life: Shabbat, kosher and the feasts, while confessing Yeshua as the Messiah of Israel.' },
+  es: { name: 'Judaísmo mesiánico', sum: 'Creyentes judíos en Yeshúa (Jesús) que mantienen un modo de vida judío —shabat, kosher y las fiestas— confesando a Yeshúa como el Mesías de Israel.' },
+  symNote: { en: 'Most Jewish bodies do not recognise Messianic Judaism as Judaism, holding that faith in Jesus is incompatible with it.', es: 'La mayoría de las instituciones judías no reconocen el judaísmo mesiánico como judaísmo, pues consideran la fe en Jesús incompatible con él.' },
+  teach: {
+    god: ['Trinity', 'Trinidad', 'One God in three persons, confessed through Jewish vocabulary and worship.', 'Un solo Dios en tres personas, confesado con vocabulario y culto judíos.', 'UMJC Statement of Faith'],
+    jesus: ['Messiah Yeshua', 'Mesías Yeshúa', 'Yeshua (Jesus) is the Messiah of Israel and God incarnate, fully God and fully man.', 'Yeshúa (Jesús) es el Mesías de Israel y Dios encarnado, plenamente Dios y plenamente hombre.', 'UMJC Statement of Faith'],
+    scripture: ['Tanakh + New Testament', 'Tanaj + Nuevo Testamento', 'The Hebrew Scriptures and the New Testament together, treasuring Jewish readings and translations.', 'La Escritura hebrea y el Nuevo Testamento juntos, valorando las lecturas y traducciones judías.', 'UMJC Statement of Faith'],
+    authority: ['Congregations and rabbis', 'Congregaciones y rabinos', 'Local congregations and their rabbis guide community life; the movement has no single central body.', 'Las congregaciones locales y sus rabinos guían la vida comunitaria; el movimiento no tiene un único cuerpo central.', 'UMJC Statement of Faith'],
+    salvation: ['Grace through Yeshua', 'Gracia por Yeshúa', 'Salvation is by grace through faith in Yeshua, for Jews and gentiles alike; Torah observance expresses Jewish life, not salvation.', 'La salvación es por gracia mediante la fe en Yeshúa, tanto para judíos como para gentiles; la observancia de la Torá expresa la vida judía, no la salvación.', 'UMJC Statement of Faith'],
+    afterlife: ['Resurrection', 'Resurrección', 'Bodily resurrection and life in the world to come, in continuity with Jewish hope.', 'Resurrección del cuerpo y vida en el mundo venidero, en continuidad con la esperanza judía.', 'UMJC Statement of Faith'],
+    practice: ['Torah as identity', 'La Torá como identidad', 'Shabbat, kosher and the feasts are kept as the God-given shape of Jewish life; Yeshua\'s coming reframes them for Jewish believers but does not cancel them.', 'El shabat, lo kosher y las fiestas se guardan como forma de vida judía dada por Dios; la venida de Yeshúa la reencuadra para los creyentes judíos pero no la cancela.', 'UMJC Statement of Faith']
+  },
+  push: [
+    { en: 'Gentile believers are not bound by Torah; Acts 15 and Galatians settled that before "Messianic" was a movement.', es: 'Los creyentes gentiles no están atados a la Torá; Hechos 15 y Gálatas lo resolvieron antes de que «mesiánico» fuera un movimiento.', qs: ['why-not-torah'] },
+    { en: 'Keeping kosher and the feasts can be honoured as culture, but requiring them of gentiles contradicts Galatians 2:14.', es: 'Lo kosher y las fiestas pueden honrarse como cultura, pero exigirlas a los gentiles contradice Gálatas 2:14.', qs: ['why-not-torah'] }
+  ] });

@@ -14,9 +14,21 @@ GL({ id: 'theos', lang: 'grc', term: 'θεός', tr: 'theos', strong: 'G2316', r
 GL({ id: 'kyrios', lang: 'grc', term: 'κύριος', tr: 'kyrios', strong: 'G2962', refs: ['Romans 10:9', 'Philippians 2:11'], qs: ['jesus-never-claimed-god'],
   en: { gloss: 'Lord', note: 'The word the Septuagint uses for the divine name; the New Testament applies it to Jesus.' },
   es: { gloss: 'Señor', note: 'La palabra con que la Septuaginta traduce el nombre divino; el Nuevo Testamento la aplica a Jesús.' } });
-GL({ id: 'monogenes', lang: 'grc', term: 'μονογενής', tr: 'monogenēs', strong: 'G3439', refs: ['John 1:18', 'John 3:16'], qs: ['jw-michael'],
+GL({ id: 'monogenes', lang: 'grc', term: 'μονογενής', tr: 'monogenēs', strong: 'G3439', refs: ['John 1:18', 'John 3:16'], qs: ['jw-michael', 'contradictions'],
   en: { gloss: 'only, unique', note: 'Means "one of a kind" rather than "first created".' },
   es: { gloss: 'único', note: 'Significa «único en su especie», no «el primero creado».' } });
+GL({ id: 'hamartia', lang: 'grc', term: 'ἁμαρτία', tr: 'hamartia', strong: 'G266', refs: ['Romans 3:23', 'John 1:29'], qs: ['good-person-heaven', 'grace-unfair'],
+  en: { gloss: 'sin, missing the mark', note: 'An archery word: falling short of the target. Jesus is "the Lamb of God who takes away the sin of the world".' },
+  es: { gloss: 'pecado, errar el blanco', note: 'Palabra de tiro con arco: quedarse corto del blanco. Jesús es «el Cordero de Dios que quita el pecado del mundo».' } });
+GL({ id: 'dikaiosyne', lang: 'grc', term: 'δικαιοσύνη', tr: 'dikaiosynē', strong: 'G1343', refs: ['Romans 1:17', 'Romans 3:21-22'], qs: ['james-faith-works', 'good-person-heaven'],
+  en: { gloss: 'righteousness, justice', note: 'One word for both: God\'s own justice, and the right standing He gives as a gift.' },
+  es: { gloss: 'justicia', note: 'Una sola palabra para las dos cosas: la justicia de Dios y la posición justa que Él regala.' } });
+GL({ id: 'pleroo', lang: 'grc', term: 'πληρόω', tr: 'plēroō', strong: 'G4137', refs: ['Matthew 5:17'], qs: ['prophecy-after-fact', 'why-not-torah'],
+  en: { gloss: 'to fulfil, fill up', note: 'Jesus came to "fulfil" the Law and the prophets: fill their meaning to the brim, not cancel it.' },
+  es: { gloss: 'cumplir, llenar hasta el borde', note: 'Jesús vino a «cumplir» la Ley y los profetas: llenar su sentido hasta el borde, no cancelarlo.' } });
+GL({ id: 'gehenna', lang: 'grc', term: 'γέεννα', tr: 'gehenna', strong: 'G1067', refs: ['Mark 9:43', 'Matthew 5:22'], qs: ['hell-invention', 'hell-loving-god'],
+  en: { gloss: 'hell, valley of Hinnom', note: 'The valley south of Jerusalem where refuse burned; Jesus uses it as an image of final judgment.' },
+  es: { gloss: 'infierno, valle de Hinom', note: 'El valle al sur de Jerusalén donde ardían los desechos; Jesús lo usa como imagen del juicio final.' } });
 GL({ id: 'pneuma', lang: 'grc', term: 'πνεῦμα', tr: 'pneuma', strong: 'G4151', refs: ['John 14:26', 'Acts 13:2'], qs: ['jw-holy-spirit-force'],
   en: { gloss: 'spirit, wind, breath', note: 'Grammatically neuter, yet John uses the masculine "he" (ekeinos) for the Spirit in John 14-16.' },
   es: { gloss: 'espíritu, viento, aliento', note: 'Gramaticalmente neutro, pero Juan usa el masculino «él» (ekeinos) para el Espíritu en Juan 14-16.' } });

@@ -7,8 +7,8 @@ import { dirname, join } from 'node:path';
 import vm from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2',
-  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'traditions', 'councils', 'resources', 'glossary'].map(f => `data/${f}.js`);
+const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2', 'q-bible3', 'q-skeptic3', 'q-difficulties', 'q-progressive', 'q-jewish', 'q-oneness',
+  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'voices5', 'traditions', 'councils', 'resources', 'glossary'].map(f => `data/${f}.js`);
 for (const f of readdirSync(join(root, 'data'))) if (f.endsWith('.js') && !files.includes(`data/${f}`)) { console.error(`data/${f} is not listed in tools/build.mjs`); process.exit(1); }
 const ctx = vm.createContext({});
 for (const f of files) vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });

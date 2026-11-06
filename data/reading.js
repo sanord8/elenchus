@@ -21,7 +21,7 @@ X('hell-loving-god', { read: [['great-divorce', 9], ['problem-of-pain', 8, '"Hel
 X('hypocrites', { read: [['whats-wrong', { en: 'Part I, ch. 5', es: 'parte I, cap. 5' }], ['reason-for-god', 4]] });
 X('telephone-game', { read: [['nt-documents', null, 'Manuscripts and dating, by a classicist.', 'Manuscritos y fechas, por un filólogo clásico.'], ['cold-case']] });
 X('jesus-myth', { read: [['did-jesus-exist', null, 'An agnostic scholar answers the mythicists.', 'Un especialista agnóstico responde a los mitistas.'], ['case-resurrection']] });
-X('contradictions', { read: [['cold-case', null, 'How detectives read differing witness statements.', 'Cómo leen los detectives declaraciones que difieren.']] });
+X('contradictions', { read: [['cold-case', null, 'How detectives read differing witness statements.', 'Cómo leen los detectives declaraciones que difieren.'], ['archer-difficulties', null, 'Hundreds of alleged contradictions examined one by one.', 'Cientos de supuestas contradicciones examinadas una a una.']] });
 X('bible-slavery', { read: [['dominion'], ['relectio-indis'], ['moral-monster']] });
 X('ot-moral-monster', { read: [['moral-monster', null, 'Canaan, Old Testament law and ancient war language.', 'Canaán, la ley del Antiguo Testamento y el lenguaje bélico antiguo.'], ['stealing-from-god']] });
 X('all-religions-same', { read: [['reason-for-god', 1, '"There can\'t be just one true religion."', '«No puede haber una sola religión verdadera».'], ['jesus-among-gods']] });
@@ -46,3 +46,13 @@ X('pagan-copycat', { read: [['god-in-the-dock', { en: '"Myth Became Fact"', es: 
 X('universe-from-nothing', { read: [['god-hawking'], ['reasonable-faith', 3]] });
 X('morality-evolution', { read: [['where-conflict', 10, 'The evolutionary argument against naturalism.', 'El argumento evolutivo contra el naturalismo.'], ['mere-christianity', [1, 1]]] });
 X('meaning-you-give', { read: [['reasonable-faith', 2, '"The Absurdity of Life without God".', '«El absurdo de la vida sin Dios».'], ['god-who-is-there'], ['confessions', 'I, 1']] });
+/* Wave 9 */
+X('free-will-illusion', { read: [['miracles', 3, 'The cardinal difficulty of naturalism.', 'La dificultad cardinal del naturalismo.']] });
+X('religion-anti-intellectual', { read: [['cartas-esceptico', null, 'Balmes meets the sceptic with reason.', 'Balmes sale al encuentro del escéptico con la razón.']] });
+X('nihilism-fine', { read: [['mere-christianity', [3, 10], '"Hope".', '«La esperanza».'], ['great-divorce']] });
+X('judas-death', { read: [['archer-difficulties']] });
+X('ahaziah-age', { read: [['archer-difficulties', null, 'Numbers in the manuscripts.', 'Los números en los manuscritos.']] });
+X('census-quirinius', { read: [['nt-documents', null, 'The census and Luke\'s accuracy.', 'El censo y la exactitud de Lucas.']] });
+X('adulteress-pericope', { read: [['text-new-testament', null, 'How textual criticism decides.', 'Cómo decide la crítica textual.']] });
+X('mark-ending', { read: [['text-new-testament', null, 'The ending of Mark in the manuscripts.', 'El final de Marcos en los manuscritos.']] });
+X('bible-moral-arc', { read: [['reason-for-god', 7, '"You can\'t take the Bible literally."', '«No se puede tomar la Biblia al pie de la letra».']] });

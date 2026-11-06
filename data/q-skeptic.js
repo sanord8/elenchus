@@ -50,6 +50,7 @@ Q({ id: 'faith-no-evidence', g: 'skeptic', heat: 1, moves: ['clarify', 'facts', 
       ['Short', 'That is a definition from critics, not from the Bible. In Scripture, faith (*pistis*) means trust: confidence placed in someone who has proven reliable. John says his Gospel was written "so that you may believe" (John 20:31), which means evidence is offered for faith.'],
       ['Paul\'s wager', 'Paul stakes everything on a historical fact: "If Christ has not been raised, your faith is futile" (1 Cor 15:17). No blind faith would hand its critics a way to falsify it. Christianity does.']
     ],
+    facts: [['In the New Testament, faith (pistis) means trust, confidence or fidelity, not blind belief.', 'BDAG, A Greek-English Lexicon of the New Testament (3rd ed., 2000), s.v. πίστις']],
     refs: ['John 20:30-31', '1 Corinthians 15:14-17', 'Acts 17:31', 'Luke 1:1-4']
   },
   es: {
@@ -67,6 +68,7 @@ Q({ id: 'faith-no-evidence', g: 'skeptic', heat: 1, moves: ['clarify', 'facts', 
       ['Breve', 'Es una definición de los críticos, no de la Biblia. En la Escritura, fe (*pistis*) significa confianza: la que se deposita en alguien que ha demostrado ser fiable. Juan dice que escribió su Evangelio «para que creáis» (Juan 20:31): ofrece pruebas para la fe.'],
       ['La apuesta de Pablo', 'Pablo lo juega todo a un hecho histórico: «Si Cristo no resucitó, vuestra fe es vana» (1 Cor 15:17). Ninguna fe ciega daría a sus críticos un modo de refutarla. El cristianismo sí lo hace.']
     ],
+    facts: [['En el Nuevo Testamento, fe (pistis) significa confianza, seguridad o fidelidad, no creencia ciega.', 'BDAG, A Greek-English Lexicon of the New Testament (3.ª ed., 2000), s.v. πίστις']],
     refs: ['Juan 20:30-31', '1 Corintios 15:14-17', 'Hechos 17:31', 'Lucas 1:1-4']
   }
 });
@@ -132,6 +134,7 @@ Q({ id: 'who-made-god', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
       ['Short', 'The question is a category mistake, like asking "Who is the bachelor\'s wife?" The classic argument does not say everything has a cause. It says whatever *begins* to exist has a cause. God, by definition, did not begin.'],
       ['Mirror', 'You also need a stopping point: either the universe, a multiverse, or the laws of physics are uncaused. So we both believe in something eternal and uncaused. The universe had a beginning (Big Bang cosmology points that way), so it is a poor candidate. An eternal, personal cause is a better one.']
     ],
+    facts: [['A universe that is, on average, expanding cannot be past-eternal: it has a past boundary.', 'A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)'], ['"Quantum particles appear from nothing" is not nothing: a quantum vacuum is a field of energy governed by laws.', 'Standard cosmology; see also L. Krauss, A Universe from Nothing (2012)']],
     refs: ['Psalm 90:2', 'John 1:1-3', 'Genesis 1:1']
   },
   es: {
@@ -149,6 +152,7 @@ Q({ id: 'who-made-god', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
       ['Breve', 'La pregunta es un error de categoría, como preguntar «¿quién es la esposa del soltero?». El argumento clásico no dice que todo tenga causa. Dice que todo lo que *comienza* a existir tiene causa. Dios, por definición, no comenzó.'],
       ['Espejo', 'Tú también necesitas un punto final: el universo, un multiverso o las leyes de la física no tendrían causa. Así que ambos creemos en algo eterno y sin causa. El universo tuvo un comienzo (la cosmología del Big Bang apunta a ello), así que es mal candidato. Una causa eterna y personal es mejor.']
     ],
+    facts: [['Un universo que, en promedio, se expande no puede ser eterno hacia el pasado: tiene un límite.', 'A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)'], ['«Las partículas cuánticas surgen de la nada» no es la nada: un vacío cuántico es un campo de energía regido por leyes.', 'Cosmología estándar; véase también L. Krauss, A Universe from Nothing (2012)']],
     refs: ['Salmo 90:2', 'Juan 1:1-3', 'Génesis 1:1']
   }
 });
@@ -251,6 +255,7 @@ Q({ id: 'born-christian', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify'],
       ['Short', 'Where I learned something does not decide whether it is true. I learned arithmetic in Spain too. The question is not where a belief came from, but whether there are good reasons for it.'],
       ['Mirror', 'The argument cuts both ways. Secular skepticism is far more common in modern Western Europe than elsewhere. If geography refutes my belief, it refutes yours. Since it cannot refute both, it refutes neither.']
     ],
+    facts: [['Christianity is declining in parts of Europe while growing in Africa, Asia and Latin America: what you inherit depends on where you are born.', 'Pew Research Center, The Future of World Religions (2015)']],
     refs: ['1 Thessalonians 5:21', 'Acts 17:11']
   },
   es: {
@@ -268,6 +273,7 @@ Q({ id: 'born-christian', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify'],
       ['Breve', 'Dónde aprendí algo no decide si es verdad. También aprendí aritmética en España. La pregunta no es de dónde viene una creencia, sino si hay buenas razones para ella.'],
       ['Espejo', 'El argumento corta en ambas direcciones. El escepticismo secular es mucho más común en la Europa occidental moderna que en otros lugares. Si la geografía refuta mi creencia, refuta la tuya. Como no puede refutar ambas, no refuta ninguna.']
     ],
+    facts: [['El cristianismo retrocede en partes de Europa mientras crece en África, Asia y América Latina: lo que heredas depende de dónde naces.', 'Pew Research Center, The Future of World Religions (2015)']],
     refs: ['1 Tesalonicenses 5:21', 'Hechos 17:11']
   }
 });

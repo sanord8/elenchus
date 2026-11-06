@@ -28,78 +28,101 @@
   - [21. Prayer doesn't work. Studies have proved it.](#21-prayer-doesnt-work-studies-have-proved-it)
   - [22. The Bible is an old book. We've moved on.](#22-the-bible-is-an-old-book-weve-moved-on)
   - [23. I don't really care whether God exists. It doesn't affect my life.](#23-i-dont-really-care-whether-god-exists-it-doesnt-affect-my-life)
+  - [24. Free will is an illusion. The brain decides before you know it.](#24-free-will-is-an-illusion-the-brain-decides-before-you-know-it)
+  - [25. Religion is anti-intellectual. Faith means checking your brain at the door.](#25-religion-is-anti-intellectual-faith-means-checking-your-brain-at-the-door)
+  - [26. If nothing matters, that's fine. I'll just enjoy life while I can.](#26-if-nothing-matters-thats-fine-ill-just-enjoy-life-while-i-can)
 - **Culture & ethics**
-  - [24. Who are you to judge? Jesus said "do not judge".](#24-who-are-you-to-judge-jesus-said-do-not-judge)
-  - [25. You're intolerant.](#25-youre-intolerant)
-  - [26. Abortion: my body, my choice.](#26-abortion-my-body-my-choice)
-  - [27. What about pregnancy from rape?](#27-what-about-pregnancy-from-rape)
-  - [28. Gender is a social construct. I am whatever I feel I am.](#28-gender-is-a-social-construct-i-am-whatever-i-feel-i-am)
-  - [29. Love is love. Why oppose same-sex marriage?](#29-love-is-love-why-oppose-same-sex-marriage)
-  - [30. Jesus never said anything about homosexuality.](#30-jesus-never-said-anything-about-homosexuality)
-  - [31. Christianity oppresses women.](#31-christianity-oppresses-women)
-  - [32. The church is full of hypocrites.](#32-the-church-is-full-of-hypocrites)
-  - [33. Euthanasia: my life, my choice. It's compassion.](#33-euthanasia-my-life-my-choice-its-compassion)
-  - [34. Life has no built-in meaning. It means whatever you decide.](#34-life-has-no-built-in-meaning-it-means-whatever-you-decide)
-  - [35. What about the Inquisition? Look what Christians did.](#35-what-about-the-inquisition-look-what-christians-did)
-  - [36. The Church has always been against science. Look at Galileo.](#36-the-church-has-always-been-against-science-look-at-galileo)
-  - [37. That may be true for you, but not for me.](#37-that-may-be-true-for-you-but-not-for-me)
-  - [38. Religion should be private. Keep it out of politics and schools.](#38-religion-should-be-private-keep-it-out-of-politics-and-schools)
-  - [39. Humans are just animals.](#39-humans-are-just-animals)
-  - [40. If we love each other, why should we wait until marriage?](#40-if-we-love-each-other-why-should-we-wait-until-marriage)
-  - [41. Christianity is just a list of rules. It takes all the fun out of life.](#41-christianity-is-just-a-list-of-rules-it-takes-all-the-fun-out-of-life)
-  - [42. Christianity is a white Western religion, imposed by colonisers.](#42-christianity-is-a-white-western-religion-imposed-by-colonisers)
-  - [43. The Church only wants your money.](#43-the-church-only-wants-your-money)
+  - [27. Who are you to judge? Jesus said "do not judge".](#27-who-are-you-to-judge-jesus-said-do-not-judge)
+  - [28. You're intolerant.](#28-youre-intolerant)
+  - [29. Abortion: my body, my choice.](#29-abortion-my-body-my-choice)
+  - [30. What about pregnancy from rape?](#30-what-about-pregnancy-from-rape)
+  - [31. Gender is a social construct. I am whatever I feel I am.](#31-gender-is-a-social-construct-i-am-whatever-i-feel-i-am)
+  - [32. Love is love. Why oppose same-sex marriage?](#32-love-is-love-why-oppose-same-sex-marriage)
+  - [33. Jesus never said anything about homosexuality.](#33-jesus-never-said-anything-about-homosexuality)
+  - [34. Christianity oppresses women.](#34-christianity-oppresses-women)
+  - [35. The church is full of hypocrites.](#35-the-church-is-full-of-hypocrites)
+  - [36. Euthanasia: my life, my choice. It's compassion.](#36-euthanasia-my-life-my-choice-its-compassion)
+  - [37. Life has no built-in meaning. It means whatever you decide.](#37-life-has-no-built-in-meaning-it-means-whatever-you-decide)
+  - [38. What about the Inquisition? Look what Christians did.](#38-what-about-the-inquisition-look-what-christians-did)
+  - [39. The Church has always been against science. Look at Galileo.](#39-the-church-has-always-been-against-science-look-at-galileo)
+  - [40. That may be true for you, but not for me.](#40-that-may-be-true-for-you-but-not-for-me)
+  - [41. Religion should be private. Keep it out of politics and schools.](#41-religion-should-be-private-keep-it-out-of-politics-and-schools)
+  - [42. Humans are just animals.](#42-humans-are-just-animals)
+  - [43. If we love each other, why should we wait until marriage?](#43-if-we-love-each-other-why-should-we-wait-until-marriage)
+  - [44. Christianity is just a list of rules. It takes all the fun out of life.](#44-christianity-is-just-a-list-of-rules-it-takes-all-the-fun-out-of-life)
+  - [45. Christianity is a white Western religion, imposed by colonisers.](#45-christianity-is-a-white-western-religion-imposed-by-colonisers)
+  - [46. The Church only wants your money.](#46-the-church-only-wants-your-money)
 - **The Bible & Jesus**
-  - [44. The Bible has been translated and changed so many times, we can't know what it said.](#44-the-bible-has-been-translated-and-changed-so-many-times-we-cant-know-what-it-said)
-  - [45. Jesus never existed.](#45-jesus-never-existed)
-  - [46. The Bible is full of contradictions.](#46-the-bible-is-full-of-contradictions)
-  - [47. The Bible supports slavery.](#47-the-bible-supports-slavery)
-  - [48. The God of the Old Testament is a moral monster.](#48-the-god-of-the-old-testament-is-a-moral-monster)
-  - [49. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?](#49-all-religions-are-basically-the-same-isnt-it-arrogant-to-say-jesus-is-the-only-way)
-  - [50. Jesus never claimed to be God. That was invented later.](#50-jesus-never-claimed-to-be-god-that-was-invented-later)
-  - [51. Dead people don't rise. The resurrection is impossible.](#51-dead-people-dont-rise-the-resurrection-is-impossible)
-  - [52. Jesus is a copy of Horus, Mithras and other pagan gods.](#52-jesus-is-a-copy-of-horus-mithras-and-other-pagan-gods)
-  - [53. Do you really believe in a talking snake and a world made in six days?](#53-do-you-really-believe-in-a-talking-snake-and-a-world-made-in-six-days)
-  - [54. Constantine chose which books went into the Bible at the Council of Nicaea.](#54-constantine-chose-which-books-went-into-the-bible-at-the-council-of-nicaea)
-  - [55. The Gospels are anonymous, written decades later by people who never met Jesus.](#55-the-gospels-are-anonymous-written-decades-later-by-people-who-never-met-jesus)
-  - [56. Paul invented Christianity. Jesus was just a Jewish teacher.](#56-paul-invented-christianity-jesus-was-just-a-jewish-teacher)
-  - [57. The Bible was written by men.](#57-the-bible-was-written-by-men)
+  - [47. The Bible has been translated and changed so many times, we can't know what it said.](#47-the-bible-has-been-translated-and-changed-so-many-times-we-cant-know-what-it-said)
+  - [48. Jesus never existed.](#48-jesus-never-existed)
+  - [49. The Bible is full of contradictions.](#49-the-bible-is-full-of-contradictions)
+  - [50. The Bible supports slavery.](#50-the-bible-supports-slavery)
+  - [51. The God of the Old Testament is a moral monster.](#51-the-god-of-the-old-testament-is-a-moral-monster)
+  - [52. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?](#52-all-religions-are-basically-the-same-isnt-it-arrogant-to-say-jesus-is-the-only-way)
+  - [53. Jesus never claimed to be God. That was invented later.](#53-jesus-never-claimed-to-be-god-that-was-invented-later)
+  - [54. Dead people don't rise. The resurrection is impossible.](#54-dead-people-dont-rise-the-resurrection-is-impossible)
+  - [55. Jesus is a copy of Horus, Mithras and other pagan gods.](#55-jesus-is-a-copy-of-horus-mithras-and-other-pagan-gods)
+  - [56. Do you really believe in a talking snake and a world made in six days?](#56-do-you-really-believe-in-a-talking-snake-and-a-world-made-in-six-days)
+  - [57. Constantine chose which books went into the Bible at the Council of Nicaea.](#57-constantine-chose-which-books-went-into-the-bible-at-the-council-of-nicaea)
+  - [58. The Gospels are anonymous, written decades later by people who never met Jesus.](#58-the-gospels-are-anonymous-written-decades-later-by-people-who-never-met-jesus)
+  - [59. Paul invented Christianity. Jesus was just a Jewish teacher.](#59-paul-invented-christianity-jesus-was-just-a-jewish-teacher)
+  - [60. The Bible was written by men.](#60-the-bible-was-written-by-men)
+  - [61. The prophecies were written after the events they "predict".](#61-the-prophecies-were-written-after-the-events-they-predict)
+  - [62. The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.](#62-the-bible-gets-its-facts-wrong-bats-are-birds-pi-equals-3-the-mustard-seed-is-the-smallest)
 - **Salvation & the gospel**
-  - [58. How can a loving God send people to hell?](#58-how-can-a-loving-god-send-people-to-hell)
-  - [59. I'm a good person. If there is a God, He'll let me in.](#59-im-a-good-person-if-there-is-a-god-hell-let-me-in)
-  - [60. What about people who never heard of Jesus? Do they go to hell?](#60-what-about-people-who-never-heard-of-jesus-do-they-go-to-hell)
-  - [61. It's arrogant to say Jesus is the only way.](#61-its-arrogant-to-say-jesus-is-the-only-way)
-  - [62. So a murderer can repent on his deathbed and go to heaven? That's unfair.](#62-so-a-murderer-can-repent-on-his-deathbed-and-go-to-heaven-thats-unfair)
+  - [63. How can a loving God send people to hell?](#63-how-can-a-loving-god-send-people-to-hell)
+  - [64. I'm a good person. If there is a God, He'll let me in.](#64-im-a-good-person-if-there-is-a-god-hell-let-me-in)
+  - [65. What about people who never heard of Jesus? Do they go to hell?](#65-what-about-people-who-never-heard-of-jesus-do-they-go-to-hell)
+  - [66. It's arrogant to say Jesus is the only way.](#66-its-arrogant-to-say-jesus-is-the-only-way)
+  - [67. So a murderer can repent on his deathbed and go to heaven? That's unfair.](#67-so-a-murderer-can-repent-on-his-deathbed-and-go-to-heaven-thats-unfair)
 - **Spiritual, not religious**
-  - [63. I'm spiritual, but not religious.](#63-im-spiritual-but-not-religious)
-  - [64. I believe in reincarnation and karma. What goes around comes around.](#64-i-believe-in-reincarnation-and-karma-what-goes-around-comes-around)
+  - [68. I'm spiritual, but not religious.](#68-im-spiritual-but-not-religious)
+  - [69. I believe in reincarnation and karma. What goes around comes around.](#69-i-believe-in-reincarnation-and-karma-what-goes-around-comes-around)
 - **Believers' doubts**
-  - [65. I have doubts. Maybe I'm not a real Christian.](#65-i-have-doubts-maybe-im-not-a-real-christian)
-  - [66. I pray and feel nothing. Maybe God isn't there.](#66-i-pray-and-feel-nothing-maybe-god-isnt-there)
-  - [67. How can I know I'm really saved?](#67-how-can-i-know-im-really-saved)
+  - [70. I have doubts. Maybe I'm not a real Christian.](#70-i-have-doubts-maybe-im-not-a-real-christian)
+  - [71. I pray and feel nothing. Maybe God isn't there.](#71-i-pray-and-feel-nothing-maybe-god-isnt-there)
+  - [72. How can I know I'm really saved?](#72-how-can-i-know-im-really-saved)
 - **Muslims**
-  - [68. The Bible has been corrupted.](#68-the-bible-has-been-corrupted)
-  - [69. How can God be three? 1 + 1 + 1 = 3.](#69-how-can-god-be-three-1-1-1-3)
-  - [70. Show me where Jesus said "I am God, worship me".](#70-show-me-where-jesus-said-i-am-god-worship-me)
-  - [71. Jesus was not crucified. It only appeared so (Qur'an 4:157).](#71-jesus-was-not-crucified-it-only-appeared-so-quran-4157)
-  - [72. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.](#72-the-bible-foretells-muhammad-the-prophet-like-moses-and-the-comforter-jesus-promised)
-  - [73. No one can produce a chapter like the Qur'an. That proves it is from God.](#73-no-one-can-produce-a-chapter-like-the-quran-that-proves-it-is-from-god)
+  - [73. The Bible has been corrupted.](#73-the-bible-has-been-corrupted)
+  - [74. How can God be three? 1 + 1 + 1 = 3.](#74-how-can-god-be-three-1-1-1-3)
+  - [75. Show me where Jesus said "I am God, worship me".](#75-show-me-where-jesus-said-i-am-god-worship-me)
+  - [76. Jesus was not crucified. It only appeared so (Qur'an 4:157).](#76-jesus-was-not-crucified-it-only-appeared-so-quran-4157)
+  - [77. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.](#77-the-bible-foretells-muhammad-the-prophet-like-moses-and-the-comforter-jesus-promised)
+  - [78. No one can produce a chapter like the Qur'an. That proves it is from God.](#78-no-one-can-produce-a-chapter-like-the-quran-that-proves-it-is-from-god)
 - **Jehovah's Witnesses**
-  - [74. Jesus is a created being. John 1:1 says "the Word was a god".](#74-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
-  - [75. The Governing Body is God's channel, the "faithful and discreet slave".](#75-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
-  - [76. The holy spirit is God's active force, not a person.](#76-the-holy-spirit-is-gods-active-force-not-a-person)
-  - [77. Jesus is Michael the archangel.](#77-jesus-is-michael-the-archangel)
+  - [79. Jesus is a created being. John 1:1 says "the Word was a god".](#79-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
+  - [80. The Governing Body is God's channel, the "faithful and discreet slave".](#80-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
+  - [81. The holy spirit is God's active force, not a person.](#81-the-holy-spirit-is-gods-active-force-not-a-person)
+  - [82. Jesus is Michael the archangel.](#82-jesus-is-michael-the-archangel)
 - **Latter-day Saints**
-  - [78. Pray about the Book of Mormon, and God will confirm it with a feeling.](#78-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
-  - [79. As man now is, God once was; as God now is, man may become.](#79-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
-  - [80. The church fell into total apostasy and needed to be restored.](#80-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
-  - [81. The Book of Mormon is the true history of ancient America.](#81-the-book-of-mormon-is-the-true-history-of-ancient-america)
+  - [83. Pray about the Book of Mormon, and God will confirm it with a feeling.](#83-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
+  - [84. As man now is, God once was; as God now is, man may become.](#84-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
+  - [85. The church fell into total apostasy and needed to be restored.](#85-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
+  - [86. The Book of Mormon is the true history of ancient America.](#86-the-book-of-mormon-is-the-true-history-of-ancient-america)
 - **Catholics**
-  - [82. Where does the Bible teach "sola Scriptura"?](#82-where-does-the-bible-teach-sola-scriptura)
-  - [83. The Catholic Church gave you the Bible.](#83-the-catholic-church-gave-you-the-bible)
-  - [84. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#84-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
-  - [85. James 2:24 says we are justified by works, not by faith alone.](#85-james-224-says-we-are-justified-by-works-not-by-faith-alone)
-  - [86. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#86-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
+  - [87. Where does the Bible teach "sola Scriptura"?](#87-where-does-the-bible-teach-sola-scriptura)
+  - [88. The Catholic Church gave you the Bible.](#88-the-catholic-church-gave-you-the-bible)
+  - [89. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#89-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
+  - [90. James 2:24 says we are justified by works, not by faith alone.](#90-james-224-says-we-are-justified-by-works-not-by-faith-alone)
+  - [91. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#91-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
+- **Bible difficulties**
+  - [92. Judas died twice: hanged in Matthew, burst open in Acts.](#92-judas-died-twice-hanged-in-matthew-burst-open-in-acts)
+  - [93. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.](#93-ahaziah-was-22-in-kings-and-42-in-chronicles-clear-error)
+  - [94. Luke's census under Quirinius is historically impossible.](#94-lukes-census-under-quirinius-is-historically-impossible)
+  - [95. The story of the woman caught in adultery was added to the Bible later.](#95-the-story-of-the-woman-caught-in-adultery-was-added-to-the-bible-later)
+  - [96. The ending of Mark was added later. The resurrection isn't in the original.](#96-the-ending-of-mark-was-added-later-the-resurrection-isnt-in-the-original)
+  - [97. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.](#97-1-john-57-was-invented-to-prove-the-trinity-even-your-own-bibles-removed-it)
+- **Progressive Christianity**
+  - [98. Jesus was just a social revolutionary. The church turned Him into a religion.](#98-jesus-was-just-a-social-revolutionary-the-church-turned-him-into-a-religion)
+  - [99. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.](#99-the-bibles-morality-evolves-so-we-should-keep-evolving-past-it-love-wins-over-the-old-rules)
+  - [100. Hell was invented by the church to control people. A loving God wouldn't do that.](#100-hell-was-invented-by-the-church-to-control-people-a-loving-god-wouldnt-do-that)
+- **Jewish friends**
+  - [101. Isaiah 53 is about Israel, not a Messiah.](#101-isaiah-53-is-about-israel-not-a-messiah)
+  - [102. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?](#102-jesus-didnt-abolish-the-law-why-dont-christians-keep-kosher-and-the-sabbath)
+  - [103. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.](#103-the-messiah-hasnt-come-no-world-peace-no-rebuilt-temple-so-jesus-wasnt-the-messiah)
+- **Oneness Pentecostals**
+  - [104. Jesus is the Father. God is one Person, not three.](#104-jesus-is-the-father-god-is-one-person-not-three)
+  - [105. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.](#105-baptism-must-be-in-jesus-name-only-as-in-acts-not-the-trinity-formula)
 - [Moves glossary](#moves-glossary)
 
 ## Skeptics & atheists
@@ -201,6 +224,10 @@ flowchart TD
 
 - «But Hebrews 11:1 says faith is about things not seen.» → Not seen is not the same as without evidence. I have not seen my great-grandparents, but I have good reason to think they existed. Hebrews 11 is full of people who trusted God because of what He had already done.
 - «Then why call it faith and not knowledge?» → Because it is trust in a person, not just a fact. I can know my wife is faithful and still need to trust her. Faith adds commitment to evidence; it does not replace it.
+
+**Facts & sources**
+
+- In the New Testament, faith (pistis) means trust, confidence or fidelity, not blind belief. — _BDAG, A Greek-English Lexicon of the New Testament (3rd ed., 2000), s.v. πίστις_
 
 **Further reading**
 
@@ -313,6 +340,11 @@ flowchart TD
 
 - «Then why can't the universe be eternal?» → Good question. The evidence points the other way: the expansion of the universe and the second law of thermodynamics suggest a beginning. Something that begins needs a cause; something eternal does not.
 - «You just defined God to win the argument.» → Every explanation must stop somewhere, with something that is not caused by something else. The only question is whether that stopping point is a mind or blind matter. Let us compare them.
+
+**Facts & sources**
+
+- A universe that is, on average, expanding cannot be past-eternal: it has a past boundary. — _A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)_
+- "Quantum particles appear from nothing" is not nothing: a quantum vacuum is a field of energy governed by laws. — _Standard cosmology; see also L. Krauss, A Universe from Nothing (2012)_
 
 **Further reading**
 
@@ -488,6 +520,10 @@ flowchart TD
 
 - «But you have to admit it's a big coincidence.» → It would be, if belief were the end of the story. Many people leave the faith they were raised in, and many come to Christ from outside. The question is not where I started but whether I have reasons now.
 - «So you never questioned it?» → I have, and I think everyone should. Questioning is not the opposite of faith; it is how faith becomes your own.
+
+**Facts & sources**
+
+- Christianity is declining in parts of Europe while growing in Africa, Asia and Latin America: what you inherit depends on where you are born. — _Pew Research Center, The Future of World Religions (2015)_
 
 **Further reading**
 
@@ -778,6 +814,10 @@ flowchart TD
 - «You need God because you can't face reality.» → Maybe. But that would not show God is unreal. Someone with a broken leg needs a crutch because the leg really is broken.
 - «I'm stronger: I don't need anything.» → Everyone leans on something: work, approval, love, control. The question is whether what you lean on can bear the weight.
 
+**Facts & sources**
+
+- Freud called religious ideas "illusions, fulfilments of the oldest, strongest and most urgent wishes of mankind". — _S. Freud, The Future of an Illusion (1927), ch. 6_
+
 **Further reading**
 
 - _Pensées_ (Blaise Pascal)
@@ -831,6 +871,11 @@ flowchart TD
 
 - «Quantum particles pop into existence from nothing.» → From a quantum vacuum, which is a field full of energy governed by laws. That is something, not nothing.
 - «The multiverse explains it.» → Then what explains the multiverse and the laws that generate universes? It moves the question back a step without answering it.
+
+**Facts & sources**
+
+- A universe that is, on average, expanding has a past boundary: it cannot be past-eternal. — _A. Borde, A. Guth, A. Vilenkin, Physical Review Letters 90 (2003)_
+- Hawking's phrase comes from The Grand Design, ch. 8. — _S. Hawking & L. Mlodinow, The Grand Design (2010)_
 
 **Further reading**
 
@@ -889,6 +934,10 @@ flowchart TD
 
 - «Evolution explains why we feel morality is real.» → Explaining why we have a belief does not show the belief is false. Evolution also explains why we trust our eyes, and our eyes are often right.
 - «Animals show morality too.» → Animals show cooperation and care, which is beautiful. But no animal is guilty or praiseworthy. Morality, in the full sense, needs a "should".
+
+**Facts & sources**
+
+- Two leading evolutionists argue that morality is an illusion put in us by our genes. — _M. Ruse & E. O. Wilson, "The Evolution of Ethics", New Scientist (1985)_
 
 **Further reading**
 
@@ -1339,6 +1388,10 @@ flowchart TD
 - «Old ideas were sexist and racist.» → Some were. Some of our ideas will look terrible in a hundred years too. Judge ideas by truth, not by date.
 - «We don't need ancient rules.» → Do you think "do not murder" and "love your neighbour" are outdated? Tell me which part, specifically.
 
+**Facts & sources**
+
+- The Dead Sea Scrolls (c. 250 BC–AD 68) show the Hebrew text was transmitted with remarkable care for a thousand years. — _Israel Museum, Shrine of the Book_
+
 **Further reading**
 
 - _Dominion_ (Tom Holland): How Christian ideas shaped the values the West now takes for granted.
@@ -1401,9 +1454,167 @@ flowchart TD
 
 ---
 
+### 24. Free will is an illusion. The brain decides before you know it.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Mirror, Just the facts, Borrowed ground
+
+**Ask first**
+
+- Do you hold people responsible for their choices?
+- If your brain "made you" say that, should I believe it?
+
+**Assumptions they may be making**
+
+- That experiments on small movements settle the free-will debate.
+- That determinism can be lived consistently.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Free will is an illusion: neurons fire before you decide."]
+  N1["You: Then why do you blame anyone for anything — including people who disagree with you?"]
+  N2["They: Because society needs it."]
+  N3["You: That is pragmatism, not truth. And if your conclusion was determined, it is not a reasoned conclusion; it is an event."]
+  N4(["Landing: If we are not free to think, we cannot trust any of our thinking, including 'free will is an illusion'."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Mirror** (Santi). If the brain decides before you do, then praise, blame, guilt and justice are fictions — including your outrage at God. But you cannot live that way for five minutes. The objection borrows free will the moment it blames anyone.
+- **Facts** (Santi). The famous experiments (Libet, 1983; Soon et al., 2008) measured readiness to move a finger, not moral choices. Subjects could still veto the movement, and later studies with better methods question the conclusion. Deciding to marry, forgive or believe is not a finger flex.
+- **Ground** (Santi). A determined chain of physical causes cannot produce reasons, only causes. If your neurons made you say "no free will", I have no reason to think it is true. Reason itself requires freedom.
+
+**If they reply…**
+
+- «Science has shown it. That settles it.» → Science cannot show there are no reasons, because the experiment itself assumes its results are believed for reasons. "It settles it" is a claim that needs a free mind to be worth anything.
+- «Determinism doesn't bother me.» → Then the objection "God shouldn't judge us" is dead: if everything is determined, nothing is anyone's fault. Determinism costs more than you think.
+
+**Facts & sources**
+
+- The Libet experiment and its limits. — _B. Libet et al., Brain (1983); A. Schurger et al., PNAS (2012)_
+
+**Further reading**
+
+- _Miracles_, ch. 3 (C. S. Lewis): The cardinal difficulty of naturalism.
+
+**Scripture & references:** Deuteronomy 30:19 · Joshua 24:15 · Romans 7:15-19
+
+---
+
+### 25. Religion is anti-intellectual. Faith means checking your brain at the door.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Just the facts, Self-refuting
+
+**Ask first**
+
+- Which believers are you describing?
+- Does faith mean believing without reasons?
+
+**Assumptions they may be making**
+
+- That the founders of modern science were not believers.
+- That faith and reason are opposites.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Religion is anti-intellectual."]
+  N1["You: Was Kepler anti-intellectual? He called his astronomy 'thinking God's thoughts after Him'."]
+  N2["They: Those were exceptions. The Church fought science."]
+  N3["You: The university grew out of the medieval Church, and the first scientists worked within faith, not against it."]
+  N4(["Landing: Faith does not replace reason; it gives reason a place to stand."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). Kepler described his work as "thinking God's thoughts after Him"; Newton wrote extensively on theology as well as physics; Pascal and Leibniz were believers of the first rank in mathematics; Mendel was a monk. The university itself grew from medieval Christian institutions. The war between faith and science is a late myth, not the history.
+- **Suicide** (Santi). "Only reason, never faith" is itself a faith commitment: it cannot be proven by reason. Everyone reasons from starting points they did not prove. The question is not whether you have faith, but in what.
+- **Jaime Balmes**, _Letters to a Skeptic on Religious Matters_ (paraphrase). Balmes, a philosopher and priest, meets the skeptic on his own ground: he never asks him to set reason aside, only to follow it all the way. Religion, he argues, is not the enemy of thought but its full conclusion.
+- **Juan Luis Vives**, _De veritate fidei christianae_ (paraphrase). Vives, the humanist, wrote his five books On the Truth of the Christian Faith convinced that Christianity satisfies both mind and affections. For him the question was never whether to think, but whether to think to the end.
+
+**If they reply…**
+
+- «The Church burned Giordano Bruno.» → It did, in 1600, and it was wrong. But his trial was mostly about theology, not astronomy, and burning anyone for beliefs contradicts the Gospel. The abuses of believers do not make faith anti-intellectual.
+- «Faith is believing without evidence.» → That is a modern definition, not the biblical one. The Bible calls people to test, examine and give reasons (1 Thess 5:21; 1 Pet 3:15). Trust in a person, built on evidence, is not a leap in the dark.
+
+**Facts & sources**
+
+- Newton's religious and theological writings, catalogued. — _The Newton Project, University of Oxford_
+- Kepler's phrase about thinking God's thoughts. — _J. Kepler, letter to Herwart von Hohenburg (1599)_
+
+**Further reading**
+
+- _Letters to a Skeptic on Religious Matters_ (Jaime Balmes): Balmes meets the sceptic with reason.
+
+**Scripture & references:** 1 Peter 3:15 · Proverbs 1:7 · 1 Thessalonians 5:21 · Romans 12:2
+
+---
+
+### 26. If nothing matters, that's fine. I'll just enjoy life while I can.
+
+`Skeptics & atheists` · ●○○ calm · Moves: Take the roof off, Borrowed ground
+
+**Ask first**
+
+- Fine for whom, and by what standard?
+- Does "enjoy" keep its meaning if nothing matters?
+
+**Assumptions they may be making**
+
+- That enjoyment has value in a valueless universe.
+- That a life without meaning can still be judged good.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: If there's no God, nothing matters — and that's fine. I'll just enjoy life."]
+  N1["You: If nothing matters, what does 'fine' mean?"]
+  N2["They: It means I'm okay with it."]
+  N3["You: But 'okay' is a judgment of value. Nihilism says there are none."]
+  N4(["Landing: Nihilism cannot pay for its own consolation. To say life is good, even for you, you borrow meaning."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Roof** (Santi). If nothing matters, then nothing you enjoy matters either — not the sunset, not the friendship, not the enjoyment itself. "That's fine" smuggles in a value judgment that nihilism cannot pay for. You cannot live one hour as if nothing mattered.
+- **Ground** (Santi). The joy you are trying to keep is real. Christians agree it is real: it points somewhere. Lewis argued that if we find desires nothing on earth can satisfy, the likely explanation is that we were made for another world.
+
+**If they reply…**
+
+- «I don't need "meaning". Meaning is a religious word.» → Then you don't need it the way you don't need water in a dream. But the moment you call your life good, you are using the thing you denied.
+- «Honesty beats comfort. I prefer the cold truth.» → Then prefer it all the way: the cold truth has no "prefer", no "better". You are comparing two options as if one were more worth having. That is meaning.
+
+**Facts & sources**
+
+- The argument that a desire nothing on earth satisfies points beyond this world. — _C. S. Lewis, Mere Christianity, book III, ch. 10_
+
+**Further reading**
+
+- _Mere Christianity_, Book III, ch. 10 (C. S. Lewis): "Hope".
+- _The Great Divorce_ (C. S. Lewis)
+
+**Scripture & references:** Ecclesiastes 2:10-11 · Romans 8:20-21
+
+---
+
 ## Culture & ethics
 
-### 24. Who are you to judge? Jesus said "do not judge".
+### 27. Who are you to judge? Jesus said "do not judge".
 
 `Culture & ethics` · ●●○ charged · Moves: Self-refuting, Clarify, Just the facts
 
@@ -1456,7 +1667,7 @@ flowchart TD
 
 ---
 
-### 25. You're intolerant.
+### 28. You're intolerant.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Bridge
 
@@ -1511,7 +1722,7 @@ flowchart TD
 
 ---
 
-### 26. Abortion: my body, my choice.
+### 29. Abortion: my body, my choice.
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Take the roof off, Bridge
 
@@ -1577,7 +1788,7 @@ flowchart TD
 
 ---
 
-### 27. What about pregnancy from rape?
+### 30. What about pregnancy from rape?
 
 `Culture & ethics` · ●●● sensitive · Moves: Bridge, Clarify, Mirror
 
@@ -1630,7 +1841,7 @@ flowchart TD
 
 ---
 
-### 28. Gender is a social construct. I am whatever I feel I am.
+### 31. Gender is a social construct. I am whatever I feel I am.
 
 `Culture & ethics` · ●●● sensitive · Moves: Bridge, Mirror, Clarify
 
@@ -1692,7 +1903,7 @@ flowchart TD
 
 ---
 
-### 29. Love is love. Why oppose same-sex marriage?
+### 32. Love is love. Why oppose same-sex marriage?
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Take the roof off, Bridge
 
@@ -1751,7 +1962,7 @@ flowchart TD
 
 ---
 
-### 30. Jesus never said anything about homosexuality.
+### 33. Jesus never said anything about homosexuality.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Just the facts
 
@@ -1805,7 +2016,7 @@ flowchart TD
 
 ---
 
-### 31. Christianity oppresses women.
+### 34. Christianity oppresses women.
 
 `Culture & ethics` · ●●○ charged · Moves: Just the facts, Clarify
 
@@ -1867,7 +2078,7 @@ flowchart TD
 
 ---
 
-### 32. The church is full of hypocrites.
+### 35. The church is full of hypocrites.
 
 `Culture & ethics` · ●○○ calm · Moves: Mirror, Clarify
 
@@ -1920,7 +2131,7 @@ flowchart TD
 
 ---
 
-### 33. Euthanasia: my life, my choice. It's compassion.
+### 36. Euthanasia: my life, my choice. It's compassion.
 
 `Culture & ethics` · ●●● sensitive · Moves: Bridge, Clarify, Take the roof off, Just the facts
 
@@ -1980,7 +2191,7 @@ flowchart TD
 
 ---
 
-### 34. Life has no built-in meaning. It means whatever you decide.
+### 37. Life has no built-in meaning. It means whatever you decide.
 
 `Culture & ethics` · ●○○ calm · Moves: Take the roof off, Clarify, Mirror
 
@@ -2036,7 +2247,7 @@ flowchart TD
 
 ---
 
-### 35. What about the Inquisition? Look what Christians did.
+### 38. What about the Inquisition? Look what Christians did.
 
 `Culture & ethics` · ●●○ charged · Moves: Just the facts, Mirror, Clarify
 
@@ -2094,7 +2305,7 @@ flowchart TD
 
 ---
 
-### 36. The Church has always been against science. Look at Galileo.
+### 39. The Church has always been against science. Look at Galileo.
 
 `Culture & ethics` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -2154,7 +2365,7 @@ flowchart TD
 
 ---
 
-### 37. That may be true for you, but not for me.
+### 40. That may be true for you, but not for me.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Self-refuting, Mirror
 
@@ -2206,7 +2417,7 @@ flowchart TD
 
 ---
 
-### 38. Religion should be private. Keep it out of politics and schools.
+### 41. Religion should be private. Keep it out of politics and schools.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Self-refuting
 
@@ -2265,7 +2476,7 @@ flowchart TD
 
 ---
 
-### 39. Humans are just animals.
+### 42. Humans are just animals.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Take the roof off, Borrowed ground
 
@@ -2301,6 +2512,7 @@ flowchart TD
 - **Roof** (Santi). Follow it through. If humans have no special value, there is no principled reason to prefer a child to a pig. Some philosophers, such as Peter Singer, have accepted that conclusion. Most people find it monstrous, which suggests they do believe humans are more than animals.
 - **G. K. Chesterton**, _The Everlasting Man_, Part I, ch. 1 (paraphrase). Chesterton looks at the prehistoric cave paintings and draws the opposite lesson from the one expected: the more we learn about early humans, the clearer it is that man is not simply a cleverer animal. Art, he says, is the signature of man.
 - **C. S. Lewis**, _The Weight of Glory_ (exact quote). «There are no ordinary people. You have never talked to a mere mortal.»
+- **Julián Marías**, _La perspectiva cristiana_ (paraphrase). Marías argues that the dignity of the person — each human being unique, unrepeatable and loved — is not a neutral discovery but a Christian inheritance. Europe keeps asserting the dignity while sawing off the branch it sits on.
 
 **If they reply…**
 
@@ -2320,7 +2532,7 @@ flowchart TD
 
 ---
 
-### 40. If we love each other, why should we wait until marriage?
+### 43. If we love each other, why should we wait until marriage?
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Mirror
 
@@ -2381,7 +2593,7 @@ flowchart TD
 
 ---
 
-### 41. Christianity is just a list of rules. It takes all the fun out of life.
+### 44. Christianity is just a list of rules. It takes all the fun out of life.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Mirror, Take the roof off
 
@@ -2437,7 +2649,7 @@ flowchart TD
 
 ---
 
-### 42. Christianity is a white Western religion, imposed by colonisers.
+### 45. Christianity is a white Western religion, imposed by colonisers.
 
 `Culture & ethics` · ●●○ charged · Moves: Just the facts, Clarify
 
@@ -2497,7 +2709,7 @@ flowchart TD
 
 ---
 
-### 43. The Church only wants your money.
+### 46. The Church only wants your money.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -2548,7 +2760,7 @@ flowchart TD
 
 ## The Bible & Jesus
 
-### 44. The Bible has been translated and changed so many times, we can't know what it said.
+### 47. The Bible has been translated and changed so many times, we can't know what it said.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -2583,6 +2795,7 @@ flowchart TD
 - **Facts** (Santi). There are more than 5,800 Greek manuscripts of the New Testament, some from the 2nd century, plus thousands in Latin, Syriac and Coptic. Most ancient works survive in a handful of copies made centuries later. Comparing many independent copies lets scholars reconstruct the original text with high confidence. Most variants are spelling or word order.
 - **Old Testament** (Santi). The Dead Sea Scrolls (found 1947) included a complete Isaiah scroll from about 125 BC, a thousand years older than the previous oldest copy. The text is substantially the same.
 - **Translation** (Santi). Your Bible is not a translation of a translation. Translators work directly from the Hebrew and Greek, so every new version starts again from the source.
+- **Variants** (Santi). Copies differ because they were copied by hand, so variants are expected. They number in the hundreds of thousands, but the great majority are spelling and word order; very few affect the meaning, and none changes a core Christian teaching. Bart Ehrman, the most famous critic of the text, concedes exactly this in Misquoting Jesus.
 - **Josh McDowell**, _Evidence That Demands a Verdict_ (paraphrase). _McDowell began as a sceptic who set out at college to refute Christianity, and ended up convinced._ McDowell applies to the New Testament the "bibliographical test" used for any ancient text: how many manuscripts survive, and how close are they to the original? Caesar's Gallic Wars survives in about ten good manuscripts, the oldest some 900 years after Caesar. The New Testament survives in thousands, some within a few generations of the writing.
 
 **If they reply…**
@@ -2594,6 +2807,7 @@ flowchart TD
 
 - More than 5,800 catalogued Greek NT manuscripts. — _Institute for New Testament Textual Research (INTF), Münster_
 - Great Isaiah Scroll (1QIsa-a), c. 125 BC. — _Israel Museum, Shrine of the Book_
+- The variants run into the hundreds of thousands; the great majority are spelling or word order. — _B. Ehrman, Misquoting Jesus (2005)_
 
 **Further reading**
 
@@ -2608,7 +2822,7 @@ flowchart TD
 
 ---
 
-### 45. Jesus never existed.
+### 48. Jesus never existed.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Burden of proof
 
@@ -2655,6 +2869,7 @@ flowchart TD
 - Tacitus on Christus executed under Pilate. — _Tacitus, Annals 15.44_
 - "James, the brother of Jesus who was called Christ." — _Josephus, Antiquities 20.200_
 - An agnostic scholar's defence of Jesus's existence. — _B. Ehrman, Did Jesus Exist? (2012)_
+- A non-believing historian's full-length defence of Jesus's existence. — _M. Casey, Jesus of Nazareth: An Independent Historian's Account (2010)_
 
 **Further reading**
 
@@ -2667,7 +2882,7 @@ flowchart TD
 
 ---
 
-### 46. The Bible is full of contradictions.
+### 49. The Bible is full of contradictions.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Burden of proof, Clarify
 
@@ -2703,24 +2918,32 @@ flowchart TD
 
 - **Short** (Santi). Ask: "Which one?" Often the person has heard the claim but not checked a case. If they name one, examine it honestly. A real contradiction means two claims cannot both be true. Most alleged cases are differences of perspective or detail.
 - **Example** (Santi). Matthew mentions one angel at the tomb (Matt 28:2); Luke mentions two (Luke 24:4). That is not a contradiction: if there were two, there was one. Matthew does not say "only one". Police know that independent witnesses always differ in detail; identical testimony is suspicious.
+- **Manuscripts** (Santi). Some "contradictions" are between manuscripts, not verses. In John 1:18 the oldest copies read μονογενὴς θεός ("the only God", ESV); most later ones read ὁ μονογενὴς υἱός ("the only begotten Son", KJV). Your Bible prints the difference in a footnote instead of hiding it. Either way the verse says the same: the unique One in the Father's bosom has made Him known.
 - **J. Warner Wallace**, _Cold-Case Christianity_ (paraphrase). As a detective, Wallace learned that reliable witnesses never tell identical stories. Each notices different details. When accounts match word for word, he suspects collusion. The Gospels look like independent eyewitness accounts: different details, the same core.
+- **Bruce M. Metzger** (paraphrase). On John 1:18, Metzger explains how the committee weighed the manuscripts. The oldest copies (P66, P75, Sinaiticus, Vaticanus) read μονογενὴς θεός, "the only God"; most later ones read "the only Son". A majority of the committee preferred μονογενὴς θεός, impressed by the weight of the external evidence and because it best explains how the other reading arose.
 
 **If they reply…**
 
 - «There are so many, I don't have time to list them.» → Then pick the one that bothers you most. If the strongest one has a reasonable answer, it is worth looking at the rest more carefully.
 - «Different details mean the stories are made up.» → Detectives expect the opposite: identical stories suggest collusion. Independent witnesses differ in details and agree on the core.
+- «The Bible can't even agree on John 1:18.» → That is a difference between copies, honestly footnoted in your Bible, not a contradiction between verses. And whichever reading is original, no core belief hangs on the difference.
+
+**Facts & sources**
+
+- The oldest manuscripts of John 1:18 read μονογενὴς θεός; most later ones read ὁ μονογενὴς υἱός. — _NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)_
 
 **Further reading**
 
 - _Cold-Case Christianity_ (J. Warner Wallace): How detectives read differing witness statements.
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): Hundreds of alleged contradictions examined one by one.
 
-**Scripture & references:** Matthew 28:2 · Luke 24:4 · John 20:12
+**Scripture & references:** Matthew 28:2 · Luke 24:4 · John 20:12 · John 1:18
 
-**See also:** The Gospels are anonymous, written decades later by people who never met Jesus. · The Bible was written by men.
+**See also:** The Gospels are anonymous, written decades later by people who never met Jesus. · The Bible was written by men. · The Bible has been translated and changed so many times, we can't know what it said.
 
 ---
 
-### 47. The Bible supports slavery.
+### 50. The Bible supports slavery.
 
 `The Bible & Jesus` · ●●○ charged · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -2785,7 +3008,7 @@ flowchart TD
 
 ---
 
-### 48. The God of the Old Testament is a moral monster.
+### 51. The God of the Old Testament is a moral monster.
 
 `The Bible & Jesus` · ●●○ charged · Moves: Borrowed ground, Just the facts, Clarify
 
@@ -2848,7 +3071,7 @@ flowchart TD
 
 ---
 
-### 49. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?
+### 52. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?
 
 `The Bible & Jesus` · ●●○ charged · Moves: Clarify, Self-refuting, Just the facts
 
@@ -2909,7 +3132,7 @@ flowchart TD
 
 ---
 
-### 50. Jesus never claimed to be God. That was invented later.
+### 53. Jesus never claimed to be God. That was invented later.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -2950,18 +3173,22 @@ flowchart TD
 - «Those claims were added to the Gospels later.» → They are in Mark, our earliest Gospel, and in Paul's letters, written within about twenty years of Jesus. There is no early layer of a merely human Jesus.
 - «"Son of God" just means a good person.» → Not to the high priest. When Jesus accepted the title and spoke of sitting at God's right hand, he tore his robes and called it blasphemy (Mark 14:61-64).
 
+**Facts & sources**
+
+- The oldest manuscripts of John 1:18 call Jesus μονογενὴς θεός, "the only God". — _NA28, John 1:18; B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)_
+
 **Further reading**
 
 - _Mere Christianity_, Book II, ch. 3 (C. S. Lewis): "The Shocking Alternative".
 - _More Than a Carpenter_ (Josh McDowell)
 
-**Scripture & references:** Mark 2:5-12 · Mark 14:61-64 · Daniel 7:13-14 · John 8:58-59 · John 10:30-33 · John 20:28
+**Scripture & references:** Mark 2:5-12 · Mark 14:61-64 · Daniel 7:13-14 · John 8:58-59 · John 10:30-33 · John 20:28 · John 1:18
 
 **See also:** Show me where Jesus said "I am God, worship me". · Paul invented Christianity. Jesus was just a Jewish teacher. · Jesus is a created being. John 1:1 says "the Word was a god".
 
 ---
 
-### 51. Dead people don't rise. The resurrection is impossible.
+### 54. Dead people don't rise. The resurrection is impossible.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Burden of proof
 
@@ -3021,7 +3248,7 @@ flowchart TD
 
 ---
 
-### 52. Jesus is a copy of Horus, Mithras and other pagan gods.
+### 55. Jesus is a copy of Horus, Mithras and other pagan gods.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Burden of proof, Just the facts
 
@@ -3073,7 +3300,7 @@ flowchart TD
 
 ---
 
-### 53. Do you really believe in a talking snake and a world made in six days?
+### 56. Do you really believe in a talking snake and a world made in six days?
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -3130,7 +3357,7 @@ flowchart TD
 
 ---
 
-### 54. Constantine chose which books went into the Bible at the Council of Nicaea.
+### 57. Constantine chose which books went into the Bible at the Council of Nicaea.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3186,7 +3413,7 @@ flowchart TD
 
 ---
 
-### 55. The Gospels are anonymous, written decades later by people who never met Jesus.
+### 58. The Gospels are anonymous, written decades later by people who never met Jesus.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3242,7 +3469,7 @@ flowchart TD
 
 ---
 
-### 56. Paul invented Christianity. Jesus was just a Jewish teacher.
+### 59. Paul invented Christianity. Jesus was just a Jewish teacher.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3296,7 +3523,7 @@ flowchart TD
 
 ---
 
-### 57. The Bible was written by men.
+### 60. The Bible was written by men.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Mirror
 
@@ -3346,9 +3573,121 @@ flowchart TD
 
 ---
 
+### 61. The prophecies were written after the events they "predict".
+
+`The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Burden of proof
+
+**Ask first**
+
+- Which prophecy do you have in mind?
+- How late would a text have to be for the objection to work?
+
+**Assumptions they may be making**
+
+- That every predictive text was written after the fact.
+- That prophecy is the only reason Christians trust the Bible.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The prophecies were written after the events."]
+  N1["You: Which one? Isaiah 53, or Daniel 9?"]
+  N2["They: Both, surely."]
+  N3["You: The great Isaiah scroll from Qumran is dated about 125 BC: a century before Jesus. It already contains Isaiah 53."]
+  N4["You: And Daniel 9 counts out a time for an 'anointed one' who is cut off; even critics date Daniel a century and a half before the temple fell."]
+  N5(["Landing: Either the predictions came early and were fulfilled, or the text still points to a coming figure. The objection does not explain either."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Isaiah 53** (Santi). The great Isaiah scroll (1QIsaa) was copied around 125 BC and already contains Isaiah 53: a servant who suffers and dies for the sins of others. That is at least a century before Jesus. Whatever Isaiah 53 means, it cannot have been written after His death.
+- **Daniel 9** (Santi). Even the mainstream critical date for Daniel is around 165 BC. Yet Daniel 9 counts "seventy weeks" from the decree to rebuild Jerusalem until an "anointed one" who is cut off, with the city and sanctuary destroyed after (Dan 9:25-26). On any dating, the passage points past its own writing to a coming figure.
+- **Honesty** (Santi). Some prophecies are easier to date late, and critics use that. Fair. Say where a prophecy is debated instead of overclaiming. The ones that survive the test — Isaiah 53 in a pre-Christian scroll, Daniel's countdown — put the burden back: if this is coincidence, it is a strange one.
+
+**If they reply…**
+
+- «Isaiah 53 is about Israel, not Jesus.» → The servant dies for "our" sins, while Israel is the "our" he dies for; the text distinguishes them (Isa 53:8, 11). And the scroll predates Jesus by a century. The real question is who the servant is, not when the text was written.
+- «Daniel was written in the second century BC.» → Then the visions of the empires are history, but the countdown of Daniel 9 still runs past 165 BC to an anointed one cut off before the sanctuary falls (Dan 9:26). A late date does not erase the prediction; it relocates it.
+
+**Facts & sources**
+
+- The great Isaiah scroll (1QIsaa), dated c. 125 BC, contains Isaiah 53. — _Israel Museum, Shrine of the Book_
+- Critical scholarship dates Daniel c. 165 BC; Daniel 9:26 has the anointed one cut off before the destruction of the sanctuary. — _J. J. Collins, Daniel (Hermeneia, 1993)_
+
+**Further reading**
+
+- _Evidence That Demands a Verdict_ (Josh McDowell): Fulfilled prophecy, passage by passage.
+
+**Scripture & references:** Isaiah 53:5-6 · Daniel 9:24-26 · 2 Peter 1:19-21
+
+---
+
+### 62. The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- Do you read ancient texts by their own categories, or by ours?
+- Which of these bothers you most?
+
+**Assumptions they may be making**
+
+- That ancient categories must match modern taxonomy.
+- That proverbial or rounded language is an error.
+- That the Bible claims to be a science textbook.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible says bats are birds and pi is 3. Wrong."]
+  N1["You: What does 'bird' mean in Leviticus 11?"]
+  N2["They: A feathered animal, I suppose."]
+  N3["You: The Hebrew word means 'flying creatures': a category of movement, not modern zoology. And 'pi is 3' is a round number, normal in the ancient world."]
+  N4["You: The question is what the text means to say, in its own categories."]
+  N5(["Landing: The Bible was never a science textbook. Read it for what it claims to be, and most 'errors' evaporate."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+```
+
+**Answers**
+
+- **Categories** (Santi). Leviticus 11 lists the bat among "flying creatures" (Hebrew ôph): the category is locomotion, not zoology. Ancient lists group by habitat and movement, as we group "seafood". That is a different classification, not a mistake.
+- **Numbers** (Santi). 1 Kings 7:23 gives a basin ten cubits across and thirty around: pi as 3, not 3.14. Ancient writers used round numbers all the time, as we do ("the stadium holds 50,000"). The text gives dimensions for building, not a geometry lesson. No ancient reader took it for one.
+- **Proverbs** (Santi). Jesus calls the mustard seed "the smallest of all the seeds" (Mark 4:31). Botanically there are smaller seeds; rhetorically the mustard seed was proverbial in Jewish speech for the tiniest thing. Hyperbole and proverb are not error. Only a wooden reading makes them one.
+
+**If they reply…**
+
+- «If it's not a science book, why trust its history?» → Each genre is read by its own rules: a poem as poetry, a newspaper as news. The Gospels read like ancient history, with places, rulers and dates (Luke 3:1-2). Test them by the standards of history, not by a category they never claimed.
+- «A book from God would be more precise.» → Then God would have to write a modern textbook that no ancient reader could understand. He speaks to a people, in their language, with their categories, which is what any good teacher does.
+
+**Facts & sources**
+
+- The Hebrew word in Leviticus 11 means "flying creatures", not the zoological class Aves. — _G. Archer, Encyclopedia of Bible Difficulties (1982)_
+- Pi as 3 in 1 Kings 7:23 reflects the ancient practice of round numbers. — _J. Haley, An Examination of the Alleged Discrepancies of the Bible (1874)_
+
+**Further reading**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): Dozens of such cases, examined one by one.
+- _An Examination of the Alleged Discrepancies of the Bible_ (John W. Haley)
+
+**Scripture & references:** Leviticus 11:13-19 · 1 Kings 7:23 · 2 Chronicles 4:2 · Mark 4:30-32
+
+---
+
 ## Salvation & the gospel
 
-### 58. How can a loving God send people to hell?
+### 63. How can a loving God send people to hell?
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Take the roof off, Borrowed ground
 
@@ -3412,7 +3751,7 @@ flowchart TD
 
 ---
 
-### 59. I'm a good person. If there is a God, He'll let me in.
+### 64. I'm a good person. If there is a God, He'll let me in.
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Mirror, Borrowed ground
 
@@ -3474,7 +3813,7 @@ flowchart TD
 
 ---
 
-### 60. What about people who never heard of Jesus? Do they go to hell?
+### 65. What about people who never heard of Jesus? Do they go to hell?
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Borrowed ground
 
@@ -3526,7 +3865,7 @@ flowchart TD
 
 ---
 
-### 61. It's arrogant to say Jesus is the only way.
+### 66. It's arrogant to say Jesus is the only way.
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Self-refuting, Mirror
 
@@ -3580,7 +3919,7 @@ flowchart TD
 
 ---
 
-### 62. So a murderer can repent on his deathbed and go to heaven? That's unfair.
+### 67. So a murderer can repent on his deathbed and go to heaven? That's unfair.
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Mirror, Borrowed ground
 
@@ -3635,7 +3974,7 @@ flowchart TD
 
 ## Spiritual, not religious
 
-### 63. I'm spiritual, but not religious.
+### 68. I'm spiritual, but not religious.
 
 `Spiritual, not religious` · ●○○ calm · Moves: Clarify, Mirror
 
@@ -3687,7 +4026,7 @@ flowchart TD
 
 ---
 
-### 64. I believe in reincarnation and karma. What goes around comes around.
+### 69. I believe in reincarnation and karma. What goes around comes around.
 
 `Spiritual, not religious` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -3740,7 +4079,7 @@ flowchart TD
 
 _Questions Christians ask themselves. Answer as a friend, not as a debater._
 
-### 65. I have doubts. Maybe I'm not a real Christian.
+### 70. I have doubts. Maybe I'm not a real Christian.
 
 `Believers' doubts` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -3798,7 +4137,7 @@ flowchart TD
 
 ---
 
-### 66. I pray and feel nothing. Maybe God isn't there.
+### 71. I pray and feel nothing. Maybe God isn't there.
 
 `Believers' doubts` · ●●○ charged · Moves: Clarify, Mirror
 
@@ -3858,7 +4197,7 @@ flowchart TD
 
 ---
 
-### 67. How can I know I'm really saved?
+### 72. How can I know I'm really saved?
 
 `Believers' doubts` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -3912,7 +4251,7 @@ flowchart TD
 
 ## Muslims
 
-### 68. The Bible has been corrupted.
+### 73. The Bible has been corrupted.
 
 `Muslims` · ●●○ charged · Moves: Clarify, Just the facts, Take the roof off
 
@@ -3974,7 +4313,7 @@ flowchart TD
 
 ---
 
-### 69. How can God be three? 1 + 1 + 1 = 3.
+### 74. How can God be three? 1 + 1 + 1 = 3.
 
 `Muslims` · ●○○ calm · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -4029,7 +4368,7 @@ flowchart TD
 
 ---
 
-### 70. Show me where Jesus said "I am God, worship me".
+### 75. Show me where Jesus said "I am God, worship me".
 
 `Muslims` · ●○○ calm · Moves: Mirror, Clarify, Just the facts
 
@@ -4079,7 +4418,7 @@ flowchart TD
 
 ---
 
-### 71. Jesus was not crucified. It only appeared so (Qur'an 4:157).
+### 76. Jesus was not crucified. It only appeared so (Qur'an 4:157).
 
 `Muslims` · ●●○ charged · Moves: Just the facts, Take the roof off
 
@@ -4136,7 +4475,7 @@ flowchart TD
 
 ---
 
-### 72. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.
+### 77. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.
 
 `Muslims` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4190,7 +4529,7 @@ flowchart TD
 
 ---
 
-### 73. No one can produce a chapter like the Qur'an. That proves it is from God.
+### 78. No one can produce a chapter like the Qur'an. That proves it is from God.
 
 `Muslims` · ●○○ calm · Moves: Clarify, Mirror, Burden of proof
 
@@ -4246,7 +4585,7 @@ flowchart TD
 
 ## Jehovah's Witnesses
 
-### 74. Jesus is a created being. John 1:1 says "the Word was a god".
+### 79. Jesus is a created being. John 1:1 says "the Word was a god".
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -4301,7 +4640,7 @@ flowchart TD
 
 ---
 
-### 75. The Governing Body is God's channel, the "faithful and discreet slave".
+### 80. The Governing Body is God's channel, the "faithful and discreet slave".
 
 `Jehovah's Witnesses` · ●●○ charged · Moves: Burden of proof, Mirror, Bridge, Just the facts
 
@@ -4361,7 +4700,7 @@ flowchart TD
 
 ---
 
-### 76. The holy spirit is God's active force, not a person.
+### 81. The holy spirit is God's active force, not a person.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4409,7 +4748,7 @@ flowchart TD
 
 ---
 
-### 77. Jesus is Michael the archangel.
+### 82. Jesus is Michael the archangel.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -4460,7 +4799,7 @@ flowchart TD
 
 ## Latter-day Saints
 
-### 78. Pray about the Book of Mormon, and God will confirm it with a feeling.
+### 83. Pray about the Book of Mormon, and God will confirm it with a feeling.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Mirror, Bridge
 
@@ -4514,7 +4853,7 @@ flowchart TD
 
 ---
 
-### 79. As man now is, God once was; as God now is, man may become.
+### 84. As man now is, God once was; as God now is, man may become.
 
 `Latter-day Saints` · ●○○ calm · Moves: Take the roof off, Just the facts, Clarify
 
@@ -4569,7 +4908,7 @@ flowchart TD
 
 ---
 
-### 80. The church fell into total apostasy and needed to be restored.
+### 85. The church fell into total apostasy and needed to be restored.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Take the roof off
 
@@ -4617,7 +4956,7 @@ flowchart TD
 
 ---
 
-### 81. The Book of Mormon is the true history of ancient America.
+### 86. The Book of Mormon is the true history of ancient America.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -4675,7 +5014,7 @@ flowchart TD
 
 _Answered from an evangelical Protestant perspective, as a conversation between people who share the creeds. Aim to clarify, not to win._
 
-### 82. Where does the Bible teach "sola Scriptura"?
+### 87. Where does the Bible teach "sola Scriptura"?
 
 `Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -4732,7 +5071,7 @@ flowchart TD
 
 ---
 
-### 83. The Catholic Church gave you the Bible.
+### 88. The Catholic Church gave you the Bible.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -4787,7 +5126,7 @@ flowchart TD
 
 ---
 
-### 84. Why don't you pray to Mary and the saints? You ask friends to pray for you.
+### 89. Why don't you pray to Mary and the saints? You ask friends to pray for you.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -4840,7 +5179,7 @@ flowchart TD
 
 ---
 
-### 85. James 2:24 says we are justified by works, not by faith alone.
+### 90. James 2:24 says we are justified by works, not by faith alone.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4894,7 +5233,7 @@ flowchart TD
 
 ---
 
-### 86. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
+### 91. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4941,6 +5280,739 @@ flowchart TD
 - _Institutes of the Christian Religion_, Book IV, ch. 6 (John Calvin): On the primacy of the Roman see.
 
 **Scripture & references:** Matthew 16:13-19 · Matthew 18:18 · 1 Peter 2:4-8 · 1 Peter 5:1 · Galatians 2:11 · Acts 15:13-21 · Ephesians 2:20
+
+---
+
+## Bible difficulties
+
+_Famous apparent contradictions, worked through honestly: what the text says, what the manuscripts say, and what difference it makes._
+
+### 92. Judas died twice: hanged in Matthew, burst open in Acts.
+
+`Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Why can't the same death be described twice, from different moments?
+- What exactly do the two verses claim?
+
+**Assumptions they may be making**
+
+- That two descriptions of one death are two deaths.
+- That the accounts were written to agree word for word.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Matthew says Judas hanged himself; Acts says he fell and burst open. Contradiction."]
+  N1["You: Matthew says he died by hanging (Matt 27:5). Acts describes what happened to the body (Acts 1:18)."]
+  N2["They: How do you get from hanging to bursting open?"]
+  N3["You: A hanged body that falls — from a branch or over a cliff — lands 'headlong' and bursts. Two moments, one death."]
+  N4(["Landing: The harder question is why the accounts differ at all: independent witnesses rarely line up in details."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Two moments** (Santi). Matthew records the manner of death: Judas hanged himself (Matt 27:5). Acts records what became of the body: falling headlong, he burst open in the field bought with the betrayal money (Acts 1:18). A hanged corpse that falls can land exactly as Acts describes. One death, described at two moments.
+- **The land** (Santi). Both texts connect the field to the blood money: Matthew has the priests buy the potter's field with it (Matt 27:7); Acts calls it the "Field of Blood" because Judas acquired it with his wages (Acts 1:18-19). Two angles on the same purchase, as any two witnesses would tell it.
+- **Gleason L. Archer**, _Encyclopedia of Bible Difficulties_ (paraphrase). Archer treats each alleged contradiction as a case file: what each verse actually claims, what the original languages allow, and what external evidence bears on it. His rule is that an apparent conflict is not a proven contradiction until every reasonable explanation fails.
+
+**If they reply…**
+
+- «That's special pleading. You just harmonise anything.» → The test is not whether a harmony is possible but whether it fits the words without twisting them. "He died by hanging" and "his body fell and burst" are different claims that can both be true. That is not pleading; it is reading.
+- «The field stories contradict too.» → Both say the money bought the field and both call it a field of blood (Matt 27:7-8; Acts 1:18-19). The accounts differ on who did the buying — priests or Judas's money — which is the normal variation of independent witnesses.
+
+**Facts & sources**
+
+- A harmonisation of the two accounts, with the lexical options for "headlong" (πρηνής). — _G. Archer, Encyclopedia of Bible Difficulties (1982)_
+
+**Further reading**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer)
+
+**Scripture & references:** Matthew 27:3-8 · Acts 1:18-19
+
+---
+
+### 93. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.
+
+`Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- If it is a copyist's slip in one verse, does that make the Bible "full of errors"?
+- How do we normally treat number variants in ancient manuscripts?
+
+**Assumptions they may be making**
+
+- That a number slip in one copy means the whole text is unreliable.
+- That the two verses cannot be reconciled.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: 2 Kings 8:26 says Ahaziah was 22; 2 Chronicles 22:2 says 42. One of them is wrong."]
+  N1["You: Probably. And the question is which, and why."]
+  N2["They: So the Bible does contain errors?"]
+  N3["You: A copyist wrote one Hebrew letter wrong. We can show it: the ancient Greek and Syriac versions read 22."]
+  N4(["Landing: A known scribal slip, caught by comparing copies, is how careful transmission works — not a reason to distrust the whole."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The slip** (Santi). 2 Kings 8:26 gives Ahaziah's age as 22; 2 Chronicles 22:2 in the standard Hebrew text says 42. His father died at 40 (2 Chr 21:20), so 42 is impossible for the son. A copyist confused two similar Hebrew letters. The ancient Greek (Septuagint) and Syriac translations of Chronicles read 22, preserving the original.
+- **Why it matters** (Santi). We could not catch the slip if we had only one copy. Thousands of manuscripts let scholars compare and spot exactly this kind of error. No doctrine, no event, no teaching hangs on Ahaziah's age. The system of transmission is self-correcting.
+
+**If they reply…**
+
+- «So the original Bible is lost. We only have copies with errors.» → Every ancient book survives in copies with slips. The difference is that the Bible's copies are thousands, and close in time, so the slips are visible and fixable. That is why your Bible footnotes them instead of hiding them.
+- «If God inspired it, He would have prevented slips.» → Inspiration is about the message God speaks through human writers; the Bible never claims God dictated every copy. The message we can reconstruct is reliable — as this very case shows.
+
+**Facts & sources**
+
+- The Septuagint and Syriac read 22 for Ahaziah's age at 2 Chronicles 22:2. — _Septuagint (LXX) and Peshitta, 2 Chronicles 22:2_
+- His father Jehoram died aged 40, making 42 impossible for Ahaziah. — _2 Chronicles 21:5, 20_
+
+**Further reading**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): Numbers in the manuscripts.
+
+**Scripture & references:** 2 Kings 8:26 · 2 Chronicles 22:2 · 2 Chronicles 21:5, 20
+
+---
+
+### 94. Luke's census under Quirinius is historically impossible.
+
+`Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- What exactly do we know about Quirinius's career?
+- If Luke was right about dozens of other details, should one disputed date sink him?
+
+**Assumptions they may be making**
+
+- That there was only one census under Quirinius.
+- That Luke cared nothing for historical accuracy.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Luke 2:2 mentions a census under Quirinius — but that census was in AD 6, after Herod died."]
+  N1["You: The famous census was in AD 6. But 'first' can also mean 'before', and Quirinius had an earlier career in Syria."]
+  N2["They: That sounds like reaching."]
+  N3["You: There is an inscription, the Lapis Tiburtinus, that fits an earlier Syrian command for Quirinius. Luke names dozens of places and officials that check out."]
+  N4(["Landing: One disputed verse against a historian who gets the rest right deserves the benefit of the doubt."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The date** (Santi). The well-known census under Quirinius was in AD 6, when Judea became a Roman province. Luke 2:2 says Jesus was born at "the first" registration under Quirinius — and the Greek (πρώτη) can mean "before" the famous one. Luke wrote Acts too, and there he correctly mentions the AD 6 census and its revolt (Acts 5:37), so he knew the difference.
+- **Quirinius** (Santi). An inscription found near Tivoli (the Lapis Tiburtinus) records a Roman official who governed Syria twice. If it is Quirinius, as many scholars hold, an earlier Syrian command before 4 BC is possible, which fits Luke. The matter is debated honestly; it is not the slam dunk it is often presented as.
+- **Track record** (Santi). Luke names the right emperors, governors, provinces, routes and titles. Archaeologists keep confirming him: the pool of Bethesda, the "politarchs" of Thessalonica, Sergius Paulus in Cyprus. On any fair standard he is a careful historian.
+
+**If they reply…**
+
+- «Even Christian scholars admit Luke got it wrong.» → Some do. Others, equally serious, defend an earlier registration. What no one denies is that Luke gets a great deal else right. You judge a witness by his whole record, not by one disputed verse.
+- «It's just apologetic gymnastics.» → Then explain why Luke also records the AD 6 census correctly in Acts 5:37. A writer who knows both cannot have blundered one into the other by accident.
+
+**Facts & sources**
+
+- The Lapis Tiburtinus records a governor of Syria who held the office twice, which scholars use for an earlier Quirinius command. — _ILS 918 (Lapis Tiburtinus); discussed in F. F. Bruce, The New Testament Documents (1943)_
+
+**Further reading**
+
+- _The New Testament Documents: Are They Reliable?_ (F. F. Bruce): The census and Luke's accuracy.
+
+**Scripture & references:** Luke 2:1-3 · Acts 5:37 · Matthew 2:1
+
+---
+
+### 95. The story of the woman caught in adultery was added to the Bible later.
+
+`Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- What does "added later" mean: not written by John, or invented?
+- Does your Bible hide the question, or footnote it?
+
+**Assumptions they may be making**
+
+- That a passage not original to John must be a later invention.
+- That any textual question destroys the Bible's reliability.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: John 7:53-8:11 isn't in the oldest manuscripts. It was added later."]
+  N1["You: Correct: the oldest copies of John do not have it, and modern Bibles say so in a footnote."]
+  N2["They: Then it's not Scripture!"]
+  N3["You: That is what the footnote tells you, so no one is deceived. The interesting question is where the story came from."]
+  N4(["Landing: Honest Bibles flag the difference instead of hiding it. That is a reason to trust them, not to dismiss them."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The facts** (Santi). The passage is missing from the oldest Greek manuscripts of John and from many early versions and fathers. Some later copies put it after Luke 21:38 instead, or elsewhere. Most scholars conclude it was not part of John as first written, and modern Bibles print it in brackets with a note. Nothing is hidden.
+- **The story** (Santi). The story itself is very early: it fits Jesus's manner exactly, and Jerome (c. 400) reported it was found "in many Greek and Latin copies". Whether John wrote it or an early church preserved a genuine memory, the decision is made openly, in the footnotes, for every reader to see.
+- **Bruce M. Metzger** (paraphrase). Metzger explains how the committee weighed the evidence: the passage is absent from the oldest and best manuscripts, it appears in different places in different copies, and its style does not match John's. They kept it in the text in brackets, noting it is not part of the original text of John.
+
+**If they reply…**
+
+- «You can't have it both ways: it's either Scripture or not.» → Christians live with exactly that question, in public, in every edition: brackets and footnotes. What we never do is sneak a verse in or out. Honesty about one passage is not instability; it is how we can trust the rest.
+- «So the Bible does change from edition to edition.» → Editions differ on how to present this one passage, and they tell you. The core text — the Gospels' witness to Jesus — is identical across editions. One flagged bracket is not a changed religion.
+
+**Facts & sources**
+
+- The pericope is absent from the oldest manuscripts and appears in different places in later ones. — _B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994), John 7:53_
+- Jerome knew the passage and said it was found in many Greek and Latin copies. — _Jerome, Against Pelagians II.17 (c. 415)_
+
+**Further reading**
+
+- _The Text of the New Testament (4th ed.)_ (Bruce M. Metzger, Bart D. Ehrman): How textual criticism decides.
+
+**Scripture & references:** John 7:53-8:11 · Luke 21:37-38
+
+---
+
+### 96. The ending of Mark was added later. The resurrection isn't in the original.
+
+`Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Does Mark report the resurrection in chapter 16 before the disputed verses?
+- What do the other Gospels say?
+
+**Assumptions they may be making**
+
+- That the resurrection depends on Mark 16:9-20.
+- That a disputed ending means a disputed resurrection.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Mark 16:9-20 is missing from the oldest manuscripts. The original ends at verse 8, with the women afraid."]
+  N1["You: Right: the earliest copies end at 16:8, and modern Bibles footnote the longer ending."]
+  N2["They: So the resurrection was invented later."]
+  N3["You: No: even ending at verse 8, the tomb is empty and the angel says He has risen. And Matthew, Luke, John and Paul all report appearances, from the earliest texts we have."]
+  N4(["Landing: The resurrection never depended on the last twelve verses of Mark."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The facts** (Santi). Sinaiticus and Vaticanus end Mark at 16:8: the women flee from the empty tomb in fear. Many later manuscripts add 16:9-20, which Irenaeus already knew around 180. Modern Bibles print the longer ending with a note. The debate is about these verses, not about the empty tomb, which verse 6 states plainly.
+- **The resurrection** (Santi). The resurrection does not hang on Mark's disputed ending. Within a few years of the events, Paul passes on the list of appearances he received (1 Cor 15:3-8), and Matthew, Luke and John each report them. Take away the last twelve verses of Mark and you lose nothing of the core claim.
+
+**If they reply…**
+
+- «The earliest Gospel has no resurrection appearances. That is damning.» → It has the empty tomb and the angel's announcement (Mark 16:6). Mark writes as a witness of Peter's preaching; if you want the appearances he points to, they are in the other three Gospels and in Paul, all first-century.
+- «If Mark could lose its ending, what else was lost?» → Nothing we cannot check: the other Gospels and Paul independently carry the same message. The text survived in thousands of copies precisely so questions like this one can be asked and answered.
+
+**Facts & sources**
+
+- Codex Sinaiticus and Vaticanus end Mark at 16:8; the longer ending is early but absent from them. — _B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994), Mark 16:9_
+- Irenaeus (c. 180) already knew the longer ending. — _Irenaeus, Against Heresies III.10.6_
+
+**Further reading**
+
+- _The Text of the New Testament (4th ed.)_ (Bruce M. Metzger, Bart D. Ehrman): The ending of Mark in the manuscripts.
+
+**Scripture & references:** Mark 16:1-8 · 1 Corinthians 15:3-8 · Luke 24:1-49
+
+---
+
+### 97. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.
+
+`Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
+
+**Ask first**
+
+- Which translation do you find it in, and which removes it?
+- Does the Trinity stand or fall with one verse?
+
+**Assumptions they may be making**
+
+- That the Trinity rests on 1 John 5:7.
+- That Bible editors quietly delete what bothers them.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The 'three witnesses' verse in 1 John 5:7 was made up to prove the Trinity. Modern Bibles deleted it."]
+  N1["You: The words are in the King James, and they entered through the Latin tradition, not the oldest Greek."]
+  N2["They: So the Church added doctrine to the Bible."]
+  N3["You: No doctrine was added: the Trinity is taught from dozens of undisputed texts. What happened is that a late Latin phrase entered one Greek edition, and later editors took it out again."]
+  N4(["Landing: The Trinity does not rest on one disputed verse — and honest editors show their work."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The history** (Santi). The "three heavenly witnesses" (the Comma Johanneum) appear in no Greek manuscript before the late Middle Ages, and in most not even then. The phrase circulated in Latin, and when Erasmus produced his Greek New Testament he first left it out; pressed by critics, he included it in his third edition (1522) when a Greek copy surfaced. The King James followed that text.
+- **The doctrine** (Santi). Removing the phrase changes no Christian teaching. The Trinity is taught where no manuscript dispute exists: the Word was God (John 1:1), Thomas calls Jesus "my Lord and my God" (John 20:28), Paul calls Christ "our great God and Saviour" (Titus 2:13), and baptism is in the one name of Father, Son and Spirit (Matt 28:19).
+- **The principle** (Santi). Modern editors did not "delete" a doctrine; they followed the evidence back to the oldest manuscripts and told you so in a footnote. That is the opposite of tampering. A Bible you can check is a Bible you can trust.
+
+**If they reply…**
+
+- «So the King James was wrong and the modern versions are right?» → On this verse, the evidence says the King James carries a later Latin addition, and the modern versions rightly footnote it. King James-only defenders are welcome to argue otherwise — from manuscripts, not from tradition.
+- «If one verse was invented, the whole Bible is suspect.» → The verse was not invented: it was a marginal note in the Latin tradition that entered the printed Greek. And precisely because the manuscript evidence is so vast, scholars could trace it. A religion that can audit its own text is the opposite of suspect.
+
+**Facts & sources**
+
+- The Comma Johanneum appears in no Greek manuscript before the late Middle Ages; Erasmus added it in his third edition (1522). — _B. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994), 1 John 5:7-8_
+- The Trinity is taught in undisputed texts. — _John 1:1; John 20:28; Titus 2:13; Matthew 28:19_
+
+**Further reading**
+
+- _Encyclopedia of Bible Difficulties_ (Gleason L. Archer): The manuscript evidence behind the comma, step by step.
+
+**Scripture & references:** 1 John 5:7-8 · John 1:1 · John 20:28 · Titus 2:13 · Matthew 28:19
+
+---
+
+## Progressive Christianity
+
+_Objections from friends who keep the name of Christ but want to move past the Bible's teaching. Concede what is true in the concern before disagreeing._
+
+### 98. Jesus was just a social revolutionary. The church turned Him into a religion.
+
+`Progressive Christianity` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- A revolutionary against whom — Rome, or the religious leaders, or sin?
+- Which of Jesus's own claims do you find hard to accept?
+
+**Assumptions they may be making**
+
+- That Jesus's mission was mainly political.
+- That the church invented the divine claims later.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus was a social revolutionary. The church invented the religion."]
+  N1["You: What was the revolution against?"]
+  N2["They: The powerful. The system."]
+  N3["You: He did confront the powerful. But He said His kingdom was 'not of this world' (John 18:36), and He forgave sins and accepted worship: things no political reformer claims."]
+  N4(["Landing: Jesus did not come to seize the throne; He came to be the king who dies for His people."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Concede** (Santi). The concern is fair: Jesus did stand with the poor, the sick and the outcast, and He confronted the powerful. The church has often failed to follow Him there. Concede it before you disagree: the real question is whether that is all He was.
+- **His own words** (Santi). A social reformer does not say "your sins are forgiven" (Mark 2:5), accept "My Lord and my God" (John 20:28) or claim to judge the world (Matt 25:31-32). Take the politics and the mercy seriously — and then read what He claimed about Himself.
+- **The cross** (Santi). If Jesus only wanted to change society, the cross is a failure: the movement lost its leader. The first Christians said the opposite: the cross was the plan, the king reigning from a cross. That is a religion, and it is the one Jesus preached.
+
+**If they reply…**
+
+- «The divine claims were added later.» → They are in Mark, the earliest Gospel (Mark 2:5-7; 14:61-64), and in Paul's letters within about twenty years. There is no early layer of a merely political Jesus.
+- «The church cares about doctrine, not the poor.» → That is a real failure where it happens, and it is worth repenting of. But the same Gospel that gives the doctrine also gives the reason to feed the poor: they are made in God's image and loved by the King who served.
+
+> **Lower the temperature:** Agree first: "I love that about Jesus. He really did stand with the poor and against hypocrisy. That is why His claim about Himself matters so much."
+
+**Further reading**
+
+- _Christianity and Liberalism_ (J. Gresham Machen): The classic 1923 answer to the liberal Jesus.
+
+**Scripture & references:** Mark 2:5-7 · John 18:36 · John 20:28 · Matthew 25:31-46 · Luke 4:18-21
+
+---
+
+### 99. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.
+
+`Progressive Christianity` · ●●○ charged · Moves: Borrowed ground, Clarify
+
+**Ask first**
+
+- Evolves toward what standard?
+- Who decides which parts are outdated?
+
+**Assumptions they may be making**
+
+- That there is a moral arc independent of the Bible that judges the Bible.
+- That "love wins" is a standard found outside the Bible.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Bible's morality evolves, so let's keep going. Love wins over the old rules."]
+  N1["You: Evolves toward what? What is the standard of 'better'?"]
+  N2["They: Love. Inclusion. Human flourishing."]
+  N3["You: Where does 'love wins' come from? It is the Bible's own summit: 'God is love' (1 John 4:8), love is the greatest command (Mark 12:31)."]
+  N4(["Landing: The moral arc you trust is a biblical arc. The question is not whether the text matters, but who reads it rightly."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Ground** (Santi). To judge the Bible's morality as backwards you need a standard of good. The one most people reach for — love your neighbour, defend the weak, the last will be first — is the Bible's own. You are not standing outside the text judging it; you are standing on part of it judging the rest.
+- **Charity** (Santi). Christians do read parts of the law as fulfilled in Christ (food laws, sacrifices — see Acts 15; Hebrews). The difference is who decides: the text's own movement toward Christ, or the mood of the present year. If the standard is the culture, then in fifty years someone will call today's values backwards too.
+- **Fork** (Santi). If "love wins" is just a preference, it cannot judge anything. If it is a real moral truth, it needs a real foundation — and the Bible is where the West learned it. Either way, the slogan cannot do the work it is asked to do.
+- **J. Gresham Machen**, _Christianity and Liberalism_ (paraphrase). Machen argued in 1923 that "liberal Christianity" is not a milder, modern Christianity but a different religion: it keeps the name of Christ while exchanging the gospel for the spirit of the age. The real question, he said, is not whether the church moves with the times but whether it keeps the message it was given.
+
+**If they reply…**
+
+- «The Bible condones slavery and genocide. I can't love that.» → Neither should you. But your horror borrows the Bible's premise: humans have equal dignity because they bear God's image. The slave traders quoted the Bible selectively; the abolitionists quoted it faithfully. The question is which reading the text itself supports.
+- «So we just freeze in the first century?» → No: the church has always applied the fixed text to new situations. That is the difference between a compass and a weathervane. The compass does not move; that is what makes it useful.
+
+> **Lower the temperature:** Say what is true: "I want a faith on the side of the poor and the abused too. The disagreement is only about where the standard comes from."
+
+**Further reading**
+
+- _The Reason for God_, ch. 7 (Timothy Keller): "You can't take the Bible literally."
+
+**Scripture & references:** 1 John 4:8 · Mark 12:28-31 · Acts 15 · Hebrews 8:13 · Galatians 3:28
+
+---
+
+### 100. Hell was invented by the church to control people. A loving God wouldn't do that.
+
+`Progressive Christianity` · ●●○ charged · Moves: Clarify, Just the facts, Borrowed ground
+
+**Ask first**
+
+- What did Jesus say about judgment?
+- By what standard do you know what a loving God would do?
+
+**Assumptions they may be making**
+
+- That Jesus did not teach judgment.
+- That "loving" means never holding anyone to account.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Hell was invented to control people. A loving God wouldn't do that."]
+  N1["You: Who talks most about judgment in the Gospels?"]
+  N2["They: The church?"]
+  N3["You: Jesus. Gehenna, outer darkness, 'I never knew you' — the strongest warnings come from Him."]
+  N4(["Landing: If we want a Jesus without judgment, we have to edit the Jesus we actually find."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Facts** (Santi). The strongest language of judgment in the Bible is on Jesus's lips: Gehenna (Mark 9:43), outer darkness (Matt 25:30), eternal punishment (Matt 25:46). If the church invented hell to control people, it picked the worst possible way: the one who spoke it most also died to rescue people from it.
+- **Love** (Santi). A God who never judges is not more loving, just less interested. If a man abuses a child and no one ever calls it evil or does anything, is that love? Love and justice are not opposites in the Bible; they meet at the cross, where God took the judgment Himself.
+- **Door** (Santi). Lewis pictured hell's door as locked from the inside: God says to the one who refuses Him, "your will be done". Hell is not God's tantrum but the last, terrible gift of freedom: the soul that will not have God gets what it chose.
+
+**If they reply…**
+
+- «Eternal punishment for finite sins is unjust.» → The seriousness of a wrong depends on whom it is against, not only on how long it took. And the door, as Lewis said, is locked from the inside: Scripture suggests those in hell keep choosing against God.
+- «Universalism is kinder. God will save everyone in the end.» → Then He would be saving people against their will, which is not love but force. And it would make every warning in Scripture a lie. Kindness that must be true by force of our wishes is not honesty.
+
+> **Lower the temperature:** The objection is not usually a syllogism; it is a wound or a worry about someone loved. Ask: "Is there someone you are afraid for?" before arguing.
+
+**Further reading**
+
+- _The Reason for God_, ch. 5 (Timothy Keller): "How can a loving God send people to hell?"
+- _The Great Divorce_ (C. S. Lewis)
+
+**Scripture & references:** Mark 9:43-48 · Matthew 25:31-46 · Matthew 25:46 · 2 Peter 3:9 · John 3:16-18
+
+---
+
+## Jewish friends
+
+_Old objections from a people who read the same Scriptures. Speak as a friend to a friend; remember the history of Christian persecution of Jews._
+
+### 101. Isaiah 53 is about Israel, not a Messiah.
+
+`Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- May I show you how Christians read it — not to win, but so you see where we are coming from?
+- How do Jewish teachers you respect read the servant?
+
+**Assumptions they may be making**
+
+- That only Christians read the servant as an individual.
+- That the question can be settled by one verse alone.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Isaiah 53 is about Israel suffering among the nations."]
+  N1["You: I know good Jewish readers say that. But notice who the servant suffers for: 'our' sins, 'our' iniquities. The nation is the 'our', not the servant."]
+  N2["They: Then who is he?"]
+  N3["You: That is the question the text hands to us. Some of your own sages read him as the Messiah."]
+  N4(["Landing: Whoever the servant is, he dies for the sins of the people and is vindicated. Christians simply say: this is Jesus, and it is the deepest reading of the text."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The text** (Santi). In Isaiah 53 the servant suffers for "our" transgressions and is cut off from the land of the living (Isa 53:5, 8). If the servant were Israel, then Israel dies for Israel's sins — and rises as a reward for others, which no one holds. The chapter distinguishes the servant from the people he saves.
+- **Your own sages** (Santi). The Targum of Isaiah introduces the servant of 52:13 as "my servant the Messiah", and later commentators from Rashi to the moderns debated an individual Messiah here. Christians did not invent the messianic reading; they found it in Jewish texts.
+- **The hope** (Santi). The Christian claim is not that Jewish readers are blind, but that the servant is the Messiah, and that His way of winning is suffering for others. That is a strange king. But it is exactly the king the prophets kept describing (Zech 12:10; Ps 22).
+
+**If they reply…**
+
+- «The "we" in Isaiah 53 is the nations, not Israel.» → Read it so, and the meaning stands: the servant, whoever he is, suffers for the sins of others and is vindicated. The question remains who this vicarious sufferer is.
+- «The Messiah was supposed to bring peace. Jesus didn't.» → Christians say one Messiah, two comings: the suffering servant first (Isa 53), the reigning king at the end (Isa 11). The prophets show both; the order surprised everyone.
+
+> **Lower the temperature:** Remember the history: Jews were persecuted for centuries by people carrying a cross. Say plainly: "I am not here to prove you wrong, but to show you why I follow Him."
+
+**Further reading**
+
+- _Evidence That Demands a Verdict_ (Josh McDowell): The messianic prophecies and how they were understood.
+
+**Scripture & references:** Isaiah 52:13-53:12 · Zechariah 12:10 · Psalm 22 · Acts 8:26-35
+
+---
+
+### 102. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?
+
+`Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- Would it make more sense to you if the Law were fulfilled rather than thrown away?
+- What did the first followers of Jesus, all Jews, decide?
+
+**Assumptions they may be making**
+
+- That Christians claim the Law was evil.
+- That the early church was not Jewish.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus said He didn't come to abolish the Law. So why don't you keep it?"]
+  N1["You: He didn't abolish it; He said He came to fulfil it (Matt 5:17). The question is what fulfilment looks like."]
+  N2["They: It looks like convenience to me."]
+  N3["You: The first believers were all Jews, and they debated this with the apostles. The decision is in Acts 15, and it is not convenience."]
+  N4(["Landing: The Law was a tutor until Christ (Gal 3:24). The tutor is honoured, not followed around the house forever."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Jesus first** (Santi). Jesus kept the Law, and He also declared all foods clean (Mark 7:19) and said He is Lord of the Sabbath (Mark 2:28). So the shift did not come from Paul or later gentiles; it starts with Jesus Himself redefining the Law around His own person.
+- **The council** (Santi). The first church was entirely Jewish, and the question of the Law was decided by Jews: the apostles and elders, with James presiding, ruled that gentile believers need not be circumcised or keep the food laws (Acts 15). Whatever else this was, it was not gentiles ignoring Torah.
+- **Fulfilment** (Santi). The Law's moral heart stands: Christians are to love God and neighbour (Rom 13:8-10). Its ceremonial forms — sacrifice, food, calendar — point forward, and Hebrews argues they were shadows whose substance is Christ (Heb 10:1). A shadow is not despised when the real thing arrives.
+
+**If they reply…**
+
+- «That is replacement theology.» → It is fulfilment, not replacement: the God of Israel keeps His promises through Israel's Messiah, and gentiles are grafted into the same tree (Rom 11:17-24). The church is not a new Israel that discards the old; it is the old promises opening outward.
+- «Paul contradicted Jesus.» → Paul quotes Jesus's teaching (1 Cor 7:10; 9:14) and agrees the law is good (Rom 7:12); he holds it is fulfilled, not abolished. And Peter, who lived with Jesus, agreed with him (Gal 2).
+
+> **Lower the temperature:** Treat the Law as a gift, not a burden: "I know the Torah is God's wisdom. We are discussing how the Messiah of Israel relates to it — that is a Jewish question, and I want to answer it as such."
+
+**Further reading**
+
+- _What Saint Paul Really Said_ (N. T. Wright): Paul as a Jewish thinker, not an apostate.
+
+**Scripture & references:** Matthew 5:17-19 · Mark 7:19 · Mark 2:27-28 · Acts 15:1-29 · Galatians 3:24-25 · Hebrews 10:1
+
+---
+
+### 103. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.
+
+`Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- If there are two pictures of the Messiah in the prophets — a sufferer and a king — could they be one person at two comings?
+- How do you read Daniel 9's countdown?
+
+**Assumptions they may be making**
+
+- That the prophets show only a triumphant Messiah.
+- That the timing in Daniel 9 is irrelevant.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Messiah brings peace and rebuilds the temple. None of that happened."]
+  N1["You: Fair: that is the picture in Isaiah 11. But the prophets also show a servant who suffers and dies for sins (Isa 53), and a pierced one whom the house of David mourns (Zech 12:10)."]
+  N2["They: Two different people, maybe."]
+  N3["You: Or one Messiah at two comings. And look at the timing: Daniel 9 has the anointed one cut off before the temple is destroyed — and the temple has been gone for nineteen centuries."]
+  N4(["Landing: If the Messiah was to come before the temple fell, either He came and we missed Him, or the countdown is wrong. Christians say: He came."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The timing** (Santi). Daniel 9:24-26 counts "seventy weeks" to "an anointed one" who is cut off, with the city and sanctuary destroyed after. The sanctuary fell in AD 70. If the countdown means anything, the Messiah had to appear before then — which is exactly when Jesus came.
+- **Two pictures** (Santi). The prophets show a king who reigns in peace (Isa 11; 9:6-7) and a servant who suffers and dies (Isa 53; Ps 22; Zech 12:10). Jewish tradition held both, sometimes as two figures, sometimes one. Christians say one Messiah, two comings: He came as the sufferer; He returns as the king.
+- **Honesty** (Santi). The objection has real force if the Messiah comes only once. Say so. The Christian answer is not a dodge but a reading: the same prophets who promised peace also promised the pierced one, and the timing of Daniel 9 closes the gap.
+- **Daniel Boyarin**, _The Jewish Gospels: The Story of the Jewish Christ_ (paraphrase). _Daniel Boyarin is a Talmudic scholar; he writes as a Jew, not a Christian._ Boyarin argues that the idea of a divine Messiah was already present in Jewish tradition before Jesus, and that the Gospels are best read as a Jewish movement from the start. The claim "no Jew could believe that" is, he says, a modern assumption, not what the ancient texts show.
+
+**If they reply…**
+
+- «Daniel 9 was written after the fact, so the timing is rigged.» → Even the mainstream critical date, c. 165 BC, is two centuries before Jesus and three before the temple's destruction. The countdown runs past the book's own writing either way.
+- «The two-comings idea is a Christian invention.» → It grows from the texts themselves: how else do you hold Isaiah 53 and Isaiah 11 together? The surprise was not the two pictures; it was their order.
+
+> **Lower the temperature:** Never triumphalist: Jews have paid in blood for being the people of these promises. Say: "I am not here to claim your inheritance, but to tell you I believe your King has come, and I want you to test it."
+
+**Further reading**
+
+- _The Jewish Gospels: The Story of the Jewish Christ_ (Daniel Boyarin): A Jewish scholar on the Jewish Jesus.
+
+**Scripture & references:** Daniel 9:24-27 · Isaiah 53 · Isaiah 11:1-9 · Zechariah 12:10 · Psalm 22 · Luke 24:25-27
+
+---
+
+## Oneness Pentecostals
+
+_Pentecostal churches that baptise in Jesus' name and confess one divine person. A family conversation: we share much, and disagree on how the one God is three._
+
+### 104. Jesus is the Father. God is one Person, not three.
+
+`Oneness Pentecostals` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- We agree God is one. The question is how the one God is Father, Son and Spirit. What do you do with the Son talking to the Father?
+- If the Father and the Son are the same person, who is Jesus praying to?
+
+**Assumptions they may be making**
+
+- That "one God" must mean "one person".
+- That the Trinity teaches three gods.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: God is one, not three. Jesus IS the Father."]
+  N1["You: I agree with the first sentence, and I know why you defend it. Let me ask: in the Gospels, the Son speaks to the Father. Is that a person talking to Himself?"]
+  N2["They: The Son is the human side; the Father is the divine side."]
+  N3["You: But the Son is 'with God' and 'was God' from the beginning (John 1:1), and He prays to the Father before the world existed (John 17:5). That is not a man talking; it is the eternal Son."]
+  N4(["Landing: One God, eternally three persons: the Father, the Son and the Spirit relate to each other before there was any world."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Concede** (Santi). Oneness believers are not polytheists; they fight for the shema with everything they have (Deut 6:4). Start there: we are on the same side. The question is whether "one" describes God's being or also His persons.
+- **The texts** (Santi). Scripture shows the persons relating to each other: the Word was "with God" and was God (John 1:1); the Son prays to the Father and asks for the glory He had "before the world existed" (John 17:5); at the baptism the Father speaks from heaven while the Son is in the water and the Spirit descends (Matt 3:16-17). That is not one person in three modes; it is three who share one being.
+- **The distinction** (Santi). A contradiction would be one being and three beings. The Trinity says one being, three persons — just as one marriage can be two persons, and one company, three partners. If God is love, He loved before creation; love needs another. The Trinity says God has always had someone to love.
+
+**If they reply…**
+
+- «The word "Trinity" is not in the Bible.» → Neither is "incarnation" or "omnipotence"; words can name what texts teach. The question is whether the texts show Father, Son and Spirit as distinct persons who are each God — they do (John 1:1; 20:28; Acts 5:3-4).
+- «"One God, three persons" is a contradiction.» → Only if person and being are the same word. The creed says one what, three whos. Modalism says one who in three modes — but the modes are not simultaneous: the Son cannot pray to the Father at His baptism if He is the Father.
+
+> **Lower the temperature:** Honour their zeal for God's oneness: "You are defending the most important verse in the Bible (Deut 6:4). I defend it too. Let us see together how the Son relates to the Father."
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin): The Oneness movement, explained and answered.
+
+**Scripture & references:** Deuteronomy 6:4 · John 1:1-2 · John 17:5 · Matthew 3:16-17 · John 20:28 · Acts 5:3-4
+
+---
+
+### 105. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.
+
+`Oneness Pentecostals` · ●●○ charged · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- If "in the name of Jesus" means His authority, what does Matthew 28:19 command?
+- How did the very first Christians after the apostles baptise?
+
+**Assumptions they may be making**
+
+- That Acts 2:38 and Matthew 28:19 contradict each other.
+- That the church lost the original formula for centuries.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The apostles baptised in the name of Jesus (Acts 2:38), not 'Father, Son and Holy Spirit'."]
+  N1["You: Matthew 28:19 records Jesus commanding baptism in the one name of the Father, Son and Spirit. 'In the name of Jesus' in Acts means by His authority."]
+  N2["They: That is an excuse."]
+  N3["You: It is also what the very first generations did: the Didache, around 100, prescribes baptising 'in the name of the Father and of the Son and of the Holy Spirit'."]
+  N4(["Landing: The formula was never lost; the first Christians baptised in the triune name their Lord commanded."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **The texts** (Santi). Matthew 28:19 commands baptism in the name of the Father, the Son and the Holy Spirit. Acts says people were baptised "in the name of Jesus" (Acts 2:38) — the same phrase used for healing and preaching "in His name": it names the authority, not a formula. One command, one practice.
+- **The Didache** (Santi). The Didache, a church manual from around AD 100, instructs: "baptize in the name of the Father and of the Son and of the Holy Spirit" (Didache 7). Within one generation of the apostles, the triune formula was the church's practice, in the same generation that wrote Acts.
+- **The name** (Santi). God's "name" in the Old Testament is not a syllable; it is His revealed identity (Exod 3:14-15). Jesus places Father, Son and Spirit inside the one name in Matthew 28:19. Baptising in Jesus' name and in the triune name are the same thing: the name is one.
+
+**If they reply…**
+
+- «Matthew 28:19 was added later by trinitarians.» → No manuscript of Matthew lacks the verse, and the Didache (c. 100) already uses the formula. The claim that the verse was altered has no textual support; it is asserted, not evidenced.
+- «There is no trinitarian baptism in Acts.» → The only baptism narrative with a formula is Matthew 28:19; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation's manual shows which reading the apostles' churches kept.
+
+> **Lower the temperature:** These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus' name is central. The question is only what He commanded in Matthew 28:19."
+
+**Further reading**
+
+- _The Kingdom of the Cults_ (Walter Martin)
+
+**Scripture & references:** Matthew 28:19 · Acts 2:38 · Acts 8:16 · Acts 10:48 · Romans 6:3-4
 
 ---
 

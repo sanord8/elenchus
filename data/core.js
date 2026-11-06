@@ -16,6 +16,26 @@ var QA = {
       note: {
         en: 'Answered from an evangelical Protestant perspective, as a conversation between people who share the creeds. Aim to clarify, not to win.',
         es: 'Respondido desde una perspectiva protestante evangélica, como conversación entre quienes comparten los credos. El objetivo es aclarar, no ganar.'
+      } },
+    { id: 'difficulties', en: 'Bible difficulties', es: 'Dificultades bíblicas',
+      note: {
+        en: 'Famous apparent contradictions, worked through honestly: what the text says, what the manuscripts say, and what difference it makes.',
+        es: 'Contradicciones aparentes famosas, resueltas con honestidad: qué dice el texto, qué dicen los manuscritos y qué diferencia real supone.'
+      } },
+    { id: 'progressive', en: 'Progressive Christianity', es: 'Cristianismo progresista',
+      note: {
+        en: 'Objections from friends who keep the name of Christ but want to move past the Bible\'s teaching. Concede what is true in the concern before disagreeing.',
+        es: 'Objeciones de amigos que conservan el nombre de Cristo pero quieren ir más allá de la enseñanza de la Biblia. Concede lo que haya de verdad en su inquietud antes de discrepar.'
+      } },
+    { id: 'jewish', en: 'Jewish friends', es: 'Amigos judíos',
+      note: {
+        en: 'Old objections from a people who read the same Scriptures. Speak as a friend to a friend; remember the history of Christian persecution of Jews.',
+        es: 'Objeciones antiguas de un pueblo que lee las mismas Escrituras. Habla de amigo a amigo; recuerda la historia de persecución cristiana contra los judíos.'
+      } },
+    { id: 'oneness', en: 'Oneness Pentecostals', es: 'Pentecostales unicitarios',
+      note: {
+        en: 'Pentecostal churches that baptise in Jesus\' name and confess one divine person. A family conversation: we share much, and disagree on how the one God is three.',
+        es: 'Iglesias pentecostales que bautizan en el nombre de Jesús y confiesan una sola persona divina. Conversación de familia: compartimos mucho y discrepamos en cómo el único Dios es tres.'
       } }
   ],
   moves: [
@@ -43,7 +63,9 @@ var QA = {
     { id: 'athanasius', name: 'Athanasius of Alexandria', years: 'c. 296–373', en: { role: 'Bishop of Alexandria' }, es: { name: 'Atanasio de Alejandría', role: 'Obispo de Alejandría' } },
     { id: 'bono', name: 'Bono', years: '1960–', en: { role: 'Singer, U2' }, es: { role: 'Cantante de U2' } },
     { id: 'carson', name: 'D. A. Carson', years: '1946–', en: { role: 'New Testament scholar' }, es: { role: 'Especialista en Nuevo Testamento' } },
-    { id: 'newton', name: 'Isaac Newton', years: '1643–1727', en: { role: 'Physicist and mathematician' }, es: { role: 'Físico y matemático' } }
+    { id: 'newton', name: 'Isaac Newton', years: '1643–1727', en: { role: 'Physicist and mathematician' }, es: { role: 'Físico y matemático' } },
+    { id: 'archer', name: 'Gleason L. Archer', years: '1916–2004', en: { role: 'Old Testament scholar' }, es: { role: 'Especialista en Antiguo Testamento' } },
+    { id: 'machen', name: 'J. Gresham Machen', years: '1881–1937', en: { role: 'New Testament scholar, Princeton' }, es: { role: 'Especialista en Nuevo Testamento, Princeton' } }
   ],
   defaultBy: 'santi',
   questions: [], patches: []

@@ -9,8 +9,8 @@ Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom o
 - [x] Cross-links: a question shows its related witnesses, thinkers and arguments, and each library item links back
 - [x] New questions: "If God showed Himself I'd believe" (Dawkins), religion as a crutch, pagan copycat, universe from nothing, morality is just evolution, euthanasia, meaning you give yourself
 - [x] Spanish-speaking thinkers and voices: Unamuno, Teresa de Jesús, Las Casas (still to do: Julián Marías, Juan Luis Vives)
-- [ ] Pascal's wager map, argument from desire (Lewis), argument from reason (Lewis/Reppert)
-- [ ] More groups: progressive Christians, Oneness Pentecostals, Jewish friends (done: spiritual-not-religious, believers' doubts)
+- [x] Pascal's wager map, argument from desire (Lewis), argument from reason (Lewis/Reppert)
+- [x] More groups: progressive Christians, Oneness Pentecostals, Jewish friends, Bible difficulties (done: spiritual-not-religious, believers' doubts)
 - [ ] Verified clip timestamps for each witness quote (video link + minute)
 - [x] Book library with quotable passages per question (user's idea): `QA.books` + `read` per question (book + passage)
 - [x] Answers by author (user's idea): default author Santi; famous answers (Aquinas, Lewis, Zacharias…) as `voices`, filter and page per author
@@ -18,10 +18,15 @@ Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom o
 - [x] 30 more questions: gaps, evolution, lack-of-belief, spaghetti monster, natural evil, extraordinary claims, Inquisition, Galileo, "true for you", religion is private, just animals, sex before marriage, rules/no fun, good person → heaven, never heard, only way is arrogant, grace is unfair, Genesis, Constantine/canon, anonymous Gospels, Paul invented it, written by men, Muhammad foretold, Qur'an challenge, JW Michael, LDS archaeology, James 2, Peter the rock, spiritual-not-religious, reincarnation
 - [x] New group: Salvation; new group: Spiritual, not religious
 - [x] Spanish thinker: Jaime Balmes (Cartas a un escéptico, 1846)
+- [x] Wave 8 (Bible group): John 1:18 variant example in "contradictions" (Greek + manuscript evidence, ESV/KJV/RV1960), Metzger voice, Ehrman witness (Misquoting Jesus, p. 252), variants answer in telephone-game, Casey fact in jesus-myth, Archer Encyclopedia of Bible Difficulties reading, Noto Serif Greek font in the app
+- [x] Wave 9: prophecy-after-fact (DSS dating), skeptic deep-cuts (free will, anti-intellectual, nihilism), new groups difficulties (6 solved cases), progressive, jewish, oneness; councils audited + 10 new events (Carthage 397, 1054, 1517, Khalsa, Guru Granth, Báb, Ridván, Shankara, First Vision, Watch Tower) and accepted-list fixes so sunni/shia/Jewish denominations see their events; Adventists and Messianic Judaism traditions; wager/desire/reason argument maps; 9 new reading paths; Fuentes page (legacy + app) with the quoting rule and every verbatim quote; A4 poster printing for maps and leader-kit printing for paths; glossary +4 (hamartia, dikaiosyne, pleroo, gehenna); Spanish thinkers Marías and Vives
+- [x] Wave 10 (skeptic group pass): BGV fact on who-made-god, BDAG pistis fact, Freud fact on crutch, BGV + Grand Design facts on universe-from-nothing, Ruse & Wilson fact on morality-evolution, DSS fact on old-book, Pew fact on born-christian; Haldane witness (Possible Worlds, 1927); new question bible-facts-wrong (bats, pi, mustard seed; Archer + Haley); "next in this path" strip on question pages (legacy + app); bible-path now 7 steps
 
 ## Content (next)
+- [x] New question: "The Bible gets its facts wrong" (bats are birds, pi = 3) — sources: Archer, Encyclopedia of Bible Difficulties (1982); John Haley, An Examination of the Alleged Discrepancies of the Bible (1874)
 - [x] Readings for gender-identity and euthanasia (Pearcey, Trueman)
-- [ ] More voices: Kreeft and Balmes passages with exact locators; Spanish voices (Unamuno, Marías, Teresa of Ávila)
+- [ ] More voices with exact locators: Kreeft and Balmes passages verified against the text
+- [x] Spanish voices: Julián Marías (La perspectiva cristiana), Juan Luis Vives (De veritate fidei christianae); Unamuno and Teresa of Ávila already present
 - [ ] Verify Spanish edition titles in data/books.js against publishers' catalogues
 - [ ] "Author" contributors beyond Santi: per-question `by`, plus a short bio page
 
@@ -43,10 +48,9 @@ Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom o
 ## Design
 - [x] Visual overhaul: blueprint/cyanotype argument canvas, cool paper + navy ink, highlighter for landings; Bricolage Grotesque + Literata
 - [x] Sidebar index + reading pane with hash routes, so every question/argument/thinker has a link
-- [ ] Print stylesheet for argument maps as A4 posters
-
-- [ ] "Next in this path" link on question pages reached from a path
-- [ ] More paths: one per group (culture, Bible, Catholic friends)
+- [x] Print stylesheet for argument maps as A4 landscape posters (legacy) + paths print as a study guide
+- [x] "Next in this path" link on question pages reached from a path
+- [x] More paths: one per group (skeptic, Bible, culture, salvation, spiritual, progressive, Jewish, Oneness, difficulties)
 - [x] `ctx` framing line on voices (nearby question, misread quote, non-believer) and `see` related-question links
 - [x] Full misquotation audit (wave 5): fixed Galileo/Baronius, Keller, Lewis progress, Churchland, Chesterton's fence, "liar lunatic Lord", Habermas +1, Unamuno downgraded
 - [x] Wave 6 voices (web-verified books/claims): McLaughlin, Lennox, Ots, McDowell, Sproul, Zwingli, Feser, Craig, Plantinga, Klusendorf, Trueman, Allberry, Qureshi, Metzger, Edwards, Basil, Irenaeus, Packer, Koukl, Keller, Franz, Rhodes
