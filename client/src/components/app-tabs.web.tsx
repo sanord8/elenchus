@@ -1,11 +1,19 @@
+import { usePathname } from 'expo-router';
 import { Tabs, TabList, TabSlot, TabTrigger, type TabListProps, type TabTriggerSlotProps } from 'expo-router/ui';
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { usePrefs } from '@/i18n';
 import { font, space, useColors } from '@/theme';
 
-function TabButton({ children, isFocused, ...props }: TabTriggerSlotProps) {
-  const c = useColors();
+const OWNER: Record<string, string> = {
+  questions: 'questions', beliefs: 'beliefs', compare: 'beliefs', tradition: 'beliefs', council: 'beliefs',
+  library: 'library', resources: 'library', glossary: 'library', saved: 'library', witnesses: 'library', book: 'library', thinker: 'library', arg: 'library',
+  more: 'more', practice: 'more', path: 'more',
+};
+
+function TabButton({ children, isFocused: routed, tab, ...props }: TabTriggerSlotProps & { tab: string }) {
+  const c = useColors(), first = usePathname().split('/')[1] ?? '', owner = first ? OWNER[first] : 'home';
+  const isFocused = owner ? owner === tab : routed;
   return (
     <Pressable {...(props as any)} style={({ pressed, hovered }: any) => [s.tab, { borderBottomColor: isFocused ? c.hi : 'transparent', opacity: pressed ? 0.7 : 1, backgroundColor: hovered ? c.paper2 : 'transparent' }]}>
       <Text style={{ fontFamily: font.display, fontSize: 15, color: isFocused ? c.ink : c.ink2 }}>{children}</Text>
@@ -32,11 +40,11 @@ export default function AppTabs() {
     <Tabs>
       <TabList asChild>
         <Bar>
-            <TabTrigger name="(home)" href="/(home)" asChild><TabButton>{t.tabs.home}</TabButton></TabTrigger>
-            <TabTrigger name="(questions)" href="/(questions)/questions" asChild><TabButton>{t.tabs.questions}</TabButton></TabTrigger>
-            <TabTrigger name="(beliefs)" href="/(beliefs)/beliefs" asChild><TabButton>{t.tabs.beliefs}</TabButton></TabTrigger>
-            <TabTrigger name="(library)" href="/(library)/library" asChild><TabButton>{t.tabs.library}</TabButton></TabTrigger>
-            <TabTrigger name="(more)" href="/(more)/more" asChild><TabButton>{t.tabs.more}</TabButton></TabTrigger>
+            <TabTrigger name="(home)" href="/(home)" asChild><TabButton tab="home">{t.tabs.home}</TabButton></TabTrigger>
+            <TabTrigger name="(questions)" href="/(questions)/questions" asChild><TabButton tab="questions">{t.tabs.questions}</TabButton></TabTrigger>
+            <TabTrigger name="(beliefs)" href="/(beliefs)/beliefs" asChild><TabButton tab="beliefs">{t.tabs.beliefs}</TabButton></TabTrigger>
+            <TabTrigger name="(library)" href="/(library)/library" asChild><TabButton tab="library">{t.tabs.library}</TabButton></TabTrigger>
+            <TabTrigger name="(more)" href="/(more)/more" asChild><TabButton tab="more">{t.tabs.more}</TabButton></TabTrigger>
         </Bar>
       </TabList>
       <TabSlot style={{ flex: 1 }} />
