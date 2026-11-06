@@ -52,6 +52,7 @@ export function QuestionScreen({ id }: { id: string }) {
         <Chip label={t.shareQ} onPress={shareQ} />
         <Chip label={t.print} onPress={() => print(false)} />
         <Chip label={t.pocket} onPress={() => print(true)} />
+        <Chip label={t.rehearse} href={`/practice?mode=talk&q=${q.id}`} />
       </Row>
       <Txt v="muted" style={{ marginTop: space.s, fontSize: 14 }}>{t.answeredBy}: {authorsOf(q).map(x => personName(x, lang)).join(' · ')}</Txt>
 

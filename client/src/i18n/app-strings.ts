@@ -16,6 +16,10 @@ export const U = {
     glossary: 'Glosario', glossaryLede: 'Palabras griegas, hebreas, árabes, latinas y del sánscrito o pali que salen en estas conversaciones. Cada una enlaza a un léxico o a su texto.', lexicon: 'Léxico', terms: 'Palabras clave',
     langs: { grc: 'Griego', hbo: 'Hebreo', ar: 'Árabe', la: 'Latín', pi: 'Pali', sa: 'Sánscrito' },
     save: 'Guardar', savedOn: 'Guardada', savedTitle: 'Guardadas', savedEmpty: 'Aún no has guardado nada. Pulsa «Guardar» en una pregunta o un recurso.', printSaved: 'Imprimir guardadas', pocketSaved: 'Tarjetas de bolsillo', shareQ: 'Compartir pregunta', copiedLink: 'Copiado al portapapeles', savedToast: 'Guardada', unsavedToast: 'Quitada de guardadas',
+    talk: 'Conversación', rehearse: 'Ensayar esta conversación', skeptic: 'La otra persona', you: 'Tú', yourMove: '¿Qué dices ahora?', twoRoads: 'Según lo que responda',
+    landsOn: 'Dónde aterriza', ifPresses: 'Si insiste', showReply: 'Ver respuesta', another: 'Otra conversación', firstTry: 'a la primera',
+    fb: { ask: 'Bien. Preguntar te deja escuchar y deja la carga de la prueba en quien hace la afirmación.', tell: 'Es verdad, pero llega pronto. Sin preguntar, cargas tú con todo el peso y aún no sabes qué quiere decir.', stop: 'Eso cierra la conversación. Prueba con una pregunta.' },
+    stoppers: ['La Biblia lo dice, y punto.', 'Eso tendrás que creerlo por fe.', 'Si no lo ves, es que no quieres verlo.', 'No pienso discutir esto.'],
   },
   en: {
     tabs: { home: 'Home', questions: 'Questions', beliefs: 'Beliefs', library: 'Library', more: 'More' },
@@ -34,5 +38,9 @@ export const U = {
     glossary: 'Glossary', glossaryLede: 'Greek, Hebrew, Arabic, Latin, Sanskrit and Pali words that come up in these conversations. Each links to a lexicon or its text.', lexicon: 'Lexicon', terms: 'Key words',
     langs: { grc: 'Greek', hbo: 'Hebrew', ar: 'Arabic', la: 'Latin', pi: 'Pali', sa: 'Sanskrit' },
     save: 'Save', savedOn: 'Saved', savedTitle: 'Saved', savedEmpty: 'Nothing saved yet. Tap "Save" on a question or a resource.', printSaved: 'Print saved', pocketSaved: 'Pocket cards', shareQ: 'Share question', copiedLink: 'Copied to clipboard', savedToast: 'Saved', unsavedToast: 'Removed from saved',
+    talk: 'Conversation', rehearse: 'Rehearse this conversation', skeptic: 'The other person', you: 'You', yourMove: 'What do you say next?', twoRoads: 'Depending on the answer',
+    landsOn: 'Where it lands', ifPresses: 'If they press', showReply: 'Show reply', another: 'Another conversation', firstTry: 'first try',
+    fb: { ask: 'Good. Asking lets you listen and leaves the burden of proof with whoever made the claim.', tell: 'True, but too soon. Without asking, you carry all the weight and still do not know what they mean.', stop: 'That ends the conversation. Try a question.' },
+    stoppers: ['The Bible says so, end of story.', 'You just have to take it on faith.', 'If you can\'t see it, you don\'t want to.', 'I am not discussing this.'],
   },
 };

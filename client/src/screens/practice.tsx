@@ -1,10 +1,11 @@
 import * as Haptics from 'expo-haptics';
-import { Link } from 'expo-router';
+import { Link, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { Platform } from 'react-native';
 
 import { Card, Chip, Heat, Md, Row, Screen, Section, Txt } from '@/components/ui';
-import { groupById, moveById, order, qa, questionOfDay, quote, type Question } from '@/content';
+import { groupById, moveById, order, qa, qById, questionOfDay, quote, type Question } from '@/content';
+import { Talk } from '@/screens/talk';
 import { usePrefs } from '@/i18n';
 import { space, useColors } from '@/theme';
 
@@ -72,16 +73,17 @@ function Quiz() {
 }
 
 export function Practice() {
-  const { t } = usePrefs();
-  const [mode, setMode] = useState<'cards' | 'quiz'>('cards');
+  const { t } = usePrefs(), p = useLocalSearchParams<{ mode?: string; q?: string }>();
+  const [mode, setMode] = useState<'cards' | 'quiz' | 'talk'>(p.mode === 'talk' || p.mode === 'quiz' ? p.mode : 'cards');
   return (
     <Screen title={t.practiceTitle}>
       <Txt v="small">{t.practiceLede}</Txt>
       <Row style={{ marginVertical: space.m }}>
         <Chip label={t.cards} on={mode === 'cards'} onPress={() => setMode('cards')} />
         <Chip label={t.quiz} on={mode === 'quiz'} onPress={() => setMode('quiz')} />
+        <Chip label={t.talk} on={mode === 'talk'} onPress={() => setMode('talk')} />
       </Row>
-      <Section style={{ marginTop: 0 }}>{mode === 'cards' ? <Flashcard /> : <Quiz />}</Section>
+      <Section style={{ marginTop: 0 }}>{mode === 'cards' ? <Flashcard /> : mode === 'quiz' ? <Quiz /> : <Talk key={p.q} start={qById[p.q ?? ''] ?? questionOfDay()} />}</Section>
     </Screen>
   );
 }

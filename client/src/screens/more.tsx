@@ -14,7 +14,7 @@ export function More() {
         <Row>{themes.map(([k, l]) => <Chip key={k} label={l} on={theme === k} onPress={() => setTheme(k)} />)}</Row>
       </Section>
       <Section title={t.practiceTitle}>
-        <Card href="/practice" accent><Txt v="h3" style={{ color: '#e8eef6' }}>{t.cards} · {t.quiz}</Txt><Txt v="small" style={{ color: '#e8eef6' }}>{t.doors.practice}</Txt></Card>
+        <Card href="/practice" accent><Txt v="h3" style={{ color: '#e8eef6' }}>{t.cards} · {t.quiz} · {t.talk}</Txt><Txt v="small" style={{ color: '#e8eef6' }}>{t.doors.practice}</Txt></Card>
       </Section>
       <Section title={t.methodTitle}>
         <Txt v="small">{t.methodLede}</Txt>
