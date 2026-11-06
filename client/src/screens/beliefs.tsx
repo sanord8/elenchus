@@ -4,7 +4,8 @@ import { Pressable, View } from 'react-native';
 import { QuestionRow } from '@/components/question-row';
 import { Mark } from '@/components/mark';
 import { Card, Chip, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
-import { cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
+import { ItemRow } from '@/components/item-row';
+import { allItems, cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, radius, space, useColors } from '@/theme';
 
@@ -106,6 +107,7 @@ export function TraditionScreen({ id }: { id: string }) {
         </Section>
       )}
 
+      {(() => { const own = allItems(lang).filter(it => it.kind === 'source' && it.topics.includes(id) && qa.resources.find(r => r.id === it.id)?.own); return own.length ? <Section title={t.ownWords}>{own.map(it => <ItemRow key={it.id} it={it} />)}</Section> : null; })()}
       {!!councils.length && <Section title={t.councilsTitle}>{councils.map(k => <CouncilRow key={k.id} c={k} />)}</Section>}
       {!!groupQs.length && <Section title={t.groupQs}>{groupQs.map(q => <QuestionRow key={q.id} q={q} />)}</Section>}
     </Screen>

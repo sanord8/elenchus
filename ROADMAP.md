@@ -15,17 +15,17 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [x] M · Home: question of the day (date-seeded, same for everyone), search, groups, reading paths
 - [x] M · Questions: grouped list, filters (move, heat, author), detail (clarify, assumptions, answers, comebacks, voices, reading, facts, refs)
 - [x] M · Conversation map: graph engine reused as a DOM component (`'use dom'`), native fallback = step list
-- [ ] S · Copy/share answer (native share sheet), deep links `trq://q/<id>` and `/q/<id>` on web
+- [x] S · Copy/share answer (native share sheet), deep links `trq://q/<id>` and `/q/<id>` on web
 - [x] M · Method, argument maps, thinkers, witnesses, paths, practice (cards, quiz)
 - [x] S · Scripture/Qur'an refs link out (BibleGateway RVR1909/KJV, Quran.com)
-- [ ] S · Print on web (pocket card + full); native = share PDF later
-- [ ] S · Retire `index.html` → `legacy/`
+- [x] S · Print on web (pocket card + full); native = share PDF later
+- [x] S · Retire `index.html` → `legacy/`
 
 ## Phase 2 · New reference modules
 - [x] L · Traditions: religions + denominations as a tree (family → tradition → denomination), each with tenets on a shared axis set (God, Jesus, scripture, authority, salvation, afterlife, sacraments/practice), primary sources, "where Christians push back", linked questions
 - [x] M · Compare: pick 2–3 traditions, side-by-side per axis, differences highlighted
 - [x] L · Councils and defining events: timeline per tradition (Jerusalem 49, Nicaea … Trent, Vatican I/II; Buddhist councils; Sunni–Shia split; Jewish canon debates), each with summary, key decrees, tension points, sources
-- [ ] M · Resources manager: books, videos, articles, sites unified; filter by topic/tradition/language/level; bookmarks (local)
+- [x] M · Resources manager: books, videos, articles, sites unified; filter by topic/tradition/language/level; bookmarks (local)
 - [x] S · Symbols: own SVG icon per tradition (generic symbols, never trademarked logos such as LDS/JW marks; crescent shown with a note that many Muslims reject it as a symbol)
 - [ ] S · Glossary (Greek/Hebrew/Arabic terms with transliteration, linking out to lexicons)
 

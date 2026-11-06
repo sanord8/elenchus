@@ -8,7 +8,7 @@ import vm from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2',
-  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'traditions', 'councils'].map(f => `data/${f}.js`);
+  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'traditions', 'councils', 'resources'].map(f => `data/${f}.js`);
 for (const f of readdirSync(join(root, 'data'))) if (f.endsWith('.js') && !files.includes(`data/${f}`)) { console.error(`data/${f} is not listed in tools/build.mjs`); process.exit(1); }
 const ctx = vm.createContext({});
 for (const f of files) vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });
@@ -132,6 +132,18 @@ for (const c of QA.councils || []) {
   for (const L of ['en', 'es']) for (const k of ['name', 'sum', 'decided', 'tension']) if (!c[L]?.[k]?.length) errs.push(`${w}.${L} missing ${k}`);
   for (const k of ['decided', 'tension']) if (c.en?.[k]?.length !== c.es?.[k]?.length) errs.push(`${w} ${k} length en/es differs`);
   checkQs(w, c.qs);
+}
+const topicIds = new Set([...groups, ...tradIds]);
+if (new Set((QA.resources || []).map(r => r.id)).size !== (QA.resources || []).length) errs.push('duplicate resource id');
+for (const r of QA.resources || []) {
+  const w = `[resource ${r.id}]`;
+  if (!['site', 'video', 'tool', 'source'].includes(r.type)) errs.push(`${w} bad type`);
+  if (!/^https:\/\//.test(r.url)) errs.push(`${w} url must be https`);
+  if (!r.lang?.length || r.lang.some(l => !['es', 'en'].includes(l))) errs.push(`${w} bad lang`);
+  if (r.by && !authorIds.has(r.by)) errs.push(`${w} unknown author ${r.by}`);
+  for (const t of r.topics || []) if (!topicIds.has(t)) errs.push(`${w} unknown topic ${t}`);
+  if (![1, 2, 3].includes(r.level)) errs.push(`${w} level 1-3`);
+  for (const L of ['en', 'es']) if (!r[L]?.title || !r[L]?.note) errs.push(`${w}.${L} missing title/note`);
 }
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 const nVoices = QA.questions.reduce((n, q) => n + (q.voices?.length || 0), 0), nCb = QA.questions.reduce((n, q) => n + (q.es.comebacks?.length || 0), 0);

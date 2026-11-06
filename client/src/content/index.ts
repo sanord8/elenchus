@@ -1,5 +1,5 @@
 import raw from '../../content/qa.json';
-import type { Cell, Lang, Loc, Person, QA, Question, Tradition } from './types';
+import type { Cell, Lang, Loc, Person, QA, Question, Resource, Tradition } from './types';
 
 export * from './types';
 export const qa = raw as unknown as QA;
@@ -111,4 +111,17 @@ export const cellOf = (t: Tradition, axis: string): { cell?: Cell; from?: Tradit
 export const yearFmt = (y: number, end: number | undefined, l: Lang) => {
   const one = (n: number) => (n < 0 ? `c. ${-n} ${l === 'es' ? 'a. C.' : 'BC'}` : String(n));
   return end ? `${one(y)}–${end}` : one(y);
+};
+
+export const resourceById = index(qa.resources);
+export const ownSources = (trad: string) => qa.resources.filter(r => r.own && r.topics.includes(trad));
+/* Books and links in one list. A book's topics come from the questions that cite it. */
+export type Item = { kind: 'book' | Resource['type']; id: string; title: string; note: string; by: string; lang?: Lang[]; topics: string[]; url?: string; year?: number; level?: number };
+export const allItems = (l: Lang): Item[] => {
+  const bookTopics: Record<string, Set<string>> = {};
+  qa.questions.forEach(q => [...(q.read ?? []).map(r => r[0]), ...(q.voices ?? []).flatMap(v => (v.book ? [v.book] : []))].forEach(b => (bookTopics[b] ??= new Set()).add(q.g)));
+  return [
+    ...qa.resources.map(r => ({ kind: r.type, id: r.id, title: r[l].title, note: r[l].note, by: r.by ? personName(r.by, l) : '', lang: r.lang, topics: r.topics, url: r.url, level: r.level })),
+    ...qa.books.map(b => ({ kind: 'book' as const, id: b.id, title: b[l], note: '', by: bookAuthor(b.id, l), topics: [...(bookTopics[b.id] ?? [])], year: b.year })),
+  ];
 };

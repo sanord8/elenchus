@@ -57,12 +57,12 @@ export function Section({ title, children, style }: { title?: string; children: 
   );
 }
 
-export function Card({ children, href, onPress, style, accent }: { children: ReactNode; href?: Href; onPress?: () => void; style?: StyleProp<ViewStyle>; accent?: boolean }) {
+export function Card({ children, href, onPress, style, accent }: { children: ReactNode; href?: Href | string; onPress?: () => void; style?: StyleProp<ViewStyle>; accent?: boolean }) {
   const c = useColors();
   const box = (pressed: boolean): StyleProp<ViewStyle> => [
     s.card, { backgroundColor: accent ? c.prussian : c.paper2, borderColor: accent ? c.prussian : c.rule, opacity: pressed ? 0.75 : 1 }, style,
   ];
-  if (href) return <Link href={href} asChild><Pressable style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
+  if (href) return <Link href={href as Href} asChild><Pressable style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
   if (onPress) return <Pressable onPress={onPress} style={({ pressed }) => box(pressed)}>{children}</Pressable>;
   return <View style={box(false)}>{children}</View>;
 }
