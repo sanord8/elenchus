@@ -31,7 +31,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 
 ## Phase 3 · Polish
 - [x] M · Offline-first: content bundled; web is a PWA (manifest, service worker: network-first pages, cache-first assets)
-- [ ] S · Accessibility pass (screen reader labels, dynamic type, contrast, reduced motion)
+- [x] S · Accessibility: link/button roles on every pressable, headers, `html lang` follows choice, muted text raised to WCAG AA (≥4.5) in both themes; no motion to reduce
 - [ ] S · Content versioning: `content.version` so OTA updates refresh content without store builds (EAS Update)
 - [ ] M · Role-play mode (app plays the skeptic, branches on your choices)
 - [ ] S · Share question as image

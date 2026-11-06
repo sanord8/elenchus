@@ -10,7 +10,7 @@ export function QuestionRow({ q, showGroup }: { q: Question; showGroup?: boolean
   const { lang } = usePrefs(), c = useColors();
   return (
     <Link href={`/q/${q.id}`} asChild>
-      <Pressable style={StyleSheet.flatten([s.row, { borderBottomColor: c.rule }])}>
+      <Pressable accessibilityRole="link" style={StyleSheet.flatten([s.row, { borderBottomColor: c.rule }])}>
         <View style={{ flex: 1, gap: 2 }}>
           {showGroup && <Txt v="label">{groupById[q.g][lang]}</Txt>}
           <Md v="h3">{q[lang].q}</Md>

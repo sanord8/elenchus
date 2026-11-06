@@ -4,13 +4,13 @@ import { usePrefs } from '@/i18n';
 
 const light = {
   paper: '#edf0f3', paper2: '#e3e8ee', paper3: '#d8dfe7',
-  ink: '#14233f', ink2: '#3f4f6b', muted: '#66748c', rule: '#c5cfdb',
+  ink: '#14233f', ink2: '#3f4f6b', muted: '#525f76', rule: '#c5cfdb',
   prussian: '#183c6e', prussianInk: '#e8eef6', grid: 'rgba(232,238,246,0.09)',
   hi: '#ffd84d', hiInk: '#14233f', link: '#1d4f96', head: '#183c6e', ok: '#1f6b4a', bad: '#9c2f22',
 };
 const dark: typeof light = {
   paper: '#0f1828', paper2: '#132036', paper3: '#1a2a44',
-  ink: '#dde5ef', ink2: '#a8b6c9', muted: '#7c8aa1', rule: '#263652',
+  ink: '#dde5ef', ink2: '#a8b6c9', muted: '#8b99b0', rule: '#263652',
   prussian: '#0b2344', prussianInk: '#dfe8f3', grid: 'rgba(223,232,243,0.07)',
   hi: '#ffd84d', hiInk: '#14233f', link: '#8cb8f5', head: '#ffd84d', ok: '#6fd3a2', bad: '#f19a8b',
 };

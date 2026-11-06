@@ -32,7 +32,7 @@ function CouncilRow({ c }: { c: Council }) {
   const { lang } = usePrefs(), col = useColors();
   return (
     <Link href={`/council/${c.id}`} asChild>
-      <Pressable style={{ flexDirection: 'row', gap: space.m, paddingVertical: space.s }}>
+      <Pressable accessibilityRole="link" style={{ flexDirection: 'row', gap: space.m, paddingVertical: space.s }}>
         <Txt style={{ width: 92, fontFamily: font.display, fontSize: 14, color: col.muted }}>{yearFmt(c.year, c.end, lang)}</Txt>
         <View style={{ flex: 1, borderLeftWidth: 2, borderLeftColor: col.hi, paddingLeft: space.m }}>
           <Txt v="h3">{c[lang].name}</Txt>

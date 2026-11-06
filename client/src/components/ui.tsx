@@ -62,8 +62,8 @@ export function Card({ children, href, onPress, style, accent }: { children: Rea
   const box = (pressed: boolean): StyleProp<ViewStyle> => [
     s.card, { backgroundColor: accent ? c.prussian : c.paper2, borderColor: accent ? c.prussian : c.rule, opacity: pressed ? 0.75 : 1 }, style,
   ];
-  if (href) return <Link href={href as Href} asChild><Pressable style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
-  if (onPress) return <Pressable onPress={onPress} style={({ pressed }) => box(pressed)}>{children}</Pressable>;
+  if (href) return <Link href={href as Href} asChild><Pressable accessibilityRole="link" style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
+  if (onPress) return <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed }) => box(pressed)}>{children}</Pressable>;
   return <View style={box(false)}>{children}</View>;
 }
 
