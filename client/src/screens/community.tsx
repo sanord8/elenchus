@@ -7,7 +7,7 @@ import { Card, Chip, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui'
 import { qById } from '@/content';
 import { usePrefs } from '@/i18n';
 import { useAuth } from '@/state/auth';
-import { supabase, type Submission } from '@/state/supabase';
+import { redirectTo, supabase, type Submission } from '@/state/supabase';
 import { space, useColors } from '@/theme';
 
 function Err({ msg }: { msg?: string | null }) {
@@ -28,7 +28,7 @@ function SignIn() {
       <Txt v="small">{t.c.readNoAccount}</Txt>
       <View style={{ gap: space.m, marginTop: space.m }}>
         <Field label={t.c.email} value={email} onChangeText={setEmail} keyboardType="email-address" autoCapitalize="none" autoComplete="email" inputMode="email" />
-        {!sent && <Row><Chip label={t.c.sendCode} on onPress={() => !busy && run(() => supabase.auth.signInWithOtp({ email: email.trim() }), () => setSent(true))} /></Row>}
+        {!sent && <Row><Chip label={t.c.sendCode} on onPress={() => !busy && run(() => supabase.auth.signInWithOtp({ email: email.trim(), options: { emailRedirectTo: redirectTo() } }), () => setSent(true))} /></Row>}
         {sent && <>
           <Txt v="small">{t.c.codeSent}</Txt>
           <Field label={t.c.code} value={code} onChangeText={setCode} keyboardType="number-pad" autoComplete="one-time-code" maxLength={6} />

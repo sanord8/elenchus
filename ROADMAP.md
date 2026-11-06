@@ -41,11 +41,12 @@ Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and con
 
 - [~] L · Auth: email one-time code, profiles (14+ and licence consent), roles contributor/editor. Apple/Google later
 - [~] L · Submit question/answer → moderation (editor approves/rejects with note) → public list with reporting; editor ports approved items into `data/`
-- [~] M · Security: RLS on every table, publishable key only on client, rate limits (5 submissions, 20 reports per day), DB-side validation, reports, audit log, self-promotion blocked (`supabase/migrations/`)
+- [x] M · Security (live, tested by `supabase/tests/rls.sql`): RLS on every table, publishable key only on client, rate limits (5 submissions, 20 reports per day), DB-side validation, reports, audit log, self-promotion blocked (`supabase/migrations/`)
 - [~] M · Legal: privacy policy in app (ES/EN), CC BY-SA consent at sign-up, in-app export and delete
 - [ ] M · Ship: EAS builds, store listings ES/EN, EAS Hosting for web
 
 ## Follow-ups noted
+- Custom SMTP before launch: the built-in mailer only reaches project members, 2 emails/hour, and free tier cannot edit templates (code-in-email template is ready to apply once SMTP is set)
 - [x] Spanish display forms for Bible books, sources and places (`client/src/content/es-names.ts`)
 - [x] Lutheran, Reformed, Anglican, Baptist, Pentecostal, Oriental Orthodox, Sunni, Shia, Sikhism, Bahá'í (children state only what differs)
 - [x] Jewish movements: Orthodox, Conservative (Masortí), Reform

@@ -1,7 +1,9 @@
 import type { Session } from '@supabase/supabase-js';
+import * as Linking from 'expo-linking';
+import { Platform } from 'react-native';
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 
-import { supabase, type Profile } from './supabase';
+import { sessionFromUrl, supabase, type Profile } from './supabase';
 
 type Auth = { session: Session | null; profile: Profile | null; ready: boolean; reload: () => Promise<void> };
 const Ctx = createContext<Auth>({ session: null, profile: null, ready: false, reload: async () => {} });
@@ -16,7 +18,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     supabase.auth.getSession().then(({ data }) => load(data.session));
     const { data } = supabase.auth.onAuthStateChange((_e, s) => { setTimeout(() => load(s), 0); });
-    return () => data.subscription.unsubscribe();
+    if (Platform.OS !== 'web') Linking.getInitialURL().then(sessionFromUrl);
+    const link = Platform.OS !== 'web' ? Linking.addEventListener('url', e => sessionFromUrl(e.url)) : null;
+    return () => { data.subscription.unsubscribe(); link?.remove(); };
   }, [load]);
   const reload = useCallback(() => load(session), [load, session]);
   return <Ctx.Provider value={{ session, profile, ready, reload }}>{children}</Ctx.Provider>;

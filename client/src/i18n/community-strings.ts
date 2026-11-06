@@ -4,7 +4,7 @@ export const C = {
   es: {
     c: {
       account: 'Cuenta', community: 'Comunidad', communityLede: 'Propón preguntas y respuestas. Un editor las revisa antes de publicarlas.',
-      email: 'Correo electrónico', sendCode: 'Enviar código', code: 'Código de 6 cifras', verify: 'Entrar', codeSent: 'Te hemos enviado un código. Revisa tu correo.',
+      email: 'Correo electrónico', sendCode: 'Enviar código', code: 'Código de 6 cifras', verify: 'Entrar', codeSent: 'Te hemos enviado un correo. Pulsa el enlace o escribe aquí el código.',
       readNoAccount: 'Para leer no hace falta cuenta y no guardamos ningún dato tuyo.',
       setup: 'Completa tu perfil', displayName: 'Nombre visible', age: 'Tengo 14 años o más.',
       licence: 'Acepto publicar mis aportaciones con licencia CC BY-SA 4.0 (cualquiera puede reutilizarlas citándome y compartiendo igual).',
@@ -30,7 +30,7 @@ export const C = {
   en: {
     c: {
       account: 'Account', community: 'Community', communityLede: 'Suggest questions and answers. An editor reviews them before they are published.',
-      email: 'Email', sendCode: 'Send code', code: '6-digit code', verify: 'Sign in', codeSent: 'We sent you a code. Check your email.',
+      email: 'Email', sendCode: 'Send code', code: '6-digit code', verify: 'Sign in', codeSent: 'We sent you an email. Tap the link or enter the code here.',
       readNoAccount: 'Reading needs no account, and we store nothing about you.',
       setup: 'Finish your profile', displayName: 'Display name', age: 'I am 14 or older.',
       licence: 'I agree to publish my contributions under CC BY-SA 4.0 (anyone may reuse them with credit, sharing alike).',
