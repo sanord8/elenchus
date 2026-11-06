@@ -34,7 +34,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [x] S · Accessibility: link/button roles on every pressable, headers, `html lang` follows choice, muted text raised to WCAG AA (≥4.5) in both themes; no motion to reduce
 - [ ] S · Content versioning: `content.version` so OTA updates refresh content without store builds (EAS Update)
 - [x] M · Role-play: Practice → Conversación walks each question's flow; at your turn pick the question, a premature answer, or a conversation-stopper; forks shown as two roads; comebacks to reveal; first-try score. "Ensayar" on every question
-- [ ] S · Share question as image
+- [x] S · Share question as image (web: canvas PNG via Web Share or download; native: view-shot + share sheet)
 
 ## Phase 4 · Community (Supabase)
 - [ ] L · Auth (email magic link, Apple/Google), profiles, roles (reader, contributor, editor)

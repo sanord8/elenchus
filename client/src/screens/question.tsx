@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Platform, Pressable, Text, View } from 'react-native';
 
 import { Flash, useFlash } from '@/components/flash';
+import { useShareImage } from '@/components/share-image';
 import { useSaved } from '@/state/saved';
 import { printableQ, printDoc } from '@/utils/printable';
 import { printHtml } from '@/utils/print';
@@ -23,6 +24,7 @@ export function QuestionScreen({ id }: { id: string }) {
   const [sel, setSel] = useState(0);
   const [flash, show] = useFlash();
   const { has, toggle } = useSaved();
+  const img = useShareImage({ kicker: q ? groupById[q.g][lang] : '', title: plain(q?.[lang].q ?? ''), label: t.firstQ, line: plain(q?.[lang].clarify[0] ?? ''), foot: `${t.title} · ${linkTo(`/q/${id}`).replace(/^\w+:\/\//, '')}` });
   if (!q) return <Screen><Txt v="h2">{t.notFound}</Txt><Link href="/"><Txt v="link">{t.backHome}</Txt></Link></Screen>;
   const d = q[lang], all = answersOf(q, lang), a = all[Math.min(sel, all.length - 1)];
   const cite = (x: Answer) => x.book ? `${bookById[x.book]?.[lang]}${locFmt(x.loc, lang) ? ', ' + locFmt(x.loc, lang) : ''}` : '';
@@ -50,6 +52,7 @@ export function QuestionScreen({ id }: { id: string }) {
       <Row style={{ marginTop: space.m }}>
         <Chip label={saved ? `★ ${t.savedOn}` : `☆ ${t.save}`} on={saved} onPress={() => show(toggle('q', q.id) ? t.savedToast : t.unsavedToast)} />
         <Chip label={t.shareQ} onPress={shareQ} />
+        <Chip label={t.shareImg} onPress={async () => { if (await img.share()) show(t.imgSaved); }} />
         <Chip label={t.print} onPress={() => print(false)} />
         <Chip label={t.pocket} onPress={() => print(true)} />
         <Chip label={t.rehearse} href={`/practice?mode=talk&q=${q.id}`} />
@@ -144,6 +147,7 @@ export function QuestionScreen({ id }: { id: string }) {
         </Section>
       )}
     </Screen>
+    {img.node}
     <Flash msg={flash} />
     </View>
   );
