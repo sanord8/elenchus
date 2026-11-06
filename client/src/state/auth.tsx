@@ -1,0 +1,25 @@
+import type { Session } from '@supabase/supabase-js';
+import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
+
+import { supabase, type Profile } from './supabase';
+
+type Auth = { session: Session | null; profile: Profile | null; ready: boolean; reload: () => Promise<void> };
+const Ctx = createContext<Auth>({ session: null, profile: null, ready: false, reload: async () => {} });
+
+export function AuthProvider({ children }: { children: ReactNode }) {
+  const [session, setSession] = useState<Session | null>(null), [profile, setProfile] = useState<Profile | null>(null), [ready, setReady] = useState(false);
+  const load = useCallback(async (s: Session | null) => {
+    setSession(s);
+    setProfile(s ? ((await supabase.from('profiles').select('*').eq('id', s.user.id).maybeSingle()).data as Profile | null) : null);
+    setReady(true);
+  }, []);
+  useEffect(() => {
+    supabase.auth.getSession().then(({ data }) => load(data.session));
+    const { data } = supabase.auth.onAuthStateChange((_e, s) => { setTimeout(() => load(s), 0); });
+    return () => data.subscription.unsubscribe();
+  }, [load]);
+  const reload = useCallback(() => load(session), [load, session]);
+  return <Ctx.Provider value={{ session, profile, ready, reload }}>{children}</Ctx.Provider>;
+}
+
+export const useAuth = () => useContext(Ctx);

@@ -8,7 +8,7 @@ import { font, space, useColors } from '@/theme';
 const OWNER: Record<string, string> = {
   questions: 'questions', beliefs: 'beliefs', compare: 'beliefs', tradition: 'beliefs', council: 'beliefs',
   library: 'library', resources: 'library', glossary: 'library', saved: 'library', witnesses: 'library', book: 'library', thinker: 'library', arg: 'library',
-  more: 'more', practice: 'more', path: 'more',
+  more: 'more', practice: 'more', path: 'more', account: 'more', submit: 'more', moderation: 'more', privacy: 'more', contributions: 'more',
 };
 
 function TabButton({ children, isFocused: routed, tab, ...props }: TabTriggerSlotProps & { tab: string }) {

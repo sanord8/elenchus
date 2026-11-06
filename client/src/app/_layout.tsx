@@ -8,6 +8,7 @@ import { useEffect } from 'react';
 import AppTabs from '@/components/app-tabs';
 import { PrefsProvider } from '@/i18n';
 import { SavedProvider } from '@/state/saved';
+import { AuthProvider } from '@/state/auth';
 import { palettes, useScheme } from '@/theme';
 
 SplashScreen.preventAutoHideAsync();
@@ -26,5 +27,5 @@ export default function RootLayout() {
   const [loaded, error] = useFonts({ BricolageGrotesque_600SemiBold, BricolageGrotesque_700Bold, Literata_400Regular, Literata_400Regular_Italic, Literata_600SemiBold });
   useEffect(() => { if (loaded || error) SplashScreen.hideAsync(); }, [loaded, error]);
   if (!loaded && !error) return null;
-  return <PrefsProvider><SavedProvider><Themed /></SavedProvider></PrefsProvider>;
+  return <PrefsProvider><AuthProvider><SavedProvider><Themed /></SavedProvider></AuthProvider></PrefsProvider>;
 }

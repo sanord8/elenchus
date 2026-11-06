@@ -4,10 +4,11 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 
 import type { Lang } from '@/content';
 import { U } from './app-strings';
+import { C } from './community-strings';
 import { T } from './strings';
 
 export type ThemePref = 'auto' | 'light' | 'dark';
-const dict = { es: { ...T.es, ...U.es }, en: { ...T.en, ...U.en } };
+const dict = { es: { ...T.es, ...U.es, ...C.es }, en: { ...T.en, ...U.en, ...C.en } };
 export type Strings = typeof dict.es;
 
 const deviceLang = (): Lang => (getLocales()[0]?.languageCode === 'en' ? 'en' : 'es');

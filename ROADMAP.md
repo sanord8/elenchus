@@ -4,7 +4,7 @@ Expo (SDK 58, Expo Router, TypeScript) in `client/` renders iOS, Android and web
 
 Decisions (2026-11-05): two-layer voice for other traditions (own terms first, then a labelled "where Christians push back"); Scripture links out (no bundled texts); Supabase for accounts and submissions, built last.
 
-Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
+Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`, built but not yet live = `[~]`.
 
 ## Phase 0 · Foundations
 - [x] S · Local git repo, baseline commit
@@ -39,10 +39,10 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 ## Phase 4 · Community (Supabase)
 Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and consent timestamp, never a birth date); reading needs no account and collects nothing; Supabase EU region; email and display name only; no analytics; in-app export and delete. Contributions and original text CC BY-SA 4.0; code AGPL-3.0; quotations remain their authors'.
 
-- [ ] L · Auth (email magic link, Apple/Google), profiles, roles (reader, contributor, editor)
-- [ ] L · Submit question/answer → moderation queue → editor publishes into curated content
-- [ ] M · Security: row-level security on every table, anon key only on client, rate limits, server-side validation, reports/flags, audit log
-- [ ] M · Legal: privacy policy (GDPR; Spain's digital consent age is 14, youth-group users likely), terms, content licence for contributions, data export/delete
+- [~] L · Auth: email one-time code, profiles (14+ and licence consent), roles contributor/editor. Apple/Google later
+- [~] L · Submit question/answer → moderation (editor approves/rejects with note) → public list with reporting; editor ports approved items into `data/`
+- [~] M · Security: RLS on every table, publishable key only on client, rate limits (5 submissions, 20 reports per day), DB-side validation, reports, audit log, self-promotion blocked (`supabase/migrations/`)
+- [~] M · Legal: privacy policy in app (ES/EN), CC BY-SA consent at sign-up, in-app export and delete
 - [ ] M · Ship: EAS builds, store listings ES/EN, EAS Hosting for web
 
 ## Follow-ups noted
