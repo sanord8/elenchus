@@ -32,11 +32,13 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 ## Phase 3 · Polish
 - [x] M · Offline-first: content bundled; web is a PWA (manifest, service worker: network-first pages, cache-first assets)
 - [x] S · Accessibility: link/button roles on every pressable, headers, `html lang` follows choice, muted text raised to WCAG AA (≥4.5) in both themes; no motion to reduce
-- [ ] S · Content versioning: `content.version` so OTA updates refresh content without store builds (EAS Update)
+- [x] S · Content versioning: content ships in the JS bundle, so `eas update` refreshes it; EAS project `@sanord8/la-pregunta-correcta`, channels development/preview/production
 - [x] M · Role-play: Practice → Conversación walks each question's flow; at your turn pick the question, a premature answer, or a conversation-stopper; forks shown as two roads; comebacks to reveal; first-try score. "Ensayar" on every question
 - [x] S · Share question as image (web: canvas PNG via Web Share or download; native: view-shot + share sheet)
 
 ## Phase 4 · Community (Supabase)
+Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and consent timestamp, never a birth date); reading needs no account and collects nothing; Supabase EU region; email and display name only; no analytics; in-app export and delete. Contributions and original text CC BY-SA 4.0; code AGPL-3.0; quotations remain their authors'.
+
 - [ ] L · Auth (email magic link, Apple/Google), profiles, roles (reader, contributor, editor)
 - [ ] L · Submit question/answer → moderation queue → editor publishes into curated content
 - [ ] M · Security: row-level security on every table, anon key only on client, rate limits, server-side validation, reports/flags, audit log
@@ -48,7 +50,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [x] Lutheran, Reformed, Anglican, Baptist, Pentecostal, Oriental Orthodox, Sunni, Shia, Sikhism, Bahá'í (children state only what differs)
 - Jewish movements (Orthodox, Conservative, Reform), Adventists, Mormon-adjacent groups: next wave.
 - [x] Web tab highlight follows the pathname (bare URLs like `/beliefs` resolve to the first shared group)
-- Bundle id `es.lapreguntacorrecta.app` is a placeholder until a domain is chosen.
+- [x] Bundle id / package `com.lapreguntacorrecta.app`
 - [x] Real icon, adaptive icon, splash and favicon (¿? mark in Bricolage); template assets removed
 
 ## Risks to watch

@@ -9,8 +9,9 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/images/icon.png",
-      "bundleIdentifier": "es.lapreguntacorrecta.app",
-      "supportsTablet": true
+      "bundleIdentifier": "com.lapreguntacorrecta.app",
+      "supportsTablet": true,
+      "infoPlist": {}
     },
     "android": {
       "adaptiveIcon": {
@@ -20,7 +21,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "es.lapreguntacorrecta.app"
+      "package": "com.lapreguntacorrecta.app"
     },
     "web": {
       "output": "static",
@@ -49,6 +50,23 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "f7c0b0b7-d3aa-4371-998e-845cd74b53d7"
+      }
+    },
+    "owner": "sanord8",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/f7c0b0b7-d3aa-4371-998e-845cd74b53d7"
     }
   }
 }
