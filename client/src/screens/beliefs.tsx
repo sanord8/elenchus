@@ -5,7 +5,8 @@ import { QuestionRow } from '@/components/question-row';
 import { Mark } from '@/components/mark';
 import { Card, Chip, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import { ItemRow } from '@/components/item-row';
-import { allItems, cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
+import { TermCard } from '@/components/term-card';
+import { allItems, place, termsOfTrad, tr, cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, radius, space, useColors } from '@/theme';
 
@@ -35,7 +36,7 @@ function CouncilRow({ c }: { c: Council }) {
         <Txt style={{ width: 92, fontFamily: font.display, fontSize: 14, color: col.muted }}>{yearFmt(c.year, c.end, lang)}</Txt>
         <View style={{ flex: 1, borderLeftWidth: 2, borderLeftColor: col.hi, paddingLeft: space.m }}>
           <Txt v="h3">{c[lang].name}</Txt>
-          <Txt v="muted" style={{ fontSize: 13 }}>{tradById[c.trad][lang].name} · {c.place}</Txt>
+          <Txt v="muted" style={{ fontSize: 13 }}>{tradById[c.trad][lang].name} · {place(c.place, lang)}</Txt>
         </View>
       </Pressable>
     </Link>
@@ -86,7 +87,7 @@ export function TraditionScreen({ id }: { id: string }) {
             <View key={a.id} style={{ borderTopWidth: 1, borderTopColor: c.rule, paddingTop: space.s, gap: 2 }}>
               <Row><Txt v="label">{a[lang]}</Txt><Tag label={lang === 'es' ? cell[1] : cell[0]} /></Row>
               <Md>{lang === 'es' ? cell[3] : cell[2]}</Md>
-              {!!cell[4] && <Txt v="muted" style={{ fontSize: 13 }}>{t.source}: {cell[4]}</Txt>}
+              {!!cell[4] && <Txt v="muted" style={{ fontSize: 13 }}>{t.source}: {tr(cell[4], lang)}</Txt>}
               {from && <Txt v="muted" style={{ fontSize: 13 }}>{t.sharedWith(from[lang].name)}</Txt>}
             </View>
           );
@@ -108,6 +109,7 @@ export function TraditionScreen({ id }: { id: string }) {
       )}
 
       {(() => { const own = allItems(lang).filter(it => it.kind === 'source' && it.topics.includes(id) && qa.resources.find(r => r.id === it.id)?.own); return own.length ? <Section title={t.ownWords}>{own.map(it => <ItemRow key={it.id} it={it} />)}</Section> : null; })()}
+      {!!termsOfTrad(id).length && <Section title={t.terms}>{termsOfTrad(id).map(g => <TermCard key={g.id} g={g} />)}</Section>}
       {!!councils.length && <Section title={t.councilsTitle}>{councils.map(k => <CouncilRow key={k.id} c={k} />)}</Section>}
       {!!groupQs.length && <Section title={t.groupQs}>{groupQs.map(q => <QuestionRow key={q.id} q={q} />)}</Section>}
     </Screen>
@@ -120,14 +122,14 @@ export function CouncilScreen({ id }: { id: string }) {
   const d = c[lang];
   return (
     <Screen title={d.name}>
-      <Txt v="muted">{yearFmt(c.year, c.end, lang)} · {c.place} · {tradById[c.trad][lang].name}</Txt>
+      <Txt v="muted">{yearFmt(c.year, c.end, lang)} · {place(c.place, lang)} · {tradById[c.trad][lang].name}</Txt>
       <Md style={{ marginTop: space.m }}>{d.sum}</Md>
       <Section title={t.decided}>{d.decided.map((x, i) => <Md key={i}>{`• ${x}`}</Md>)}</Section>
       <Section title={t.tension}>{d.tension.map((x, i) => <Md key={i}>{`• ${x}`}</Md>)}</Section>
       <Section title={t.acceptedBy}>
         {c.accepted.length ? <Row>{c.accepted.map(a => <Chip key={a} label={tradById[a][lang].name} href={`/tradition/${a}`} />)}</Row> : <Txt v="muted">{t.noneAccept}</Txt>}
       </Section>
-      <Txt v="muted" style={{ fontSize: 13, marginTop: space.l }}>{t.source}: {c.src}</Txt>
+      <Txt v="muted" style={{ fontSize: 13, marginTop: space.l }}>{t.source}: {tr(c.src, lang)}</Txt>
       {!!c.qs.length && <Section title={t.related}>{c.qs.map(q => <QuestionRow key={q} q={qById[q]} showGroup />)}</Section>}
     </Screen>
   );

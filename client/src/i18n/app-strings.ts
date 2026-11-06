@@ -13,6 +13,8 @@ export const U = {
     seeAll: 'Ver todas', openRef: 'Abrir en una web externa',
     resources: 'Recursos', resourcesLede: 'Libros, webs, vídeos y herramientas. Cada tradición, también en sus propias fuentes.', ownWords: 'En sus propias palabras',
     kindsR: { all: 'Todo', book: 'Libros', site: 'Webs', video: 'Vídeos', tool: 'Herramientas', source: 'Fuentes' }, langAny: 'Cualquier idioma', langEs: 'En castellano', langEn: 'En inglés', open: 'Abrir',
+    glossary: 'Glosario', glossaryLede: 'Palabras griegas, hebreas, árabes, latinas y del sánscrito o pali que salen en estas conversaciones. Cada una enlaza a un léxico o a su texto.', lexicon: 'Léxico', terms: 'Palabras clave',
+    langs: { grc: 'Griego', hbo: 'Hebreo', ar: 'Árabe', la: 'Latín', pi: 'Pali', sa: 'Sánscrito' },
     save: 'Guardar', savedOn: 'Guardada', savedTitle: 'Guardadas', savedEmpty: 'Aún no has guardado nada. Pulsa «Guardar» en una pregunta o un recurso.', printSaved: 'Imprimir guardadas', pocketSaved: 'Tarjetas de bolsillo', shareQ: 'Compartir pregunta', copiedLink: 'Copiado al portapapeles', savedToast: 'Guardada', unsavedToast: 'Quitada de guardadas',
   },
   en: {
@@ -29,6 +31,8 @@ export const U = {
     seeAll: 'See all', openRef: 'Open on an external site',
     resources: 'Resources', resourcesLede: 'Books, sites, videos and tools. Each tradition also in its own sources.', ownWords: 'In its own words',
     kindsR: { all: 'All', book: 'Books', site: 'Sites', video: 'Videos', tool: 'Tools', source: 'Sources' }, langAny: 'Any language', langEs: 'In Spanish', langEn: 'In English', open: 'Open',
+    glossary: 'Glossary', glossaryLede: 'Greek, Hebrew, Arabic, Latin, Sanskrit and Pali words that come up in these conversations. Each links to a lexicon or its text.', lexicon: 'Lexicon', terms: 'Key words',
+    langs: { grc: 'Greek', hbo: 'Hebrew', ar: 'Arabic', la: 'Latin', pi: 'Pali', sa: 'Sanskrit' },
     save: 'Save', savedOn: 'Saved', savedTitle: 'Saved', savedEmpty: 'Nothing saved yet. Tap "Save" on a question or a resource.', printSaved: 'Print saved', pocketSaved: 'Pocket cards', shareQ: 'Share question', copiedLink: 'Copied to clipboard', savedToast: 'Saved', unsavedToast: 'Removed from saved',
   },
 };

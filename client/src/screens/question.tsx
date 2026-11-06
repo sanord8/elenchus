@@ -9,9 +9,10 @@ import { printHtml } from '@/utils/print';
 import { linkTo, shareText } from '@/utils/share';
 import { ExternalLink } from '@/components/external-link';
 import { FlowSteps } from '@/components/flow-steps';
+import { TermCard } from '@/components/term-card';
 import { Bullets, Card, Chip, Heat, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import {
-  answersOf, argsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
+  answersOf, argsOf, termsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
 } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, space, useColors } from '@/theme';
@@ -106,6 +107,8 @@ export function QuestionScreen({ id }: { id: string }) {
           ))}
         </Section>
       )}
+
+      {!!termsOf(q.id).length && <Section title={t.terms}>{termsOf(q.id).map(g => <TermCard key={g.id} g={g} links={false} />)}</Section>}
 
       {!!d.refs?.length && (
         <Section title={t.refs}>

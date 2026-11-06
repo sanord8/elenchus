@@ -12,6 +12,7 @@ export function Library() {
         <Txt v="h3" style={{ color: '#ffd84d' }}>{t.resources} · {qa.resources.length + qa.books.length}</Txt>
         <Txt v="small" style={{ color: '#e8eef6' }}>{t.resourcesLede}</Txt>
       </Card>
+      <Card href="/glossary" style={{ marginTop: space.s }}><Txt v="h3">{t.glossary} · {qa.glossary.length}</Txt><Txt v="small">{t.glossaryLede}</Txt></Card>
       <Card href="/saved" style={{ marginTop: space.s }}><Txt v="h3">★ {t.savedTitle}{n ? ` · ${n}` : ''}</Txt></Card>
       <Section title={t.witnessesTitle}>
         <Card href="/witnesses"><Txt v="h3">{t.witnessesTitle} · {qa.witnesses.length}</Txt><Txt v="small">{t.doors.witnesses}</Txt></Card>

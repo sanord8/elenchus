@@ -8,7 +8,7 @@ import vm from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2',
-  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'traditions', 'councils', 'resources'].map(f => `data/${f}.js`);
+  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'traditions', 'councils', 'resources', 'glossary'].map(f => `data/${f}.js`);
 for (const f of readdirSync(join(root, 'data'))) if (f.endsWith('.js') && !files.includes(`data/${f}`)) { console.error(`data/${f} is not listed in tools/build.mjs`); process.exit(1); }
 const ctx = vm.createContext({});
 for (const f of files) vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });
@@ -144,6 +144,16 @@ for (const r of QA.resources || []) {
   for (const t of r.topics || []) if (!topicIds.has(t)) errs.push(`${w} unknown topic ${t}`);
   if (![1, 2, 3].includes(r.level)) errs.push(`${w} level 1-3`);
   for (const L of ['en', 'es']) if (!r[L]?.title || !r[L]?.note) errs.push(`${w}.${L} missing title/note`);
+}
+if (new Set((QA.glossary || []).map(g => g.id)).size !== (QA.glossary || []).length) errs.push('duplicate glossary id');
+for (const g of QA.glossary || []) {
+  const w = `[term ${g.id}]`;
+  if (!['grc', 'hbo', 'ar', 'la', 'pi', 'sa'].includes(g.lang)) errs.push(`${w} bad lang`);
+  if (g.strong && !/^[GH]\d+$/.test(g.strong)) errs.push(`${w} bad strong`);
+  if (!g.term || !g.tr) errs.push(`${w} needs term and tr`);
+  for (const L of ['en', 'es']) if (!g[L]?.gloss || !g[L]?.note) errs.push(`${w}.${L} missing gloss/note`);
+  for (const t of g.trads || []) if (!tradIds.has(t)) errs.push(`${w} unknown tradition ${t}`);
+  checkQs(w, g.qs);
 }
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 const nVoices = QA.questions.reduce((n, q) => n + (q.voices?.length || 0), 0), nCb = QA.questions.reduce((n, q) => n + (q.es.comebacks?.length || 0), 0);

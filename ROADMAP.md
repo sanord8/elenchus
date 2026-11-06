@@ -27,7 +27,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [x] L · Councils and defining events: timeline per tradition (Jerusalem 49, Nicaea … Trent, Vatican I/II; Buddhist councils; Sunni–Shia split; Jewish canon debates), each with summary, key decrees, tension points, sources
 - [x] M · Resources manager: books, videos, articles, sites unified; filter by topic/tradition/language/level; bookmarks (local)
 - [x] S · Symbols: own SVG icon per tradition (generic symbols, never trademarked logos such as LDS/JW marks; crescent shown with a note that many Muslims reject it as a symbol)
-- [ ] S · Glossary (Greek/Hebrew/Arabic terms with transliteration, linking out to lexicons)
+- [x] S · Glossary (Greek/Hebrew/Arabic terms with transliteration, linking out to lexicons)
 
 ## Phase 3 · Polish
 - [ ] M · Offline-first (bundled JSON; web as PWA), fast search index
@@ -44,7 +44,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [ ] M · Ship: EAS builds, store listings ES/EN, EAS Hosting for web
 
 ## Follow-ups noted
-- Place names and source titles in councils/traditions are English-only; add `es` variants (Roma, Constantinopla, Corán).
+- [x] Spanish display forms for Bible books, sources and places (`client/src/content/es-names.ts`)
 - More denominations under Protestant (Lutheran, Reformed, Anglican, Baptist, Pentecostal) and Oriental Orthodox, Sikhism, Bahá'í, Jewish movements, Sunni/Shia split as children.
 - Bundle id `es.lapreguntacorrecta.app` is a placeholder until a domain is chosen.
 - Template images in `client/assets/images` still to replace with a real icon and splash.

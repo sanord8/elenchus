@@ -53,6 +53,7 @@ export type QA = {
   traditions: Tradition[];
   councils: Council[];
   resources: Resource[];
+  glossary: Term[];
 };
 
 export type Axis = Bi<string> & { id: string };
@@ -67,3 +68,4 @@ export type Tradition = {
 type CouncilText = { name: string; sum: string; decided: string[]; tension: string[] };
 export type Council = { id: string; kind: 'council' | 'synod' | 'event'; year: number; end?: number; place: string; trad: string; accepted: string[]; src: string; en: CouncilText; es: CouncilText; qs: string[] };
 export type Resource = { id: string; type: 'site' | 'video' | 'tool' | 'source'; url: string; lang: Lang[]; by?: string; own?: boolean; topics: string[]; level: 1 | 2 | 3; en: { title: string; note: string }; es: { title: string; note: string } };
+export type Term = { id: string; lang: 'grc' | 'hbo' | 'ar' | 'la' | 'pi' | 'sa'; term: string; tr: string; strong?: string; refs: string[]; qs: string[]; trads?: string[]; en: { gloss: string; note: string }; es: { gloss: string; note: string } };

@@ -125,3 +125,11 @@ export const allItems = (l: Lang): Item[] => {
     ...qa.books.map(b => ({ kind: 'book' as const, id: b.id, title: b[l], note: '', by: bookAuthor(b.id, l), topics: [...(bookTopics[b.id] ?? [])], year: b.year })),
   ];
 };
+
+export const termsOf = (qid: string) => qa.glossary.filter(g => g.qs.includes(qid));
+export const termsOfTrad = (tid: string) => qa.glossary.filter(g => g.trads?.includes(tid));
+export const lexiconUrl = (strong: string) => {
+  const heb = strong[0] === 'H';
+  return `https://www.blueletterbible.org/lexicon/${strong.toLowerCase()}/kjv/${heb ? 'wlc' : 'tr'}/0-1/`;
+};
+export { place, tr } from './es-names';
