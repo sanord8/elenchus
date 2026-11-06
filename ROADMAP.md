@@ -48,7 +48,8 @@ Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and con
 ## Follow-ups noted
 - [x] Spanish display forms for Bible books, sources and places (`client/src/content/es-names.ts`)
 - [x] Lutheran, Reformed, Anglican, Baptist, Pentecostal, Oriental Orthodox, Sunni, Shia, Sikhism, Bahá'í (children state only what differs)
-- Jewish movements (Orthodox, Conservative, Reform), Adventists, Mormon-adjacent groups: next wave.
+- [x] Jewish movements: Orthodox, Conservative (Masortí), Reform
+- Next wave: Adventists; Messianic Judaism (under Christianity, with a note that Jewish bodies do not recognise it as Judaism)
 - [x] Web tab highlight follows the pathname (bare URLs like `/beliefs` resolve to the first shared group)
 - [x] Bundle id / package `com.lapreguntacorrecta.app`
 - [x] Real icon, adaptive icon, splash and favicon (¿? mark in Bricolage); template assets removed

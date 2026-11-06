@@ -24,6 +24,9 @@ export function Mark({ id, size = 40 }: { id?: string; size?: number }) {
     dove: <G fill={ink}><Path d="M6 20c6-1 10 1 13 4 2-6 7-12 15-14-3 4-4 8-5 11 2 0 4 1 5 2-4 1-7 3-10 6l-4 4-1-4c-5-1-10-4-13-9z" /></G>,
     khanda: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round"><Path d="M20 5v26M17 9l3-4 3 4" /><Circle cx={20} cy={20} r={6.5} /><Path d="M12 9c-6 6-6 16 0 22M28 9c6 6 6 16 0 22M13 33l4-3M27 33l-4-3" /></G>,
     'star-nine': <Path d={Array.from({ length: 18 }, (_, i) => { const r = i % 2 ? 7 : 14, a = (i * Math.PI) / 9 - Math.PI / 2; return `${i ? 'L' : 'M'}${(20 + r * Math.cos(a)).toFixed(1)} ${(20 + r * Math.sin(a)).toFixed(1)}`; }).join('') + 'Z'} fill="none" stroke={ink} strokeWidth={2} strokeLinejoin="round" />,
+    menorah: <G stroke={ink} strokeWidth={2} fill="none" strokeLinecap="round"><Path d="M20 10v22M14 32h12M8 12c0 8 5 12 12 12s12-4 12-12M12 12c0 6 3 9 8 9s8-3 8-9M16 12c0 4 2 6 4 6s4-2 4-6" /><Circle cx={20} cy={8} r={1.6} fill={hi} stroke="none" /></G>,
+    scroll: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinejoin="round"><Rect x={8} y={9} width={6} height={22} rx={3} /><Rect x={26} y={9} width={6} height={22} rx={3} /><Path d="M14 12h12v16H14M17 16h6M17 20h6M17 24h4" /></G>,
+    candles: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinejoin="round"><Rect x={11} y={17} width={6} height={16} rx={1} /><Rect x={23} y={17} width={6} height={16} rx={1} /><Path d="M14 9c2 3 2 5 0 6-2-1-2-3 0-6zM26 9c2 3 2 5 0 6-2-1-2-3 0-6z" fill={hi} stroke="none" /><Path d="M8 33h24" /></G>,
     atom: <G stroke={ink} strokeWidth={1.8} fill="none"><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" /><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" transform="rotate(60 20 20)" /><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" transform="rotate(120 20 20)" /><Circle cx={20} cy={20} r={2.2} fill={hi} stroke="none" /></G>,
   };
   return (

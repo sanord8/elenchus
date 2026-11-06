@@ -207,6 +207,37 @@ TR({ id: 'secular', kind: 'worldview', sym: 'atom', origin: '18th century (moder
   ] });
 
 /* ---------- Wave 2: denominations and more religions. Children state only what differs from their parent. ---------- */
+TR({ id: 'jewish-orthodox', parent: 'judaism', kind: 'branch', sym: 'menorah', origin: '19th century (as a named movement)',
+  en: { name: 'Orthodox Judaism', sum: 'Holds that the written and oral Torah were given by God at Sinai and that halakha is binding and unchanging. Includes Modern Orthodox and Haredi Jews. Most synagogues in Spain are Orthodox, largely Sephardi.' },
+  es: { name: 'Judaísmo ortodoxo', sum: 'Sostiene que la Torá escrita y la oral fueron dadas por Dios en el Sinaí y que la halajá es vinculante e inmutable. Incluye a ortodoxos modernos y jaredíes. La mayoría de las sinagogas de España son ortodoxas, en gran parte sefardíes.' },
+  teach: {
+    scripture: ['Torah from heaven', 'Torá del cielo', 'The whole Torah, written and oral, was given by God to Moses and will not be changed.', 'Toda la Torá, escrita y oral, fue dada por Dios a Moisés y no será cambiada.', 'Maimonides, 13 Principles 8-9'],
+    authority: ['Binding halakha', 'Halajá vinculante', 'Jewish law is binding, decided by recognised rabbinic authorities on the basis of the Talmud and the codes.', 'La ley judía es vinculante y la deciden autoridades rabínicas reconocidas a partir del Talmud y de los códigos.', 'Shulchan Aruch'],
+    practice: ['Full observance', 'Observancia plena', 'Strict Shabbat and kashrut, daily prayer, separate seating in the synagogue; rabbis are men.', 'Shabat y kashrut estrictos, oración diaria, asientos separados en la sinagoga; los rabinos son hombres.', '']
+  },
+  push: [] });
+
+TR({ id: 'jewish-conservative', parent: 'judaism', kind: 'branch', sym: 'scroll', origin: '19th century (Germany)',
+  en: { name: 'Conservative (Masorti) Judaism', sum: 'Holds that halakha is binding but has always developed through history. Known as Masorti outside North America.' },
+  es: { name: 'Judaísmo conservador (masortí)', sum: 'Sostiene que la halajá es vinculante, pero que siempre se ha desarrollado a lo largo de la historia. Fuera de Norteamérica se llama masortí.' },
+  teach: {
+    scripture: ['Revelation in history', 'Revelación en la historia', 'The Torah records an encounter with God; members hold a range of views on how divine and human authorship combine.', 'La Torá recoge un encuentro con Dios; sus miembros tienen distintas opiniones sobre cómo se combinan autoría divina y humana.', 'Emet Ve-Emunah (1988)'],
+    authority: ['Halakha that develops', 'Halajá que se desarrolla', 'Jewish law is binding; its rabbis interpret it for new circumstances through a law committee.', 'La ley judía es vinculante; sus rabinos la interpretan ante circunstancias nuevas mediante un comité jurídico.', 'Emet Ve-Emunah (1988); Rabbinical Assembly, Committee on Jewish Law and Standards'],
+    practice: ['Observant, mostly egalitarian', 'Observante, mayoritariamente igualitario', 'Shabbat, kashrut and Hebrew liturgy; most congregations are egalitarian and ordain women as rabbis.', 'Shabat, kashrut y liturgia en hebreo; la mayoría de las congregaciones son igualitarias y ordenan rabinas.', '']
+  },
+  push: [] });
+
+TR({ id: 'jewish-reform', parent: 'judaism', kind: 'branch', sym: 'candles', origin: '1818 (Hamburg)',
+  en: { name: 'Reform Judaism', sum: 'Began in early nineteenth-century Germany. Treats tradition as a guide rather than binding law. The largest movement in the United States.' },
+  es: { name: 'Judaísmo reformista', sum: 'Nació en Alemania a comienzos del siglo XIX. Trata la tradición como guía, no como ley vinculante. Es la corriente más numerosa en Estados Unidos.' },
+  teach: {
+    scripture: ['Progressive revelation', 'Revelación progresiva', 'The Torah is a human response to God, written over time; revelation continues.', 'La Torá es una respuesta humana a Dios, escrita a lo largo del tiempo; la revelación continúa.', 'Statement of Principles for Reform Judaism (1999)'],
+    authority: ['Informed choice', 'Elección informada', 'Each Jew chooses which commandments to observe, informed by study of the tradition; its moral laws bind, its ceremonies need not.', 'Cada judío elige qué mandamientos observa, tras estudiar la tradición; sus leyes morales obligan, sus ceremonias no necesariamente.', 'Pittsburgh Platform (1885); Statement of Principles (1999)'],
+    afterlife: ['The soul is immortal', 'El alma es inmortal', 'The classic platform affirmed the immortality of the soul and rejected bodily resurrection; many today keep both open.', 'La plataforma clásica afirmó la inmortalidad del alma y rechazó la resurrección corporal; hoy muchos dejan abiertas ambas.', 'Pittsburgh Platform (1885)'],
+    practice: ['Egalitarian worship', 'Culto igualitario', 'Worship in Hebrew and the local language, men and women together; women and men ordained as rabbis.', 'Culto en hebreo y en la lengua local, hombres y mujeres juntos; se ordenan rabinos y rabinas.', '']
+  },
+  push: [] });
+
 TR({ id: 'lutheran', parent: 'protestant', kind: 'church', sym: 'rose', origin: '1517',
   en: { name: 'Lutheran churches', sum: 'Churches that follow Martin Luther\'s Reformation and the Book of Concord. Strong in Germany and Scandinavia.' },
   es: { name: 'Iglesias luteranas', sum: 'Iglesias que siguen la Reforma de Martín Lutero y el Libro de Concordia. Fuertes en Alemania y Escandinavia.' },

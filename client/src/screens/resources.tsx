@@ -4,7 +4,7 @@ import { ScrollView } from 'react-native';
 import { ItemRow } from '@/components/item-row';
 import { SearchField } from '@/components/search-field';
 import { Chip, Screen, Txt } from '@/components/ui';
-import { allItems, norm, qa, type Item } from '@/content';
+import { allItems, norm, qa, tradTree, type Item } from '@/content';
 import { usePrefs } from '@/i18n';
 import { space } from '@/theme';
 
@@ -22,7 +22,7 @@ export function Resources() {
   const hits = items.filter((it: Item) =>
     (kind === 'all' || it.kind === kind) && (!lng || !it.lang || it.lang.includes(lng)) && (!topic || it.topics.includes(topic)) &&
     (!n || norm(`${it.title} ${it.by} ${it.note}`).includes(n)));
-  const topics = [...qa.groups.map(g => [g.id, g[lang]]), ...qa.traditions.filter(x => x.kind !== 'family').map(x => [x.id, x[lang].name])];
+  const topics = [...qa.groups.map(g => [g.id, g[lang]]), ...tradTree.filter(x => x.kind !== 'family').map(x => [x.id, x[lang].name])];
   return (
     <Screen title={t.resources}>
       <Txt v="small">{t.resourcesLede}</Txt>

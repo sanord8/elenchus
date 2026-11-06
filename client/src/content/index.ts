@@ -103,6 +103,7 @@ export const argSpec = (a: import('./types').Arg, l: Lang, kind: Record<string, 
 export const tradById = index(qa.traditions);
 export const councilById = index(qa.councils);
 export const childrenOf = (id?: string) => qa.traditions.filter(t => t.parent === id);
+export const tradTree: Tradition[] = (function walk(p?: string): Tradition[] { return childrenOf(p).flatMap(t => [t, ...walk(t.id)]); })();
 /* A tradition inherits axes it does not state from its parent. */
 export const cellOf = (t: Tradition, axis: string): { cell?: Cell; from?: Tradition } => {
   for (let x: Tradition | undefined = t; x; x = x.parent ? tradById[x.parent] : undefined) if (x.teach[axis]) return { cell: x.teach[axis], from: x === t ? undefined : x };

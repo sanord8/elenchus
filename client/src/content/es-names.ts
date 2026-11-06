@@ -30,6 +30,9 @@ const PHRASES: [string, string][] = [
   ['Statement of Fundamental Truths', 'Declaración de verdades fundamentales'], ['Cyril of Alexandria', 'Cirilo de Alejandría'], ['Agreed Statement', 'Declaración conjunta'],
   ['c. 5th century BC', 's. V a. C.'], ['18th century (modern form)', 's. XVIII (forma moderna)'], ['BC', 'a. C.'], ['separation', 'separación'],
   ['succession dispute', 'disputa sucesoria'], ['Zurich, Geneva', 'Zúrich, Ginebra'],
+  ['19th century (as a named movement)', 's. XIX (como corriente con nombre propio)'], ['19th century (Germany)', 's. XIX (Alemania)'], ['Hamburg', 'Hamburgo'],
+  ['Pittsburgh Platform', 'Plataforma de Pittsburgh'], ['Statement of Principles for Reform Judaism', 'Declaración de principios del judaísmo reformista'],
+  ['Statement of Principles', 'Declaración de principios'], ['Committee on Jewish Law and Standards', 'Comité de Ley y Normas Judías'],
   ['Twelver Shia creed', 'Credo chií duodecimano'], ['Guru Granth Sahib', 'Gurú Granth Sahib'],
 ];
 const PLACES: Record<string, string> = {

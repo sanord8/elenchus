@@ -6,7 +6,7 @@ import { Mark } from '@/components/mark';
 import { Card, Chip, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import { ItemRow } from '@/components/item-row';
 import { TermCard } from '@/components/term-card';
-import { allItems, place, termsOfTrad, tr, cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
+import { allItems, place, termsOfTrad, tr, tradTree, cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, radius, space, useColors } from '@/theme';
 
@@ -148,7 +148,7 @@ export function Compare() {
   return (
     <Screen title={t.compare}>
       <Txt v="small">{t.compareLede}</Txt>
-      <Row style={{ marginTop: space.m }}>{qa.traditions.map(x => <Chip key={x.id} label={x[lang].name} on={ids.includes(x.id)} onPress={() => toggle(x.id)} />)}</Row>
+      <Row style={{ marginTop: space.m }}>{tradTree.map(x => <Chip key={x.id} label={x[lang].name} on={ids.includes(x.id)} onPress={() => toggle(x.id)} />)}</Row>
       {sel.length > 0 && qa.axes.map(a => {
         const cells = sel.map(x => cellOf(x, a.id).cell);
         const tags = cells.map(k => k?.[0] ?? '');
