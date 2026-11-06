@@ -3,6 +3,8 @@ import * as Linking from 'expo-linking';
 import { Platform } from 'react-native';
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 
+import { COMMUNITY } from '@/config';
+
 import { sessionFromUrl, supabase, type Profile } from './supabase';
 
 type Auth = { session: Session | null; profile: Profile | null; ready: boolean; reload: () => Promise<void> };
@@ -16,6 +18,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setReady(true);
   }, []);
   useEffect(() => {
+    if (!COMMUNITY) return;
     supabase.auth.getSession().then(({ data }) => load(data.session));
     const { data } = supabase.auth.onAuthStateChange((_e, s) => { setTimeout(() => load(s), 0); });
     if (Platform.OS !== 'web') Linking.getInitialURL().then(sessionFromUrl);

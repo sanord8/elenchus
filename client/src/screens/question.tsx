@@ -3,6 +3,7 @@ import { useState } from 'react';
 import { Platform, Pressable, Text, View } from 'react-native';
 
 import { Flash, useFlash } from '@/components/flash';
+import { COMMUNITY } from '@/config';
 import { useShareImage } from '@/components/share-image';
 import { useSaved } from '@/state/saved';
 import { printableQ, printDoc } from '@/utils/printable';
@@ -56,7 +57,7 @@ export function QuestionScreen({ id }: { id: string }) {
         <Chip label={t.print} onPress={() => print(false)} />
         <Chip label={t.pocket} onPress={() => print(true)} />
         <Chip label={t.rehearse} href={`/practice?mode=talk&q=${q.id}`} />
-        <Chip label={t.c.submit} href={`/submit?q=${q.id}` as Href} />
+        {COMMUNITY && <Chip label={t.c.submit} href={`/submit?q=${q.id}` as Href} />}
       </Row>
       <Txt v="muted" style={{ marginTop: space.s, fontSize: 14 }}>{t.answeredBy}: {authorsOf(q).map(x => personName(x, lang)).join(' · ')}</Txt>
 

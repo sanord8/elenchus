@@ -1,6 +1,7 @@
 import { Card, Chip, Row, Screen, Section, Txt } from '@/components/ui';
 import { qa } from '@/content';
 import { usePrefs, type ThemePref } from '@/i18n';
+import { COMMUNITY } from '@/config';
 
 export function More() {
   const { t, lang, setLang, theme, setTheme } = usePrefs();
@@ -16,10 +17,10 @@ export function More() {
       <Section title={t.practiceTitle}>
         <Card href="/practice" accent><Txt v="h3" style={{ color: '#e8eef6' }}>{t.cards} · {t.quiz} · {t.talk}</Txt><Txt v="small" style={{ color: '#e8eef6' }}>{t.doors.practice}</Txt></Card>
       </Section>
-      <Section title={t.c.community}>
+      {COMMUNITY && <Section title={t.c.community}>
         <Card href="/account"><Txt v="h3">{t.c.account}</Txt><Txt v="small">{t.c.communityLede}</Txt></Card>
         <Card href="/contributions"><Txt v="h3">{t.c.approved}</Txt></Card>
-      </Section>
+      </Section>}
       <Section title={t.methodTitle}>
         <Txt v="small">{t.methodLede}</Txt>
         {qa.moves.map(m => <Card key={m.id}><Txt v="h3">{m[lang][0]}</Txt><Txt v="small">{m[lang][1]}</Txt></Card>)}

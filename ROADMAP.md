@@ -43,7 +43,8 @@ Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and con
 - [~] L · Submit question/answer → moderation (editor approves/rejects with note) → public list with reporting; editor ports approved items into `data/`
 - [x] M · Security (live, tested by `supabase/tests/rls.sql`): RLS on every table, publishable key only on client, rate limits (5 submissions, 20 reports per day), DB-side validation, reports, audit log, self-promotion blocked (`supabase/migrations/`)
 - [~] M · Legal: privacy policy in app (ES/EN), CC BY-SA consent at sign-up, in-app export and delete
-- [ ] M · Ship: EAS builds, store listings ES/EN, EAS Hosting for web
+- [~] M · Ship: web live at https://la-pregunta-correcta.expo.app (EAS Hosting, read-only). Native builds and store listings later
+- Read-only launch (2026-11-06): community hidden (`EXPO_PUBLIC_COMMUNITY=1` re-enables UI), sign-ups disabled, client writes revoked (`20261106000200_read_only.sql` has the reverse grants), no editors
 
 ## Follow-ups noted
 - Custom SMTP before launch: the built-in mailer only reaches project members, 2 emails/hour, and free tier cannot edit templates (code-in-email template is ready to apply once SMTP is set)
