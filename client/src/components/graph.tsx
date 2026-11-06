@@ -8,6 +8,7 @@ export type GraphSpec = { nodes: { id: string; k: string; head?: string; text: s
 export default function Graph({ spec, labels, autoplay }: { spec: GraphSpec; labels: Record<string, string>; autoplay?: boolean; dom?: import('expo/dom').DOMProps }) {
   const host = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
     require('../dom/graph-engine.js');
     const ctl = (window as any).TRQGraph.render(host.current, spec, { t: labels, minW: 170, maxW: 300 });
     if (autoplay) ctl.autoplay();

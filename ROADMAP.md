@@ -30,7 +30,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - [x] S · Glossary (Greek/Hebrew/Arabic terms with transliteration, linking out to lexicons)
 
 ## Phase 3 · Polish
-- [ ] M · Offline-first (bundled JSON; web as PWA), fast search index
+- [x] M · Offline-first: content bundled; web is a PWA (manifest, service worker: network-first pages, cache-first assets)
 - [ ] S · Accessibility pass (screen reader labels, dynamic type, contrast, reduced motion)
 - [ ] S · Content versioning: `content.version` so OTA updates refresh content without store builds (EAS Update)
 - [ ] M · Role-play mode (app plays the skeptic, branches on your choices)
@@ -49,7 +49,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 - Jewish movements (Orthodox, Conservative, Reform), Adventists, Mormon-adjacent groups: next wave.
 - [x] Web tab highlight follows the pathname (bare URLs like `/beliefs` resolve to the first shared group)
 - Bundle id `es.lapreguntacorrecta.app` is a placeholder until a domain is chosen.
-- Template images in `client/assets/images` still to replace with a real icon and splash.
+- [x] Real icon, adaptive icon, splash and favicon (¿? mark in Bricolage); template assets removed
 
 ## Risks to watch
 - Accuracy of descriptions of other faiths: each tenet needs a primary source; a believer of that tradition should recognise it.

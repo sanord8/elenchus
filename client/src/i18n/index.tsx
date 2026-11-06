@@ -27,6 +27,7 @@ export function PrefsProvider({ children }: { children: ReactNode }) {
     }).catch(() => {}).finally(() => setReady(true));
   }, []);
   useEffect(() => { if (ready) AsyncStorage.setItem(KEY, JSON.stringify({ lang, theme })).catch(() => {}); }, [ready, lang, theme]);
+  useEffect(() => { if (typeof document !== 'undefined') document.documentElement.lang = lang; }, [lang]);
   const value = useMemo(() => ({ lang, theme, setLang, setTheme, t: dict[lang] as Strings }), [lang, theme]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
