@@ -34,10 +34,10 @@ Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom o
 - [x] Practice mode: flashcards (objection → your first question → landing) and "pick the move" quiz
 - [x] Pocket-card print mode (question, first questions, landing) next to the full print
 - [ ] Verse preview on hover (needs a licensed Bible text source or a public-domain one: RV1909 / KJV)
-- [ ] Share-as-image: render a question card to PNG for WhatsApp/Instagram
-- [ ] Role-play mode: the page plays the skeptic, branching on your choices (graph already supports forks)
-- [ ] Offline install (PWA manifest + service worker) once hosted
-- [ ] "Submit a question" form → GitHub issue or shared database when hosted
+- [x] Share-as-image: render a question card to PNG for WhatsApp/Instagram
+- [x] Role-play mode: the page plays the skeptic, branching on your choices (graph already supports forks)
+- [x] Offline install (PWA manifest + service worker) once hosted
+- [x] "Submit a question" form → GitHub issue or shared database when hosted (Supabase, with moderation)
 - [x] Reading paths (`data/paths.js`, `#/paths`): first steps, sceptical friend, other faiths, doubts
 
 ## Design
@@ -52,3 +52,8 @@ Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom o
 - [x] Wave 6 voices (web-verified books/claims): McLaughlin, Lennox, Ots, McDowell, Sproul, Zwingli, Feser, Craig, Plantinga, Klusendorf, Trueman, Allberry, Qureshi, Metzger, Edwards, Basil, Irenaeus, Packer, Koukl, Keller, Franz, Rhodes
 - [x] Wave 7 (data/voices4.js): Trent Horn (6 books; Catholic case on saints framed in ctx), Turek (Road Runner tactic, CRIMES), NeedGod.net (good person test). Re-audit: all 21 exact quotes in voices2/3 confirmed
 - [ ] Still no voice: muhammad-foretold, lds-archaeology (no verifiable source found yet; candidates: Qureshi *No God but One*, Smithsonian 1996 statement as a fact)
+
+## Search and traditions (2026-11-06)
+- [ ] Smart search: understands the words people actually use, not just our titles. "mormón" → La Iglesia de Jesucristo de los Santos de los Últimos Días; "atalaya" → Testigos de Jehová; "evangélico" → Protestantes; "Filadelfia", "culto gitano" → Pentecostales; "Calvino" → Reformadas; "chiíta" → Islam chií. Accent- and typo-tolerant ("mormon", "testijos"). Searches everything (questions, traditions, councils, glossary, resources, thinkers) with results grouped by type. Likely shape: an `aka` list per tradition/question in `data/`, plus a small fuzzy matcher; ES and EN aliases.
+- [ ] Deeper tradition pages: each religion and denomination gets its story, not just its tenets. Origins and founders, key dates and splits, how it reached Spain and its presence today (with a sourced figure), what a service looks like, key texts, notable figures, common misconceptions (in their own words), and how to start a good conversation with a member. Same two-layer voice and source rules as now.
+
