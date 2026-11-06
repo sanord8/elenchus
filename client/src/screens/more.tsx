@@ -30,6 +30,7 @@ export function More() {
         {qa.paths.map(p => <Card key={p.id} href={`/path/${p.id}`}><Txt v="h3">{p[lang].name}</Txt><Txt v="small">{p[lang].sum}</Txt><Txt v="muted" style={{ fontSize: 13 }}>{t.stepsN(p.steps.length)}</Txt></Card>)}
       </Section>
       <Section title={t.about}>
+        <Card href="/sources"><Txt v="h3">{t.sourcesTitle}</Txt><Txt v="small">{t.sourcesLede}</Txt></Card>
         <Card href="/privacy"><Txt v="h3">{t.c.privacy}</Txt></Card>
         <Txt v="muted" style={{ fontSize: 13 }}>{t.contentVersion}: {qa.version} · {qa.questions.length}</Txt>
       </Section>

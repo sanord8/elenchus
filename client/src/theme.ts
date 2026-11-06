@@ -23,6 +23,7 @@ export const font = {
   text: 'Literata_400Regular',
   textItalic: 'Literata_400Regular_Italic',
   textBold: 'Literata_600SemiBold',
+  greek: 'NotoSerif_400Regular',
 };
 export const space = { xs: 4, s: 8, m: 12, l: 16, xl: 24, xxl: 32 } as const;
 export const radius = { s: 3, m: 6, l: 12 } as const;

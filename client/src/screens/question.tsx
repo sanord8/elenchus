@@ -14,14 +14,16 @@ import { FlowSteps } from '@/components/flow-steps';
 import { TermCard } from '@/components/term-card';
 import { Bullets, Card, Chip, Heat, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import {
-  answersOf, argsOf, termsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
+  answersOf, argsOf, termsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, pathById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
 } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, space, useColors } from '@/theme';
 
-export function QuestionScreen({ id }: { id: string }) {
+export function QuestionScreen({ id, path }: { id: string; path?: string }) {
   const { t, lang } = usePrefs(), c = useColors();
   const q = qById[id];
+  const p = path ? pathById[path] : undefined;
+  const stepIdx = p ? p.steps.findIndex(s => s[0] === id) : -1;
   const [sel, setSel] = useState(0);
   const [flash, show] = useFlash();
   const { has, toggle } = useSaved();
@@ -50,6 +52,13 @@ export function QuestionScreen({ id }: { id: string }) {
       <Row style={{ marginTop: space.s }}>
         {q.moves.map(m => <Tag key={m} label={moveById[m][lang][0]} />)}
       </Row>
+      {p && stepIdx >= 0 && (
+        <Row style={{ marginTop: space.m, gap: space.m, flexWrap: 'wrap', alignItems: 'center' }}>
+          <Txt v="label" style={{ textTransform: 'none' }}>{t.pathIn}: {p[lang].name} · {t.step} {stepIdx + 1} {t.ofPath} {p.steps.length}</Txt>
+          {stepIdx > 0 && <Link href={{ pathname: '/q/[id]', params: { id: p.steps[stepIdx - 1][0], path: p.id } }}><Txt v="link" style={{ fontSize: 15 }}>← {t.prevStep}</Txt></Link>}
+          {stepIdx < p.steps.length - 1 && <Link href={{ pathname: '/q/[id]', params: { id: p.steps[stepIdx + 1][0], path: p.id } }}><Txt v="link" style={{ fontSize: 15 }}>{t.nextStep} →</Txt></Link>}
+        </Row>
+      )}
       <Row style={{ marginTop: space.m }}>
         <Chip label={saved ? `★ ${t.savedOn}` : `☆ ${t.save}`} on={saved} onPress={() => show(toggle('q', q.id) ? t.savedToast : t.unsavedToast)} />
         <Chip label={t.shareQ} onPress={shareQ} />

@@ -1,5 +1,6 @@
 import { BricolageGrotesque_600SemiBold, BricolageGrotesque_700Bold } from '@expo-google-fonts/bricolage-grotesque';
 import { Literata_400Regular, Literata_400Regular_Italic, Literata_600SemiBold, useFonts } from '@expo-google-fonts/literata';
+import { NotoSerif_400Regular } from '@expo-google-fonts/noto-serif';
 import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router/react-navigation';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -24,7 +25,7 @@ function Themed() {
 }
 
 export default function RootLayout() {
-  const [loaded, error] = useFonts({ BricolageGrotesque_600SemiBold, BricolageGrotesque_700Bold, Literata_400Regular, Literata_400Regular_Italic, Literata_600SemiBold });
+  const [loaded, error] = useFonts({ BricolageGrotesque_600SemiBold, BricolageGrotesque_700Bold, Literata_400Regular, Literata_400Regular_Italic, Literata_600SemiBold, NotoSerif_400Regular });
   useEffect(() => { if (loaded || error) SplashScreen.hideAsync(); }, [loaded, error]);
   if (!loaded && !error) return null;
   return <PrefsProvider><AuthProvider><SavedProvider><Themed /></SavedProvider></AuthProvider></PrefsProvider>;

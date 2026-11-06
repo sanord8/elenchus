@@ -22,15 +22,23 @@ export function Txt({ v = 'body', style, ...p }: TextProps & { v?: Variant }) {
   return <Text {...p} style={[base[v], style]} />;
 }
 
+/* Greek runs (basic Greek + polytonic) get the Greek font; the bundled Literata has no Greek glyphs. */
+const GREEK_RE = /([\u0370-\u03ff\u1f00-\u1fff]+)/g;
+const isGreek = (s: string) => /^[\u0370-\u03ff\u1f00-\u1fff]+$/.test(s);
+function greekRuns(s: string): ReactNode[] {
+  return s.split(GREEK_RE).map((part, i) =>
+    isGreek(part) ? <Text key={i} style={{ fontFamily: font.greek }}>{part}</Text> : part as unknown as ReactNode);
+}
+
 /* Inline **bold** and *italic*, as used in the content. */
 export function Md({ children, v = 'body', style }: { children: string; v?: Variant; style?: StyleProp<TextStyle> }) {
   const parts = children.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
   return (
     <Txt v={v} style={style}>
       {parts.map((s, i) =>
-        s.startsWith('**') ? <Text key={i} style={{ fontFamily: font.textBold }}>{s.slice(2, -2)}</Text>
-          : s.startsWith('*') && s.length > 2 ? <Text key={i} style={{ fontFamily: font.textItalic }}>{s.slice(1, -1)}</Text>
-          : s)}
+        s.startsWith('**') ? <Text key={i} style={{ fontFamily: font.textBold }}>{greekRuns(s.slice(2, -2))}</Text>
+          : s.startsWith('*') && s.length > 2 ? <Text key={i} style={{ fontFamily: font.textItalic }}>{greekRuns(s.slice(1, -1))}</Text>
+          : greekRuns(s))}
     </Txt>
   );
 }

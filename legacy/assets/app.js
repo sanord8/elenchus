@@ -8,7 +8,10 @@
       title: 'La pregunta correcta', skip: 'Saltar al contenido', index: 'Índice', printList: 'Imprimir lista', theme: 'Tema', language: 'Idioma',
       search: 'Buscar preguntas, respuestas, versículos…', filters: 'Filtros', move: 'Jugada', temperature: 'Temperatura',
       allMoves: 'Todas las jugadas', anyHeat: 'Cualquier temperatura', heat: ['', 'Tranquila', 'Tensa', 'Delicada'],
-      nav: { home: 'Inicio', method: 'El método', args: 'Argumentos', thinkers: 'Pensadores', by: 'Por autor', witnesses: 'Testigos', books: 'Biblioteca', paths: 'Rutas', practice: 'Practicar' },
+      nav: { home: 'Inicio', method: 'El método', args: 'Argumentos', thinkers: 'Pensadores', by: 'Por autor', witnesses: 'Testigos', sources: 'Fuentes', books: 'Biblioteca', paths: 'Rutas', practice: 'Practicar' },
+      sourcesTitle: 'Fuentes', sourcesLede: 'La regla de esta web: cada cita textual lleva su localización exacta, y toda paráfrasis está marcada como tal.',
+      sourcesPolicyH: 'Nuestra regla de citas', sourcesPolicy: 'Solo citamos literalmente lo que podemos localizar, y cada cita textual lleva su fuente: libro, página o pasaje. Lo que no podemos comprobar palabra por palabra lo presentamos como paráfrasis, marcada con su distintivo. Si encuentras una cita que no es exacta, escríbenos y la corregiremos. Las citas en otros idiomas llevan traducción propia.',
+      sourcesExactH: 'Citas textuales y su fuente',
       author: 'Autor', anyAuthor: 'Cualquier autor',
       quickFind: '¿Qué te han dicho?', quickPh: 'Escribe la objeción: «la fe es ciega», «Galileo», «reencarnación»…', quickHint: 'Intro abre la primera.',
       comebacks: 'Si te responde…', theySay: 'Si dice', youSay: 'Tú', read: 'Para leer más', answeredBy: 'Responden',
@@ -33,7 +36,7 @@
       seeAlso: 'Ver también',
       metaDesc: 'Apologética y evangelización: las preguntas difíciles que le hacen a un cristiano, respondidas con mejores preguntas. Castellano e inglés.',
       doorsTitle: 'Más herramientas',
-      pathsTitle: 'Rutas', pathsLede: 'Series de preguntas en un orden pensado. Para un grupo de jóvenes, un estudio o un café con un amigo.', stepsN: function (n) { return n + (n === 1 ? ' pregunta' : ' preguntas'); }, askFirst: 'Pregunta primero', landsOn: 'Para terminar', talk: 'Para hablarlo', addPath: 'Añadir todo a la lista', pathAdded: 'Ruta añadida a la lista de impresión', startPath: 'Empezar', step: 'Paso', ofPath: 'de la ruta',
+      pathsTitle: 'Rutas', pathsLede: 'Series de preguntas en un orden pensado. Para un grupo de jóvenes, un estudio o un café con un amigo.', stepsN: function (n) { return n + (n === 1 ? ' pregunta' : ' preguntas'); }, askFirst: 'Pregunta primero', landsOn: 'Para terminar', talk: 'Para hablarlo', addPath: 'Añadir todo a la lista', pathAdded: 'Ruta añadida a la lista de impresión', startPath: 'Empezar', step: 'Paso', ofPath: 'de la ruta', pathIn: 'Ruta', nextStep: 'Siguiente', prevStep: 'Anterior',
       doors: { paths: 'Series de preguntas en orden, para un grupo o para leer con un amigo.', by: 'Lo que respondieron Tomás de Aquino, Lewis, Agustín y otros, pregunta a pregunta.', books: 'Los libros y el pasaje exacto donde seguir leyendo.', method: 'Cómo razonar cada pregunta, paso a paso, y las ocho jugadas.', args: 'Los grandes argumentos dibujados: premisas, objeciones y respuestas.', thinkers: 'De Agustín a Craig: quién dijo qué y cuándo usarlo.', witnesses: 'Lo que han reconocido críticos como Dawkins, Nagel o Darwin.', practice: 'Tarjetas y un juego para entrenar tus primeras preguntas.' },
       askFirst: 'Pregunta primero', assume: 'Supuestos que quizá está haciendo', map: 'Mapa de la conversación', answers: 'Respuestas',
       defuse: 'Baja la temperatura', facts: 'Datos y fuentes', refs: 'Escritura', witnessesH: 'Testigos', thinkersH: 'Pensadores', argsH: 'Argumentos',
@@ -41,7 +44,7 @@
       kind: { premise: 'Premisa', conclusion: 'Conclusión', objection: 'Objeción', reply: 'Respuesta', fact: 'Hecho' },
       edge: { and: 'y', therefore: 'por tanto', so: 'así que', objection: 'objeción', reply: 'respuesta', heated: 'si hay tensión' },
       g: { play: 'Reproducir', pause: 'Pausa', step: 'Paso a paso', all: 'Ver todo', zoomIn: 'Acercar', zoomOut: 'Alejar', fit: 'Encajar', hint: 'Reproducir lo muestra paso a paso. Pasa el cursor por un recuadro para seguir su camino. Con zoom, arrastra para moverte.' },
-      print: 'Imprimir', pocket: 'Tarjeta de bolsillo', copyLink: 'Copiar enlace', inList: 'En la lista', addList: 'Añadir a la lista',
+      print: 'Imprimir', pocket: 'Tarjeta de bolsillo', poster: 'Imprimir póster', copyLink: 'Copiar enlace', inList: 'En la lista', addList: 'Añadir a la lista',
       copied: 'Enlace copiado', added: 'Añadida a la lista de impresión', removed: 'Quitada de la lista de impresión',
       prev: 'Anterior', next: 'Siguiente', exact: 'Cita literal', paraphrase: 'Paráfrasis: comprueba la fuente', why: 'Por qué importa', source: 'Fuente', openSource: 'Buscar la fuente',
       related: 'Preguntas relacionadas', useIt: 'Úsalo cuando', books: 'Libros', mapsBy: 'Mapas',
@@ -62,7 +65,10 @@
       title: 'The Right Question', skip: 'Skip to content', index: 'Index', printList: 'Print list', theme: 'Theme', language: 'Language',
       search: 'Search questions, answers, verses…', filters: 'Filters', move: 'Move', temperature: 'Temperature',
       allMoves: 'All moves', anyHeat: 'Any temperature', heat: ['', 'Calm', 'Charged', 'Sensitive'],
-      nav: { home: 'Home', method: 'The method', args: 'Arguments', thinkers: 'Thinkers', by: 'By author', witnesses: 'Witnesses', books: 'Library', paths: 'Paths', practice: 'Practice' },
+      nav: { home: 'Home', method: 'The method', args: 'Arguments', thinkers: 'Thinkers', by: 'By author', witnesses: 'Witnesses', sources: 'Sources', books: 'Library', paths: 'Paths', practice: 'Practice' },
+      sourcesTitle: 'Sources', sourcesLede: 'The rule of this site: every verbatim quotation carries its exact location, and every paraphrase is marked as such.',
+      sourcesPolicyH: 'Our quoting rule', sourcesPolicy: 'We quote verbatim only what we can locate, and every verbatim quotation carries its source: book, page or passage. What we cannot verify word for word we present as a paraphrase, marked as such. If you find a quotation that is not exact, write to us and we will correct it. Quotations from other languages carry our own translation.',
+      sourcesExactH: 'Verbatim quotations and their source',
       author: 'Author', anyAuthor: 'Any author',
       quickFind: 'What did they say?', quickPh: 'Type the objection: "faith is blind", "Galileo", "reincarnation"…', quickHint: 'Enter opens the first.',
       comebacks: 'If they reply…', theySay: 'If they say', youSay: 'You', read: 'Further reading', answeredBy: 'Answered by',
@@ -87,7 +93,7 @@
       seeAlso: 'See also',
       metaDesc: 'Apologetics and evangelism: the hard questions Christians get asked, answered with better questions. Spanish and English.',
       doorsTitle: 'More tools',
-      pathsTitle: 'Paths', pathsLede: 'Questions in a thought-out order. For a youth group, a study, or coffee with a friend.', stepsN: function (n) { return n + (n === 1 ? ' question' : ' questions'); }, askFirst: 'Ask first', landsOn: 'Land on', talk: 'Talk it over', addPath: 'Add all to the list', pathAdded: 'Path added to the print list', startPath: 'Start', step: 'Step', ofPath: 'of the path',
+      pathsTitle: 'Paths', pathsLede: 'Questions in a thought-out order. For a youth group, a study, or coffee with a friend.', stepsN: function (n) { return n + (n === 1 ? ' question' : ' questions'); }, askFirst: 'Ask first', landsOn: 'Land on', talk: 'Talk it over', addPath: 'Add all to the list', pathAdded: 'Path added to the print list', startPath: 'Start', step: 'Step', ofPath: 'of the path', pathIn: 'Path', nextStep: 'Next', prevStep: 'Previous',
       doors: { paths: 'Questions in order, for a group or to read with a friend.', by: 'What Aquinas, Lewis, Augustine and others answered, question by question.', books: 'The books, and the exact passage to keep reading.', method: 'How to reason through each question, step by step, and the eight moves.', args: 'The great arguments drawn out: premises, objections and replies.', thinkers: 'From Augustine to Craig: who said what, and when to use it.', witnesses: 'What critics such as Dawkins, Nagel and Darwin have admitted.', practice: 'Flashcards and a game to train your first questions.' },
       askFirst: 'Ask first', assume: 'Assumptions they may be making', map: 'Conversation map', answers: 'Answers',
       defuse: 'Lower the temperature', facts: 'Facts & sources', refs: 'Scripture', witnessesH: 'Witnesses', thinkersH: 'Thinkers', argsH: 'Arguments',
@@ -95,7 +101,7 @@
       kind: { premise: 'Premise', conclusion: 'Conclusion', objection: 'Objection', reply: 'Reply', fact: 'Fact' },
       edge: { and: 'and', therefore: 'therefore', so: 'so', objection: 'objection', reply: 'reply', heated: 'if tense' },
       g: { play: 'Play', pause: 'Pause', step: 'Step', all: 'Show all', zoomIn: 'Zoom in', zoomOut: 'Zoom out', fit: 'Fit', hint: 'Play reveals it step by step. Hover a box to follow its path. When zoomed, drag to move.' },
-      print: 'Print', pocket: 'Pocket card', copyLink: 'Copy link', inList: 'In the list', addList: 'Add to list',
+      print: 'Print', pocket: 'Pocket card', poster: 'Print poster', copyLink: 'Copy link', inList: 'In the list', addList: 'Add to list',
       copied: 'Link copied', added: 'Added to print list', removed: 'Removed from print list',
       prev: 'Previous', next: 'Next', exact: 'Exact quote', paraphrase: 'Paraphrase: check the source', why: 'Why it matters', source: 'Source', openSource: 'Find the source',
       related: 'Related questions', useIt: 'Use it when', books: 'Books', mapsBy: 'Maps',
@@ -266,7 +272,7 @@
   function filtering() { return !!(S.q || S.move !== 'all' || S.heat || S.by !== 'all'); }
   function renderSide() {
     var N = t('nav'), cur = location.hash || '#/';
-    var top = [['#/', N.home], ['#/method', N.method], ['#/args', N.args], ['#/thinkers', N.thinkers], ['#/by', N.by], ['#/witnesses', N.witnesses], ['#/books', N.books], ['#/paths', N.paths], ['#/practice', N.practice]];
+    var top = [['#/', N.home], ['#/method', N.method], ['#/args', N.args], ['#/thinkers', N.thinkers], ['#/by', N.by], ['#/witnesses', N.witnesses], ['#/sources', N.sources], ['#/books', N.books], ['#/paths', N.paths], ['#/practice', N.practice]];
     var html = top.map(function (x) { return '<a href="' + x[0] + '"' + (cur === x[0] || (x[0] !== '#/' && cur.indexOf(x[0] + '/') === 0) || (x[0] === '#/paths' && cur.indexOf('#/path/') === 0) ? ' aria-current="page"' : '') + '>' + esc(x[1]) + '</a>'; }).join('');
     var any = false, fil = filtering(), curQ = byId[(cur.match(/^#\/q\/(.+)$/) || [])[1]];
     QA.groups.forEach(function (g) {
@@ -331,6 +337,14 @@
     var q = byId[id]; if (!q) return viewNotFound();
     var d = L(q), i = order.indexOf(q), prev = order[i - 1], next = order[i + 1];
     document.title = d.q.replace(/\*/g, '') + ' · ' + t('title');
+    var pid = null; try { pid = sessionStorage.getItem('trq-path'); } catch (e) { /* private mode */ }
+    var ps = pid ? (QA.paths || []).filter(function (x) { return x.id === pid; })[0] : null;
+    var pIdx = ps ? ps.steps.map(function (s) { return s[0]; }).indexOf(id) : -1;
+    var pathStrip = ps && pIdx >= 0
+      ? '<nav class="pathstrip" aria-label="' + esc(t('pathIn')) + '">' + esc(t('pathIn')) + ': <a href="#/path/' + ps.id + '">' + esc(ps[S.lang].name) + '</a> · ' + esc(t('step')) + ' ' + (pIdx + 1) + ' ' + esc(t('ofPath')) + ' ' + ps.steps.length +
+        (pIdx > 0 ? ' · <a href="#/q/' + ps.steps[pIdx - 1][0] + '">← ' + esc(t('prevStep')) + '</a>' : '') +
+        (pIdx < ps.steps.length - 1 ? ' · <a href="#/q/' + ps.steps[pIdx + 1][0] + '">' + esc(t('nextStep')) + ' →</a>' : '') + '</nav>'
+      : '';
     var inList = S.list.has(id);
     var all = answerList(q), sel = 0;
     all.forEach(function (a, k) { if (S.by !== 'all' && a.by === S.by && !sel && a.voice) sel = k; });
@@ -363,7 +377,7 @@
     return '<article class="page">' +
       '<div class="crumb"><a href="#/q/' + order.filter(function (x) { return x.g === q.g; })[0].id + '">' + esc(gName(q.g)) + '</a>' + heat(q.heat) +
       '<span class="moves">' + q.moves.map(function (m) { return '<a class="mv" href="#/method/' + m + '" title="' + esc(moveById[m][S.lang][1]) + '">' + esc(mvName(m)) + '</a>'; }).join('') + '</span></div>' +
-      '<h1 class="qtitle">' + md(d.q) + '</h1>' +
+      '<h1 class="qtitle">' + md(d.q) + '</h1>' + pathStrip +
       '<p class="who-ans">' + esc(t('answeredBy')) + ': ' + authorsOf(q).map(function (a) { return '<a href="#/by/' + a + '">' + esc(aName(a)) + '</a>'; }).join(', ') + '</p>' +
       '<div class="actions"><button type="button" class="tb" data-act="print">' + esc(t('print')) + '</button>' +
       '<button type="button" class="tb" data-act="pocket">' + esc(t('pocket')) + '</button>' +
@@ -408,6 +422,7 @@
     document.title = L(a).name + ' · ' + t('title');
     return '<article class="page"><div class="crumb"><a href="#/args">' + esc(t('nav').args) + '</a>' + (th ? '<a href="#/thinkers/' + th.id + '">' + esc(aName(th.id)) + '</a>' : '') + '</div>' +
       '<h1 class="qtitle">' + esc(L(a).name) + '</h1><p class="arg-sum">' + esc(L(a).sum) + '</p>' +
+      '<div class="actions"><button type="button" class="tb" data-act="poster">' + esc(t('poster')) + '</button></div>' +
       graph(argSpec(a), { maxW: 340, gapX: 84, autoplay: true, label: L(a).name }) +
       '<h2 class="sh">' + esc(t('related')) + '</h2><ul class="xlinks">' + (a.qs || []).filter(function (q) { return byId[q]; }).map(function (q) { return '<li>' + qLink(byId[q]) + '</li>'; }).join('') + '</ul></article>';
   }
@@ -440,6 +455,20 @@
           '<p class="use"><b>' + esc(t('why')) + ':</b> ' + esc(d.point) + '</p>' +
           '<div class="chips"><span>' + esc(t('source')) + '</span><i>' + esc(w.src) + '</i>' + (w.link ? '<a href="' + esc(w.link) + '" target="_blank" rel="noopener">' + esc(t('openSource')) + '</a>' : '') + '</div>' +
           '<div class="chips"><span>' + esc(t('related')) + '</span>' + w.qs.filter(function (q) { return byId[q]; }).map(function (q) { return qLink(byId[q]); }).join('') + '</div></section>';
+      }).join('') + '</div>';
+  }
+
+  function viewSources() {
+    document.title = t('sourcesTitle') + ' · ' + t('title');
+    var items = [];
+    QA.witnesses.forEach(function (w) { if (w.exact && w[S.lang]) items.push({ who: w.who, text: w[S.lang].text, src: '<i>' + esc(w.src) + '</i>' }); });
+    QS.forEach(function (q) { (q.voices || []).forEach(function (v) { if (v.exact && v[S.lang]) items.push({ who: aName(v.by), text: v[S.lang], src: v.book ? bookCite(v.book, v.loc) : '<i>' + esc(locFmt(v.loc)) + '</i>' }); }); });
+    QA.thinkers.forEach(function (x) { if (x.quote) items.push({ who: aName(x.id), text: x.quote[S.lang], src: '<i>' + esc(x.quote.src) + '</i>' }); });
+    return '<div class="lib"><h1>' + esc(t('sourcesTitle')) + '</h1><p class="lede">' + esc(t('sourcesLede')) + '</p>' +
+      '<h2>' + esc(t('sourcesPolicyH')) + '</h2><p>' + esc(t('sourcesPolicy')) + '</p>' +
+      '<h2>' + esc(t('sourcesExactH')) + '</h2>' +
+      items.map(function (i) {
+        return '<section class="item"><p class="wq">' + qt(esc(i.text)) + '</p><p class="byline">— ' + esc(i.who) + ' <span class="badge exact">' + esc(t('exact')) + '</span> · ' + i.src + '</p></section>';
       }).join('') + '</div>';
   }
 
@@ -493,6 +522,7 @@
   function viewPath(id) {
     var p = (QA.paths || []).filter(function (x) { return x.id === id; })[0]; if (!p) return viewNotFound();
     var P = p[S.lang]; document.title = P.name + ' · ' + t('title');
+    try { sessionStorage.setItem('trq-path', p.id); } catch (e) { /* private mode */ }
     return '<div class="lib path"><div class="crumb"><a href="#/paths">' + esc(t('pathsTitle')) + '</a></div><h1>' + esc(P.name) + '</h1><p class="lede">' + esc(P.sum) + '</p>' +
       '<div class="actions"><a class="tb" href="#/q/' + p.steps[0][0] + '">' + esc(t('startPath')) + '</a><button type="button" class="tb" data-act="print">' + esc(t('print')) + '</button><button type="button" class="tb" data-act="addpath" data-path="' + p.id + '">' + esc(t('addPath')) + '</button></div>' +
       '<ol class="steps">' + p.steps.map(function (s) {
@@ -556,6 +586,7 @@
       case 'by': html = viewBy(parts[1]); break;
       case 'books': html = viewBooks(); focus = parts[1]; break;
       case 'witnesses': html = viewWitnesses(); focus = parts[1]; break;
+      case 'sources': html = viewSources(); break;
       case 'paths': html = viewPaths(); break;
       case 'path': html = viewPath(parts[1]); break;
       case 'practice': html = viewPractice(parts[1]); break;
@@ -618,6 +649,7 @@
     if (el.classList.contains('opt')) { answerQuiz(el); return; }
     var act = el.dataset.act, qid = (location.hash.match(/^#\/q\/(.+)$/) || [])[1];
     if (act === 'print') { window.print(); return; }
+    if (act === 'poster') { document.body.dataset.print = 'poster'; window.print(); return; }
     if (act === 'addpath') { (QA.paths || []).filter(function (x) { return x.id === el.dataset.path; })[0].steps.forEach(function (s) { S.list.add(s[0]); }); saveList(); toast(t('pathAdded')); return; }
     if (act === 'pocket' && qid) { printArea([qid], 'pocket'); return; }
     if (act === 'link' && qid) {

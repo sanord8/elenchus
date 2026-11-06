@@ -96,6 +96,9 @@ em { font-style: italic; }
 .page { max-width: 1120px; }
 .crumb { font-family: var(--display); font-size: .9rem; color: var(--muted); margin-bottom: 10px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
 .crumb a { color: var(--muted); }
+.pathstrip { font-family: var(--display); font-size: .95rem; color: var(--muted); margin: 2px 0 12px; }
+.pathstrip a { color: var(--link); text-decoration: none; }
+.pathstrip a:hover { text-decoration: underline; }
 .heat { display: inline-flex; gap: 3px; align-items: center; }
 .heat i { width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid var(--ink-2); }
 .heat i.on { background: var(--ink-2); }
@@ -347,4 +350,16 @@ em { font-style: italic; }
   .pq .pf { margin-top: 12px; padding-top: 4px; border-top: 1px solid #ccc; font: 8pt var(--display); color: #666; }
   body[data-print="pocket"] .pq { break-after: auto; break-inside: avoid; border: 1px dashed #999; padding: 7mm; margin-bottom: 6mm; max-height: 128mm; overflow: hidden; }
   body[data-print="pocket"] .pq h1 { font-size: 15pt; }
+  /* Leader kit: a path prints as a clean study guide */
+  .path .crumb, .path .actions, .path .lede { display: none !important; }
+  .path .steps li { break-inside: avoid; }
+  .path .steps dd { margin: 2px 0 8px; }
+  /* Argument maps as A4 landscape posters */
+  @page poster { size: A4 landscape; margin: 12mm; }
+  body[data-print="poster"] { page: poster; }
+  body[data-print="poster"] .top, body[data-print="poster"] .side { display: none !important; }
+  body[data-print="poster"] .main { padding: 0; max-width: none; }
+  body[data-print="poster"] .arg-sum { display: none; }
+  body[data-print="poster"] .sh, body[data-print="poster"] .xlinks { display: none; }
+  body[data-print="poster"] .graph { width: 100% !important; height: auto !important; }
 }

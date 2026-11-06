@@ -88,7 +88,7 @@ export function PathScreen({ id }: { id: string }) {
       <Txt v="small" style={{ marginTop: space.s }}>{p[lang].sum}</Txt>
       <Section>
         {p.steps.map(([qid, en, es], i) => (
-          <Card key={qid} href={`/q/${qid}`}>
+          <Card key={qid} href={{ pathname: '/q/[id]', params: { id: qid, path: p.id } }}>
             <Txt v="label">{t.step} {i + 1}</Txt>
             <Md v="h3">{qById[qid][lang].q}</Md>
             {(lang === 'es' ? es : en) && <Txt v="small">{t.talk}: {lang === 'es' ? es : en}</Txt>}

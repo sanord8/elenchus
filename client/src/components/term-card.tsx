@@ -13,7 +13,7 @@ export function TermCard({ g, links = true }: { g: Term; links?: boolean }) {
   return (
     <Card>
       <Row style={{ flexWrap: 'nowrap', alignItems: 'baseline' }}>
-        <Text style={{ fontSize: 24, color: c.ink, writingDirection: rtl ? 'rtl' : 'ltr' }}>{g.term}</Text>
+        <Text style={{ fontSize: 24, color: c.ink, writingDirection: rtl ? 'rtl' : 'ltr', fontFamily: g.lang === 'grc' ? font.greek : undefined }}>{g.term}</Text>
         <Txt v="italic" style={{ flex: 1 }}>{g.tr !== g.term ? g.tr : ''}</Txt>
         <Tag label={t.langs[g.lang]} />
       </Row>
