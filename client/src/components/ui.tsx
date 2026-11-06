@@ -78,6 +78,11 @@ export function Chip({ label, on, onPress, href }: { label: string; on?: boolean
   return href ? <Link href={href} asChild>{body}</Link> : body;
 }
 
+export function Tag({ label }: { label: string }) {
+  const c = useColors();
+  return <Text style={{ fontFamily: font.display, fontSize: 13, color: c.ink2, backgroundColor: c.paper3, paddingHorizontal: 7, paddingVertical: 2, borderRadius: radius.s, overflow: 'hidden' }}>{label}</Text>;
+}
+
 export function Heat({ h }: { h: 1 | 2 | 3 }) {
   const c = useColors(), { t } = usePrefs();
   return (

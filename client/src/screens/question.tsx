@@ -1,11 +1,15 @@
-import * as Clipboard from 'expo-clipboard';
 import { Link, Stack } from 'expo-router';
 import { useState } from 'react';
-import { Platform, Pressable, Share, Text, View } from 'react-native';
+import { Platform, Pressable, Text, View } from 'react-native';
 
+import { Flash, useFlash } from '@/components/flash';
+import { useSaved } from '@/state/saved';
+import { printableQ, printDoc } from '@/utils/printable';
+import { printHtml } from '@/utils/print';
+import { linkTo, shareText } from '@/utils/share';
 import { ExternalLink } from '@/components/external-link';
 import { FlowSteps } from '@/components/flow-steps';
-import { Bullets, Card, Chip, Heat, Md, Row, Screen, Section, Txt } from '@/components/ui';
+import { Bullets, Card, Chip, Heat, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import {
   answersOf, argsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
 } from '@/content';
@@ -16,17 +20,21 @@ export function QuestionScreen({ id }: { id: string }) {
   const { t, lang } = usePrefs(), c = useColors();
   const q = qById[id];
   const [sel, setSel] = useState(0);
+  const [flash, show] = useFlash();
+  const { has, toggle } = useSaved();
   if (!q) return <Screen><Txt v="h2">{t.notFound}</Txt><Link href="/"><Txt v="link">{t.backHome}</Txt></Link></Screen>;
   const d = q[lang], all = answersOf(q, lang), a = all[Math.min(sel, all.length - 1)];
   const cite = (x: Answer) => x.book ? `${bookById[x.book]?.[lang]}${locFmt(x.loc, lang) ? ', ' + locFmt(x.loc, lang) : ''}` : '';
   const asText = (x: Answer) => `${plain(d.q)}\n\n${x.exact ? quote(plain(x.text), lang) : plain(x.text)}\n\n— ${personName(x.by, lang)}${cite(x) ? ', ' + cite(x) : ''}`;
-  const share = async (x: Answer) => {
-    if (Platform.OS === 'web') { await Clipboard.setStringAsync(asText(x)); return; }
-    Share.share({ message: asText(x) });
-  };
+  const url = linkTo(`/q/${q.id}`);
+  const share = async (x: Answer) => { if (await shareText(asText(x), url)) show(t.copiedLink); };
+  const shareQ = async () => { if (await shareText(`${plain(d.q)}\n\n${t.firstQ}: ${plain(d.clarify[0])}`, url)) show(t.copiedLink); };
+  const print = (pocket: boolean) => printHtml(printDoc(printableQ(q, lang, t, pocket, url), lang));
+  const saved = has('q', q.id);
   const related = { w: witnessesOf[q.id] ?? [], th: thinkersOf[q.id] ?? [], ar: argsOf[q.id] ?? [] };
 
   return (
+    <View style={{ flex: 1 }}>
     <Screen>
       <Stack.Screen options={{ title: groupById[q.g][lang] }} />
       <Row>
@@ -35,8 +43,14 @@ export function QuestionScreen({ id }: { id: string }) {
         <Txt v="muted" style={{ fontSize: 13 }}>{t.heat[q.heat]}</Txt>
       </Row>
       <Md v="h1" style={{ marginTop: space.s }}>{d.q}</Md>
+      <Row style={{ marginTop: space.s }}>
+        {q.moves.map(m => <Tag key={m} label={moveById[m][lang][0]} />)}
+      </Row>
       <Row style={{ marginTop: space.m }}>
-        {q.moves.map(m => <Chip key={m} label={moveById[m][lang][0]} />)}
+        <Chip label={saved ? `★ ${t.savedOn}` : `☆ ${t.save}`} on={saved} onPress={() => show(toggle('q', q.id) ? t.savedToast : t.unsavedToast)} />
+        <Chip label={t.shareQ} onPress={shareQ} />
+        <Chip label={t.print} onPress={() => print(false)} />
+        <Chip label={t.pocket} onPress={() => print(true)} />
       </Row>
       <Txt v="muted" style={{ marginTop: space.s, fontSize: 14 }}>{t.answeredBy}: {authorsOf(q).map(x => personName(x, lang)).join(' · ')}</Txt>
 
@@ -126,5 +140,7 @@ export function QuestionScreen({ id }: { id: string }) {
         </Section>
       )}
     </Screen>
+    <Flash msg={flash} />
+    </View>
   );
 }

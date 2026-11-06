@@ -1,14 +1,15 @@
 // Validates data/*.js and generates indexed Markdown: QUESTIONS.en.md, PREGUNTAS.es.md
 // Usage: node tools/build.mjs        (exit code 1 on validation errors)
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import vm from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const html = readFileSync(join(root, 'index.html'), 'utf8');
-const files = [...html.matchAll(/<script src="(data\/[^"]+)"/g)].map(m => m[1]);
+const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2',
+  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'traditions', 'councils'].map(f => `data/${f}.js`);
+for (const f of readdirSync(join(root, 'data'))) if (f.endsWith('.js') && !files.includes(`data/${f}`)) { console.error(`data/${f} is not listed in tools/build.mjs`); process.exit(1); }
 const ctx = vm.createContext({});
 for (const f of files) vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });
 const QA = vm.runInContext('QA', ctx);

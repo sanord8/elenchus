@@ -11,6 +11,7 @@ export const U = {
     themeAuto: 'Automático', themeLight: 'Claro', themeDark: 'Oscuro', results: (n: number) => (n === 1 ? '1 pregunta' : `${n} preguntas`),
     clear: 'Borrar', explore: 'Explorar', about: 'Acerca de', contentVersion: 'Versión del contenido', all: 'Todas',
     seeAll: 'Ver todas', openRef: 'Abrir en una web externa',
+    save: 'Guardar', savedOn: 'Guardada', savedTitle: 'Guardadas', savedEmpty: 'Aún no has guardado nada. Pulsa «Guardar» en una pregunta o un recurso.', printSaved: 'Imprimir guardadas', pocketSaved: 'Tarjetas de bolsillo', shareQ: 'Compartir pregunta', copiedLink: 'Copiado al portapapeles', savedToast: 'Guardada', unsavedToast: 'Quitada de guardadas',
   },
   en: {
     tabs: { home: 'Home', questions: 'Questions', beliefs: 'Beliefs', library: 'Library', more: 'More' },
@@ -24,5 +25,6 @@ export const U = {
     themeAuto: 'Automatic', themeLight: 'Light', themeDark: 'Dark', results: (n: number) => (n === 1 ? '1 question' : `${n} questions`),
     clear: 'Clear', explore: 'Explore', about: 'About', contentVersion: 'Content version', all: 'All',
     seeAll: 'See all', openRef: 'Open on an external site',
+    save: 'Save', savedOn: 'Saved', savedTitle: 'Saved', savedEmpty: 'Nothing saved yet. Tap "Save" on a question or a resource.', printSaved: 'Print saved', pocketSaved: 'Pocket cards', shareQ: 'Share question', copiedLink: 'Copied to clipboard', savedToast: 'Saved', unsavedToast: 'Removed from saved',
   },
 };

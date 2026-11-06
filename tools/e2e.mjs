@@ -1,5 +1,5 @@
 // End-to-end checks over the Chrome DevTools Protocol (no dependencies; Node >= 22 for global WebSocket).
-// 1. Start Chrome:  chrome --headless=new --remote-debugging-port=9333 --remote-allow-origins=* <path>/index.html
+// 1. Start Chrome:  chrome --headless=new --remote-debugging-port=9333 --remote-allow-origins=* <path>/legacy/index.html
 // 2. Run:           node tools/e2e.mjs [port]
 const port = process.argv[2] || 9333;
 const targets = await (await fetch(`http://127.0.0.1:${port}/json`)).json();

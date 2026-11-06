@@ -3,7 +3,7 @@ import { Pressable, View } from 'react-native';
 
 import { QuestionRow } from '@/components/question-row';
 import { Mark } from '@/components/mark';
-import { Card, Chip, Md, Row, Screen, Section, Txt } from '@/components/ui';
+import { Card, Chip, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import { cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, radius, space, useColors } from '@/theme';
@@ -83,7 +83,7 @@ export function TraditionScreen({ id }: { id: string }) {
           if (!cell) return null;
           return (
             <View key={a.id} style={{ borderTopWidth: 1, borderTopColor: c.rule, paddingTop: space.s, gap: 2 }}>
-              <Row><Txt v="label">{a[lang]}</Txt><Txt style={{ fontFamily: font.display, fontSize: 14, color: c.ink, backgroundColor: c.paper3, paddingHorizontal: 6, borderRadius: radius.s }}>{lang === 'es' ? cell[1] : cell[0]}</Txt></Row>
+              <Row><Txt v="label">{a[lang]}</Txt><Tag label={lang === 'es' ? cell[1] : cell[0]} /></Row>
               <Md>{lang === 'es' ? cell[3] : cell[2]}</Md>
               {!!cell[4] && <Txt v="muted" style={{ fontSize: 13 }}>{t.source}: {cell[4]}</Txt>}
               {from && <Txt v="muted" style={{ fontSize: 13 }}>{t.sharedWith(from[lang].name)}</Txt>}

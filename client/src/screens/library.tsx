@@ -17,7 +17,8 @@ export function Library() {
   }, [text, lang]);
   return (
     <Screen title={t.tabs.library}>
-      <Txt v="small">{t.booksLede}</Txt>
+      <Card href="/saved" accent><Txt v="h3" style={{ color: '#ffd84d' }}>★ {t.savedTitle}</Txt></Card>
+      <Txt v="small" style={{ marginTop: space.l }}>{t.booksLede}</Txt>
       <Section title={t.witnessesTitle}>
         <Card href="/witnesses"><Txt v="h3">{t.witnessesTitle} · {qa.witnesses.length}</Txt><Txt v="small">{t.doors.witnesses}</Txt></Card>
       </Section>
