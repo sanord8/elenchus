@@ -25,7 +25,12 @@ const PHRASES: [string, string][] = [
   ['13 Principles', '13 principios'], ['Kings', 'Reyes'], ['Repentance', 'Arrepentimiento'], ['Vatican I', 'Vaticano I'], ['Bhagavad Gita', 'Bhagavad Gita'],
   ['History', 'Historia'], ['On the Incarnation', 'Sobre la encarnación'], ['session', 'sesión'], ['sessions', 'sesiones'], ['ch.', 'cap.'], ['vol.', 'vol.'],
   ['15 July 2013', '15 de julio de 2013'], ['Trent', 'Trento'], ['Maimonides', 'Maimónides'], ['Athanasius', 'Atanasio'], ['Definition', 'Definición'],
-  ['Nephi', 'Nefi'],
+  ['Nephi', 'Nefi'], ['Book of Concord', 'Libro de Concordia'], ['Small Catechism', 'Catecismo Menor'], ['Thirty-Nine Articles', 'Treinta y nueve artículos'],
+  ['Book of Common Prayer', 'Libro de Oración Común'], ['Second London Confession', 'Segunda Confesión de Londres'], ['Assemblies of God', 'Asambleas de Dios'],
+  ['Statement of Fundamental Truths', 'Declaración de verdades fundamentales'], ['Cyril of Alexandria', 'Cirilo de Alejandría'], ['Agreed Statement', 'Declaración conjunta'],
+  ['c. 5th century BC', 's. V a. C.'], ['18th century (modern form)', 's. XVIII (forma moderna)'], ['BC', 'a. C.'], ['separation', 'separación'],
+  ['succession dispute', 'disputa sucesoria'], ['Zurich, Geneva', 'Zúrich, Ginebra'],
+  ['Twelver Shia creed', 'Credo chií duodecimano'], ['Guru Granth Sahib', 'Gurú Granth Sahib'],
 ];
 const PLACES: Record<string, string> = {
   Rome: 'Roma', Constantinople: 'Constantinopla', Ephesus: 'Éfeso', Chalcedon: 'Calcedonia', Trent: 'Trento', London: 'Londres', Jerusalem: 'Jerusalén',

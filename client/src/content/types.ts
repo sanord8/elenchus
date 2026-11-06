@@ -59,7 +59,7 @@ export type QA = {
 export type Axis = Bi<string> & { id: string };
 export type Cell = [string, string, string, string, string];
 export type Tradition = {
-  id: string; parent?: string; kind: 'family' | 'church' | 'religion' | 'worldview'; sym: string; origin: string; g?: string;
+  id: string; parent?: string; kind: 'family' | 'church' | 'branch' | 'religion' | 'worldview'; sym: string; origin: string; g?: string;
   symNote?: Bi<string>;
   en: { name: string; sum: string }; es: { name: string; sum: string };
   teach: Partial<Record<string, Cell>>;

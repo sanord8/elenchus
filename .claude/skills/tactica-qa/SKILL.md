@@ -154,3 +154,5 @@ Rules:
 - Locators: if unsure of a chapter or volume, cite the work without it. Same quotation rules as voices.
 - Symbols: generic marks drawn in `client/src/components/mark.tsx`; never trademarked logos. Add `symNote` when a community rejects the symbol.
 - Run `node tools/build.mjs` (validates parents, axes, cell shape, en/es parity, question links).
+
+- Kinds: family, church, branch (Islamic or other non-church branches), religion, worldview. `origin` is English; add any new words to `client/src/content/es-names.ts`.

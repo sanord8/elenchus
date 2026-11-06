@@ -19,7 +19,7 @@ function TradRow({ t, depth = 0 }: { t: Tradition; depth?: number }) {
           <Mark id={t.sym} size={36} />
           <View style={{ flex: 1 }}>
             <Txt v="h3">{t[lang].name}</Txt>
-            <Txt v="muted" style={{ fontSize: 13 }}>{s.kinds[t.kind]} · {t.origin}</Txt>
+            <Txt v="muted" style={{ fontSize: 13 }}>{s.kinds[t.kind]} · {tr(t.origin, lang)}</Txt>
           </View>
         </Row>
       </Card>
@@ -72,7 +72,7 @@ export function TraditionScreen({ id }: { id: string }) {
         <Mark id={x.sym} size={56} />
         <View style={{ flex: 1 }}>
           <Txt v="h1">{x[lang].name}</Txt>
-          <Txt v="muted" style={{ fontSize: 14 }}>{t.kinds[x.kind]} · {t.origin}: {x.origin}{x.parent ? ` · ${tradById[x.parent][lang].name}` : ''}</Txt>
+          <Txt v="muted" style={{ fontSize: 14 }}>{t.kinds[x.kind]} · {t.origin}: {tr(x.origin, lang)}{x.parent ? ` · ${tradById[x.parent][lang].name}` : ''}</Txt>
         </View>
       </Row>
       {x.symNote && <Txt v="muted" style={{ fontSize: 13, marginTop: space.s }}>{x.symNote[lang]}</Txt>}

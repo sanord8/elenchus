@@ -45,7 +45,9 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`.
 
 ## Follow-ups noted
 - [x] Spanish display forms for Bible books, sources and places (`client/src/content/es-names.ts`)
-- More denominations under Protestant (Lutheran, Reformed, Anglican, Baptist, Pentecostal) and Oriental Orthodox, Sikhism, Bahá'í, Jewish movements, Sunni/Shia split as children.
+- [x] Lutheran, Reformed, Anglican, Baptist, Pentecostal, Oriental Orthodox, Sunni, Shia, Sikhism, Bahá'í (children state only what differs)
+- Jewish movements (Orthodox, Conservative, Reform), Adventists, Mormon-adjacent groups: next wave.
+- Web: a bare URL such as `/beliefs` resolves to the first shared group, so the Home tab shows active. Derive the active tab from the pathname, or redirect bare paths to their group.
 - Bundle id `es.lapreguntacorrecta.app` is a placeholder until a domain is chosen.
 - Template images in `client/assets/images` still to replace with a real icon and splash.
 

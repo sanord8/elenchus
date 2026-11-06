@@ -58,6 +58,16 @@ TR({ id: 'orthodox', parent: 'christianity', kind: 'church', sym: 'cross-orthodo
     { en: 'Salvation rests on Christ\'s finished work received by faith, not on a process of synergy.', es: 'La salvación descansa en la obra acabada de Cristo recibida por fe, no en un proceso de sinergia.', qs: ['grace-unfair', 'assurance'] }
   ] });
 
+TR({ id: 'oriental-orthodox', parent: 'christianity', kind: 'church', sym: 'cross-coptic', origin: '451 (separation)',
+  en: { name: 'Oriental Orthodox Churches', sum: 'Coptic, Armenian, Ethiopian, Eritrean, Syriac and Malankara churches, which did not accept the Council of Chalcedon.' },
+  es: { name: 'Iglesias ortodoxas orientales', sum: 'Iglesias copta, armenia, etíope, eritrea, siríaca y malankar, que no aceptaron el Concilio de Calcedonia.' },
+  teach: {
+    jesus: ['One incarnate nature', 'Una naturaleza encarnada', 'Christ is fully God and fully man in "one incarnate nature of God the Word", without mixture or confusion.', 'Cristo es plenamente Dios y plenamente hombre en «una sola naturaleza encarnada de Dios Verbo», sin mezcla ni confusión.', 'Cyril of Alexandria; Agreed Statement, Anba Bishoy (1989)'],
+    authority: ['Three councils', 'Tres concilios', 'Receive the first three ecumenical councils (Nicaea, Constantinople, Ephesus) and their own patriarchs.', 'Reciben los tres primeros concilios ecuménicos (Nicea, Constantinopla, Éfeso) y a sus propios patriarcas.', ''],
+    practice: ['Ancient liturgies', 'Liturgias antiguas', 'Ancient liturgies (Coptic, Armenian, Ge\'ez, Syriac), long fasts, seven mysteries.', 'Liturgias antiguas (copta, armenia, ge\'ez, siríaca), ayunos largos, siete misterios.', '']
+  },
+  push: [] });
+
 TR({ id: 'protestant', parent: 'christianity', kind: 'family', sym: 'open-book', origin: '1517',
   en: { name: 'Protestant and evangelical churches', sum: 'Churches shaped by the Reformation: Lutheran, Reformed, Anglican, Baptist, Methodist, Pentecostal and independent evangelical. This site writes from here.' },
   es: { name: 'Iglesias protestantes y evangélicas', sum: 'Iglesias nacidas de la Reforma: luteranas, reformadas, anglicanas, bautistas, metodistas, pentecostales y evangélicas independientes. Esta web se escribe desde aquí.' },
@@ -194,4 +204,102 @@ TR({ id: 'secular', kind: 'worldview', sym: 'atom', origin: '18th century (moder
     { en: 'Where do objective good, reason and human rights come from in a purely natural world?', es: '¿De dónde vienen el bien objetivo, la razón y los derechos humanos en un mundo puramente natural?', qs: ['good-without-god', 'morality-evolution', 'just-animals'] },
     { en: 'Lack of belief is still a claim about the world once it is defended.', es: 'La falta de creencia sigue siendo una afirmación sobre el mundo cuando se defiende.', qs: ['atheism-lack-belief', 'science-only'] },
     { en: 'Meaning you invent is not meaning you discover.', es: 'El sentido que inventas no es un sentido que descubras.', qs: ['meaning-you-give'] }
+  ] });
+
+/* ---------- Wave 2: denominations and more religions. Children state only what differs from their parent. ---------- */
+TR({ id: 'lutheran', parent: 'protestant', kind: 'church', sym: 'rose', origin: '1517',
+  en: { name: 'Lutheran churches', sum: 'Churches that follow Martin Luther\'s Reformation and the Book of Concord. Strong in Germany and Scandinavia.' },
+  es: { name: 'Iglesias luteranas', sum: 'Iglesias que siguen la Reforma de Martín Lutero y el Libro de Concordia. Fuertes en Alemania y Escandinavia.' },
+  teach: {
+    authority: ['Scripture + Book of Concord', 'Escritura + Libro de Concordia', 'Scripture is the only rule; the Lutheran confessions (Book of Concord, 1580) are accepted as its faithful exposition.', 'La Escritura es la única regla; las confesiones luteranas (Libro de Concordia, 1580) se aceptan como su fiel exposición.', 'Book of Concord (1580)'],
+    practice: ['Real presence', 'Presencia real', 'Christ\'s body and blood are truly present "in, with and under" the bread and wine; infant baptism is a means of grace.', 'El cuerpo y la sangre de Cristo están verdaderamente presentes «en, con y bajo» el pan y el vino; el bautismo de niños es medio de gracia.', 'Augsburg Confession IX-X; Small Catechism']
+  },
+  push: [] });
+
+TR({ id: 'reformed', parent: 'protestant', kind: 'church', sym: 'bush', origin: '1520s (Zurich, Geneva)',
+  en: { name: 'Reformed and Presbyterian churches', sum: 'Churches shaped by Zwingli, Calvin and Knox; governed by elders. Includes Presbyterians and many Reformed Baptists in doctrine.' },
+  es: { name: 'Iglesias reformadas y presbiterianas', sum: 'Iglesias marcadas por Zuinglio, Calvino y Knox; gobernadas por ancianos. Incluye a los presbiterianos y, en doctrina, a muchos bautistas reformados.' },
+  teach: {
+    salvation: ['Sovereign grace', 'Gracia soberana', 'By grace through faith alone; God freely chose his people in Christ before creation, and those he saves he keeps.', 'Por gracia, solo por medio de la fe; Dios eligió libremente a su pueblo en Cristo antes de la creación, y a quienes salva los guarda.', 'Canons of Dort; Westminster Confession III, XVII'],
+    authority: ['Elders and presbyteries', 'Ancianos y presbiterios', 'Scripture alone, taught through elders, presbyteries and confessions (Westminster, Heidelberg, Belgic).', 'Solo la Escritura, enseñada por ancianos, presbiterios y confesiones (Westminster, Heidelberg, Belga).', 'Westminster Confession XXXI'],
+    practice: ['Spiritual presence', 'Presencia espiritual', 'Christ is spiritually present in the Supper to faith; infants of believers are baptised as a covenant sign.', 'Cristo está espiritualmente presente en la Cena para la fe; los hijos de creyentes se bautizan como señal del pacto.', 'Westminster Confession XXVIII-XXIX']
+  },
+  push: [] });
+
+TR({ id: 'anglican', parent: 'protestant', kind: 'church', sym: 'mitre', origin: '1534',
+  en: { name: 'Anglican churches', sum: 'The Church of England and the churches in communion with it. In Spain, the Iglesia Española Reformada Episcopal.' },
+  es: { name: 'Iglesias anglicanas', sum: 'La Iglesia de Inglaterra y las iglesias en comunión con ella. En España, la Iglesia Española Reformada Episcopal.' },
+  teach: {
+    authority: ['Scripture, creeds, bishops', 'Escritura, credos, obispos', 'Scripture contains all things necessary to salvation; the creeds are received, and the church is led by bishops.', 'La Escritura contiene todo lo necesario para la salvación; se reciben los credos y la iglesia la dirigen obispos.', 'Thirty-Nine Articles VI, VIII (1571)'],
+    practice: ['Common prayer', 'Oración común', 'Liturgical worship from the Book of Common Prayer; two sacraments, baptism and the Lord\'s Supper.', 'Culto litúrgico según el Libro de Oración Común; dos sacramentos, el bautismo y la Cena del Señor.', 'Thirty-Nine Articles XXV; Book of Common Prayer (1662)']
+  },
+  push: [] });
+
+TR({ id: 'baptist', parent: 'protestant', kind: 'church', sym: 'water', origin: '1609',
+  en: { name: 'Baptist churches', sum: 'Churches that baptise believers only and govern themselves congregationally.' },
+  es: { name: 'Iglesias bautistas', sum: 'Iglesias que solo bautizan a creyentes y se gobiernan de forma congregacional.' },
+  teach: {
+    authority: ['Local church', 'Iglesia local', 'Scripture alone; each congregation governs itself under Christ. Strong defenders of religious liberty.', 'Solo la Escritura; cada congregación se gobierna bajo Cristo. Firmes defensores de la libertad religiosa.', 'Second London Confession (1689) XXVI'],
+    practice: ['Believer\'s baptism', 'Bautismo de creyentes', 'Baptism by immersion of those who profess faith; the Lord\'s Supper as a memorial ordinance.', 'Bautismo por inmersión de quienes profesan fe; la Cena del Señor como ordenanza conmemorativa.', 'Second London Confession (1689) XXIX-XXX']
+  },
+  push: [] });
+
+TR({ id: 'pentecostal', parent: 'protestant', kind: 'church', sym: 'dove', origin: '1906 (Azusa Street)',
+  en: { name: 'Pentecostal churches', sum: 'The fastest-growing Christian family worldwide. In Spain, the Iglesia Evangélica Filadelfia, strong among the Roma, is Pentecostal.' },
+  es: { name: 'Iglesias pentecostales', sum: 'La familia cristiana que más crece en el mundo. En España, la Iglesia Evangélica Filadelfia, muy presente entre el pueblo gitano, es pentecostal.' },
+  teach: {
+    salvation: ['Grace through faith', 'Gracia por medio de la fe', 'Saved by grace through faith; believers should also seek the baptism in the Holy Spirit, a distinct empowering experience.', 'Salvos por gracia mediante la fe; el creyente debe buscar además el bautismo en el Espíritu Santo, una experiencia distinta de poder.', 'Assemblies of God, Statement of Fundamental Truths 5, 7'],
+    practice: ['Gifts of the Spirit', 'Dones del Espíritu', 'Lively worship, prayer for healing; speaking in tongues as the initial sign of Spirit baptism (classic Pentecostals).', 'Culto vivo, oración por sanidad; hablar en lenguas como señal inicial del bautismo en el Espíritu (pentecostales clásicos).', 'Acts 2:4; Statement of Fundamental Truths 8']
+  },
+  push: [] });
+
+TR({ id: 'sunni', parent: 'islam', kind: 'branch', sym: 'crescent', origin: '632',
+  en: { name: 'Sunni Islam', sum: 'The majority of Muslims: "people of the Sunnah and the community", who accept the first four caliphs.' },
+  es: { name: 'Islam suní', sum: 'La mayoría de los musulmanes: «gente de la Sunna y de la comunidad», que aceptan a los cuatro primeros califas.' },
+  teach: {
+    authority: ['Sunnah and consensus', 'Sunna y consenso', 'Qur\'an, the Prophet\'s Sunnah, the consensus of scholars and analogy, worked out in four schools of law (Hanafi, Maliki, Shafi\'i, Hanbali).', 'Corán, Sunna del Profeta, consenso de los ulemas y analogía, desarrollados en cuatro escuelas jurídicas (hanafí, malikí, shafií, hanbalí).', "al-Shafi'i, al-Risala"]
+  },
+  push: [] });
+
+TR({ id: 'shia', parent: 'islam', kind: 'branch', sym: 'crescent', origin: '632 (succession dispute)',
+  en: { name: 'Shia Islam', sum: 'About a tenth of Muslims, mainly in Iran, Iraq and Lebanon: the "party of Ali". Most are Twelvers.' },
+  es: { name: 'Islam chií', sum: 'Alrededor de una décima parte de los musulmanes, sobre todo en Irán, Irak y Líbano: el «partido de Alí». La mayoría son duodecimanos.' },
+  teach: {
+    authority: ['The Imams', 'Los imanes', 'Authority passed to Ali and his descendants, the Imams; the twelfth is hidden and will return as the Mahdi. Senior scholars guide in his absence.', 'La autoridad pasó a Alí y a sus descendientes, los imanes; el duodécimo está oculto y volverá como el Mahdi. En su ausencia guían los grandes ulemas.', 'Twelver Shia creed'],
+    practice: ['Ashura', 'Ashura', 'The five pillars, plus mourning the martyrdom of Husayn at Karbala (680) on Ashura.', 'Los cinco pilares y, además, el duelo por el martirio de Husayn en Kerbala (680) el día de Ashura.', '']
+  },
+  push: [] });
+
+TR({ id: 'sikhism', kind: 'religion', sym: 'khanda', origin: '1469 (Guru Nanak)',
+  en: { name: 'Sikhism', sum: 'Founded by Guru Nanak in the Punjab and shaped by nine Gurus after him. About 25 million followers.' },
+  es: { name: 'Sijismo', sum: 'Fundado por el gurú Nanak en el Punyab y formado por nueve gurús después de él. Unos 25 millones de fieles.' },
+  teach: {
+    god: ['One God', 'Un solo Dios', 'Ik Onkar: there is one God, the true Name, creator, without fear or hatred, timeless, beyond birth.', 'Ik Onkar: hay un solo Dios, el verdadero Nombre, creador, sin miedo ni odio, eterno, más allá del nacimiento.', 'Guru Granth Sahib, Mul Mantar'],
+    jesus: ['A holy man', 'Un hombre santo', 'No official view; Jesus is respected as a holy man.', 'No hay una postura oficial; se respeta a Jesús como hombre santo.', ''],
+    scripture: ['Guru Granth Sahib', 'Gurú Granth Sahib', 'The Guru Granth Sahib is the eternal, living Guru.', 'El Gurú Granth Sahib es el gurú eterno y vivo.', 'Guru Granth Sahib'],
+    authority: ['Scripture and community', 'Escritura y comunidad', 'The Guru Granth Sahib and the Khalsa community (Panth).', 'El Gurú Granth Sahib y la comunidad Khalsa (Panth).', ''],
+    salvation: ['Union with God', 'Unión con Dios', 'Liberation from rebirth by God\'s grace, remembering the Name and living truthfully.', 'Liberación del renacimiento por la gracia de Dios, recordando el Nombre y viviendo con verdad.', 'Guru Granth Sahib'],
+    afterlife: ['Rebirth until union', 'Renacer hasta la unión', 'The soul is reborn according to its deeds until it merges with God.', 'El alma renace según sus actos hasta fundirse con Dios.', ''],
+    practice: ['Gurdwara and langar', 'Gurdwara y langar', 'Worship at the gurdwara, the free communal kitchen (langar), service; initiated Sikhs keep the five Ks.', 'Culto en el gurdwara, la cocina comunitaria gratuita (langar), el servicio; los iniciados llevan las cinco K.', '']
+  },
+  push: [
+    { en: 'If God is one and personal, grace is a gift, not earned by cycles of lives.', es: 'Si Dios es uno y personal, la gracia es un regalo, no algo que se gana a lo largo de vidas.', qs: ['reincarnation', 'grace-unfair'] },
+    { en: 'Jesus claimed more than a holy man would.', es: 'Jesús afirmó más de lo que afirmaría un hombre santo.', qs: ['jesus-never-claimed-god', 'all-religions-same'] }
+  ] });
+
+TR({ id: 'bahai', kind: 'religion', sym: 'star-nine', origin: '1863 (Bahá\'u\'lláh)',
+  en: { name: "Bahá'í Faith", sum: "Founded by Bahá'u'lláh in nineteenth-century Persia. Teaches the unity of God, of religion and of humanity." },
+  es: { name: "Fe bahá'í", sum: "Fundada por Bahá'u'lláh en la Persia del siglo XIX. Enseña la unidad de Dios, de la religión y de la humanidad." },
+  teach: {
+    god: ['One unknowable God', 'Un Dios incognoscible', 'One God, unknowable in essence, made known through his Manifestations.', 'Un solo Dios, incognoscible en su esencia, que se da a conocer por medio de sus Manifestaciones.', "Bahá'u'lláh, Kitáb-i-Íqán"],
+    jesus: ['A Manifestation', 'Una Manifestación', 'Jesus is one Manifestation of God, with Moses, Muhammad, the Báb and Bahá\'u\'lláh, the latest.', 'Jesús es una Manifestación de Dios, junto a Moisés, Mahoma, el Báb y Bahá\'u\'lláh, la más reciente.', "Bahá'u'lláh, Kitáb-i-Íqán"],
+    scripture: ["Bahá'í writings", "Escritos bahá'ís", "The writings of the Báb, Bahá'u'lláh and 'Abdu'l-Bahá, including the Kitáb-i-Aqdas.", "Los escritos del Báb, Bahá'u'lláh y 'Abdu'l-Bahá, entre ellos el Kitáb-i-Aqdas.", "Kitáb-i-Aqdas"],
+    authority: ['Universal House of Justice', 'Casa Universal de Justicia', "An elected Universal House of Justice in Haifa; no clergy.", 'Una Casa Universal de Justicia elegida, con sede en Haifa; sin clero.', 'Kitáb-i-Aqdas'],
+    salvation: ['Spiritual growth', 'Crecimiento espiritual', 'Recognising the Manifestation for this age and following his laws; the soul grows toward God.', 'Reconocer a la Manifestación de esta época y seguir sus leyes; el alma crece hacia Dios.', 'Kitáb-i-Aqdas'],
+    afterlife: ['Progress in worlds of God', 'Progreso en los mundos de Dios', 'The soul continues to progress after death; heaven and hell are nearness to or distance from God.', 'El alma sigue progresando tras la muerte; cielo e infierno son cercanía o lejanía de Dios.', ''],
+    practice: ['Prayer, fast, unity', 'Oración, ayuno, unidad', 'Daily obligatory prayer, a nineteen-day fast, service, and the unity of humankind.', 'Oración obligatoria diaria, un ayuno de diecinueve días, servicio y la unidad de la humanidad.', 'Kitáb-i-Aqdas']
+  },
+  push: [
+    { en: 'Religions that contradict each other on who Jesus is cannot all be revelations of one God.', es: 'Religiones que se contradicen sobre quién es Jesús no pueden ser todas revelación del mismo Dios.', qs: ['all-religions-same', 'only-way-arrogant'] },
+    { en: 'The resurrection is presented as a historical fact, not a symbol.', es: 'La resurrección se presenta como hecho histórico, no como símbolo.', qs: ['resurrection-impossible'] }
   ] });

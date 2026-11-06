@@ -16,6 +16,14 @@ export function Mark({ id, size = 40 }: { id?: string; size?: number }) {
     crescent: <G><Circle cx={18} cy={20} r={12} fill={ink} /><Circle cx={23} cy={18} r={10.5} fill={c.prussian} /><Path d="M30 15l1.2 3.4 3.6.1-2.9 2.2 1 3.5-2.9-2.1-3 2.1 1.1-3.5-2.9-2.2 3.6-.1z" fill={ink} /></G>,
     om: <SvgText x={20} y={30} fontSize={28} fill={ink} textAnchor="middle">ॐ</SvgText>,
     wheel: <G stroke={ink} strokeWidth={2.2} fill="none"><Circle cx={20} cy={20} r={13} /><Circle cx={20} cy={20} r={3} />{[0, 45, 90, 135].map(a => <Path key={a} d="M20 7v26" transform={`rotate(${a} 20 20)`} />)}</G>,
+    'cross-coptic': <G fill={ink}><Path d="M18 11h4v18h-4zM11 18h18v4H11z" /><Path d="M14 8h12l-4 4h-4zM14 32h12l-4-4h-4zM8 14v12l4-4v-4zM32 14v12l-4-4v-4z" /></G>,
+    rose: <G stroke={ink} strokeWidth={2} fill="none"><Circle cx={20} cy={20} r={13} />{[0, 72, 144, 216, 288].map(a => <Circle key={a} cx={20} cy={12} r={5} transform={`rotate(${a} 20 20)`} />)}<Circle cx={20} cy={20} r={4} fill={hi} stroke="none" /></G>,
+    bush: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round" strokeLinejoin="round"><Path d="M20 34V22M20 22l-7-6M20 22l7-6M20 27l-9-2M20 27l9-2M12 34h16" /><Path d="M20 6c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z" fill={hi} stroke="none" /></G>,
+    mitre: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinejoin="round"><Path d="M11 32V16l9-10 9 10v16zM11 26h18M20 10v16M16 15h8" /></G>,
+    water: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round"><Path d="M20 6c5 7 8 11 8 15a8 8 0 0 1-16 0c0-4 3-8 8-15z" /><Path d="M7 32c3-2 5-2 8 0s5 2 8 0 5-2 8 0" /></G>,
+    dove: <G fill={ink}><Path d="M6 20c6-1 10 1 13 4 2-6 7-12 15-14-3 4-4 8-5 11 2 0 4 1 5 2-4 1-7 3-10 6l-4 4-1-4c-5-1-10-4-13-9z" /></G>,
+    khanda: <G stroke={ink} strokeWidth={2.2} fill="none" strokeLinecap="round"><Path d="M20 5v26M17 9l3-4 3 4" /><Circle cx={20} cy={20} r={6.5} /><Path d="M12 9c-6 6-6 16 0 22M28 9c6 6 6 16 0 22M13 33l4-3M27 33l-4-3" /></G>,
+    'star-nine': <Path d={Array.from({ length: 18 }, (_, i) => { const r = i % 2 ? 7 : 14, a = (i * Math.PI) / 9 - Math.PI / 2; return `${i ? 'L' : 'M'}${(20 + r * Math.cos(a)).toFixed(1)} ${(20 + r * Math.sin(a)).toFixed(1)}`; }).join('') + 'Z'} fill="none" stroke={ink} strokeWidth={2} strokeLinejoin="round" />,
     atom: <G stroke={ink} strokeWidth={1.8} fill="none"><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" /><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" transform="rotate(60 20 20)" /><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" transform="rotate(120 20 20)" /><Circle cx={20} cy={20} r={2.2} fill={hi} stroke="none" /></G>,
   };
   return (
