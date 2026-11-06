@@ -4,11 +4,11 @@ import { usePrefs } from '@/i18n';
 import { font, useColors } from '@/theme';
 
 export const unstable_settings = {
-  home: { initialRouteName: 'index' },
-  questions: { initialRouteName: 'questions' },
-  beliefs: { initialRouteName: 'beliefs' },
-  library: { initialRouteName: 'library' },
-  more: { initialRouteName: 'more' },
+  home: { anchor: 'index' },
+  questions: { anchor: 'questions' },
+  beliefs: { anchor: 'beliefs' },
+  library: { anchor: 'library' },
+  more: { anchor: 'more' },
 };
 
 export default function SharedStack({ segment }: { segment: string }) {

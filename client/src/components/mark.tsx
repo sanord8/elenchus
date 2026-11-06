@@ -2,6 +2,8 @@ import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 
 import { useColors } from '@/theme';
 
+const hidden = process.env.EXPO_OS === 'web' ? { 'aria-hidden': true } : { accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants' as const };
+
 /* Generic, hand-drawn marks. Never trademarked logos. */
 export function Mark({ id, size = 40 }: { id?: string; size?: number }) {
   const c = useColors(), ink = c.prussianInk, hi = c.hi;
@@ -30,7 +32,7 @@ export function Mark({ id, size = 40 }: { id?: string; size?: number }) {
     atom: <G stroke={ink} strokeWidth={1.8} fill="none"><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" /><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" transform="rotate(60 20 20)" /><Path d="M7 20c0-4 6-7 13-7s13 3 13 7-6 7-13 7-13-3-13-7z" transform="rotate(120 20 20)" /><Circle cx={20} cy={20} r={2.2} fill={hi} stroke="none" /></G>,
   };
   return (
-    <Svg width={size} height={size} viewBox="0 0 40 40" accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+    <Svg width={size} height={size} viewBox="0 0 40 40" {...hidden}>
       <Rect width={40} height={40} rx={8} fill={c.prussian} />
       {shapes[id ?? ''] ?? <Circle cx={20} cy={20} r={6} fill={hi} />}
     </Svg>

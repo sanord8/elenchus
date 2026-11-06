@@ -1,7 +1,9 @@
 import { ScrollViewStyleReset, useServerDocumentContext } from 'expo-router/html';
 import type { PropsWithChildren } from 'react';
 
-const sw = `if('serviceWorker' in navigator&&location.hostname!=='localhost')addEventListener('load',()=>navigator.serviceWorker.register('/sw.js'))`;
+const sw = process.env.NODE_ENV === 'production'
+  ? `if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('/sw.js'))`
+  : `navigator.serviceWorker&&navigator.serviceWorker.getRegistrations().then(r=>r.forEach(x=>x.unregister()))`;
 
 export default function Root({ children }: PropsWithChildren) {
   const { htmlAttributes, bodyAttributes, headNodes, bodyNodes } = useServerDocumentContext();
