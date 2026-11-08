@@ -3,33 +3,37 @@ import { Tabs, TabList, TabSlot, TabTrigger, type TabListProps, type TabTriggerS
 import { Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 
 import { usePrefs } from '@/i18n';
-import { font, space, useColors } from '@/theme';
+import { font, pageMax, space, useColors, WIDE } from '@/theme';
 
 const OWNER: Record<string, string> = {
   questions: 'questions', beliefs: 'beliefs', compare: 'beliefs', tradition: 'beliefs', council: 'beliefs',
-  library: 'library', resources: 'library', glossary: 'library', saved: 'library', witnesses: 'library', book: 'library', thinker: 'library', arg: 'library',
+  library: 'library', resources: 'library', glossary: 'library', saved: 'library', witnesses: 'library', hard: 'library', book: 'library', thinker: 'library', arg: 'library',
+  q: 'questions',
   more: 'more', practice: 'more', path: 'more', account: 'more', submit: 'more', moderation: 'more', privacy: 'more', contributions: 'more',
 };
 
 function TabButton({ children, isFocused: routed, tab, ...props }: TabTriggerSlotProps & { tab: string }) {
-  const c = useColors(), first = usePathname().split('/')[1] ?? '', owner = first ? OWNER[first] : 'home';
+  const c = useColors(), first = usePathname().split('/')[1] ?? '', owner = first ? OWNER[first] : 'home', narrow = useWindowDimensions().width < 480;
   const isFocused = owner ? owner === tab : routed;
   return (
-    <Pressable {...(props as any)} style={({ pressed, hovered }: any) => [s.tab, { borderBottomColor: isFocused ? c.hi : 'transparent', opacity: pressed ? 0.7 : 1, backgroundColor: hovered ? c.paper2 : 'transparent' }]}>
-      <Text style={{ fontFamily: font.display, fontSize: 15, color: isFocused ? c.ink : c.ink2 }}>{children}</Text>
+    <Pressable {...(props as any)} style={({ pressed, hovered }: any) => [s.tab, narrow && { paddingHorizontal: 5 }, { borderBottomColor: isFocused ? c.hi : 'transparent', opacity: pressed ? 0.7 : 1, backgroundColor: hovered ? c.paper2 : 'transparent' }]}>
+      <Text style={{ fontFamily: font.display, fontSize: narrow ? 13 : 15, color: isFocused ? c.ink : c.ink2 }}>{children}</Text>
     </Pressable>
   );
 }
 
 function Bar({ children, ...props }: TabListProps) {
-  const { t, lang, setLang } = usePrefs(), c = useColors(), wide = useWindowDimensions().width >= 720;
+  const { t, lang, setLang } = usePrefs(), c = useColors(), w = useWindowDimensions().width, wide = w >= 720;
+  const pad = w >= WIDE ? Math.max(space.xl, Math.round(w * 0.05)) : wide ? space.l : space.s;
   return (
-    <View {...props} style={[s.bar, { backgroundColor: c.paper, borderBottomColor: c.rule }]}>
+    <View style={{ width: '100%', backgroundColor: c.paper, borderBottomColor: c.rule, borderBottomWidth: StyleSheet.hairlineWidth }}>
+    <View {...props} style={[s.bar, { paddingHorizontal: pad, maxWidth: pageMax, alignSelf: 'center', gap: wide ? space.l : space.xs }]}>
           {wide && <Text style={[s.brand, { color: c.ink }]}>{t.title}</Text>}
-          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={s.tabs} contentContainerStyle={{ gap: space.xs }}>{children}</ScrollView>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} style={s.tabs} contentContainerStyle={{ gap: wide ? space.xs : 0 }}>{children}</ScrollView>
           <Pressable accessibilityRole="button" accessibilityLabel={t.language} onPress={() => setLang(lang === 'es' ? 'en' : 'es')} style={[s.lang, { borderColor: c.rule }]}>
             <Text style={{ fontFamily: font.display, color: c.ink }}>{lang === 'es' ? 'EN' : 'ES'}</Text>
           </Pressable>
+    </View>
     </View>
   );
 }
@@ -53,7 +57,7 @@ export default function AppTabs() {
 }
 
 const s = StyleSheet.create({
-  bar: { width: '100%', flexDirection: 'row', alignItems: 'center', gap: space.l, paddingHorizontal: space.l, height: 56, borderBottomWidth: StyleSheet.hairlineWidth },
+  bar: { width: '100%', flexDirection: 'row', alignItems: 'center', height: 56 },
   brand: { fontFamily: font.displayBold, fontSize: 18 },
   tabs: { flex: 1, minWidth: 0 },
   tab: { paddingHorizontal: space.m, height: 56, justifyContent: 'center', borderBottomWidth: 3 },

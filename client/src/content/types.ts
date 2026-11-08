@@ -54,6 +54,8 @@ export type QA = {
   councils: Council[];
   resources: Resource[];
   glossary: Term[];
+  hard: HardText[];
+  hardTopics: (Bi<string> & { id: string })[];
 };
 
 export type Axis = Bi<string> & { id: string };
@@ -69,3 +71,8 @@ type CouncilText = { name: string; sum: string; decided: string[]; tension: stri
 export type Council = { id: string; kind: 'council' | 'synod' | 'event'; year: number; end?: number; place: string; trad: string; accepted: string[]; src: string; en: CouncilText; es: CouncilText; qs: string[] };
 export type Resource = { id: string; type: 'site' | 'video' | 'tool' | 'source'; url: string; lang: Lang[]; by?: string; own?: boolean; topics: string[]; level: 1 | 2 | 3; en: { title: string; note: string }; es: { title: string; note: string } };
 export type Term = { id: string; lang: 'grc' | 'hbo' | 'ar' | 'la' | 'pi' | 'sa'; term: string; tr: string; strong?: string; refs: string[]; qs: string[]; trads?: string[]; en: { gloss: string; note: string }; es: { gloss: string; note: string } };
+type HardBody = { title: string; sum: string; text?: string; read: string[]; ask: string[]; care?: string };
+export type HardText = {
+  id: string; topic: string; trad: string; ref: Bi<string>; url: string; tr?: Bi<string>; grade?: Bi<string>; weak?: boolean;
+  qs: string[]; see?: string[]; en: HardBody; es: HardBody;
+};

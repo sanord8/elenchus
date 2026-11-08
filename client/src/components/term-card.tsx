@@ -1,5 +1,5 @@
 import { Link } from 'expo-router';
-import { Text, View } from 'react-native';
+import { Text, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { ExternalLink } from '@/components/external-link';
 import { Card, Row, Tag, Txt } from '@/components/ui';
@@ -7,11 +7,11 @@ import { lexiconUrl, qById, refUrl, tr, type Term } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, space, useColors } from '@/theme';
 
-export function TermCard({ g, links = true }: { g: Term; links?: boolean }) {
+export function TermCard({ g, links = true, style }: { g: Term; links?: boolean; style?: StyleProp<ViewStyle> }) {
   const { t, lang } = usePrefs(), c = useColors();
   const rtl = g.lang === 'hbo' || g.lang === 'ar';
   return (
-    <Card>
+    <Card style={style}>
       <Row style={{ flexWrap: 'nowrap', alignItems: 'baseline' }}>
         <Text style={{ fontSize: 24, color: c.ink, writingDirection: rtl ? 'rtl' : 'ltr', fontFamily: g.lang === 'grc' ? font.greek : undefined }}>{g.term}</Text>
         <Txt v="italic" style={{ flex: 1 }}>{g.tr !== g.term ? g.tr : ''}</Txt>

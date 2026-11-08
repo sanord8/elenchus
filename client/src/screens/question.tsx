@@ -12,15 +12,15 @@ import { linkTo, shareText } from '@/utils/share';
 import { ExternalLink } from '@/components/external-link';
 import { FlowSteps } from '@/components/flow-steps';
 import { TermCard } from '@/components/term-card';
-import { Bullets, Card, Chip, Heat, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
+import { Bullets, Card, Chip, Grid, Heat, Md, Row, Screen, Section, Split, Tag, Txt, useWide } from '@/components/ui';
 import {
-  answersOf, argsOf, termsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, pathById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
+  answersOf, argsOf, hardOf, termsOf, authorsOf, bookAuthor, bookById, groupById, locFmt, moveById, pathById, personName, plain, qById, quote, refUrl, seeAlso, thinkersOf, witnessesOf, type Answer,
 } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, space, useColors } from '@/theme';
 
 export function QuestionScreen({ id, path }: { id: string; path?: string }) {
-  const { t, lang } = usePrefs(), c = useColors();
+  const { t, lang } = usePrefs(), c = useColors(), { wide } = useWide();
   const q = qById[id];
   const p = path ? pathById[path] : undefined;
   const stepIdx = p ? p.steps.findIndex(s => s[0] === id) : -1;
@@ -59,7 +59,8 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
           {stepIdx < p.steps.length - 1 && <Link href={{ pathname: '/q/[id]', params: { id: p.steps[stepIdx + 1][0], path: p.id } }}><Txt v="link" style={{ fontSize: 15 }}>{t.nextStep} →</Txt></Link>}
         </Row>
       )}
-      <Row style={{ marginTop: space.m }}>
+      {!wide && <>
+      <Row style={wide ? { gap: space.s } : { marginTop: space.m }}>
         <Chip label={saved ? `★ ${t.savedOn}` : `☆ ${t.save}`} on={saved} onPress={() => show(toggle('q', q.id) ? t.savedToast : t.unsavedToast)} />
         <Chip label={t.shareQ} onPress={shareQ} />
         <Chip label={t.shareImg} onPress={async () => { if (await img.share()) show(t.imgSaved); }} />
@@ -70,8 +71,12 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
       </Row>
       <Txt v="muted" style={{ marginTop: space.s, fontSize: 14 }}>{t.answeredBy}: {authorsOf(q).map(x => personName(x, lang)).join(' · ')}</Txt>
 
-      <Section title={t.askFirst}><Bullets items={d.clarify} mark="?" /></Section>
-      <Section title={t.assume}><Bullets items={d.assume} /></Section>
+      </>}
+      <Split asideWidth={340} main={<>
+      <Grid min={300} gap={space.xl} rowGap={0} fill={false}>
+        <Section title={t.askFirst} style={wide ? { marginTop: 0 } : undefined}><Bullets items={d.clarify} mark="?" /></Section>
+        <Section title={t.assume} style={wide ? { marginTop: 0 } : undefined}><Bullets items={d.assume} /></Section>
+      </Grid>
       <Section title={t.map}><FlowSteps flow={d.flow} /></Section>
 
       <Section title={t.answers}>
@@ -89,14 +94,14 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
 
       {!!d.comebacks?.length && (
         <Section title={t.comebacks}>
-          {d.comebacks.map(([they, you], i) => (
+          <Grid min={340} gap={space.s}>{d.comebacks.map(([they, you], i) => (
             <Card key={i}>
               <Txt v="label">{t.theySay}</Txt>
               <Md v="italic">{quote(they, lang)}</Md>
               <Txt v="label" style={{ marginTop: space.s }}>{t.youSay}</Txt>
               <Md>{you}</Md>
             </Card>
-          ))}
+          ))}</Grid>
         </Section>
       )}
 
@@ -123,13 +128,7 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
         </Section>
       )}
 
-      {!!termsOf(q.id).length && <Section title={t.terms}>{termsOf(q.id).map(g => <TermCard key={g.id} g={g} links={false} />)}</Section>}
 
-      {!!d.refs?.length && (
-        <Section title={t.refs}>
-          <Row>{[...new Set(d.refs)].map(r => <ExternalLink key={r} href={refUrl(r, lang) as any} accessibilityHint={t.openRef}><Txt v="link" style={{ fontSize: 15 }}>{r}</Txt></ExternalLink>)}</Row>
-        </Section>
-      )}
 
       {!!related.w.length && (
         <Section title={t.witnessesH}>
@@ -145,18 +144,44 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
         </Section>
       )}
 
+
+      </>} aside={<>
+        {wide ? <Section style={{ marginTop: space.s }}>
+      <Row style={wide ? { gap: space.s } : { marginTop: space.m }}>
+        <Chip label={saved ? `★ ${t.savedOn}` : `☆ ${t.save}`} on={saved} onPress={() => show(toggle('q', q.id) ? t.savedToast : t.unsavedToast)} />
+        <Chip label={t.shareQ} onPress={shareQ} />
+        <Chip label={t.shareImg} onPress={async () => { if (await img.share()) show(t.imgSaved); }} />
+        <Chip label={t.print} onPress={() => print(false)} />
+        <Chip label={t.pocket} onPress={() => print(true)} />
+        <Chip label={t.rehearse} href={`/practice?mode=talk&q=${q.id}`} />
+        {COMMUNITY && <Chip label={t.c.submit} href={`/submit?q=${q.id}` as Href} />}
+      </Row>
+      <Txt v="muted" style={{ marginTop: space.s, fontSize: 14 }}>{t.answeredBy}: {authorsOf(q).map(x => personName(x, lang)).join(' · ')}</Txt>
+
+        </Section> : null}
+      {!!d.refs?.length && (
+        <Section title={t.refs}>
+          <Row>{[...new Set(d.refs)].map(r => <ExternalLink key={r} href={refUrl(r, lang) as any} accessibilityHint={t.openRef}><Txt v="link" style={{ fontSize: 15 }}>{r}</Txt></ExternalLink>)}</Row>
+        </Section>
+      )}
+      {!!hardOf(q.id).length && (
+        <Section title={t.hardIn}>
+          {hardOf(q.id).map(h => <Link key={h.id} href={`/hard?id=${h.id}`}><Txt v="link" style={{ fontSize: 15 }}>{h.ref[lang]} · {h[lang].title}</Txt></Link>)}
+        </Section>
+      )}
+      {!!termsOf(q.id).length && <Section title={t.terms}>{termsOf(q.id).map(g => <TermCard key={g.id} g={g} links={false} />)}</Section>}
       {!!(related.th.length || related.ar.length) && (
         <Section title={`${t.thinkersH} · ${t.argsH}`}>
           {related.ar.map(x => <Link key={x.id} href={`/arg/${x.id}`}><Txt v="link">{x[lang].name}</Txt></Link>)}
           {related.th.map(x => <Link key={x.id} href={`/thinker/${x.id}`}><Txt v="link">{personName(x.id, lang)}</Txt></Link>)}
         </Section>
       )}
-
       {!!seeAlso(q).length && (
         <Section title={t.seeAlso}>
           {seeAlso(q).map(o => <Link key={o} href={`/q/${o}`}><Md v="link">{qById[o][lang].q}</Md></Link>)}
         </Section>
       )}
+      </>} />
     </Screen>
     {img.node}
     <Flash msg={flash} />

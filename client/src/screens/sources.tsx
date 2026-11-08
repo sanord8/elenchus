@@ -1,6 +1,7 @@
-import { Card, Md, Screen, Txt } from '@/components/ui';
+import { Card, Grid, Md, Prose, Screen, Txt } from '@/components/ui';
 import { bookById, locFmt, personName, qa, quote } from '@/content';
 import { usePrefs } from '@/i18n';
+import { space } from '@/theme';
 
 /* Every verbatim quotation in the app, with its source. The page where the quoting rule is public. */
 export function SourcesScreen() {
@@ -19,15 +20,15 @@ export function SourcesScreen() {
     <Screen title={t.sourcesTitle}>
       <Txt v="small">{t.sourcesLede}</Txt>
       <Txt v="h2" style={{ marginTop: 24 }}>{t.sourcesPolicyH}</Txt>
-      <Md>{t.sourcesPolicy}</Md>
+      <Prose><Md>{t.sourcesPolicy}</Md></Prose>
       <Txt v="h2" style={{ marginTop: 24 }}>{t.sourcesExactH}</Txt>
-      {items.map((i, k) => (
+      <Grid min={380} gap={space.s}>{items.map((i, k) => (
         <Card key={k}>
           <Md v="italic">{quote(i.text, lang)}</Md>
           <Txt v="small">— {i.who} · <Txt v="muted" style={{ fontSize: 13 }}>{t.exact}</Txt></Txt>
           <Txt v="muted" style={{ fontSize: 13 }}>{t.source}: {i.src}</Txt>
         </Card>
-      ))}
+      ))}</Grid>
     </Screen>
   );
 }

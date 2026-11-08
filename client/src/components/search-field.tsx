@@ -1,9 +1,9 @@
-import { TextInput, type TextInputProps } from 'react-native';
+import { TextInput, useWindowDimensions, type TextInputProps } from 'react-native';
 
-import { font, radius, space, useColors } from '@/theme';
+import { font, radius, space, useColors, WIDE } from '@/theme';
 
 export function SearchField(p: TextInputProps) {
-  const c = useColors();
+  const c = useColors(), wide = useWindowDimensions().width >= WIDE;
   return (
     <TextInput
       autoCorrect={false}
@@ -12,7 +12,7 @@ export function SearchField(p: TextInputProps) {
       returnKeyType="search"
       placeholderTextColor={c.muted}
       {...p}
-      style={[{ fontFamily: font.text, fontSize: 17, color: c.ink, backgroundColor: c.paper2, borderColor: c.rule, borderWidth: 1, borderRadius: radius.m, paddingHorizontal: space.m, paddingVertical: space.m }, p.style]}
+      style={[{ fontFamily: font.text, fontSize: 17, color: c.ink, backgroundColor: c.paper2, borderColor: c.rule, borderWidth: 1, borderRadius: radius.m, paddingHorizontal: space.m, paddingVertical: space.m }, wide && { maxWidth: 760 }, p.style]}
     />
   );
 }

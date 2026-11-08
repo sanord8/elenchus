@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { ScrollView } from 'react-native';
+import { View } from 'react-native';
 
 import { SearchField } from '@/components/search-field';
 import { TermCard } from '@/components/term-card';
-import { Chip, Screen, Txt } from '@/components/ui';
+import { ChipBar, Chip, Grid, Screen, Txt } from '@/components/ui';
 import { norm, qa, type Term } from '@/content';
 import { usePrefs } from '@/i18n';
 import { space } from '@/theme';
@@ -19,11 +19,11 @@ export function Glossary() {
     <Screen title={t.glossary}>
       <Txt v="small">{t.glossaryLede}</Txt>
       <SearchField value={text} onChangeText={setText} placeholder={t.glossary} style={{ marginTop: space.m }} />
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.s, paddingVertical: space.s }}>
+      <View style={{ paddingVertical: space.s }}><ChipBar>
         <Chip label={t.all} on={!l} onPress={() => setL('')} />
         {LANGS.map(k => <Chip key={k} label={t.langs[k]} on={l === k} onPress={() => setL(l === k ? '' : k)} />)}
-      </ScrollView>
-      {hits.map(g => <TermCard key={g.id} g={g} />)}
+      </ChipBar></View>
+      <Grid min={360} gap={space.s}>{hits.map(g => <TermCard key={g.id} g={g} />)}</Grid>
     </Screen>
   );
 }

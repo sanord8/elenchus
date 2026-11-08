@@ -28,6 +28,9 @@ export const font = {
 export const space = { xs: 4, s: 8, m: 12, l: 16, xl: 24, xxl: 32 } as const;
 export const radius = { s: 3, m: 6, l: 12 } as const;
 export const maxWidth = 760;
+export const pageMax = 1600;
+export const readable = 860;
+export const WIDE = 900;
 
 export function useScheme(): 'light' | 'dark' {
   const sys = useColorScheme(), { theme } = usePrefs();

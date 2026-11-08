@@ -107,6 +107,10 @@ export const argSpec = (a: import('./types').Arg, l: Lang, kind: Record<string, 
 
 export const tradById = index(qa.traditions);
 export const councilById = index(qa.councils);
+export const byYear = <T extends { year: number }>(xs: T[]) => [...xs].sort((a, b) => a.year - b.year);
+/* Eras for the timeline: upper bound (exclusive) of each. */
+export const ERAS = [500, 1500, 1800, Infinity] as const;
+export const eraOf = (y: number) => ERAS.findIndex(e => y < e);
 export const childrenOf = (id?: string) => qa.traditions.filter(t => t.parent === id);
 export const tradTree: Tradition[] = (function walk(p?: string): Tradition[] { return childrenOf(p).flatMap(t => [t, ...walk(t.id)]); })();
 /* A tradition inherits axes it does not state from its parent. */
@@ -115,8 +119,10 @@ export const cellOf = (t: Tradition, axis: string): { cell?: Cell; from?: Tradit
   return {};
 };
 export const yearFmt = (y: number, end: number | undefined, l: Lang) => {
-  const one = (n: number) => (n < 0 ? `c. ${-n} ${l === 'es' ? 'a. C.' : 'BC'}` : String(n));
-  return end ? `${one(y)}–${end}` : one(y);
+  /* Always say which era, so a bare number never reads as anything but a year. */
+  if (y < 0) return `c. ${-y}${end ? `–${-end}` : ''} ${l === 'es' ? 'a. C.' : 'BC'}`;
+  const span = end ? `${y}–${end}` : String(y);
+  return l === 'es' ? `${span} d. C.` : `AD ${span}`;
 };
 
 export const resourceById = index(qa.resources);
@@ -132,6 +138,9 @@ export const allItems = (l: Lang): Item[] => {
   ];
 };
 
+export const hardById = index(qa.hard);
+export const hardOf = (qid: string) => qa.hard.filter(h => h.qs.includes(qid));
+export const hardOfTrad = (tid: string) => qa.hard.filter(h => h.trad === tid);
 export const termsOf = (qid: string) => qa.glossary.filter(g => g.qs.includes(qid));
 export const termsOfTrad = (tid: string) => qa.glossary.filter(g => g.trads?.includes(tid));
 export const lexiconUrl = (strong: string) => {

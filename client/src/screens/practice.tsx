@@ -5,7 +5,7 @@ import { Platform } from 'react-native';
 
 import { Card, Chip, Heat, Md, Row, Screen, Section, Txt } from '@/components/ui';
 import { groupById, moveById, order, qa, qById, questionOfDay, quote, type Question } from '@/content';
-import { Talk } from '@/screens/talk';
+import { Rehearse } from '@/screens/talk';
 import { usePrefs } from '@/i18n';
 import { space, useColors } from '@/theme';
 
@@ -83,7 +83,7 @@ export function Practice() {
         <Chip label={t.quiz} on={mode === 'quiz'} onPress={() => setMode('quiz')} />
         <Chip label={t.talk} on={mode === 'talk'} onPress={() => setMode('talk')} />
       </Row>
-      <Section style={{ marginTop: 0 }}>{mode === 'cards' ? <Flashcard /> : mode === 'quiz' ? <Quiz /> : <Talk key={p.q} start={qById[p.q ?? ''] ?? questionOfDay()} />}</Section>
+      <Section style={{ marginTop: 0 }}>{mode === 'cards' ? <Flashcard /> : mode === 'quiz' ? <Quiz /> : <Rehearse key={p.q} start={qById[p.q ?? ''] ?? questionOfDay()} />}</Section>
     </Screen>
   );
 }

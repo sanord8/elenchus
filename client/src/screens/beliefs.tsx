@@ -1,12 +1,12 @@
 import { Link, router, useLocalSearchParams } from 'expo-router';
 import { Pressable, View } from 'react-native';
 
-import { QuestionRow } from '@/components/question-row';
+import { QList, QuestionRow } from '@/components/question-row';
 import { Mark } from '@/components/mark';
-import { Card, Chip, Md, Row, Screen, Section, Tag, Txt } from '@/components/ui';
+import { Card, Chip, Grid, Md, Prose, Row, Screen, Section, Tag, Txt } from '@/components/ui';
 import { ItemRow } from '@/components/item-row';
 import { TermCard } from '@/components/term-card';
-import { allItems, place, termsOfTrad, tr, tradTree, cellOf, childrenOf, councilById, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
+import { hardOfTrad, allItems, place, termsOfTrad, tr, tradTree, cellOf, childrenOf, councilById, byYear, eraOf, ERAS, order, qa, qById, tradById, yearFmt, type Council, type Tradition } from '@/content';
 import { usePrefs } from '@/i18n';
 import { font, radius, space, useColors } from '@/theme';
 
@@ -19,7 +19,7 @@ function TradRow({ t, depth = 0 }: { t: Tradition; depth?: number }) {
           <Mark id={t.sym} size={36} />
           <View style={{ flex: 1 }}>
             <Txt v="h3">{t[lang].name}</Txt>
-            <Txt v="muted" style={{ fontSize: 13 }}>{s.kinds[t.kind]} · {tr(t.origin, lang)}</Txt>
+            <Txt v="muted" style={{ fontSize: 13 }}>{s.kinds[t.kind]} · {s.origin}: {tr(t.origin, lang)}</Txt>
           </View>
         </Row>
       </Card>
@@ -33,7 +33,7 @@ function CouncilRow({ c }: { c: Council }) {
   return (
     <Link href={`/council/${c.id}`} asChild>
       <Pressable accessibilityRole="link" style={{ flexDirection: 'row', gap: space.m, paddingVertical: space.s }}>
-        <Txt style={{ width: 92, fontFamily: font.display, fontSize: 14, color: col.muted }}>{yearFmt(c.year, c.end, lang)}</Txt>
+        <Txt style={{ width: 116, fontFamily: font.display, fontSize: 14, color: col.muted }}>{yearFmt(c.year, c.end, lang)}</Txt>
         <View style={{ flex: 1, borderLeftWidth: 2, borderLeftColor: col.hi, paddingLeft: space.m }}>
           <Txt v="h3">{c[lang].name}</Txt>
           <Txt v="muted" style={{ fontSize: 13 }}>{tradById[c.trad][lang].name} · {place(c.place, lang)}</Txt>
@@ -52,10 +52,18 @@ export function Beliefs() {
         <Txt v="h3" style={{ color: '#ffd84d' }}>{t.compare}</Txt>
         <Txt v="small" style={{ color: '#e8eef6' }}>{t.compareLede}</Txt>
       </Card>
-      <Section>{childrenOf(undefined).map(x => <TradRow key={x.id} t={x} />)}</Section>
+      <Section><Grid min={340} gap={space.l} fill={false}>{childrenOf(undefined).map(x => <View key={x.id} style={{ gap: space.s }}><TradRow t={x} /></View>)}</Grid></Section>
       <Section title={t.councilsTitle}>
         <Txt v="small">{t.councilsLede}</Txt>
-        {[...qa.councils].sort((a, b) => a.year - b.year).map(c => <CouncilRow key={c.id} c={c} />)}
+        {ERAS.map((_, i) => {
+          const list = byYear(qa.councils).filter(c => eraOf(c.year) === i);
+          return !!list.length && (
+            <View key={i} style={{ marginTop: space.l }}>
+              <Txt v="label">{t.eras[i]}</Txt>
+              <Grid min={420} gap={space.s} fill={false}>{list.map(c => <CouncilRow key={c.id} c={c} />)}</Grid>
+            </View>
+          );
+        })}
       </Section>
     </Screen>
   );
@@ -76,11 +84,11 @@ export function TraditionScreen({ id }: { id: string }) {
         </View>
       </Row>
       {x.symNote && <Txt v="muted" style={{ fontSize: 13, marginTop: space.s }}>{x.symNote[lang]}</Txt>}
-      <Md style={{ marginTop: space.m }}>{x[lang].sum}</Md>
+      <Prose><Md style={{ marginTop: space.m }}>{x[lang].sum}</Md></Prose>
       {!!childrenOf(id).length && <Row style={{ marginTop: space.m }}>{childrenOf(id).map(ch => <Chip key={ch.id} label={ch[lang].name} href={`/tradition/${ch.id}`} />)}</Row>}
 
       <Section title={t.teachH}>
-        {qa.axes.map(a => {
+        <Grid min={380} gap={space.l} fill={false}>{qa.axes.map(a => {
           const { cell, from } = cellOf(x, a.id);
           if (!cell) return null;
           return (
@@ -91,12 +99,12 @@ export function TraditionScreen({ id }: { id: string }) {
               {from && <Txt v="muted" style={{ fontSize: 13 }}>{t.sharedWith(from[lang].name)}</Txt>}
             </View>
           );
-        })}
+        })}</Grid>
       </Section>
 
       {!!x.push?.length && (
         <Section title={t.pushH}>
-          <View style={{ borderLeftWidth: 4, borderLeftColor: c.hi, paddingLeft: space.m, gap: space.m }}>
+          <View style={{ borderLeftWidth: 4, borderLeftColor: c.hi, paddingLeft: space.m, gap: space.m, maxWidth: 900 }}>
             <Txt v="italic" style={{ fontSize: 14 }}>{t.pushNote}</Txt>
             {x.push.map((p, i) => (
               <View key={i} style={{ gap: 2 }}>
@@ -109,9 +117,10 @@ export function TraditionScreen({ id }: { id: string }) {
       )}
 
       {(() => { const own = allItems(lang).filter(it => it.kind === 'source' && it.topics.includes(id) && qa.resources.find(r => r.id === it.id)?.own); return own.length ? <Section title={t.ownWords}>{own.map(it => <ItemRow key={it.id} it={it} />)}</Section> : null; })()}
+      {!!hardOfTrad(id).length && <Section title={t.hardTitle}><Card href="/hard"><Txt v="h3">{t.hardTitle} · {hardOfTrad(id).length}</Txt><Txt v="small" numberOfLines={2}>{t.hardLede}</Txt></Card></Section>}
       {!!termsOfTrad(id).length && <Section title={t.terms}>{termsOfTrad(id).map(g => <TermCard key={g.id} g={g} />)}</Section>}
-      {!!councils.length && <Section title={t.councilsTitle}>{councils.map(k => <CouncilRow key={k.id} c={k} />)}</Section>}
-      {!!groupQs.length && <Section title={t.groupQs}>{groupQs.map(q => <QuestionRow key={q.id} q={q} />)}</Section>}
+      {!!councils.length && <Section title={t.councilsTitle}>{byYear(councils).map(k => <CouncilRow key={k.id} c={k} />)}</Section>}
+      {!!groupQs.length && <Section title={t.groupQs}><QList qs={groupQs} /></Section>}
     </Screen>
   );
 }
@@ -121,7 +130,7 @@ export function CouncilScreen({ id }: { id: string }) {
   if (!c) return <Screen><Txt v="h2">{t.notFound}</Txt></Screen>;
   const d = c[lang];
   return (
-    <Screen title={d.name}>
+    <Screen title={d.name} narrow>
       <Txt v="muted">{yearFmt(c.year, c.end, lang)} · {place(c.place, lang)} · {tradById[c.trad][lang].name}</Txt>
       <Md style={{ marginTop: space.m }}>{d.sum}</Md>
       <Section title={t.decided}>{d.decided.map((x, i) => <Md key={i}>{`• ${x}`}</Md>)}</Section>

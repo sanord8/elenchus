@@ -1,17 +1,15 @@
 import { useMemo, useState } from 'react';
-import { ScrollView } from 'react-native';
+import { View } from 'react-native';
 
 import { ItemRow } from '@/components/item-row';
 import { SearchField } from '@/components/search-field';
-import { Chip, Screen, Txt } from '@/components/ui';
+import { ChipBar, Chip, Grid, Screen, Txt } from '@/components/ui';
 import { allItems, norm, qa, tradTree, type Item } from '@/content';
 import { usePrefs } from '@/i18n';
 import { space } from '@/theme';
 
 const KINDS = ['all', 'book', 'site', 'video', 'tool', 'source'] as const;
-const Scroller = ({ children }: { children: React.ReactNode }) => (
-  <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.s, paddingVertical: 2 }}>{children}</ScrollView>
-);
+
 
 export function Resources() {
   const { t, lang } = usePrefs();
@@ -27,13 +25,15 @@ export function Resources() {
     <Screen title={t.resources}>
       <Txt v="small">{t.resourcesLede}</Txt>
       <SearchField value={text} onChangeText={setText} placeholder={t.resources} style={{ marginTop: space.m }} />
-      <Scroller>{KINDS.map(k => <Chip key={k} label={t.kindsR[k]} on={kind === k} onPress={() => setKind(k)} />)}</Scroller>
-      <Scroller>
+      <View style={{ gap: space.s, marginTop: space.m }}>
+      <ChipBar>{KINDS.map(k => <Chip key={k} label={t.kindsR[k]} on={kind === k} onPress={() => setKind(k)} />)}</ChipBar>
+      <ChipBar>
         {([['', t.langAny], ['es', t.langEs], ['en', t.langEn]] as const).map(([k, l]) => <Chip key={k} label={l} on={lng === k} onPress={() => setLng(k)} />)}
-      </Scroller>
-      <Scroller>{topics.map(([id, name]) => <Chip key={id} label={name} on={topic === id} onPress={() => setTopic(topic === id ? '' : id)} />)}</Scroller>
+      </ChipBar>
+      <ChipBar limit={14}>{topics.map(([id, name]) => <Chip key={id} label={name} on={topic === id} onPress={() => setTopic(topic === id ? '' : id)} />)}</ChipBar>
+      </View>
       <Txt v="muted" style={{ marginTop: space.s }}>{hits.length}</Txt>
-      {hits.map(it => <ItemRow key={`${it.kind}:${it.id}`} it={it} />)}
+      <Grid min={440} gap={space.xl} rowGap={0} fill={false}>{hits.map(it => <ItemRow key={`${it.kind}:${it.id}`} it={it} />)}</Grid>
     </Screen>
   );
 }

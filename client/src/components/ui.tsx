@@ -1,9 +1,9 @@
 import { Link, Stack, type Href } from 'expo-router';
-import type { ReactNode } from 'react';
-import { Pressable, ScrollView, StyleSheet, Text, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
+import { Children, cloneElement, isValidElement, useState, type ReactElement, type ReactNode } from 'react';
+import { Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 
 import { usePrefs } from '@/i18n';
-import { font, maxWidth, radius, space, useColors } from '@/theme';
+import { font, maxWidth, pageMax, radius, readable, space, useColors, WIDE } from '@/theme';
 
 type Variant = 'body' | 'h1' | 'h2' | 'h3' | 'label' | 'small' | 'muted' | 'italic' | 'link';
 export function Txt({ v = 'body', style, ...p }: TextProps & { v?: Variant }) {
@@ -43,16 +43,80 @@ export function Md({ children, v = 'body', style }: { children: string; v?: Vari
   );
 }
 
-export function Screen({ children, title, h1 }: { children: ReactNode; title?: string; h1?: boolean }) {
-  const c = useColors();
+/* Layout. Phones keep the single column; from WIDE up the page spreads to ~90% of the window. */
+export function useWide() {
+  const w = useWindowDimensions().width;
+  return { w, wide: w >= WIDE, xl: w >= 1280 };
+}
+
+export function Screen({ children, title, h1, narrow }: { children: ReactNode; title?: string; h1?: boolean; narrow?: boolean }) {
+  const c = useColors(), { w, wide } = useWide();
+  const page: ViewStyle = wide
+    ? { maxWidth: narrow ? maxWidth + 64 : pageMax, paddingHorizontal: Math.max(space.xl, Math.round(w * 0.05)), paddingTop: space.xl }
+    : {};
   return (
     <ScrollView style={{ backgroundColor: c.paper }} contentInsetAdjustmentBehavior="automatic" keyboardShouldPersistTaps="handled">
       {title !== undefined && <Stack.Screen options={{ title }} />}
-      <View style={s.page}>
+      <View style={[s.page, page]}>
         {h1 !== false && title && process.env.EXPO_OS === 'web' && <Txt v="h1" accessibilityRole="header" style={{ marginBottom: space.s }}>{title}</Txt>}
         {children}
       </View>
     </ScrollView>
+  );
+}
+
+/* Equal-width columns that fill the row; one column on phones. `fill` stretches each child to the row height. */
+export function Grid({ children, min = 300, gap = space.m, rowGap, fill = true, style }: { children: ReactNode; min?: number; gap?: number; rowGap?: number; fill?: boolean; style?: StyleProp<ViewStyle> }) {
+  const { w: win } = useWide();
+  const [W, setW] = useState(0);
+  const width = W || Math.min(win * 0.9, pageMax);
+  const cols = Math.max(1, Math.floor((width + gap) / (min + gap)));
+  const items = Children.toArray(children).filter(Boolean);
+  if (cols === 1) return <View onLayout={e => setW(e.nativeEvent.layout.width)} style={[{ gap: rowGap ?? gap }, style]}>{items}</View>;
+  const cw = Math.floor((width - gap * (cols - 1)) / cols) - 0.5;
+  return (
+    <View onLayout={e => setW(e.nativeEvent.layout.width)} style={[{ flexDirection: 'row', flexWrap: 'wrap', columnGap: gap, rowGap: rowGap ?? gap }, style]}>
+      {items.map((ch, i) => (
+        <View key={(isValidElement(ch) && ch.key) || i} style={{ width: cw }}>
+          {fill && isValidElement(ch) ? cloneElement(ch as ReactElement<{ style?: StyleProp<ViewStyle> }>, { style: [(ch.props as { style?: StyleProp<ViewStyle> }).style, { flexGrow: 1 }] }) : ch}
+        </View>
+      ))}
+    </View>
+  );
+}
+
+/* Main column + side panel on wide screens (panel sticks while the main column scrolls); stacked on phones. */
+export function Split({ main, aside, asideWidth = 340, asideFirst }: { main: ReactNode; aside: ReactNode; asideWidth?: number; asideFirst?: boolean }) {
+  const { wide } = useWide();
+  if (!wide) return <>{asideFirst ? aside : null}{main}{asideFirst ? null : aside}</>;
+  const side = (
+    <View style={[{ width: asideWidth, flexShrink: 0 }, Platform.OS === 'web' ? ({ position: 'sticky', top: space.l, alignSelf: 'flex-start', maxHeight: '100vh', overflowY: 'auto', paddingBottom: space.xl } as unknown as ViewStyle) : null]}>{aside}</View>
+  );
+  return (
+    <View style={{ flexDirection: 'row', gap: space.xxl + space.s, alignItems: 'flex-start', marginTop: space.l }}>
+      {asideFirst && side}
+      <View style={{ flex: 1, minWidth: 0 }}>{main}</View>
+      {!asideFirst && side}
+    </View>
+  );
+}
+
+/* Prose stays at a readable measure even on a wide page. */
+export const Prose = ({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) => <View style={[{ maxWidth: readable }, style]}>{children}</View>;
+
+/* Filter chips: wrap on wide screens (mouse users can't side-scroll) with a "+N" toggle for long sets; side-scroll on phones. */
+export function ChipBar({ children, limit }: { children: ReactNode; limit?: number }) {
+  const { t } = usePrefs(), { wide } = useWide();
+  const [open, setOpen] = useState(false);
+  const items = Children.toArray(children).filter(Boolean);
+  if (!wide) return <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.s, paddingVertical: 2 }}>{items}</ScrollView>;
+  const cut = limit && !open && items.length > limit + 2 ? limit : items.length;
+  return (
+    <Row>
+      {items.slice(0, cut)}
+      {cut < items.length && <Chip label={t.moreN(items.length - cut)} onPress={() => setOpen(true)} />}
+      {open && limit && <Chip label={t.fewer} onPress={() => setOpen(false)} />}
+    </Row>
   );
 }
 
@@ -66,12 +130,13 @@ export function Section({ title, children, style }: { title?: string; children: 
 }
 
 export function Card({ children, href, onPress, style, accent }: { children: ReactNode; href?: Href | string; onPress?: () => void; style?: StyleProp<ViewStyle>; accent?: boolean }) {
-  const c = useColors();
+  const c = useColors(), [hover, setHover] = useState(false);
   const box = (pressed: boolean): StyleProp<ViewStyle> => [
-    s.card, { backgroundColor: accent ? c.prussian : c.paper2, borderColor: accent ? c.prussian : c.rule, opacity: pressed ? 0.75 : 1 }, style,
+    s.card, { backgroundColor: accent ? c.prussian : hover ? c.paper3 : c.paper2, borderColor: accent ? c.prussian : hover ? c.prussian : c.rule, opacity: pressed ? 0.75 : 1 }, style,
   ];
-  if (href) return <Link href={href as Href} asChild><Pressable accessibilityRole="link" style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
-  if (onPress) return <Pressable onPress={onPress} accessibilityRole="button" style={({ pressed }) => box(pressed)}>{children}</Pressable>;
+  const h = { onHoverIn: () => setHover(true), onHoverOut: () => setHover(false) };
+  if (href) return <Link href={href as Href} asChild><Pressable accessibilityRole="link" {...h} style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
+  if (onPress) return <Pressable onPress={onPress} accessibilityRole="button" {...h} style={({ pressed }) => box(pressed)}>{children}</Pressable>;
   return <View style={box(false)}>{children}</View>;
 }
 
