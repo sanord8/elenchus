@@ -168,12 +168,12 @@ Q({ id: 'problem-of-evil', g: 'skeptic', heat: 2, moves: ['clarify', 'ground', '
       ['you', 'What makes something evil rather than just unpleasant?'],
       ['them', 'It\'s wrong. Things shouldn\'t be that way.'],
       ['you', '"Shouldn\'t" according to what standard?'],
-      ['land', 'Evil is a departure from how things ought to be. An "ought" needs a design and a Designer. Evil is evidence for God, not against Him.']
+      ['land', 'If evil is real, there is an "ought", and an "ought" points beyond us. Evil still hurts, but it stops being evidence against God.']
     ],
     answers: [
-      ['Logical', 'To call something evil, you need a standard of good it falls short of. Without God, there is no "ought", only what happens. C. S. Lewis noticed this: his argument against God was that the universe seemed cruel and unjust, but he had to ask where he got the idea of "just" in the first place.'],
-      ['Pastoral', 'If the person is hurting, do not argue. Weep with those who weep (Rom 12:15). Christianity is the only faith whose God entered suffering Himself. The cross does not explain every pain, but it proves God is not indifferent to it.'],
-      ['Reasons', 'A God who grants real freedom allows real evil. And the fact that we cannot see a reason does not mean there is none: a toddler cannot see why the doctor gives a vaccine. A limited mind is a poor judge of an infinite one.']
+      ['Logical', 'To call something evil, you need a standard of good it falls short of. Without God it is hard to say where an "ought" comes from: there is only what happens. C. S. Lewis noticed this: his argument against God was that the universe seemed cruel and unjust, but he had to ask where he got the idea of "just" in the first place.'],
+      ['Pastoral', 'If the person is hurting, do not argue. Weep with those who weep (Rom 12:15). In Christianity, God Himself enters suffering. The cross does not explain every pain, but it proves God is not indifferent to it.'],
+      ['Reasons', 'A God who grants real freedom allows real evil. And the fact that we cannot see a reason does not mean there is none: a small child cannot see why his parents let the doctor hurt him. Not seeing the reason does not prove there is none.']
     ],
     defuse: 'Ask first: "Is this a question you\'re thinking about, or something you\'ve lived?" The answer decides whether you argue or listen.',
     facts: [['"My argument against God was that the universe seemed so cruel and unjust. But how had I got this idea of just and unjust?"', 'C. S. Lewis, Mere Christianity, Book 2, ch. 1 (1952)']],
@@ -189,15 +189,15 @@ Q({ id: 'problem-of-evil', g: 'skeptic', heat: 2, moves: ['clarify', 'ground', '
       ['you', '¿Qué hace que algo sea malo y no solo desagradable?'],
       ['them', 'Que está mal. Las cosas no deberían ser así.'],
       ['you', '¿«No deberían» según qué criterio?'],
-      ['land', 'El mal es apartarse de cómo deberían ser las cosas. Un «debería» exige un diseño y un Diseñador. El mal es prueba a favor de Dios, no en contra.']
+      ['land', 'Si el mal es real, existe un «debería», y un «debería» apunta más allá de nosotros. El mal sigue doliendo, pero deja de ser una prueba contra Dios.']
     ],
     answers: [
-      ['Lógica', 'Para llamar malo a algo necesitas un criterio de bien del que se aparta. Sin Dios no hay «debería», solo lo que ocurre. C. S. Lewis lo vio: su argumento contra Dios era que el universo parecía cruel e injusto, pero tuvo que preguntarse de dónde había sacado la idea de «justo».'],
-      ['Pastoral', 'Si la persona sufre, no discutas. Llora con los que lloran (Rom 12:15). El cristianismo es la única fe cuyo Dios entró Él mismo en el sufrimiento. La cruz no explica cada dolor, pero demuestra que a Dios no le es indiferente.'],
-      ['Razones', 'Un Dios que concede libertad real permite un mal real. Y no ver una razón no significa que no la haya: un niño pequeño no entiende por qué el médico le vacuna. Una mente limitada es mal juez de una infinita.']
+      ['Lógica', 'Para llamar malo a algo necesitas un criterio de bien del que se aparta. Sin Dios cuesta explicar de dónde sale un «debería»: solo queda lo que ocurre. C. S. Lewis lo vio: su argumento contra Dios era que el universo parecía cruel e injusto, pero tuvo que preguntarse de dónde había sacado la idea de «justo».'],
+      ['Pastoral', 'Si la persona sufre, no discutas. Llora con los que lloran (Rom 12:15). En el cristianismo, Dios mismo entra en el sufrimiento. La cruz no explica cada dolor, pero demuestra que a Dios no le es indiferente.'],
+      ['Razones', 'Un Dios que concede libertad real permite un mal real. Y no ver una razón no significa que no la haya: un niño pequeño no entiende por qué sus padres dejan que el médico le haga daño. No ver la razón no prueba que no exista.']
     ],
     defuse: 'Pregunta primero: «¿Es algo que piensas, o algo que has vivido?». La respuesta decide si argumentas o escuchas.',
-    facts: [['«Mi argumento contra Dios era que el universo parecía muy cruel e injusto. Pero ¿de dónde había sacado yo la idea de justo e injusto?»', 'C. S. Lewis, Mero cristianismo, libro 2, cap. 1 (1952)']],
+    facts: [['«Mi argumento contra Dios era que el universo parecía tan cruel e injusto. Pero ¿de dónde había sacado yo la idea de justo e injusto?»', 'C. S. Lewis, Mero cristianismo, libro 2, cap. 1 (1952)']],
     refs: ['Romanos 12:15', 'Génesis 50:20', 'Romanos 8:18-28', 'Apocalipsis 21:4']
   }
 });
@@ -205,7 +205,7 @@ Q({ id: 'problem-of-evil', g: 'skeptic', heat: 2, moves: ['clarify', 'ground', '
 Q({ id: 'one-god-further', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
   en: {
     q: 'You don\'t believe in Zeus or Thor. I just go one god further.',
-    clarify: ['Do you think the God of the Bible is the same kind of thing as Zeus?', 'Why do you reject Zeus? For the same reasons?'],
+    clarify: ['Do you think the God of the Bible is the same kind of being as Zeus?', 'Why do you reject Zeus? For the same reasons?'],
     assume: ['That all gods belong to one category.', 'That rejecting some answers means rejecting all answers.'],
     flow: [
       ['them', 'I just go one god further than you.'],
@@ -222,7 +222,7 @@ Q({ id: 'one-god-further', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
   },
   es: {
     q: 'Tú no crees en Zeus ni en Thor. Yo solo voy un dios más allá.',
-    clarify: ['¿Crees que el Dios de la Biblia es el mismo tipo de cosa que Zeus?', '¿Por qué rechazas a Zeus? ¿Por las mismas razones?'],
+    clarify: ['¿Crees que el Dios de la Biblia es un ser del mismo tipo que Zeus?', '¿Por qué rechazas a Zeus? ¿Por las mismas razones?'],
     assume: ['Que todos los dioses pertenecen a la misma categoría.', 'Que rechazar algunas respuestas obliga a rechazarlas todas.'],
     flow: [
       ['them', 'Yo solo voy un dios más allá que tú.'],

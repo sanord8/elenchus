@@ -214,7 +214,7 @@ Q({ id: 'natural-evil', g: 'skeptic', heat: 3, moves: ['bridge', 'clarify', 'gro
     answers: [
       ['Short', 'I do not know why this child, this earthquake. Neither does anyone. But the Christian answer is not a theory; it is a person. God did not stay out of suffering: He took it on, on the cross. And He promises a world where "death shall be no more" (Rev 21:4).'],
       ['Stable laws', 'A world with fixed laws, where fire warms, is a world where fire can burn. The same plate tectonics that cause earthquakes recycle carbon and keep the planet habitable. That does not make any loss less painful, but it shows the choice is not as simple as "a world with no dangers".'],
-      ['The standard', 'If there is no God, cancer is not unjust. It is unlucky chemistry. Your outrage is right, and it points beyond nature to a justice nature cannot supply. Scripture shares the outrage: death is "the last enemy" (1 Cor 15:26).']
+      ['The standard', 'If there is no God, a child\'s cancer is terrible, but not unjust: there is no one to appeal to. Your outrage is right, and it points beyond nature to a justice nature cannot supply. Scripture shares the outrage: death is "the last enemy" (1 Cor 15:26).']
     ],
     defuse: 'If they have lost someone, stop arguing. Ask their name and listen. Grief needs presence before answers: "weep with those who weep" (Rom 12:15).',
     comebacks: [
@@ -238,7 +238,7 @@ Q({ id: 'natural-evil', g: 'skeptic', heat: 3, moves: ['bridge', 'clarify', 'gro
     answers: [
       ['Breve', 'No sé por qué este niño, este terremoto. Nadie lo sabe. Pero la respuesta cristiana no es una teoría; es una persona. Dios no se quedó fuera del sufrimiento: lo cargó, en la cruz. Y promete un mundo donde «ya no habrá muerte» (Ap 21:4).'],
       ['Leyes estables', 'Un mundo con leyes fijas, donde el fuego calienta, es un mundo donde el fuego puede quemar. La misma tectónica de placas que causa terremotos recicla el carbono y mantiene el planeta habitable. Eso no hace menos dolorosa ninguna pérdida, pero muestra que la elección no es tan simple como «un mundo sin peligros».'],
-      ['El criterio', 'Si no hay Dios, el cáncer no es injusto. Es química con mala suerte. Tu indignación es correcta, y apunta más allá de la naturaleza, a una justicia que la naturaleza no puede dar. La Escritura comparte esa indignación: la muerte es «el postrer enemigo» (1 Cor 15:26).']
+      ['El criterio', 'Si no hay Dios, el cáncer de un niño es terrible, pero no injusto: no hay nadie ante quien reclamar. Tu indignación es correcta, y apunta más allá de la naturaleza, a una justicia que la naturaleza no puede dar. La Escritura comparte esa indignación: la muerte es «el postrer enemigo» (1 Cor 15:26).']
     ],
     defuse: 'Si ha perdido a alguien, deja de argumentar. Pregunta su nombre y escucha. El duelo necesita presencia antes que respuestas: «llorad con los que lloran» (Rom 12:15).',
     comebacks: [

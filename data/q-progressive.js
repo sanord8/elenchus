@@ -122,7 +122,7 @@ Q({ id: 'hell-invention', g: 'progressive', heat: 2, moves: ['clarify', 'facts',
     ],
     comebacks: [
       ['Eternal punishment for finite sins is unjust.', 'The seriousness of a wrong depends on whom it is against, not only on how long it took. And the door, as Lewis said, is locked from the inside: Scripture suggests those in hell keep choosing against God.'],
-      ['Universalism is kinder. God will save everyone in the end.', 'Then He would be saving people against their will, which is not love but force. And it would make every warning in Scripture a lie. Kindness that must be true by force of our wishes is not honesty.']
+      ['Universalism is kinder. God will save everyone in the end.', 'Serious Christians have hoped for that; the question deserves care. But ask: does God save even those who keep refusing Him? Either He overrides their will, and that is not love, or someone\'s "no" can be final. And Jesus\'s warnings would have to mean less than they say. Wishing something true does not make it true.']
     ],
     defuse: 'The objection is not usually a syllogism; it is a wound or a worry about someone loved. Ask: "Is there someone you are afraid for?" before arguing.',
     refs: ['Mark 9:43-48', 'Matthew 25:31-46', 'Matthew 25:46', '2 Peter 3:9', 'John 3:16-18']
@@ -145,7 +145,7 @@ Q({ id: 'hell-invention', g: 'progressive', heat: 2, moves: ['clarify', 'facts',
     ],
     comebacks: [
       ['Un castigo eterno por pecados finitos es injusto.', 'La gravedad de una falta depende de contra quién se comete, no solo de cuánto duró. Y la puerta, como decía Lewis, está cerrada por dentro: la Escritura sugiere que los del infierno siguen eligiendo contra Dios.'],
-      ['El universalismo es más bondadoso. Dios salvará a todos al final.', 'Entonces salvaría a la gente contra su voluntad, y eso no es amor, es fuerza. Y convertiría en mentira cada advertencia de la Escritura. Una bondad que tiene que ser verdad por la fuerza de nuestros deseos no es honestidad.']
+      ['El universalismo es más bondadoso. Dios salvará a todos al final.', 'Hay cristianos serios que lo han esperado; la pregunta merece cuidado. Pero pregúntate: ¿salva Dios también a quien le sigue rechazando? O pasa por encima de su voluntad, y eso no es amor, o el «no» de alguien puede ser definitivo. Y las advertencias de Jesús tendrían que significar menos de lo que dicen. Desear que algo sea verdad no lo hace verdad.']
     ],
     defuse: 'La objeción no suele ser un silogismo; es una herida o un temor por alguien querido. Pregunta: «¿Hay alguien por quien tienes miedo?» antes de argumentar.',
     refs: ['Marcos 9:43-48', 'Mateo 25:31-46', 'Mateo 25:46', '2 Pedro 3:9', 'Juan 3:16-18']

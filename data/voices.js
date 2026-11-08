@@ -31,7 +31,7 @@ V('where-jesus-said-god', { by: 'lewis', book: 'mere-christianity', loc: [2, 3],
   es: 'El trilema de Lewis: quien afirmó lo que Jesús afirmó, perdonando pecados cometidos contra otros y hablando como si Él fuera el principal ofendido, es un loco, o algo peor, o el Hijo de Dios, en sus palabras (resumido después como «mentiroso, loco o Señor»). «Gran maestro moral» es la única opción que no dejó abierta.' });
 V('problem-of-evil', { by: 'lewis', book: 'mere-christianity', loc: [2, 1], exact: true,
   en: 'My argument against God was that the universe seemed so cruel and unjust. But how had I got this idea of just and unjust? A man does not call a line crooked unless he has some idea of a straight line.',
-  es: 'Mi argumento contra Dios era que el universo parecía muy cruel e injusto. Pero ¿de dónde había sacado yo esa idea de justo e injusto? Nadie llama torcida a una línea si no tiene idea de una línea recta.' });
+  es: 'Mi argumento contra Dios era que el universo parecía tan cruel e injusto. Pero ¿de dónde había sacado yo esa idea de justo e injusto? Nadie llama torcida a una línea si no tiene idea de una línea recta.' });
 V('hell-loving-god', { by: 'lewis', book: 'problem-of-pain', loc: 8, exact: true,
   en: 'I willingly believe that the damned are, in one sense, successful, rebels to the end; that the doors of hell are locked on the inside.',
   es: 'Creo de buen grado que los condenados, en cierto sentido, logran lo que buscan, rebeldes hasta el final; que las puertas del infierno están cerradas por dentro.' });

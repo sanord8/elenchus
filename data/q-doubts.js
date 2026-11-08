@@ -12,7 +12,7 @@ Q({ id: 'doubts-real-christian', g: 'doubts', heat: 2, moves: ['clarify', 'facts
       ['land', 'Faith is not the absence of doubt. It is bringing your doubts to Christ.']
     ],
     answers: [
-      ['Short', 'The Bible is full of believers who doubted: Thomas (John 20), John the Baptist in prison (Matt 11:3), the psalmists (Ps 13; 88). A father said to Jesus, "I believe; help my unbelief!" (Mark 9:24), and Jesus healed his son. Jude tells us to "have mercy on those who doubt" (Jude 22). Doubt is not the opposite of faith; unbelief, the refusal to trust, is.'],
+      ['Short', 'The Bible is full of believers who doubted: Thomas (John 20), John the Baptist in prison (Matt 11:3), the psalmists (Ps 13; 88). A father said to Jesus, "I believe; help my unbelief!" (Mark 9:24), and Jesus healed his son. The letter of Jude tells us to "have mercy on those who doubt" (Jude 22). Doubt is not the opposite of faith; unbelief, the refusal to trust, is.'],
       ['Grip', 'Salvation does not depend on how tightly you hold on, but on who is holding you: "no one will snatch them out of my hand" (John 10:28). On bad days your faith may be weak. The Christ it trusts is not.']
     ],
     defuse: 'Do not answer with a lecture. Thank them for their honesty and share one doubt of your own. Shame makes doubt grow in the dark.',
@@ -34,7 +34,7 @@ Q({ id: 'doubts-real-christian', g: 'doubts', heat: 2, moves: ['clarify', 'facts
       ['land', 'La fe no es ausencia de dudas. Es llevarle tus dudas a Cristo.']
     ],
     answers: [
-      ['Breve', 'La Biblia está llena de creyentes que dudaron: Tomás (Jn 20), Juan el Bautista en la cárcel (Mt 11:3), los salmistas (Sal 13; 88). Un padre le dijo a Jesús: «Creo; ayuda mi incredulidad» (Mc 9:24), y Jesús sanó a su hijo. Judas nos pide tener «misericordia de algunos que dudan» (Jud 22). La duda no es lo contrario de la fe; lo es la incredulidad, negarse a confiar.'],
+      ['Breve', 'La Biblia está llena de creyentes que dudaron: Tomás (Jn 20), Juan el Bautista en la cárcel (Mt 11:3), los salmistas (Sal 13; 88). Un padre le dijo a Jesús: «Creo; ayuda mi incredulidad» (Mc 9:24), y Jesús sanó a su hijo. La carta de Judas nos pide tener «misericordia de algunos que dudan» (Jud 22). La duda no es lo contrario de la fe; lo es la incredulidad, negarse a confiar.'],
       ['Quién te sujeta', 'La salvación no depende de lo fuerte que te agarres, sino de quién te sujeta: «nadie las arrebatará de mi mano» (Jn 10:28). En los días malos tu fe puede ser débil. El Cristo en quien confía, no.']
     ],
     defuse: 'No respondas con un sermón. Agradece su sinceridad y comparte alguna duda tuya. La vergüenza hace crecer la duda a oscuras.',
@@ -71,7 +71,7 @@ Q({ id: 'god-silent', g: 'doubts', heat: 2, moves: ['clarify', 'mirror'],
       ['Short', 'You are in good company. Psalm 88 ends in darkness. Jesus Himself cried "My God, why have you forsaken me?" (Matt 27:46). Mother Teresa felt God\'s absence for most of her adult life and kept serving. Silence is not proof of absence. Keep praying honestly: the Psalms give you words for it.'],
       ['Practical', 'Check the ordinary things: sleep, rest, isolation, a hidden sin, grief, depression. Sometimes the soul is tired because the body is. Pray anyway, read a Psalm aloud, and tell a mature Christian. Dryness passes; giving up does not help it pass.']
     ],
-    defuse: 'If they mention despair or self-harm, this is not a theology conversation. Stay with them and help them reach a professional and someone they trust today.',
+    defuse: 'If they mention despair or self-harm, this is not a theology conversation. Stay with them and help them reach a professional and someone they trust today. In Spain, the 024 line answers 24 hours a day; in an emergency, call 112.',
     comebacks: [
       ['If God loved me, He would let me feel it.', 'Feelings are one way love shows, not the proof of it. A parent teaching a child to ride lets go of the bike precisely because they love.'],
       ['Other people feel God. I don\'t.', 'Feelings vary by temperament. Faith rests on what God did, "while we were still sinners, Christ died for us" (Rom 5:8), which does not change with your mood.']
@@ -94,7 +94,7 @@ Q({ id: 'god-silent', g: 'doubts', heat: 2, moves: ['clarify', 'mirror'],
       ['Breve', 'Estás en buena compañía. El Salmo 88 termina a oscuras. Jesús mismo gritó: «Dios mío, ¿por qué me has desamparado?» (Mt 27:46). La madre Teresa sintió la ausencia de Dios durante la mayor parte de su vida adulta y siguió sirviendo. El silencio no demuestra ausencia. Sigue orando con sinceridad: los Salmos te prestan palabras para ello.'],
       ['Práctico', 'Revisa lo ordinario: sueño, descanso, aislamiento, un pecado escondido, un duelo, una depresión. A veces el alma está cansada porque el cuerpo lo está. Ora igualmente, lee un Salmo en voz alta y cuéntaselo a un cristiano maduro. La sequedad pasa; rendirse no ayuda a que pase.']
     ],
-    defuse: 'Si menciona desesperación o hacerse daño, esto no es una conversación teológica. Quédate con esa persona y ayúdale a contactar hoy con un profesional y con alguien de confianza.',
+    defuse: 'Si menciona desesperación o hacerse daño, esto no es una conversación teológica. Quédate con esa persona y ayúdale a contactar hoy con un profesional y con alguien de confianza. En España, la línea 024 atiende las 24 horas; en una emergencia, llama al 112.',
     comebacks: [
       ['Si Dios me quisiera, me dejaría sentirlo.', 'Los sentimientos son una forma en que se muestra el amor, no su prueba. Un padre que enseña a su hijo a montar en bici suelta el sillín precisamente porque le quiere.'],
       ['Otros sienten a Dios. Yo no.', 'Los sentimientos dependen del carácter. La fe descansa en lo que Dios hizo, «siendo aún pecadores, Cristo murió por nosotros» (Rom 5:8), y eso no cambia con tu ánimo.']

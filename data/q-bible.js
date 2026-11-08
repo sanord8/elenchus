@@ -133,10 +133,10 @@ Q({ id: 'bible-slavery', g: 'bible', heat: 2, moves: ['clarify', 'facts', 'groun
       ['them', 'I don\'t know.'],
       ['you', 'It\'s a capital crime (Exod 21:16). That was the basis of the Atlantic trade.'],
       ['you', 'And why do you think slavery is wrong?'],
-      ['land', 'The conviction that every human has equal dignity comes from the image of God. It is what abolished slavery.']
+      ['land', 'The conviction that every human has equal dignity comes from the image of God. It is the conviction that drove the abolitionists.']
     ],
     answers: [
-      ['Clarify', 'In Israel, "servanthood" was mostly a way to pay debts, usually time-limited (Exod 21:2; Deut 15:12-15). Man-stealing was punishable by death (Exod 21:16), and an escaped slave was not to be returned (Deut 23:15-16). Paul lists "enslavers" among the lawless (1 Tim 1:10). This is not the race-based chattel slavery of the modern era.'],
+      ['Clarify', 'In Israel, "servanthood" was mostly a way to pay debts, usually time-limited (Exod 21:2; Deut 15:12-15). Man-stealing was punishable by death (Exod 21:16), and an escaped slave was not to be returned (Deut 23:15-16). Paul lists "enslavers" among the lawless (1 Tim 1:10). Foreign slaves, though, could be held for life (Lev 25:44-46), and that should not be hidden. This is not the race-based chattel slavery of the modern era.'],
       ['History', 'Christians were found on both sides, and some used the Bible to defend slavery. But the movements that ended it were led largely by Christians: Bartolomé de las Casas defended the indigenous peoples of the Americas; William Wilberforce spent decades ending the British slave trade, explicitly for Christian reasons. In 1537 Pope Paul III condemned the enslavement of Native Americans.'],
       ['Ground', 'If slavery is objectively wrong, not just disliked, then there is an objective moral law. That is a theistic idea. The Bible gave the abolitionists their premise: all are made in God\'s image and are one in Christ (Gal 3:28; Philem 16).']
     ],
@@ -154,10 +154,10 @@ Q({ id: 'bible-slavery', g: 'bible', heat: 2, moves: ['clarify', 'facts', 'groun
       ['them', 'No lo sé.'],
       ['you', 'Que se castigaba con la muerte (Éx 21:16). Esa era la base de la trata atlántica.'],
       ['you', '¿Y por qué crees tú que la esclavitud está mal?'],
-      ['land', 'La convicción de que todo ser humano tiene igual dignidad viene de la imagen de Dios. Es lo que abolió la esclavitud.']
+      ['land', 'La convicción de que todo ser humano tiene igual dignidad viene de la imagen de Dios. Es la convicción que movió a los abolicionistas.']
     ],
     answers: [
-      ['Aclarar', 'En Israel, la «servidumbre» era sobre todo una forma de pagar deudas, normalmente temporal (Éx 21:2; Dt 15:12-15). El secuestro de personas se castigaba con la muerte (Éx 21:16) y no se debía devolver al esclavo fugitivo (Dt 23:15-16). Pablo incluye a los «secuestradores» entre los transgresores (1 Tim 1:10). No es la esclavitud racial de la época moderna.'],
+      ['Aclarar', 'En Israel, la «servidumbre» era sobre todo una forma de pagar deudas, normalmente temporal (Éx 21:2; Dt 15:12-15). El secuestro de personas se castigaba con la muerte (Éx 21:16) y no se debía devolver al esclavo fugitivo (Dt 23:15-16). Pablo incluye a los «secuestradores» entre los transgresores (1 Tim 1:10). Los esclavos extranjeros, en cambio, podían serlo de por vida (Lv 25:44-46), y no hay que esconderlo. No es la esclavitud racial de la época moderna.'],
       ['Historia', 'Hubo cristianos en ambos bandos, y algunos usaron la Biblia para defender la esclavitud. Pero los movimientos que acabaron con ella los encabezaron sobre todo cristianos: Bartolomé de las Casas defendió a los indígenas de América; William Wilberforce dedicó décadas a acabar con la trata británica, por razones expresamente cristianas. En 1537 el papa Pablo III condenó la esclavización de los indígenas americanos.'],
       ['Fundamento', 'Si la esclavitud está objetivamente mal, y no solo nos desagrada, existe una ley moral objetiva. Es una idea teísta. La Biblia dio a los abolicionistas su premisa: todos hechos a imagen de Dios y uno en Cristo (Gál 3:28; Flm 16).']
     ],
@@ -171,7 +171,7 @@ Q({ id: 'ot-moral-monster', g: 'bible', heat: 2, moves: ['ground', 'facts', 'cla
   en: {
     q: 'The God of the Old Testament is a moral monster.',
     clarify: ['By what standard do you judge God?', 'Which passages do you have in mind?'],
-    assume: ['That there is an objective moral standard (yet the atheist cannot ground one).', 'That God acted on impulse, without warning or reason.', 'That ancient war language is meant literally in every detail.'],
+    assume: ['That there is an objective moral standard by which God can be judged.', 'That God acted on impulse, without warning or reason.', 'That ancient war language is meant literally in every detail.'],
     flow: [
       ['them', 'The OT God is a monster.'],
       ['you', 'Monster according to what standard? Is it objective?'],
@@ -191,7 +191,7 @@ Q({ id: 'ot-moral-monster', g: 'bible', heat: 2, moves: ['ground', 'facts', 'cla
   es: {
     q: 'El Dios del Antiguo Testamento es un monstruo moral.',
     clarify: ['¿Con qué criterio juzgas a Dios?', '¿En qué pasajes piensas?'],
-    assume: ['Que existe un criterio moral objetivo (que el ateo no puede fundamentar).', 'Que Dios actuó por impulso, sin aviso ni razón.', 'Que el lenguaje bélico antiguo es literal en cada detalle.'],
+    assume: ['Que existe un criterio moral objetivo con el que juzgar a Dios.', 'Que Dios actuó por impulso, sin aviso ni razón.', 'Que el lenguaje bélico antiguo es literal en cada detalle.'],
     flow: [
       ['them', 'El Dios del AT es un monstruo.'],
       ['you', '¿Monstruo según qué criterio? ¿Es objetivo?'],
@@ -201,7 +201,7 @@ Q({ id: 'ot-moral-monster', g: 'bible', heat: 2, moves: ['ground', 'facts', 'cla
     ],
     answers: [
       ['Fundamento', 'Llamar «monstruo» a Dios supone una ley moral objetiva que Dios estaría violando. ¿De dónde sale esa ley si no hay Dios? La objeción toma prestada la seriedad moral que recibe de la Biblia.'],
-      ['Contexto', 'Dios esperó más de 400 años antes de juzgar a los cananeos, «porque aún no ha llegado a su colmo la maldad del amorreo» (Gén 15:16). Sus prácticas incluían el sacrificio de niños (Lv 18:21; Dt 12:31). Dios también juzgó a Israel cuando hizo lo mismo. Y dice: «No quiero la muerte del impío» (Ez 33:11).'],
+      ['Contexto', 'Dios esperó más de 400 años antes de juzgar a los cananeos, «porque aún no ha llegado a su colmo la maldad del amorreo» (Gn 15:16). Sus prácticas incluían el sacrificio de niños (Lv 18:21; Dt 12:31). Dios también juzgó a Israel cuando hizo lo mismo. Y dice: «No quiero la muerte del impío» (Ez 33:11).'],
       ['Lenguaje', 'Los relatos bélicos del antiguo Oriente Próximo usaban un lenguaje hiperbólico («destruyó por completo») que aparece también en crónicas de otros pueblos. Los mismos libros que dicen que «todos» fueron destruidos mencionan después supervivientes. Véase Paul Copan, *Is God a Moral Monster?*']
     ],
     facts: [['Sobre la hipérbole antigua y la conquista de Canaán.', 'P. Copan, Is God a Moral Monster? (2011)']],

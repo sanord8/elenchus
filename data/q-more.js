@@ -211,7 +211,7 @@ Q({ id: 'euthanasia', g: 'culture', heat: 3, moves: ['bridge', 'clarify', 'roof'
     ],
     answers: [
       ['Roof', 'If the principle is autonomy, no limit makes sense: any adult who wishes to die should be helped. If the principle is suffering, consent stops being essential. Most supporters accept neither conclusion, which shows the principle is unstable. Where laws exist, limits have widened: Belgium removed the age limit for minors in 2014, and the Netherlands and Belgium allow it for psychiatric suffering.'],
-      ['Pressure', 'A "right to die" quietly becomes a duty to consider dying. The elderly, disabled and poor feel it first. The answer to suffering is good palliative care, which Spain still lacks in many regions, not a lethal injection.']
+      ['Pressure', 'A "right to die" quietly turns into a duty to think about dying. The elderly, disabled and poor feel it first. The answer to suffering is good palliative care, which in Spain still does not reach everyone who needs it, not a lethal injection.']
     ],
     defuse: 'Many people have watched someone they love die badly. Start there: "I\'m sorry. That must have been terrible." Grief first, argument later.',
     facts: [['Spain legalised euthanasia in 2021.', 'Ley Orgánica 3/2021, de regulación de la eutanasia'], ['Belgium extended euthanasia to minors without age limit in 2014.', 'Belgian law of 28 Feb 2014 amending the Euthanasia Act of 2002']],
@@ -231,7 +231,7 @@ Q({ id: 'euthanasia', g: 'culture', heat: 3, moves: ['bridge', 'clarify', 'roof'
     ],
     answers: [
       ['Techo', 'Si el principio es la autonomía, ningún límite tiene sentido: cualquier adulto que desee morir debería recibir ayuda. Si el principio es el sufrimiento, el consentimiento deja de ser esencial. La mayoría de quienes la apoyan no aceptan ninguna de las dos conclusiones, lo que muestra que el principio es inestable. Donde hay leyes, los límites se han ampliado: Bélgica eliminó el límite de edad para menores en 2014, y Países Bajos y Bélgica la permiten por sufrimiento psiquiátrico.'],
-      ['Presión', 'Un «derecho a morir» se convierte en silencio en un deber de plantearse morir. Los mayores, los discapacitados y los pobres lo sienten primero. La respuesta al sufrimiento son unos buenos cuidados paliativos, que en muchas regiones de España aún faltan, no una inyección letal.']
+      ['Presión', 'Un «derecho a morir» acaba convirtiéndose, sin que nadie lo diga, en el deber de planteárselo. Los mayores, los discapacitados y los pobres lo sienten primero. La respuesta al sufrimiento son unos buenos cuidados paliativos, que en España todavía no llegan a todos los que los necesitan, no una inyección letal.']
     ],
     defuse: 'Mucha gente ha visto morir mal a alguien querido. Empieza por ahí: «Lo siento. Debió de ser terrible». Primero el duelo, después el argumento.',
     facts: [['España legalizó la eutanasia en 2021.', 'Ley Orgánica 3/2021, de regulación de la eutanasia'], ['Bélgica extendió la eutanasia a menores sin límite de edad en 2014.', 'Ley belga del 28 feb 2014 que modifica la Ley de eutanasia de 2002']],

@@ -88,7 +88,7 @@ Q({ id: 'abortion-choice', g: 'culture', heat: 3, moves: ['clarify', 'roof', 'br
       ['you', 'Would you agree we shouldn\'t kill innocent human beings?'],
       ['them', 'Of course.'],
       ['you', 'Then everything hangs on one question: what is the unborn?'],
-      ['fork', ['If it is not a human being, no justification is needed.', 'If it is, no justification is enough.']],
+      ['fork', ['If it is not a human being, no justification is needed.', 'If it is, it would take a reason that would also justify killing a child already born.']],
       ['you', 'Could you say the same about a toddler? "My home, my choice"?'],
       ['land', 'The issue is not choice, but what is being chosen.']
     ],
@@ -109,14 +109,14 @@ Q({ id: 'abortion-choice', g: 'culture', heat: 3, moves: ['clarify', 'roof', 'br
       ['you', '¿Estarías de acuerdo en que no debemos matar a seres humanos inocentes?'],
       ['them', 'Claro.'],
       ['you', 'Entonces todo depende de una pregunta: ¿qué es el no nacido?'],
-      ['fork', ['Si no es un ser humano, no hace falta justificación.', 'Si lo es, ninguna justificación basta.']],
+      ['fork', ['Si no es un ser humano, no hace falta justificación.', 'Si lo es, haría falta una razón que también justificara matar a un niño ya nacido.']],
       ['you', '¿Dirías lo mismo de un niño de dos años? ¿«Mi casa, mi decisión»?'],
       ['land', 'La cuestión no es elegir, sino qué se elige.']
     ],
     answers: [
-      ['Breve', 'La ciencia dice que el no nacido es un organismo humano distinto, vivo y completo desde la concepción, con su propio ADN y, a menudo, su propio grupo sanguíneo y sexo. «Mi cuerpo» supone un solo cuerpo. Hay dos.'],
+      ['Breve', 'La ciencia dice que el no nacido es un organismo humano vivo y distinto desde la concepción, con su propio ADN y, a menudo, su propio grupo sanguíneo y sexo. «Mi cuerpo» supone un solo cuerpo. Hay dos.'],
       ['TDAD', '¿Qué te separa de un feto? Solo cuatro cosas: **T**amaño, **D**esarrollo, **A**mbiente (lugar), **D**ependencia. Ninguna decide el valor tras el nacimiento. Un niño pequeño está menos desarrollado que un adolescente; un paciente con respirador es dependiente. ¿Por qué lo decidirían antes de nacer?'],
-      ['El niño de dos años', 'Toma cualquier argumento a favor del aborto y aplícalo a un niño de dos años. «Es muy caro.» «Interrumpe mi carrera.» Si el argumento no justifica matar al niño, no justifica el aborto, salvo que el no nacido no sea humano. Así que la pregunta siempre es: ¿qué es?']
+      ['El niño de dos años', 'Toma cualquier argumento a favor del aborto y aplícalo a un niño de dos años. «Es muy caro». «Interrumpe mi carrera». Si el argumento no justifica matar al niño, no justifica el aborto, salvo que el no nacido no sea humano. Así que la pregunta siempre es: ¿qué es?']
     ],
     defuse: 'Empieza con compasión. Muchos oyentes han vivido un aborto de cerca. Di: «No estoy aquí para condenar a nadie. En Cristo hay perdón para todos». Después razona.',
     facts: [['Prueba SLED (en español, TDAD).', 'Stephen Schwarz, The Moral Question of Abortion (1990); popularizada por S. Klusendorf'], ['«Saca al niño pequeño» (trot out the toddler).', 'Greg Koukl, Stand to Reason; S. Klusendorf, The Case for Life (2009)']],
@@ -138,7 +138,7 @@ Q({ id: 'abortion-rape', g: 'culture', heat: 3, moves: ['bridge', 'clarify', 'mi
       ['land', 'Then the question is not how the child was conceived, but what the child is.']
     ],
     answers: [
-      ['Short', 'Rape is a grievous evil, and the victim deserves support, justice and care. But a second victim does not undo the first. The child did nothing wrong. We do not punish a child for the crime of its father.'],
+      ['Short', 'Rape is a grievous evil, and the victim deserves support, justice and care. But taking a second life does not undo the harm of the first crime. The child did nothing wrong. We do not punish a child for the crime of its father.'],
       ['Clarify', 'Ask: "If we made an exception for rape, would you support protecting the unborn in all other cases?" Usually the answer is no. Then the case is not the real reason; it is the hardest example of a general view.']
     ],
     defuse: 'Speak slowly. This may be personal for someone present. Lead with care for the woman before any argument.',
@@ -157,7 +157,7 @@ Q({ id: 'abortion-rape', g: 'culture', heat: 3, moves: ['bridge', 'clarify', 'mi
       ['land', 'Entonces la cuestión no es cómo fue concebido, sino qué es.']
     ],
     answers: [
-      ['Breve', 'La violación es un mal gravísimo, y la víctima merece apoyo, justicia y cuidado. Pero una segunda víctima no deshace la primera. El niño no hizo nada malo. No castigamos a un hijo por el crimen de su padre.'],
+      ['Breve', 'La violación es un mal gravísimo, y la víctima merece apoyo, justicia y cuidado. Pero quitar una segunda vida no deshace el daño del primer crimen. El niño no hizo nada malo. No castigamos a un hijo por el crimen de su padre.'],
       ['Aclarar', 'Pregunta: «Si hiciéramos una excepción por violación, ¿apoyarías proteger al no nacido en todos los demás casos?». Normalmente la respuesta es no. Entonces el caso no es la verdadera razón; es el ejemplo más duro de una postura general.']
     ],
     defuse: 'Habla despacio. Puede ser algo personal para alguien presente. Empieza cuidando a la mujer antes de cualquier argumento.',
@@ -181,7 +181,7 @@ Q({ id: 'gender-identity', g: 'culture', heat: 3, moves: ['bridge', 'mirror', 'c
     answers: [
       ['Short', 'Some customs around men and women are cultural, and Christians can agree. But male and female are not customs. They are written into the body: reproductive anatomy, chromosomes, and the kind of gametes the body is organised to produce. Like age, sex is given, not chosen.'],
       ['Mirror', 'In 2018 a Dutch man asked a court to change his legal age from 69 to 49, because he felt younger. The court refused: feeling younger does not change the date of birth. Most people agree. The question is why feelings would decide sex but not age.'],
-      ['Pastoral', 'People who struggle with their sex often suffer deeply. Compassion does not mean agreeing with every interpretation of that suffering; it means caring for the whole person. God made us "male and female" (Gen 1:27), and the body is a gift, not a mistake to correct.']
+      ['Pastoral', 'People who live with gender dysphoria often suffer deeply. Compassion does not mean agreeing with every interpretation of that suffering; it means caring for the whole person. God made us "male and female" (Gen 1:27), and the body is not a wrapper around the real you; it is part of who you are.']
     ],
     defuse: 'Ask: "Do you consider yourself a tolerant person? Then can we disagree and still be friends?" Make clear you are speaking about ideas, not attacking anyone present.',
     facts: [['Emile Ratelband, 69, asked a Dutch court to lower his legal age by 20 years; the Arnhem court rejected it (December 2018).', 'Rechtbank Gelderland, ruling of 3 Dec 2018']],
@@ -202,7 +202,7 @@ Q({ id: 'gender-identity', g: 'culture', heat: 3, moves: ['bridge', 'mirror', 'c
     answers: [
       ['Breve', 'Algunas costumbres sobre hombres y mujeres son culturales, y los cristianos podemos admitirlo. Pero varón y mujer no son costumbres. Están escritos en el cuerpo: la anatomía reproductiva, los cromosomas y el tipo de gametos que el cuerpo está organizado para producir. Como la edad, el sexo es dado, no elegido.'],
       ['Espejo', 'En 2018 un holandés pidió a un tribunal cambiar su edad legal de 69 a 49 años porque se sentía más joven. El tribunal lo rechazó: sentirse joven no cambia la fecha de nacimiento. Casi todos estamos de acuerdo. La pregunta es por qué los sentimientos decidirían el sexo pero no la edad.'],
-      ['Pastoral', 'Quienes luchan con su sexo a menudo sufren profundamente. La compasión no consiste en aceptar toda interpretación de ese sufrimiento, sino en cuidar a la persona entera. Dios nos hizo «varón y mujer» (Gén 1:27), y el cuerpo es un regalo, no un error que corregir.']
+      ['Pastoral', 'Quienes sufren disforia de género a menudo lo pasan muy mal. La compasión no consiste en aceptar toda interpretación de ese sufrimiento, sino en cuidar a la persona entera. Dios nos hizo «varón y mujer» (Gn 1:27), y el cuerpo no es un envoltorio ajeno a quien eres de verdad: es parte de ti.']
     ],
     defuse: 'Pregunta: «¿Te consideras una persona tolerante? Entonces, ¿podemos discrepar y seguir siendo amigos?». Deja claro que hablas de ideas, no atacas a nadie presente.',
     facts: [['Emile Ratelband, de 69 años, pidió a un tribunal neerlandés rebajar su edad legal en 20 años; el tribunal de Arnhem lo rechazó (diciembre de 2018).', 'Rechtbank Gelderland, sentencia del 3 dic 2018']],
@@ -219,14 +219,14 @@ Q({ id: 'love-is-love', g: 'culture', heat: 3, moves: ['clarify', 'roof', 'bridg
       ['them', 'Love is love.'],
       ['you', 'Agreed, love is real. But is marriage just love?'],
       ['them', 'Yes, two people who love each other.'],
-      ['you', 'Why two? Why not three? Why not two siblings who love each other?'],
+      ['you', 'Why two? Why not three people who love each other?'],
       ['them', 'That\'s different.'],
       ['you', 'Why? Not because of love. So something besides love defines marriage.'],
       ['land', 'Marriage is the union of a man and a woman, the kind of union that by its nature can bring forth children.']
     ],
     answers: [
-      ['Short', 'Nobody denies that two people of the same sex can love each other. The question is what marriage is. If it were only love, there would be no reason to limit it to two, or to exclude relatives. Every definition draws lines. The Christian line follows the body: a man and a woman, the union that makes new life.'],
-      ['Why the state cares', 'The state does not register friendships, however deep. It registers marriage because marriage produces children who need a mother and a father. That is a public interest, not a private feeling.']
+      ['Short', 'Nobody denies that two people of the same sex can love each other. The question is what marriage is. If it were only love, there would be no reason to limit it to two, or to make it for life. Every definition draws lines. The Christian line follows the body: a man and a woman, the union that makes new life.'],
+      ['Why the state cares', 'The state does not register friendships, however deep. It registers marriage because children come from that union, and society has a stake in their growing up with their mother and father. That is a public interest, not a private feeling.']
     ],
     defuse: 'Say plainly: "I\'m not questioning anyone\'s feelings or worth. I\'m asking what marriage is." Keep the topic on the definition, not on people.',
     refs: ['Genesis 2:24', 'Matthew 19:4-6', 'Ephesians 5:31-32']
@@ -239,14 +239,14 @@ Q({ id: 'love-is-love', g: 'culture', heat: 3, moves: ['clarify', 'roof', 'bridg
       ['them', 'El amor es amor.'],
       ['you', 'De acuerdo, el amor es real. Pero ¿el matrimonio es solo amor?'],
       ['them', 'Sí, dos personas que se quieren.'],
-      ['you', '¿Por qué dos? ¿Por qué no tres? ¿Por qué no dos hermanos que se quieren?'],
+      ['you', '¿Por qué dos? ¿Por qué no tres personas que se quieren?'],
       ['them', 'Eso es distinto.'],
       ['you', '¿Por qué? No por el amor. Así que algo más que el amor define el matrimonio.'],
       ['land', 'El matrimonio es la unión de un hombre y una mujer, la clase de unión que por su naturaleza puede engendrar hijos.']
     ],
     answers: [
-      ['Breve', 'Nadie niega que dos personas del mismo sexo puedan quererse. La cuestión es qué es el matrimonio. Si fuera solo amor, no habría razón para limitarlo a dos, ni para excluir a familiares. Toda definición traza límites. El límite cristiano sigue al cuerpo: un hombre y una mujer, la unión que genera vida nueva.'],
-      ['Por qué le importa al Estado', 'El Estado no registra amistades, por profundas que sean. Registra el matrimonio porque el matrimonio produce hijos que necesitan un padre y una madre. Es un interés público, no un sentimiento privado.']
+      ['Breve', 'Nadie niega que dos personas del mismo sexo puedan quererse. La cuestión es qué es el matrimonio. Si fuera solo amor, no habría razón para limitarlo a dos, ni para que fuera para toda la vida. Toda definición traza límites. El límite cristiano sigue al cuerpo: un hombre y una mujer, la unión que genera vida nueva.'],
+      ['Por qué le importa al Estado', 'El Estado no registra amistades, por profundas que sean. Registra el matrimonio porque de esa unión nacen hijos, y a la sociedad le importa que crezcan con su padre y su madre. Es un interés público, no un sentimiento privado.']
     ],
     defuse: 'Dilo claramente: «No pongo en duda los sentimientos ni el valor de nadie. Pregunto qué es el matrimonio». Mantén el tema en la definición, no en las personas.',
     refs: ['Génesis 2:24', 'Mateo 19:4-6', 'Efesios 5:31-32']
@@ -260,7 +260,7 @@ Q({ id: 'jesus-silent-homosexuality', g: 'culture', heat: 2, moves: ['clarify', 
     assume: ['That only words in red letters count.', 'That silence equals approval (argument from silence).'],
     flow: [
       ['them', 'Jesus never mentioned homosexuality.'],
-      ['you', 'Did Jesus mention incest or child abuse by name?'],
+      ['you', 'Did Jesus ever speak about slavery, or cruelty to animals? Does that mean He approved of them?'],
       ['them', 'No...'],
       ['you', 'So silence doesn\'t mean approval. What did He say about marriage?'],
       ['land', 'Jesus defined marriage positively: male and female, one flesh, for life (Matt 19:4-6).']
@@ -278,7 +278,7 @@ Q({ id: 'jesus-silent-homosexuality', g: 'culture', heat: 2, moves: ['clarify', 
     assume: ['Que solo cuentan las palabras en rojo.', 'Que el silencio equivale a aprobación (argumento del silencio).'],
     flow: [
       ['them', 'Jesús nunca mencionó la homosexualidad.'],
-      ['you', '¿Mencionó Jesús por su nombre el incesto o el abuso de menores?'],
+      ['you', '¿Habló Jesús alguna vez de la esclavitud o del maltrato animal? ¿Significa eso que le parecían bien?'],
       ['them', 'No...'],
       ['you', 'Entonces el silencio no es aprobación. ¿Qué dijo sobre el matrimonio?'],
       ['land', 'Jesús definió el matrimonio en positivo: varón y mujer, una sola carne, para toda la vida (Mt 19:4-6).']
@@ -299,15 +299,15 @@ Q({ id: 'misogyny', g: 'culture', heat: 2, moves: ['facts', 'clarify'],
     assume: ['That women\'s equality arose in opposition to Christianity.', 'That different roles imply unequal worth.'],
     flow: [
       ['them', 'Christianity is misogynist.'],
-      ['you', 'Who first argued, in modern Europe, for the equality of the sexes?'],
+      ['you', 'Do you know who wrote a book in 1673 called *On the Equality of the Two Sexes*?'],
       ['them', 'Some Enlightenment philosopher?'],
-      ['you', 'A priest: François Poullain de la Barre, in 1673. He later became a Protestant.'],
+      ['you', 'François Poullain de la Barre, a Frenchman trained in theology. He later became a Catholic priest, and later still a Protestant.'],
       ['land', 'The idea that women and men are equal in worth is a Christian idea before it is a modern one.']
     ],
     answers: [
       ['History', 'In the Roman world, unwanted baby girls were often abandoned. A letter from 1 BC tells a wife: "if it is a boy, keep it; if it is a girl, cast it out." Christians rejected infanticide and rescued abandoned infants. Sociologist Rodney Stark notes that women were drawn to the early church in large numbers, partly because it gave them higher status and security.'],
       ['Jesus', 'Jesus taught women as disciples (Luke 10:39), spoke with a Samaritan woman in public (John 4), and chose women as the first witnesses of His resurrection, when a woman\'s testimony was barely accepted in court. Paul wrote: "there is neither male nor female, for you are all one in Christ Jesus" (Gal 3:28).'],
-      ['Modern feminism', 'One of the first modern defenders of the equality of the sexes was François Poullain de la Barre, a Catholic priest who later converted to Calvinism, in *De l\'égalité des deux sexes* (1673). Simone de Beauvoir quotes him in the epigraph of *The Second Sex*.']
+      ['Modern feminism', 'One of the first modern defenders of the equality of the sexes was François Poullain de la Barre, in *De l\'égalité des deux sexes* (1673). He was trained in theology, later became a Catholic priest, and later still a Calvinist. Simone de Beauvoir quotes him in the epigraph of *The Second Sex*. (Before him, the Catholic writer Marie de Gournay had argued for equality in 1622.)']
     ],
     facts: [
       ['François Poullain de la Barre, De l\'égalité des deux sexes (1673). Quoted in the epigraph of The Second Sex (1949).', 'S. de Beauvoir, Le Deuxième Sexe (1949)'],
@@ -323,15 +323,15 @@ Q({ id: 'misogyny', g: 'culture', heat: 2, moves: ['facts', 'clarify'],
     assume: ['Que la igualdad de la mujer surgió contra el cristianismo.', 'Que roles distintos implican valor desigual.'],
     flow: [
       ['them', 'El cristianismo es misógino.'],
-      ['you', '¿Quién defendió primero, en la Europa moderna, la igualdad de los sexos?'],
+      ['you', '¿Sabes quién escribió en 1673 un libro titulado *La igualdad de los dos sexos*?'],
       ['them', '¿Algún filósofo de la Ilustración?'],
-      ['you', 'Un sacerdote: François Poullain de la Barre, en 1673. Después se hizo protestante.'],
+      ['you', 'François Poullain de la Barre, un francés formado en teología. Más tarde fue sacerdote católico, y después se hizo protestante.'],
       ['land', 'La idea de que hombre y mujer valen lo mismo es cristiana antes que moderna.']
     ],
     answers: [
       ['Historia', 'En el mundo romano, a las niñas no deseadas se las abandonaba con frecuencia. Una carta del año 1 a. C. dice a una esposa: «si es niño, quédatelo; si es niña, deshazte de ella». Los cristianos rechazaron el infanticidio y recogían a los niños abandonados. El sociólogo Rodney Stark señala que las mujeres acudieron en gran número a la Iglesia primitiva, en parte porque allí tenían más dignidad y seguridad.'],
       ['Jesús', 'Jesús enseñó a mujeres como discípulas (Lc 10:39), habló en público con una samaritana (Jn 4) y eligió a mujeres como primeras testigos de su resurrección, cuando el testimonio de una mujer apenas valía ante un tribunal. Pablo escribió: «ya no hay varón ni mujer, porque todos sois uno en Cristo Jesús» (Gál 3:28).'],
-      ['Feminismo moderno', 'Uno de los primeros defensores modernos de la igualdad de los sexos fue François Poullain de la Barre, sacerdote católico que después se convirtió al calvinismo, en *De l\'égalité des deux sexes* (1673). Simone de Beauvoir lo cita en el epígrafe de *El segundo sexo*.']
+      ['Feminismo moderno', 'Uno de los primeros defensores modernos de la igualdad de los sexos fue François Poullain de la Barre, en *De l\'égalité des deux sexes* (1673). Se había formado en teología; más tarde fue sacerdote católico, y después calvinista. Simone de Beauvoir lo cita en el epígrafe de *El segundo sexo*. (Antes que él, la escritora católica Marie de Gournay ya había defendido la igualdad en 1622.)']
     ],
     facts: [
       ['François Poullain de la Barre, De l\'égalité des deux sexes (1673). Citado en el epígrafe de El segundo sexo (1949).', 'S. de Beauvoir, Le Deuxième Sexe (1949)'],

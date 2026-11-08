@@ -8,11 +8,11 @@ Q({ id: 'christianity-western', g: 'culture', heat: 2, moves: ['facts', 'clarify
       ['them', 'Christianity is a white Western religion.'],
       ['you', 'Where do you think it began?'],
       ['them', 'In Europe, with Rome.'],
-      ['you', 'It began with a Jew from Galilee, spread to Ethiopia, Egypt, Syria and India before most of Europe, and today most Christians live in Africa, Latin America and Asia.'],
+      ['you', 'It began with a Jew from Galilee, spread early to Ethiopia, Egypt, Syria and, by an ancient tradition, India, before much of Europe, and today most Christians live in Africa, Latin America and Asia.'],
       ['land', 'Christianity is not Western. It is the most widely spread faith in history, and the West received it too.']
     ],
     answers: [
-      ['Short', 'Jesus was a Middle Eastern Jew. The first convert in Africa, an Ethiopian official, was baptised in Acts 8. Ethiopia\'s king adopted Christianity in the fourth century, centuries before many European peoples. Today most Christians live in the Global South. The faith was never a Western possession.'],
+      ['Short', 'Jesus was a Middle Eastern Jew. One of the first converts, an Ethiopian official, was baptised in Acts 8. Ethiopia\'s king adopted Christianity in the fourth century, centuries before many European peoples. Today most Christians live in the Global South. The faith was never a Western possession.'],
       ['Abuse', 'Some colonisers used the name of Christ to justify cruelty, and that must be called what it is. But the fiercest critics of that cruelty, such as Bartolomé de las Casas and Francisco de Vitoria, were Christians arguing from the Gospel.']
     ],
     defuse: 'Concede the real history of colonial abuse first and plainly. Then separate the faith from those who misused it.',
@@ -31,11 +31,11 @@ Q({ id: 'christianity-western', g: 'culture', heat: 2, moves: ['facts', 'clarify
       ['them', 'El cristianismo es una religión blanca y occidental.'],
       ['you', '¿Dónde crees que empezó?'],
       ['them', 'En Europa, con Roma.'],
-      ['you', 'Empezó con un judío de Galilea, llegó a Etiopía, Egipto, Siria y la India antes que a casi toda Europa, y hoy la mayoría de los cristianos vive en África, América Latina y Asia.'],
+      ['you', 'Empezó con un judío de Galilea, llegó pronto a Etiopía, Egipto, Siria y, según una antigua tradición, a la India, antes que a gran parte de Europa, y hoy la mayoría de los cristianos vive en África, América Latina y Asia.'],
       ['land', 'El cristianismo no es occidental. Es la fe más extendida de la historia, y Occidente también la recibió.']
     ],
     answers: [
-      ['Breve', 'Jesús era un judío de Oriente Medio. El primer converso de África, un alto funcionario etíope, se bautizó en Hechos 8. El rey de Etiopía adoptó el cristianismo en el siglo IV, siglos antes que muchos pueblos europeos. Hoy la mayoría de los cristianos vive en el Sur global. La fe nunca fue propiedad de Occidente.'],
+      ['Breve', 'Jesús era un judío de Oriente Medio. Uno de los primeros conversos, un alto funcionario etíope, se bautizó en Hechos 8. El rey de Etiopía adoptó el cristianismo en el siglo IV, siglos antes que muchos pueblos europeos. Hoy la mayoría de los cristianos vive en el Sur global. La fe nunca fue propiedad de Occidente.'],
       ['El abuso', 'Algunos colonizadores usaron el nombre de Cristo para justificar crueldades, y hay que llamarlo por su nombre. Pero los críticos más duros de esa crueldad, como Bartolomé de las Casas y Francisco de Vitoria, eran cristianos que argumentaban desde el Evangelio.']
     ],
     defuse: 'Reconoce primero, y claramente, la historia real del abuso colonial. Después separa la fe de quienes la usaron mal.',

@@ -89,40 +89,42 @@
   - [76. Jesus was not crucified. It only appeared so (Qur'an 4:157).](#76-jesus-was-not-crucified-it-only-appeared-so-quran-4157)
   - [77. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.](#77-the-bible-foretells-muhammad-the-prophet-like-moses-and-the-comforter-jesus-promised)
   - [78. No one can produce a chapter like the Qur'an. That proves it is from God.](#78-no-one-can-produce-a-chapter-like-the-quran-that-proves-it-is-from-god)
+  - [79. Islam gave women rights fourteen centuries before the West.](#79-islam-gave-women-rights-fourteen-centuries-before-the-west)
+  - [80. Muhammad is the perfect example for all humanity.](#80-muhammad-is-the-perfect-example-for-all-humanity)
 - **Jehovah's Witnesses**
-  - [79. Jesus is a created being. John 1:1 says "the Word was a god".](#79-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
-  - [80. The Governing Body is God's channel, the "faithful and discreet slave".](#80-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
-  - [81. The holy spirit is God's active force, not a person.](#81-the-holy-spirit-is-gods-active-force-not-a-person)
-  - [82. Jesus is Michael the archangel.](#82-jesus-is-michael-the-archangel)
+  - [81. Jesus is a created being. John 1:1 says "the Word was a god".](#81-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
+  - [82. The Governing Body is God's channel, the "faithful and discreet slave".](#82-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
+  - [83. The holy spirit is God's active force, not a person.](#83-the-holy-spirit-is-gods-active-force-not-a-person)
+  - [84. Jesus is Michael the archangel.](#84-jesus-is-michael-the-archangel)
 - **Latter-day Saints**
-  - [83. Pray about the Book of Mormon, and God will confirm it with a feeling.](#83-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
-  - [84. As man now is, God once was; as God now is, man may become.](#84-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
-  - [85. The church fell into total apostasy and needed to be restored.](#85-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
-  - [86. The Book of Mormon is the true history of ancient America.](#86-the-book-of-mormon-is-the-true-history-of-ancient-america)
+  - [85. Pray about the Book of Mormon, and God will confirm it with a feeling.](#85-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
+  - [86. As man now is, God once was; as God now is, man may become.](#86-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
+  - [87. The church fell into total apostasy and needed to be restored.](#87-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
+  - [88. The Book of Mormon is the true history of ancient America.](#88-the-book-of-mormon-is-the-true-history-of-ancient-america)
 - **Catholics**
-  - [87. Where does the Bible teach "sola Scriptura"?](#87-where-does-the-bible-teach-sola-scriptura)
-  - [88. The Catholic Church gave you the Bible.](#88-the-catholic-church-gave-you-the-bible)
-  - [89. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#89-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
-  - [90. James 2:24 says we are justified by works, not by faith alone.](#90-james-224-says-we-are-justified-by-works-not-by-faith-alone)
-  - [91. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#91-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
+  - [89. Where does the Bible teach "sola Scriptura"?](#89-where-does-the-bible-teach-sola-scriptura)
+  - [90. The Catholic Church gave you the Bible.](#90-the-catholic-church-gave-you-the-bible)
+  - [91. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#91-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
+  - [92. James 2:24 says we are justified by works, not by faith alone.](#92-james-224-says-we-are-justified-by-works-not-by-faith-alone)
+  - [93. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#93-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
 - **Bible difficulties**
-  - [92. Judas died twice: hanged in Matthew, burst open in Acts.](#92-judas-died-twice-hanged-in-matthew-burst-open-in-acts)
-  - [93. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.](#93-ahaziah-was-22-in-kings-and-42-in-chronicles-clear-error)
-  - [94. Luke's census under Quirinius is historically impossible.](#94-lukes-census-under-quirinius-is-historically-impossible)
-  - [95. The story of the woman caught in adultery was added to the Bible later.](#95-the-story-of-the-woman-caught-in-adultery-was-added-to-the-bible-later)
-  - [96. The ending of Mark was added later. The resurrection isn't in the original.](#96-the-ending-of-mark-was-added-later-the-resurrection-isnt-in-the-original)
-  - [97. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.](#97-1-john-57-was-invented-to-prove-the-trinity-even-your-own-bibles-removed-it)
+  - [94. Judas died twice: hanged in Matthew, burst open in Acts.](#94-judas-died-twice-hanged-in-matthew-burst-open-in-acts)
+  - [95. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.](#95-ahaziah-was-22-in-kings-and-42-in-chronicles-clear-error)
+  - [96. Luke's census under Quirinius is historically impossible.](#96-lukes-census-under-quirinius-is-historically-impossible)
+  - [97. The story of the woman caught in adultery was added to the Bible later.](#97-the-story-of-the-woman-caught-in-adultery-was-added-to-the-bible-later)
+  - [98. The ending of Mark was added later. The resurrection isn't in the original.](#98-the-ending-of-mark-was-added-later-the-resurrection-isnt-in-the-original)
+  - [99. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.](#99-1-john-57-was-invented-to-prove-the-trinity-even-your-own-bibles-removed-it)
 - **Progressive Christianity**
-  - [98. Jesus was just a social revolutionary. The church turned Him into a religion.](#98-jesus-was-just-a-social-revolutionary-the-church-turned-him-into-a-religion)
-  - [99. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.](#99-the-bibles-morality-evolves-so-we-should-keep-evolving-past-it-love-wins-over-the-old-rules)
-  - [100. Hell was invented by the church to control people. A loving God wouldn't do that.](#100-hell-was-invented-by-the-church-to-control-people-a-loving-god-wouldnt-do-that)
+  - [100. Jesus was just a social revolutionary. The church turned Him into a religion.](#100-jesus-was-just-a-social-revolutionary-the-church-turned-him-into-a-religion)
+  - [101. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.](#101-the-bibles-morality-evolves-so-we-should-keep-evolving-past-it-love-wins-over-the-old-rules)
+  - [102. Hell was invented by the church to control people. A loving God wouldn't do that.](#102-hell-was-invented-by-the-church-to-control-people-a-loving-god-wouldnt-do-that)
 - **Jewish friends**
-  - [101. Isaiah 53 is about Israel, not a Messiah.](#101-isaiah-53-is-about-israel-not-a-messiah)
-  - [102. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?](#102-jesus-didnt-abolish-the-law-why-dont-christians-keep-kosher-and-the-sabbath)
-  - [103. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.](#103-the-messiah-hasnt-come-no-world-peace-no-rebuilt-temple-so-jesus-wasnt-the-messiah)
+  - [103. Isaiah 53 is about Israel, not a Messiah.](#103-isaiah-53-is-about-israel-not-a-messiah)
+  - [104. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?](#104-jesus-didnt-abolish-the-law-why-dont-christians-keep-kosher-and-the-sabbath)
+  - [105. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.](#105-the-messiah-hasnt-come-no-world-peace-no-rebuilt-temple-so-jesus-wasnt-the-messiah)
 - **Oneness Pentecostals**
-  - [104. Jesus is the Father. God is one Person, not three.](#104-jesus-is-the-father-god-is-one-person-not-three)
-  - [105. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.](#105-baptism-must-be-in-jesus-name-only-as-in-acts-not-the-trinity-formula)
+  - [106. Jesus is the Father. God is one Person, not three.](#106-jesus-is-the-father-god-is-one-person-not-three)
+  - [107. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.](#107-baptism-must-be-in-jesus-name-only-as-in-acts-not-the-trinity-formula)
 - [Moves glossary](#moves-glossary)
 
 ## Skeptics & atheists
@@ -383,7 +385,7 @@ flowchart TD
   N2["You: What makes something evil rather than just unpleasant?"]
   N3["They: It's wrong. Things shouldn't be that way."]
   N4["You: 'Shouldn't' according to what standard?"]
-  N5(["Landing: Evil is a departure from how things ought to be. An 'ought' needs a design and a Designer. Evil is evidence for God, not against Him."])
+  N5(["Landing: If evil is real, there is an 'ought', and an 'ought' points beyond us. Evil still hurts, but it stops being evidence against God."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -393,9 +395,9 @@ flowchart TD
 
 **Answers**
 
-- **Logical** (Santi). To call something evil, you need a standard of good it falls short of. Without God, there is no "ought", only what happens. C. S. Lewis noticed this: his argument against God was that the universe seemed cruel and unjust, but he had to ask where he got the idea of "just" in the first place.
-- **Pastoral** (Santi). If the person is hurting, do not argue. Weep with those who weep (Rom 12:15). Christianity is the only faith whose God entered suffering Himself. The cross does not explain every pain, but it proves God is not indifferent to it.
-- **Reasons** (Santi). A God who grants real freedom allows real evil. And the fact that we cannot see a reason does not mean there is none: a toddler cannot see why the doctor gives a vaccine. A limited mind is a poor judge of an infinite one.
+- **Logical** (Santi). To call something evil, you need a standard of good it falls short of. Without God it is hard to say where an "ought" comes from: there is only what happens. C. S. Lewis noticed this: his argument against God was that the universe seemed cruel and unjust, but he had to ask where he got the idea of "just" in the first place.
+- **Pastoral** (Santi). If the person is hurting, do not argue. Weep with those who weep (Rom 12:15). In Christianity, God Himself enters suffering. The cross does not explain every pain, but it proves God is not indifferent to it.
+- **Reasons** (Santi). A God who grants real freedom allows real evil. And the fact that we cannot see a reason does not mean there is none: a small child cannot see why his parents let the doctor hurt him. Not seeing the reason does not prove there is none.
 - **Thomas Aquinas**, _Summa Theologiae_, I, q. 2, a. 3, ad 1 (exact quote). «As Augustine says: "Since God is the highest good, He would not allow any evil to exist in His works, unless His omnipotence and goodness were such as to bring good even out of evil." This is part of the infinite goodness of God, that He should allow evil to exist, and out of it produce good.»
 - **C. S. Lewis**, _Mere Christianity_, Book II, ch. 1 (exact quote). «My argument against God was that the universe seemed so cruel and unjust. But how had I got this idea of just and unjust? A man does not call a line crooked unless he has some idea of a straight line.»
 - **Alvin Plantinga**, _God, Freedom, and Evil_ (paraphrase). Plantinga's free will defence: a world with creatures who freely choose good is more valuable than a world of robots. But God cannot cause free creatures to always do right; if He causes it, they are not free. So it is possible that God has a good reason to allow evil.
@@ -435,7 +437,7 @@ flowchart TD
 
 **Ask first**
 
-- Do you think the God of the Bible is the same kind of thing as Zeus?
+- Do you think the God of the Bible is the same kind of being as Zeus?
 - Why do you reject Zeus? For the same reasons?
 
 **Assumptions they may be making**
@@ -1208,7 +1210,7 @@ flowchart TD
 
 - **Short** (Santi). I do not know why this child, this earthquake. Neither does anyone. But the Christian answer is not a theory; it is a person. God did not stay out of suffering: He took it on, on the cross. And He promises a world where "death shall be no more" (Rev 21:4).
 - **Stable laws** (Santi). A world with fixed laws, where fire warms, is a world where fire can burn. The same plate tectonics that cause earthquakes recycle carbon and keep the planet habitable. That does not make any loss less painful, but it shows the choice is not as simple as "a world with no dangers".
-- **The standard** (Santi). If there is no God, cancer is not unjust. It is unlucky chemistry. Your outrage is right, and it points beyond nature to a justice nature cannot supply. Scripture shares the outrage: death is "the last enemy" (1 Cor 15:26).
+- **The standard** (Santi). If there is no God, a child's cancer is terrible, but not unjust: there is no one to appeal to. Your outrage is right, and it points beyond nature to a justice nature cannot supply. Scripture shares the outrage: death is "the last enemy" (1 Cor 15:26).
 - **C. S. Lewis**, _The Problem of Pain_, ch. 6 (exact quote). «God whispers to us in our pleasures, speaks in our conscience, but shouts in our pains: it is His megaphone to rouse a deaf world.»
 - **Augustine of Hippo**, _Enchiridion on Faith, Hope and Love_, ch. 11 (paraphrase). Augustine argues that evil is not a thing God created but a lack of good, as disease and wounds are an absence of health. And God, being supremely good, would not allow any evil in His works unless He were so powerful and good as to bring good even out of evil.
 - **Thomas Aquinas**, _Summa Theologiae_, I, q. 48, a. 2, ad 3 (paraphrase). Aquinas notes that many goods would disappear if God allowed no defect at all in nature: fire does not arise unless something is consumed, and the lion does not live unless the ass is killed. A world of living, changing things includes loss.
@@ -1744,7 +1746,7 @@ flowchart TD
   N1["They: Of course."]
   N2["You: Then everything hangs on one question: what is the unborn?"]
   N3a["If… If it is not a human being, no justification is needed."]
-  N3b["If… If it is, no justification is enough."]
+  N3b["If… If it is, it would take a reason that would also justify killing a child already born."]
   N4["You: Could you say the same about a toddler? 'My home, my choice'?"]
   N5(["Landing: The issue is not choice, but what is being chosen."])
   N0 --> N1
@@ -1821,7 +1823,7 @@ flowchart TD
 
 **Answers**
 
-- **Short** (Santi). Rape is a grievous evil, and the victim deserves support, justice and care. But a second victim does not undo the first. The child did nothing wrong. We do not punish a child for the crime of its father.
+- **Short** (Santi). Rape is a grievous evil, and the victim deserves support, justice and care. But taking a second life does not undo the harm of the first crime. The child did nothing wrong. We do not punish a child for the crime of its father.
 - **Clarify** (Santi). Ask: "If we made an exception for rape, would you support protecting the unborn in all other cases?" Usually the answer is no. Then the case is not the real reason; it is the hardest example of a general view.
 - **Scott Klusendorf**, _The Case for Life_, chapter on the hard cases (paraphrase). Klusendorf grants that rape is a horrific crime and that the woman deserves every support. Then he applies his test: would we allow a mother to kill a two-year-old who reminds her of the rapist? If not, and if the unborn is equally a human being, how the child was conceived does not change what the child is.
 
@@ -1877,13 +1879,13 @@ flowchart TD
 
 - **Short** (Santi). Some customs around men and women are cultural, and Christians can agree. But male and female are not customs. They are written into the body: reproductive anatomy, chromosomes, and the kind of gametes the body is organised to produce. Like age, sex is given, not chosen.
 - **Mirror** (Santi). In 2018 a Dutch man asked a court to change his legal age from 69 to 49, because he felt younger. The court refused: feeling younger does not change the date of birth. Most people agree. The question is why feelings would decide sex but not age.
-- **Pastoral** (Santi). People who struggle with their sex often suffer deeply. Compassion does not mean agreeing with every interpretation of that suffering; it means caring for the whole person. God made us "male and female" (Gen 1:27), and the body is a gift, not a mistake to correct.
+- **Pastoral** (Santi). People who live with gender dysphoria often suffer deeply. Compassion does not mean agreeing with every interpretation of that suffering; it means caring for the whole person. God made us "male and female" (Gen 1:27), and the body is not a wrapper around the real you; it is part of who you are.
 - **Carl R. Trueman**, _The Rise and Triumph of the Modern Self_ (paraphrase). Trueman opens with Caitlyn Jenner's statement "For all intents and purposes, I am a woman" and asks how such a sentence came to seem obviously true to so many. His answer is historical: over three centuries the West came to locate the real self in inner feeling, which he calls "expressive individualism", until the body became something to overrule.
 
 **If they reply…**
 
 - «You're denying people's existence.» → No. I believe the person exists, is loved by God and deserves respect. I am disagreeing about what makes someone a man or a woman. That is a disagreement about ideas, not a denial of a person.
-- «Science says gender is a spectrum.» → Biology says sex is binary in humans, with rare disorders of development that do not create a third sex. Gender roles vary by culture. Which of the two do you mean?
+- «Science says gender is a spectrum.» → Biology says sex is binary in humans, with rare differences of sex development that do not create a third sex. Gender roles vary by culture. Which of the two do you mean?
 
 > **Lower the temperature:** Ask: "Do you consider yourself a tolerant person? Then can we disagree and still be friends?" Make clear you are speaking about ideas, not attacking anyone present.
 
@@ -1924,7 +1926,7 @@ flowchart TD
   N0["They: Love is love."]
   N1["You: Agreed, love is real. But is marriage just love?"]
   N2["They: Yes, two people who love each other."]
-  N3["You: Why two? Why not three? Why not two siblings who love each other?"]
+  N3["You: Why two? Why not three people who love each other?"]
   N4["They: That's different."]
   N5["You: Why? Not because of love. So something besides love defines marriage."]
   N6(["Landing: Marriage is the union of a man and a woman, the kind of union that by its nature can bring forth children."])
@@ -1938,8 +1940,8 @@ flowchart TD
 
 **Answers**
 
-- **Short** (Santi). Nobody denies that two people of the same sex can love each other. The question is what marriage is. If it were only love, there would be no reason to limit it to two, or to exclude relatives. Every definition draws lines. The Christian line follows the body: a man and a woman, the union that makes new life.
-- **Why the state cares** (Santi). The state does not register friendships, however deep. It registers marriage because marriage produces children who need a mother and a father. That is a public interest, not a private feeling.
+- **Short** (Santi). Nobody denies that two people of the same sex can love each other. The question is what marriage is. If it were only love, there would be no reason to limit it to two, or to make it for life. Every definition draws lines. The Christian line follows the body: a man and a woman, the union that makes new life.
+- **Why the state cares** (Santi). The state does not register friendships, however deep. It registers marriage because children come from that union, and society has a stake in their growing up with their mother and father. That is a public interest, not a private feeling.
 - **G. K. Chesterton**, _The Thing_, "The Drift from Domesticity" (paraphrase). Chesterton's fence: a reformer finds a fence across a road and, seeing no use for it, wants to clear it away. The wiser reformer answers that if he does not see the use of it, he certainly will not let him clear it away: let him go and think, and come back when he can say what it was for.
 - **Rebecca McLaughlin**, _The Secular Creed_ (paraphrase). _From the chapter "Love is love"._ McLaughlin answers the slogan with an older one: God is love. Christians agree that love matters supremely, but they learn what love is from Jesus, who laid down His life, and not from the strength of a desire.
 
@@ -1981,7 +1983,7 @@ flowchart TD
 ```mermaid
 flowchart TD
   N0["They: Jesus never mentioned homosexuality."]
-  N1["You: Did Jesus mention incest or child abuse by name?"]
+  N1["You: Did Jesus ever speak about slavery, or cruelty to animals? Does that mean He approved of them?"]
   N2["They: No..."]
   N3["You: So silence doesn't mean approval. What did He say about marriage?"]
   N4(["Landing: Jesus defined marriage positively: male and female, one flesh, for life (Matt 19:4-6)."])
@@ -2035,9 +2037,9 @@ flowchart TD
 ```mermaid
 flowchart TD
   N0["They: Christianity is misogynist."]
-  N1["You: Who first argued, in modern Europe, for the equality of the sexes?"]
+  N1["You: Do you know who wrote a book in 1673 called On the Equality of the Two Sexes?"]
   N2["They: Some Enlightenment philosopher?"]
-  N3["You: A priest: François Poullain de la Barre, in 1673. He later became a Protestant."]
+  N3["You: François Poullain de la Barre, a Frenchman trained in theology. He later became a Catholic priest, and later still a Protestant."]
   N4(["Landing: The idea that women and men are equal in worth is a Christian idea before it is a modern one."])
   N0 --> N1
   N1 --> N2
@@ -2049,7 +2051,7 @@ flowchart TD
 
 - **History** (Santi). In the Roman world, unwanted baby girls were often abandoned. A letter from 1 BC tells a wife: "if it is a boy, keep it; if it is a girl, cast it out." Christians rejected infanticide and rescued abandoned infants. Sociologist Rodney Stark notes that women were drawn to the early church in large numbers, partly because it gave them higher status and security.
 - **Jesus** (Santi). Jesus taught women as disciples (Luke 10:39), spoke with a Samaritan woman in public (John 4), and chose women as the first witnesses of His resurrection, when a woman's testimony was barely accepted in court. Paul wrote: "there is neither male nor female, for you are all one in Christ Jesus" (Gal 3:28).
-- **Modern feminism** (Santi). One of the first modern defenders of the equality of the sexes was François Poullain de la Barre, a Catholic priest who later converted to Calvinism, in *De l'égalité des deux sexes* (1673). Simone de Beauvoir quotes him in the epigraph of *The Second Sex*.
+- **Modern feminism** (Santi). One of the first modern defenders of the equality of the sexes was François Poullain de la Barre, in *De l'égalité des deux sexes* (1673). He was trained in theology, later became a Catholic priest, and later still a Calvinist. Simone de Beauvoir quotes him in the epigraph of *The Second Sex*. (Before him, the Catholic writer Marie de Gournay had argued for equality in 1622.)
 - **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 8 (paraphrase). _From the chapter "Doesn't Christianity denigrate women?"_ McLaughlin answers no: following Christ has empowered women, often in ways that were revolutionary in their culture. In a later book, Jesus Through the Eyes of Women (2022), she retells the Gospels through the women Jesus taught, healed and defended.
 
 **If they reply…**
@@ -2166,7 +2168,7 @@ flowchart TD
 **Answers**
 
 - **Roof** (Santi). If the principle is autonomy, no limit makes sense: any adult who wishes to die should be helped. If the principle is suffering, consent stops being essential. Most supporters accept neither conclusion, which shows the principle is unstable. Where laws exist, limits have widened: Belgium removed the age limit for minors in 2014, and the Netherlands and Belgium allow it for psychiatric suffering.
-- **Pressure** (Santi). A "right to die" quietly becomes a duty to consider dying. The elderly, disabled and poor feel it first. The answer to suffering is good palliative care, which Spain still lacks in many regions, not a lethal injection.
+- **Pressure** (Santi). A "right to die" quietly turns into a duty to think about dying. The elderly, disabled and poor feel it first. The answer to suffering is good palliative care, which in Spain still does not reach everyone who needs it, not a lethal injection.
 - **Thomas Aquinas**, _Summa Theologiae_, II-II, q. 64, a. 5 (paraphrase). _On a nearby question: whether it is lawful to take one's own life._ Aquinas gives three reasons against it: it goes against the natural love each person has for his own life; it wounds the community each person belongs to; and life is God's gift, so it is His to give and to take.
 
 **If they reply…**
@@ -2286,7 +2288,7 @@ flowchart TD
 **If they reply…**
 
 - «Religion always ends in violence.» → The twentieth century tried societies without religion. The Soviet Union and Maoist China killed many millions. That does not prove atheism false, just as the Inquisition does not prove Christianity false. Abuse is a human problem. The question is which worldview condemns it from within.
-- «The Church only apologised centuries later.» → True, and that is a fair criticism. But Christians also opposed it at the time: Spanish humanists and many converts' families suffered under it, and the critique always came from the Gospel itself.
+- «The Church only apologised centuries later.» → True, and that is a fair criticism. But there were Christians who opposed it at the time, and many converts from Judaism, Christians too, suffered under it. The critique came from the Gospel itself.
 
 > **Lower the temperature:** Do not defend the indefensible. Start by agreeing it was wrong; that lowers the guard. Then separate the founder from the abuse.
 
@@ -2671,7 +2673,7 @@ flowchart TD
   N0["They: Christianity is a white Western religion."]
   N1["You: Where do you think it began?"]
   N2["They: In Europe, with Rome."]
-  N3["You: It began with a Jew from Galilee, spread to Ethiopia, Egypt, Syria and India before most of Europe, and today most Christians live in Africa, Latin America and Asia."]
+  N3["You: It began with a Jew from Galilee, spread early to Ethiopia, Egypt, Syria and, by an ancient tradition, India, before much of Europe, and today most Christians live in Africa, Latin America and Asia."]
   N4(["Landing: Christianity is not Western. It is the most widely spread faith in history, and the West received it too."])
   N0 --> N1
   N1 --> N2
@@ -2681,7 +2683,7 @@ flowchart TD
 
 **Answers**
 
-- **Short** (Santi). Jesus was a Middle Eastern Jew. The first convert in Africa, an Ethiopian official, was baptised in Acts 8. Ethiopia's king adopted Christianity in the fourth century, centuries before many European peoples. Today most Christians live in the Global South. The faith was never a Western possession.
+- **Short** (Santi). Jesus was a Middle Eastern Jew. One of the first converts, an Ethiopian official, was baptised in Acts 8. Ethiopia's king adopted Christianity in the fourth century, centuries before many European peoples. Today most Christians live in the Global South. The faith was never a Western possession.
 - **Abuse** (Santi). Some colonisers used the name of Christ to justify cruelty, and that must be called what it is. But the fiercest critics of that cruelty, such as Bartolomé de las Casas and Francisco de Vitoria, were Christians arguing from the Gospel.
 - **Bartolomé de las Casas**, _A Short Account of the Destruction of the Indies_ (paraphrase). Las Casas, a former colonist turned friar, wrote this account for the Spanish crown to expose the massacres and enslavement of the native peoples. He argued that conquest by violence was contrary to the Gospel, which must be offered only by persuasion and example.
 - **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, ch. 2 (exact quote). _From the chapter "Doesn't Christianity crush diversity?"_ «Christianity is the most ethnically, culturally, socioeconomically, and racially diverse belief system in all of history.»
@@ -2967,7 +2969,7 @@ flowchart TD
   N2["They: I don't know."]
   N3["You: It's a capital crime (Exod 21:16). That was the basis of the Atlantic trade."]
   N4["You: And why do you think slavery is wrong?"]
-  N5(["Landing: The conviction that every human has equal dignity comes from the image of God. It is what abolished slavery."])
+  N5(["Landing: The conviction that every human has equal dignity comes from the image of God. It is the conviction that drove the abolitionists."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -2977,7 +2979,7 @@ flowchart TD
 
 **Answers**
 
-- **Clarify** (Santi). In Israel, "servanthood" was mostly a way to pay debts, usually time-limited (Exod 21:2; Deut 15:12-15). Man-stealing was punishable by death (Exod 21:16), and an escaped slave was not to be returned (Deut 23:15-16). Paul lists "enslavers" among the lawless (1 Tim 1:10). This is not the race-based chattel slavery of the modern era.
+- **Clarify** (Santi). In Israel, "servanthood" was mostly a way to pay debts, usually time-limited (Exod 21:2; Deut 15:12-15). Man-stealing was punishable by death (Exod 21:16), and an escaped slave was not to be returned (Deut 23:15-16). Paul lists "enslavers" among the lawless (1 Tim 1:10). Foreign slaves, though, could be held for life (Lev 25:44-46), and that should not be hidden. This is not the race-based chattel slavery of the modern era.
 - **History** (Santi). Christians were found on both sides, and some used the Bible to defend slavery. But the movements that ended it were led largely by Christians: Bartolomé de las Casas defended the indigenous peoples of the Americas; William Wilberforce spent decades ending the British slave trade, explicitly for Christian reasons. In 1537 Pope Paul III condemned the enslavement of Native Americans.
 - **Ground** (Santi). If slavery is objectively wrong, not just disliked, then there is an objective moral law. That is a theistic idea. The Bible gave the abolitionists their premise: all are made in God's image and are one in Christ (Gal 3:28; Philem 16).
 - **Francisco de Vitoria**, _Relectio de Indis_ (paraphrase). Vitoria argued at Salamanca that the native peoples of the Americas were true owners of their lands and governments. Neither unbelief nor sin removes a person's rights under natural law, so conquest could not be justified on those grounds.
@@ -3019,7 +3021,7 @@ flowchart TD
 
 **Assumptions they may be making**
 
-- That there is an objective moral standard (yet the atheist cannot ground one).
+- That there is an objective moral standard by which God can be judged.
 - That God acted on impulse, without warning or reason.
 - That ancient war language is meant literally in every detail.
 
@@ -3051,7 +3053,7 @@ flowchart TD
 
 **If they reply…**
 
-- «Nothing justifies killing children.» → I feel the weight of that, and so does Scripture. God, who gives every life, has the right to take it in judgment, as He does in every death. And the texts say He waited centuries for repentance first.
+- «Nothing justifies killing children.» → I feel the weight of that, and so does Scripture. God, who gives every life, has a right over it that we do not: every life ends in His hands. And the texts say He waited centuries for repentance first.
 - «Jesus' God is different from the Old Testament God.» → Jesus did not think so. He called the God of Abraham His Father and quoted the Old Testament as God's word. The same God shows judgment and mercy in both.
 
 > **Lower the temperature:** Admit these texts are hard. Christians wrestle with them too. Honesty here earns you a hearing.
@@ -3788,7 +3790,7 @@ flowchart TD
 
 **Answers**
 
-- **Short** (Santi). Compared to others, many of us look fine. Compared to God's goodness, nobody does: "all have sinned and fall short" (Rom 3:23). The good news is that Christianity is the one faith where you do not earn it. "By grace you have been saved through faith. And this is not your own doing; it is the gift of God" (Eph 2:8).
+- **Short** (Santi). Compared to others, many of us look fine. Compared to God's goodness, nobody does: "all have sinned and fall short" (Rom 3:23). The good news is that in Christianity you do not earn it: it is given. "By grace you have been saved through faith. And this is not your own doing; it is the gift of God" (Eph 2:8).
 - **The judge** (Santi). A good judge cannot ignore a crime because the criminal also gave to charity. That would be unjust to the victim. So how can a just God forgive? The cross is the answer: He pays the penalty Himself. Justice is done, and mercy is given.
 - **Martin Luther**, _On the Freedom of a Christian_ (paraphrase). Luther describes a "happy exchange": like a bridegroom who takes on his bride's debts and shares with her all he owns, Christ takes our sins as His own and gives us His righteousness. Good works do not make a person good; a person made good by grace does good works.
 - **Timothy Keller**, _The Prodigal God_ (paraphrase). In the parable of the two sons, Keller points out, both are lost: the younger by breaking the rules, the elder by keeping them in order to control the father. You can avoid God by being very bad, or by being very good and relying on that.
@@ -3888,7 +3890,7 @@ flowchart TD
   N1["You: Do you think your view, that there is no one way, is right and mine is wrong?"]
   N2["They: Well, yes."]
   N3["You: Then we are both making exclusive claims. The question is not who is humble, but who is right."]
-  N4(["Landing: Christianity is one beggar telling another where he found bread."])
+  N4(["Landing: As D. T. Niles put it, evangelism is one beggar telling another where to find bread."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -3898,7 +3900,7 @@ flowchart TD
 **Answers**
 
 - **Short** (Santi). Every view excludes something, including "all religions lead to God". So the question is not whether a claim is exclusive but whether it is true. And this one is not mine: Jesus said "I am the way, and the truth, and the life. No one comes to the Father except through me" (John 14:6).
-- **Humble** (Santi). Arrogance would be "we are better, so we get in". Christianity says the opposite: nobody earns it, I least of all. The only way is open to everyone on the same terms, as a gift. That is the least arrogant claim any religion makes.
+- **Humble** (Santi). Arrogance would be "we are better, so we get in". Christianity says the opposite: nobody earns it, I least of all. The only way is open to everyone on the same terms, as a gift. That is not arrogance; it is the opposite.
 - **C. S. Lewis**, _God in the Dock_, "Christian Apologetics" (1945) (exact quote). «Christianity is a statement which, if false, is of no importance, and, if true, of infinite importance. The only thing it cannot be is moderately important.»
 
 **If they reply…**
@@ -4114,7 +4116,7 @@ flowchart TD
 
 **Answers**
 
-- **Short** (Santi). The Bible is full of believers who doubted: Thomas (John 20), John the Baptist in prison (Matt 11:3), the psalmists (Ps 13; 88). A father said to Jesus, "I believe; help my unbelief!" (Mark 9:24), and Jesus healed his son. Jude tells us to "have mercy on those who doubt" (Jude 22). Doubt is not the opposite of faith; unbelief, the refusal to trust, is.
+- **Short** (Santi). The Bible is full of believers who doubted: Thomas (John 20), John the Baptist in prison (Matt 11:3), the psalmists (Ps 13; 88). A father said to Jesus, "I believe; help my unbelief!" (Mark 9:24), and Jesus healed his son. The letter of Jude tells us to "have mercy on those who doubt" (Jude 22). Doubt is not the opposite of faith; unbelief, the refusal to trust, is.
 - **Grip** (Santi). Salvation does not depend on how tightly you hold on, but on who is holding you: "no one will snatch them out of my hand" (John 10:28). On bad days your faith may be weak. The Christ it trusts is not.
 - **Miguel de Unamuno**, _The Agony of Christianity_ (paraphrase). Unamuno argues that a living faith is one that struggles: "agony" in its Greek sense, a fight. He is often summed up in the line "faith that does not doubt is dead faith", and he wrote this book from inside that struggle, not from outside it.
 - **Timothy Keller**, _The Reason for God_, Introduction (exact quote). «A faith without some doubts is like a human body without any antibodies in it.»
@@ -4181,7 +4183,7 @@ flowchart TD
 - «If God loved me, He would let me feel it.» → Feelings are one way love shows, not the proof of it. A parent teaching a child to ride lets go of the bike precisely because they love.
 - «Other people feel God. I don't.» → Feelings vary by temperament. Faith rests on what God did, "while we were still sinners, Christ died for us" (Rom 5:8), which does not change with your mood.
 
-> **Lower the temperature:** If they mention despair or self-harm, this is not a theology conversation. Stay with them and help them reach a professional and someone they trust today.
+> **Lower the temperature:** If they mention despair or self-harm, this is not a theology conversation. Stay with them and help them reach a professional and someone they trust today. In Spain, the 024 line answers 24 hours a day; in an emergency, call 112.
 
 **Facts & sources**
 
@@ -4272,7 +4274,7 @@ flowchart TD
   N0["They: The Bible has been corrupted."]
   N1["You: When? Before or after the time of Muhammad?"]
   N2a["If… Before: then why does the Qur'an tell Christians to judge by the Gospel they have (5:47)?"]
-  N2b["If… After: we have complete Bibles from the 4th century, centuries earlier. They say the same as ours."]
+  N2b["If… After: we have complete Bibles from the 4th century, centuries earlier. In substance they say what ours say; the differences are small and documented."]
   N3["You: And the Qur'an says no one can change the words of God (6:115). Is the Gospel the word of God?"]
   N4(["Landing: If the Gospel was God's word and no one can change God's word, then the Gospel we read is reliable."])
   N0 --> N1
@@ -4285,13 +4287,13 @@ flowchart TD
 
 **Answers**
 
-- **The dilemma** (Santi). The Qur'an tells the "People of the Gospel" to judge by what God revealed in it (Surah 5:47), and tells Muhammad to ask those who read the Scripture before him if he is in doubt (10:94). That assumes the Scripture of the 7th century was reliable. We have full manuscripts from about AD 350 (Codex Sinaiticus, Codex Vaticanus). So the text was the same before and after.
+- **The dilemma** (Santi). The Qur'an tells the "People of the Gospel" to judge by what God revealed in it (Surah 5:47), and tells Muhammad to ask those who read the Scripture before him if he is in doubt (10:94). That assumes the Scripture of the 7th century was reliable. We have full manuscripts from about AD 350 (Codex Sinaiticus, Codex Vaticanus). In substance, the text was the same before and after; the differences are small and documented.
 - **Roof** (Santi). The Qur'an says "none can change His words" (6:115; 18:27). If the Torah and Gospel were God's word (5:46), and God's word cannot be changed, then the claim of corruption contradicts the Qur'an itself.
 - **Nabeel Qureshi**, _No God but One: Allah or Jesus?_ (paraphrase). _On the mirror question: how was the Qur'an's own text preserved?_ Qureshi recounts how the caliph Uthman (ruled 644-656) gathered the Qur'an manuscripts, had the other copies burned and issued a standard text. In doing so, he argues, Uthman left historians no way to check whether today's Qur'an goes back word for word to Muhammad.
 
 **If they reply…**
 
-- «It was corrupted after Muhammad.» → We have complete Bibles from centuries before Muhammad, such as Codex Sinaiticus and Codex Vaticanus (4th century). They say what our Bibles say.
+- «It was corrupted after Muhammad.» → We have complete Bibles from centuries before Muhammad, such as Codex Sinaiticus and Codex Vaticanus (4th century). In substance they say what our Bibles say; the differences are small and documented, and none touches the cross or the resurrection.
 - «Only the meaning was distorted, not the text.» → Then the text we have is the one the Qur'an confirms, and we can read its meaning together. It is clear about the cross and the resurrection.
 
 > **Lower the temperature:** Thank them for taking Scripture seriously. Many Muslims honour Jesus deeply; start there.
@@ -4457,7 +4459,7 @@ flowchart TD
 **If they reply…**
 
 - «God would never let His prophet be humiliated.» → The prophets were often rejected and killed (Matt 23:37). And the cross was not God's defeat but His plan: Jesus said so before it happened (Mark 10:45).
-- «The Gospels were written by people who weren't there.» → John says he stood at the cross (John 19:26, 35). And non-Christian historians such as Tacitus and Josephus report the execution too.
+- «The Gospels were written by people who weren't there.» → John's Gospel says it rests on a witness who stood at the cross (John 19:26, 35). And non-Christian historians such as Tacitus and Josephus report the execution too.
 
 > **Lower the temperature:** Avoid triumphalism. Many Muslims love Jesus as a prophet. Say: "Let me show you why the cross matters so much to me."
 
@@ -4583,9 +4585,135 @@ flowchart TD
 
 ---
 
+### 79. Islam gave women rights fourteen centuries before the West.
+
+`Muslims` · ●●○ charged · Moves: Bridge, Clarify, Just the facts, Mirror
+
+**Ask first**
+
+- Which rights are you thinking of?
+- Compared with what: Arabia before Islam, or women today?
+
+**Assumptions they may be making**
+
+- That a reform in the seventh century settles what is right for every century.
+- That "more rights than before" means "equal dignity".
+- That every rule given then still serves women now.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Islam gave women rights fourteen centuries before the West."]
+  N1["You: Which ones are you thinking of?"]
+  N2["They: Inheritance, their own dowry, consent to marriage."]
+  N3["You: That was real progress for seventh-century Arabia. Does it mean every rule from then is right today, like the one in 4:34?"]
+  N4a["If… If yes: 'Then how do you read 'strike them'? I would like to understand.'"]
+  N4b["If… If no: 'Then how do you decide which rules were for then?'"]
+  N5(["Landing: A woman's worth was settled before any law: she is made in God's image (Genesis 1:27)."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Start by granting what is true. The Qur'an gave women a share of inheritance (4:7), their own bridal gift (4:4), and condemned the burying of baby girls (81:8-9). That mattered. But the same book gives a son twice a daughter's share (4:11), counts two women as one witness in contracts (2:282), and allows a husband to strike his wife (4:34). The question is not whether Islam improved things then. It is whether those rules are God's last word for women.
+- **Jesus and women** (Santi). In a world where a woman's testimony counted for little, Jesus chose women as the first witnesses of his resurrection (John 20:11-18). He let Mary sit at his feet as a disciple (Luke 10:39) and spoke at length with a Samaritan woman (John 4). Paul wrote that in Christ "there is no male and female" (Galatians 3:28). Christians have often failed to live up to that. But the standard was in the text from the start.
+
+**If they reply…**
+
+- «The West only gave women the vote in the twentieth century.» → True, and Christians were slow too. In Spain it came in 1931. But the question is not who was first. It is which standard is right, and where it comes from.
+- «You are taking the Qur'an out of context.» → Then help me with the context. What does 4:34 ask of a husband today?
+- «The Bible tells wives to submit too.» → It does (Ephesians 5:22). Read on to verse 25: husbands must love as Christ, who died for his bride. Neither text is easy. Let us compare them whole.
+
+> **Lower the temperature:** Name what Islam did improve before anything else. Ask instead of quoting at them: "How do you read 4:34? I would like to understand how you see it."
+
+**Facts & sources**
+
+- The Qur'an gives women a share of inheritance and their own bridal gift (mahr). — _Qur'an 4:7; 4:4_
+- A son inherits twice a daughter's share. — _Qur'an 4:11_
+- Aisha reports that the Prophet never struck a woman or a servant. — _Sahih Muslim 2328_
+- Spanish women gained the vote in the Constitution of 1931. — _Spanish Constitution of 1931, art. 36_
+
+**Further reading**
+
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi)
+
+**Scripture & references:** Genesis 1:27 · Galatians 3:28 · Ephesians 5:25 · Qur'an 4:34
+
+**See also:** Christianity oppresses women.
+
+---
+
+### 80. Muhammad is the perfect example for all humanity.
+
+`Muslims` · ●●○ charged · Moves: Clarify, Burden of proof, Take the roof off
+
+**Ask first**
+
+- Perfect in everything, or in what he taught?
+- How do you tell which of his actions are for everyone and which were for his time?
+
+**Assumptions they may be making**
+
+- That every act in the authentic hadith is a model to follow.
+- That one life in seventh-century Arabia can model every age without anything being set aside.
+- That the hadith record his life reliably.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Muhammad is the perfect example for all humanity (Qur'an 33:21)."]
+  N1["You: In everything, or in what he taught?"]
+  N2["They: In everything. That is why we follow the Sunnah."]
+  N3["You: Then how do you see his marriage to Aisha, at six and at nine? Is that part of the example?"]
+  N4a["If… If 'it was normal then': 'So some things belonged to his time. Who decides which?'"]
+  N4b["If… If 'she was older': 'Then you also weigh the hadith by a standard. Which one?'"]
+  N5(["Landing: The question is not whether Muhammad was admirable in many ways. It is whether anyone but God made man can be the model for every age."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Answers**
+
+- **Short** (Santi). Muslims rightly admire much in Muhammad: his care for orphans, his simple life, his prayer. But "the perfect example for all humanity" is a large claim. In practice every Muslim chooses: hardly anyone today would marry a girl of nine or keep concubines, yet both are in the authentic record. If we have to choose, the standard we choose by stands above the example. Where does that standard come from?
+- **Jesus** (Santi). Christians say Jesus is the perfect example for a different reason: not because he was the best man of his time, but because he is God made man, without sin (Hebrews 4:15; 1 Peter 2:22). The Qur'an itself tells Muhammad to ask forgiveness for his sin (47:19; 48:2), and never says that of Jesus. Muslim scholars read the word there (*dhanb*) as minor faults, not grave sins. Even so, it is worth asking why the difference.
+
+**If they reply…**
+
+- «You are judging him by modern standards.» → I am trying not to. But you are the one saying his example is for every age, and that includes ours.
+- «Those verses mean small mistakes, not sins.» → That is fair; many scholars say so. Then he was not without fault. And in your own book Jesus is never told to ask forgiveness. Why do you think that is?
+- «Aisha was older. Those hadith are wrong.» → Then you also judge the hadith by a standard outside them. I agree we need one. Which is it?
+
+> **Lower the temperature:** Say first what you admire in Muhammad, and mean it. Never mock him. Ask how your friend decides what to follow: most have thought about it.
+
+**Facts & sources**
+
+- The canonical hadith report that Aisha was six at marriage and nine at consummation; one version in Muslim says seven. — _Sahih al-Bukhari 5133; Sahih Muslim 1422_
+- The Qur'an tells Muhammad to ask forgiveness for his sin (dhanb); commentators explain it as minor faults. — _Qur'an 47:19; 48:2_
+
+**Further reading**
+
+- _Seeking Allah, Finding Jesus_ (Nabeel Qureshi)
+
+**Scripture & references:** Hebrews 4:15 · 1 Peter 2:21-22 · Qur'an 33:21 · Qur'an 47:19
+
+---
+
 ## Jehovah's Witnesses
 
-### 79. Jesus is a created being. John 1:1 says "the Word was a god".
+### 81. Jesus is a created being. John 1:1 says "the Word was a god".
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -4640,7 +4768,7 @@ flowchart TD
 
 ---
 
-### 80. The Governing Body is God's channel, the "faithful and discreet slave".
+### 82. The Governing Body is God's channel, the "faithful and discreet slave".
 
 `Jehovah's Witnesses` · ●●○ charged · Moves: Burden of proof, Mirror, Bridge, Just the facts
 
@@ -4700,7 +4828,7 @@ flowchart TD
 
 ---
 
-### 81. The holy spirit is God's active force, not a person.
+### 83. The holy spirit is God's active force, not a person.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4748,7 +4876,7 @@ flowchart TD
 
 ---
 
-### 82. Jesus is Michael the archangel.
+### 84. Jesus is Michael the archangel.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -4799,7 +4927,7 @@ flowchart TD
 
 ## Latter-day Saints
 
-### 83. Pray about the Book of Mormon, and God will confirm it with a feeling.
+### 85. Pray about the Book of Mormon, and God will confirm it with a feeling.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Mirror, Bridge
 
@@ -4853,7 +4981,7 @@ flowchart TD
 
 ---
 
-### 84. As man now is, God once was; as God now is, man may become.
+### 86. As man now is, God once was; as God now is, man may become.
 
 `Latter-day Saints` · ●○○ calm · Moves: Take the roof off, Just the facts, Clarify
 
@@ -4908,7 +5036,7 @@ flowchart TD
 
 ---
 
-### 85. The church fell into total apostasy and needed to be restored.
+### 87. The church fell into total apostasy and needed to be restored.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Take the roof off
 
@@ -4956,7 +5084,7 @@ flowchart TD
 
 ---
 
-### 86. The Book of Mormon is the true history of ancient America.
+### 88. The Book of Mormon is the true history of ancient America.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -5014,7 +5142,7 @@ flowchart TD
 
 _Answered from an evangelical Protestant perspective, as a conversation between people who share the creeds. Aim to clarify, not to win._
 
-### 87. Where does the Bible teach "sola Scriptura"?
+### 89. Where does the Bible teach "sola Scriptura"?
 
 `Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -5071,7 +5199,7 @@ flowchart TD
 
 ---
 
-### 88. The Catholic Church gave you the Bible.
+### 90. The Catholic Church gave you the Bible.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -5126,7 +5254,7 @@ flowchart TD
 
 ---
 
-### 89. Why don't you pray to Mary and the saints? You ask friends to pray for you.
+### 91. Why don't you pray to Mary and the saints? You ask friends to pray for you.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -5179,7 +5307,7 @@ flowchart TD
 
 ---
 
-### 90. James 2:24 says we are justified by works, not by faith alone.
+### 92. James 2:24 says we are justified by works, not by faith alone.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -5233,7 +5361,7 @@ flowchart TD
 
 ---
 
-### 91. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
+### 93. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -5287,7 +5415,7 @@ flowchart TD
 
 _Famous apparent contradictions, worked through honestly: what the text says, what the manuscripts say, and what difference it makes._
 
-### 92. Judas died twice: hanged in Matthew, burst open in Acts.
+### 94. Judas died twice: hanged in Matthew, burst open in Acts.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -5339,7 +5467,7 @@ flowchart TD
 
 ---
 
-### 93. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.
+### 95. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -5391,7 +5519,7 @@ flowchart TD
 
 ---
 
-### 94. Luke's census under Quirinius is historically impossible.
+### 96. Luke's census under Quirinius is historically impossible.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -5443,7 +5571,7 @@ flowchart TD
 
 ---
 
-### 95. The story of the woman caught in adultery was added to the Bible later.
+### 97. The story of the woman caught in adultery was added to the Bible later.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -5496,7 +5624,7 @@ flowchart TD
 
 ---
 
-### 96. The ending of Mark was added later. The resurrection isn't in the original.
+### 98. The ending of Mark was added later. The resurrection isn't in the original.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -5548,7 +5676,7 @@ flowchart TD
 
 ---
 
-### 97. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.
+### 99. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -5605,7 +5733,7 @@ flowchart TD
 
 _Objections from friends who keep the name of Christ but want to move past the Bible's teaching. Concede what is true in the concern before disagreeing._
 
-### 98. Jesus was just a social revolutionary. The church turned Him into a religion.
+### 100. Jesus was just a social revolutionary. The church turned Him into a religion.
 
 `Progressive Christianity` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -5655,7 +5783,7 @@ flowchart TD
 
 ---
 
-### 99. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.
+### 101. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.
 
 `Progressive Christianity` · ●●○ charged · Moves: Borrowed ground, Clarify
 
@@ -5706,7 +5834,7 @@ flowchart TD
 
 ---
 
-### 100. Hell was invented by the church to control people. A loving God wouldn't do that.
+### 102. Hell was invented by the church to control people. A loving God wouldn't do that.
 
 `Progressive Christianity` · ●●○ charged · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -5744,7 +5872,7 @@ flowchart TD
 **If they reply…**
 
 - «Eternal punishment for finite sins is unjust.» → The seriousness of a wrong depends on whom it is against, not only on how long it took. And the door, as Lewis said, is locked from the inside: Scripture suggests those in hell keep choosing against God.
-- «Universalism is kinder. God will save everyone in the end.» → Then He would be saving people against their will, which is not love but force. And it would make every warning in Scripture a lie. Kindness that must be true by force of our wishes is not honesty.
+- «Universalism is kinder. God will save everyone in the end.» → Serious Christians have hoped for that; the question deserves care. But ask: does God save even those who keep refusing Him? Either He overrides their will, and that is not love, or someone's "no" can be final. And Jesus's warnings would have to mean less than they say. Wishing something true does not make it true.
 
 > **Lower the temperature:** The objection is not usually a syllogism; it is a wound or a worry about someone loved. Ask: "Is there someone you are afraid for?" before arguing.
 
@@ -5761,7 +5889,7 @@ flowchart TD
 
 _Old objections from a people who read the same Scriptures. Speak as a friend to a friend; remember the history of Christian persecution of Jews._
 
-### 101. Isaiah 53 is about Israel, not a Messiah.
+### 103. Isaiah 53 is about Israel, not a Messiah.
 
 `Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -5780,7 +5908,7 @@ _Old objections from a people who read the same Scriptures. Speak as a friend to
 ```mermaid
 flowchart TD
   N0["They: Isaiah 53 is about Israel suffering among the nations."]
-  N1["You: I know good Jewish readers say that. But notice who the servant suffers for: 'our' sins, 'our' iniquities. The nation is the 'our', not the servant."]
+  N1["You: I know good Jewish readers say that. But look at 53:8: he was stricken 'for the transgression of my people'. If 'my people' is Israel, the servant suffers for Israel. Can Israel suffer for Israel?"]
   N2["They: Then who is he?"]
   N3["You: That is the question the text hands to us. Some of your own sages read him as the Messiah."]
   N4(["Landing: Whoever the servant is, he dies for the sins of the people and is vindicated. Christians simply say: this is Jesus, and it is the deepest reading of the text."])
@@ -5792,8 +5920,8 @@ flowchart TD
 
 **Answers**
 
-- **The text** (Santi). In Isaiah 53 the servant suffers for "our" transgressions and is cut off from the land of the living (Isa 53:5, 8). If the servant were Israel, then Israel dies for Israel's sins — and rises as a reward for others, which no one holds. The chapter distinguishes the servant from the people he saves.
-- **Your own sages** (Santi). The Targum of Isaiah introduces the servant of 52:13 as "my servant the Messiah", and later commentators from Rashi to the moderns debated an individual Messiah here. Christians did not invent the messianic reading; they found it in Jewish texts.
+- **The text** (Santi). In Isaiah 53 the servant suffers for the transgressions of others and is cut off from the land of the living (Isa 53:5, 8). In 53:8 he is stricken "for the transgression of my people": in the prophet's mouth, Israel. A servant who suffers for Israel is hard to read as Israel itself. The chapter seems to distinguish the servant from the people he saves.
+- **Your own sages** (Santi). The Targum of Isaiah introduces the servant of 52:13 as "my servant the Messiah", and the Talmud (Sanhedrin 98b) calls the Messiah "the leper", citing Isaiah 53:4. Rashi read the servant as Israel, and many Jewish readers follow him. But Christians did not invent the messianic reading; they found it in Jewish texts.
 - **The hope** (Santi). The Christian claim is not that Jewish readers are blind, but that the servant is the Messiah, and that His way of winning is suffering for others. That is a strange king. But it is exactly the king the prophets kept describing (Zech 12:10; Ps 22).
 
 **If they reply…**
@@ -5811,7 +5939,7 @@ flowchart TD
 
 ---
 
-### 102. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?
+### 104. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?
 
 `Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -5833,7 +5961,7 @@ flowchart TD
   N1["You: He didn't abolish it; He said He came to fulfil it (Matt 5:17). The question is what fulfilment looks like."]
   N2["They: It looks like convenience to me."]
   N3["You: The first believers were all Jews, and they debated this with the apostles. The decision is in Acts 15, and it is not convenience."]
-  N4(["Landing: The Law was a tutor until Christ (Gal 3:24). The tutor is honoured, not followed around the house forever."])
+  N4(["Landing: The Law was a tutor until Christ (Gal 3:24). The tutor is honoured, but a grown son no longer walks holding his hand."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -5849,7 +5977,7 @@ flowchart TD
 **If they reply…**
 
 - «That is replacement theology.» → It is fulfilment, not replacement: the God of Israel keeps His promises through Israel's Messiah, and gentiles are grafted into the same tree (Rom 11:17-24). The church is not a new Israel that discards the old; it is the old promises opening outward.
-- «Paul contradicted Jesus.» → Paul quotes Jesus's teaching (1 Cor 7:10; 9:14) and agrees the law is good (Rom 7:12); he holds it is fulfilled, not abolished. And Peter, who lived with Jesus, agreed with him (Gal 2).
+- «Paul contradicted Jesus.» → Paul quotes Jesus's teaching (1 Cor 7:10; 9:14) and agrees the law is good (Rom 7:12); he holds it is fulfilled, not abolished. And Peter, James and John, who knew Jesus, gave him the right hand of fellowship (Gal 2:9).
 
 > **Lower the temperature:** Treat the Law as a gift, not a burden: "I know the Torah is God's wisdom. We are discussing how the Messiah of Israel relates to it — that is a Jewish question, and I want to answer it as such."
 
@@ -5861,7 +5989,7 @@ flowchart TD
 
 ---
 
-### 103. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.
+### 105. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.
 
 `Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -5899,7 +6027,7 @@ flowchart TD
 
 **If they reply…**
 
-- «Daniel 9 was written after the fact, so the timing is rigged.» → Even the mainstream critical date, c. 165 BC, is two centuries before Jesus and three before the temple's destruction. The countdown runs past the book's own writing either way.
+- «Daniel 9 was written after the fact, so the timing is rigged.» → Even the mainstream critical date, c. 165 BC, is about two centuries before Jesus and more than two before the temple's destruction. The countdown runs past the book's own writing either way.
 - «The two-comings idea is a Christian invention.» → It grows from the texts themselves: how else do you hold Isaiah 53 and Isaiah 11 together? The surprise was not the two pictures; it was their order.
 
 > **Lower the temperature:** Never triumphalist: Jews have paid in blood for being the people of these promises. Say: "I am not here to claim your inheritance, but to tell you I believe your King has come, and I want you to test it."
@@ -5916,7 +6044,7 @@ flowchart TD
 
 _Pentecostal churches that baptise in Jesus' name and confess one divine person. A family conversation: we share much, and disagree on how the one God is three._
 
-### 104. Jesus is the Father. God is one Person, not three.
+### 106. Jesus is the Father. God is one Person, not three.
 
 `Oneness Pentecostals` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -5949,12 +6077,12 @@ flowchart TD
 
 - **Concede** (Santi). Oneness believers are not polytheists; they fight for the shema with everything they have (Deut 6:4). Start there: we are on the same side. The question is whether "one" describes God's being or also His persons.
 - **The texts** (Santi). Scripture shows the persons relating to each other: the Word was "with God" and was God (John 1:1); the Son prays to the Father and asks for the glory He had "before the world existed" (John 17:5); at the baptism the Father speaks from heaven while the Son is in the water and the Spirit descends (Matt 3:16-17). That is not one person in three modes; it is three who share one being.
-- **The distinction** (Santi). A contradiction would be one being and three beings. The Trinity says one being, three persons — just as one marriage can be two persons, and one company, three partners. If God is love, He loved before creation; love needs another. The Trinity says God has always had someone to love.
+- **The distinction** (Santi). A contradiction would be one being and three beings, or one person and three persons. The Trinity says one being, three persons. Every analogy limps (a marriage or a company suggests three gods), so stay with what the texts show. And if God is love, He loved before creation; love needs another. The Trinity says God has always had someone to love.
 
 **If they reply…**
 
 - «The word "Trinity" is not in the Bible.» → Neither is "incarnation" or "omnipotence"; words can name what texts teach. The question is whether the texts show Father, Son and Spirit as distinct persons who are each God — they do (John 1:1; 20:28; Acts 5:3-4).
-- «"One God, three persons" is a contradiction.» → Only if person and being are the same word. The creed says one what, three whos. Modalism says one who in three modes — but the modes are not simultaneous: the Son cannot pray to the Father at His baptism if He is the Father.
+- «"One God, three persons" is a contradiction.» → Only if person and being are the same word. The creed says one what, three whos. If the Father and the Son are one person, who speaks from heaven while the Son stands in the water (Matt 3:16-17)?
 
 > **Lower the temperature:** Honour their zeal for God's oneness: "You are defending the most important verse in the Bible (Deut 6:4). I defend it too. Let us see together how the Son relates to the Father."
 
@@ -5966,7 +6094,7 @@ flowchart TD
 
 ---
 
-### 105. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.
+### 107. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.
 
 `Oneness Pentecostals` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -6003,7 +6131,7 @@ flowchart TD
 
 **If they reply…**
 
-- «Matthew 28:19 was added later by trinitarians.» → No manuscript of Matthew lacks the verse, and the Didache (c. 100) already uses the formula. The claim that the verse was altered has no textual support; it is asserted, not evidenced.
+- «Matthew 28:19 was added later by trinitarians.» → No manuscript of Matthew lacks the verse. Eusebius sometimes quotes it in a shorter form, but he also quotes the full formula, and the Didache (c. 100) already uses it. The claim that the verse was altered has no manuscript support.
 - «There is no trinitarian baptism in Acts.» → The only baptism narrative with a formula is Jesus' own command; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation's manual shows which reading the apostles' churches kept.
 
 > **Lower the temperature:** These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus' name is central. The question is only what He commanded."

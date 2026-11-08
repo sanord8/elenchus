@@ -13,7 +13,7 @@ Q({ id: 'good-person-heaven', g: 'salvation', heat: 2, moves: ['clarify', 'mirro
       ['land', 'Heaven is not for good people. It is for forgiven people.']
     ],
     answers: [
-      ['Short', 'Compared to others, many of us look fine. Compared to God\'s goodness, nobody does: "all have sinned and fall short" (Rom 3:23). The good news is that Christianity is the one faith where you do not earn it. "By grace you have been saved through faith. And this is not your own doing; it is the gift of God" (Eph 2:8).'],
+      ['Short', 'Compared to others, many of us look fine. Compared to God\'s goodness, nobody does: "all have sinned and fall short" (Rom 3:23). The good news is that in Christianity you do not earn it: it is given. "By grace you have been saved through faith. And this is not your own doing; it is the gift of God" (Eph 2:8).'],
       ['The judge', 'A good judge cannot ignore a crime because the criminal also gave to charity. That would be unjust to the victim. So how can a just God forgive? The cross is the answer: He pays the penalty Himself. Justice is done, and mercy is given.']
     ],
     defuse: 'Never imply they are a bad person and you are a good one. Put yourself in the same place: "I am not better than you. That is exactly why I needed grace."',
@@ -37,7 +37,7 @@ Q({ id: 'good-person-heaven', g: 'salvation', heat: 2, moves: ['clarify', 'mirro
       ['land', 'El cielo no es para la gente buena. Es para la gente perdonada.']
     ],
     answers: [
-      ['Breve', 'Comparados con otros, muchos salimos bien parados. Comparados con la bondad de Dios, nadie: «todos pecaron, y están destituidos de la gloria de Dios» (Rom 3:23). La buena noticia es que el cristianismo es la única fe en la que no te lo ganas. «Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios» (Ef 2:8).'],
+      ['Breve', 'Comparados con otros, muchos salimos bien parados. Comparados con la bondad de Dios, nadie: «todos pecaron, y están destituidos de la gloria de Dios» (Rom 3:23). La buena noticia es que en el cristianismo no te lo ganas: se te regala. «Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios» (Ef 2:8).'],
       ['El juez', 'Un buen juez no puede ignorar un delito porque el culpable también diera a una ONG. Sería injusto con la víctima. Entonces, ¿cómo puede perdonar un Dios justo? La cruz es la respuesta: paga Él mismo la pena. Se hace justicia y se da misericordia.']
     ],
     defuse: 'Nunca insinúes que él es mala persona y tú buena. Ponte en el mismo lugar: «No soy mejor que tú. Precisamente por eso necesité la gracia».',
@@ -122,11 +122,11 @@ Q({ id: 'only-way-arrogant', g: 'salvation', heat: 2, moves: ['clarify', 'suicid
       ['you', 'Do you think your view, that there is no one way, is right and mine is wrong?'],
       ['them', 'Well, yes.'],
       ['you', 'Then we are both making exclusive claims. The question is not who is humble, but who is right.'],
-      ['land', 'Christianity is one beggar telling another where he found bread.']
+      ['land', 'As D. T. Niles put it, evangelism is one beggar telling another where to find bread.']
     ],
     answers: [
       ['Short', 'Every view excludes something, including "all religions lead to God". So the question is not whether a claim is exclusive but whether it is true. And this one is not mine: Jesus said "I am the way, and the truth, and the life. No one comes to the Father except through me" (John 14:6).'],
-      ['Humble', 'Arrogance would be "we are better, so we get in". Christianity says the opposite: nobody earns it, I least of all. The only way is open to everyone on the same terms, as a gift. That is the least arrogant claim any religion makes.']
+      ['Humble', 'Arrogance would be "we are better, so we get in". Christianity says the opposite: nobody earns it, I least of all. The only way is open to everyone on the same terms, as a gift. That is not arrogance; it is the opposite.']
     ],
     defuse: 'Tone matters more than logic here. Say it with open hands: you are not claiming to be better, only to have been found.',
     comebacks: [
@@ -144,11 +144,11 @@ Q({ id: 'only-way-arrogant', g: 'salvation', heat: 2, moves: ['clarify', 'suicid
       ['you', '¿Crees que tu postura, que no hay un solo camino, es correcta y la mía equivocada?'],
       ['them', 'Pues sí.'],
       ['you', 'Entonces los dos hacemos afirmaciones excluyentes. La pregunta no es quién es humilde, sino quién tiene razón.'],
-      ['land', 'El cristianismo es un mendigo que le dice a otro dónde encontró pan.']
+      ['land', 'Como decía D. T. Niles, evangelizar es un mendigo que le dice a otro dónde encontrar pan.']
     ],
     answers: [
       ['Breve', 'Toda postura excluye algo, también «todas las religiones llevan a Dios». Así que la pregunta no es si una afirmación es excluyente, sino si es verdad. Y esta no es mía: Jesús dijo «yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí» (Jn 14:6).'],
-      ['Humilde', 'Arrogancia sería «somos mejores, así que entramos». El cristianismo dice lo contrario: nadie se lo gana, y yo menos que nadie. El único camino está abierto a todos en las mismas condiciones, como regalo. Es la afirmación menos arrogante que hace ninguna religión.']
+      ['Humilde', 'Arrogancia sería «somos mejores, así que entramos». El cristianismo dice lo contrario: nadie se lo gana, y yo menos que nadie. El único camino está abierto a todos en las mismas condiciones, como regalo. Eso no es arrogancia; es lo contrario.']
     ],
     defuse: 'Aquí el tono importa más que la lógica. Dilo con las manos abiertas: no dices ser mejor, solo haber sido encontrado.',
     comebacks: [

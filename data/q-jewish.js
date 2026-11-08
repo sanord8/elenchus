@@ -6,14 +6,14 @@ Q({ id: 'isaiah-53-israel', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
     assume: ['That only Christians read the servant as an individual.', 'That the question can be settled by one verse alone.'],
     flow: [
       ['them', 'Isaiah 53 is about Israel suffering among the nations.'],
-      ['you', 'I know good Jewish readers say that. But notice who the servant suffers for: "our" sins, "our" iniquities. The nation is the "our", not the servant.'],
+      ['you', 'I know good Jewish readers say that. But look at 53:8: he was stricken "for the transgression of my people". If "my people" is Israel, the servant suffers for Israel. Can Israel suffer for Israel?'],
       ['them', 'Then who is he?'],
       ['you', 'That is the question the text hands to us. Some of your own sages read him as the Messiah.'],
       ['land', 'Whoever the servant is, he dies for the sins of the people and is vindicated. Christians simply say: this is Jesus, and it is the deepest reading of the text.']
     ],
     answers: [
-      ['The text', 'In Isaiah 53 the servant suffers for "our" transgressions and is cut off from the land of the living (Isa 53:5, 8). If the servant were Israel, then Israel dies for Israel\'s sins — and rises as a reward for others, which no one holds. The chapter distinguishes the servant from the people he saves.'],
-      ['Your own sages', 'The Targum of Isaiah introduces the servant of 52:13 as "my servant the Messiah", and later commentators from Rashi to the moderns debated an individual Messiah here. Christians did not invent the messianic reading; they found it in Jewish texts.'],
+      ['The text', 'In Isaiah 53 the servant suffers for the transgressions of others and is cut off from the land of the living (Isa 53:5, 8). In 53:8 he is stricken "for the transgression of my people": in the prophet\'s mouth, Israel. A servant who suffers for Israel is hard to read as Israel itself. The chapter seems to distinguish the servant from the people he saves.'],
+      ['Your own sages', 'The Targum of Isaiah introduces the servant of 52:13 as "my servant the Messiah", and the Talmud (Sanhedrin 98b) calls the Messiah "the leper", citing Isaiah 53:4. Rashi read the servant as Israel, and many Jewish readers follow him. But Christians did not invent the messianic reading; they found it in Jewish texts.'],
       ['The hope', 'The Christian claim is not that Jewish readers are blind, but that the servant is the Messiah, and that His way of winning is suffering for others. That is a strange king. But it is exactly the king the prophets kept describing (Zech 12:10; Ps 22).']
     ],
     comebacks: [
@@ -29,14 +29,14 @@ Q({ id: 'isaiah-53-israel', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
     assume: ['Que solo los cristianos leen al siervo como un individuo.', 'Que la cuestión se resuelve con un solo versículo.'],
     flow: [
       ['them', 'Isaías 53 habla de Israel sufriendo entre las naciones.'],
-      ['you', 'Sé que buenos lectores judíos lo dicen. Pero fíjate por quién sufre el siervo: por los pecados de «nosotros», las iniquidades de «nosotros». La nación es el «nosotros», no el siervo.'],
+      ['you', 'Sé que buenos lectores judíos lo dicen. Pero mira 53:8: fue herido «por la rebelión de mi pueblo». Si «mi pueblo» es Israel, el siervo sufre por Israel. ¿Puede Israel sufrir por Israel?'],
       ['them', 'Entonces, ¿quién es?'],
       ['you', 'Esa es la pregunta que nos deja el texto. Algunos de vuestros propios sabios lo leyeron como el Mesías.'],
       ['land', 'Sea quien sea el siervo, muere por los pecados del pueblo y es vindicado. Los cristianos solo decimos: es Jesús, y es la lectura más profunda del texto.']
     ],
     answers: [
-      ['El texto', 'En Isaías 53 el siervo sufre por las transgresiones de «nosotros» y es cortado de la tierra de los vivientes (Is 53:5, 8). Si el siervo fuera Israel, Israel moriría por los pecados de Israel y resucitaría como premio para otros, algo que nadie sostiene. El capítulo distingue al siervo del pueblo al que salva.'],
-      ['Vuestros propios sabios', 'El Targum de Isaías presenta al siervo de 52:13 como «mi siervo el Mesías», y comentaristas posteriores, de Rashi a los modernos, debatieron aquí un Mesías individual. Los cristianos no inventaron la lectura mesiánica; la encontraron en textos judíos.'],
+      ['El texto', 'En Isaías 53 el siervo sufre por las transgresiones de otros y es cortado de la tierra de los vivientes (Is 53:5, 8). En 53:8 es herido «por la rebelión de mi pueblo»: en boca del profeta, Israel. Un siervo que sufre por Israel difícilmente es el propio Israel. El capítulo parece distinguir al siervo del pueblo al que salva.'],
+      ['Vuestros propios sabios', 'El Targum de Isaías presenta al siervo de 52:13 como «mi siervo el Mesías», y el Talmud (Sanedrín 98b) llama al Mesías «el leproso», citando Isaías 53:4. Rashi leyó al siervo como Israel, y muchos lectores judíos le siguen. Pero los cristianos no inventaron la lectura mesiánica; la encontraron en textos judíos.'],
       ['La esperanza', 'La afirmación cristiana no es que los lectores judíos estén ciegos, sino que el siervo es el Mesías, y que su modo de vencer es sufrir por otros. Es un rey extraño. Pero es exactamente el rey que los profetas siguen describiendo (Zac 12:10; Sal 22).']
     ],
     comebacks: [
@@ -60,7 +60,7 @@ Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
       ['you', 'He didn\'t abolish it; He said He came to fulfil it (Matt 5:17). The question is what fulfilment looks like.'],
       ['them', 'It looks like convenience to me.'],
       ['you', 'The first believers were all Jews, and they debated this with the apostles. The decision is in Acts 15, and it is not convenience.'],
-      ['land', 'The Law was a tutor until Christ (Gal 3:24). The tutor is honoured, not followed around the house forever.']
+      ['land', 'The Law was a tutor until Christ (Gal 3:24). The tutor is honoured, but a grown son no longer walks holding his hand.']
     ],
     answers: [
       ['Jesus first', 'Jesus kept the Law, and He also declared all foods clean (Mark 7:19) and said He is Lord of the Sabbath (Mark 2:28). So the shift did not come from Paul or later gentiles; it starts with Jesus Himself redefining the Law around His own person.'],
@@ -69,7 +69,7 @@ Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
     ],
     comebacks: [
       ['That is replacement theology.', 'It is fulfilment, not replacement: the God of Israel keeps His promises through Israel\'s Messiah, and gentiles are grafted into the same tree (Rom 11:17-24). The church is not a new Israel that discards the old; it is the old promises opening outward.'],
-      ['Paul contradicted Jesus.', 'Paul quotes Jesus\'s teaching (1 Cor 7:10; 9:14) and agrees the law is good (Rom 7:12); he holds it is fulfilled, not abolished. And Peter, who lived with Jesus, agreed with him (Gal 2).']
+      ['Paul contradicted Jesus.', 'Paul quotes Jesus\'s teaching (1 Cor 7:10; 9:14) and agrees the law is good (Rom 7:12); he holds it is fulfilled, not abolished. And Peter, James and John, who knew Jesus, gave him the right hand of fellowship (Gal 2:9).']
     ],
     defuse: 'Treat the Law as a gift, not a burden: "I know the Torah is God\'s wisdom. We are discussing how the Messiah of Israel relates to it — that is a Jewish question, and I want to answer it as such."',
     refs: ['Matthew 5:17-19', 'Mark 7:19', 'Mark 2:27-28', 'Acts 15:1-29', 'Galatians 3:24-25', 'Hebrews 10:1']
@@ -83,7 +83,7 @@ Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
       ['you', 'No la abolió; dijo que venía a cumplirla (Mt 5:17). La cuestión es qué aspecto tiene el cumplimiento.'],
       ['them', 'A mí me parece comodidad.'],
       ['you', 'Los primeros creyentes eran todos judíos, y debatieron esto con los apóstoles. La decisión está en Hechos 15, y no es comodidad.'],
-      ['land', 'La Ley fue ayo hasta Cristo (Gál 3:24). Al ayo se le honra; no se le sigue siguiendo por la casa para siempre.']
+      ['land', 'La Ley fue ayo hasta Cristo (Gál 3:24). Al ayo se le honra, pero el hijo ya crecido no sigue yendo de su mano.']
     ],
     answers: [
       ['Jesús primero', 'Jesús guardó la Ley, y también declaró limpios todos los alimentos (Mc 7:19) y dijo ser Señor del sábado (Mc 2:28). El cambio no vino de Pablo ni de gentiles posteriores; empieza con el propio Jesús redefiniendo la Ley en torno a su persona.'],
@@ -92,7 +92,7 @@ Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
     ],
     comebacks: [
       ['Eso es teología del reemplazo.', 'Es cumplimiento, no reemplazo: el Dios de Israel cumple sus promesas por medio del Mesías de Israel, y los gentiles se injertan en el mismo árbol (Rom 11:17-24). La iglesia no es un nuevo Israel que descarta al antiguo; son las promesas antiguas abriéndose hacia fuera.'],
-      ['Pablo contradijo a Jesús.', 'Pablo cita la enseñanza de Jesús (1 Cor 7:10; 9:14) y coincide en que la ley es buena (Rom 7:12); sostiene que está cumplida, no abolida. Y Pedro, que vivió con Jesús, estaba de acuerdo con él (Gál 2).']
+      ['Pablo contradijo a Jesús.', 'Pablo cita la enseñanza de Jesús (1 Cor 7:10; 9:14) y coincide en que la ley es buena (Rom 7:12); sostiene que está cumplida, no abolida. Y Pedro, Santiago y Juan, que conocieron a Jesús, le dieron la mano en señal de comunión (Gál 2:9).']
     ],
     defuse: 'Trata la Ley como un don, no como una carga: «Sé que la Torá es sabiduría de Dios. Estamos hablando de cómo se relaciona con ella el Mesías de Israel, y esa es una pregunta judía que quiero responder como tal».',
     refs: ['Mateo 5:17-19', 'Marcos 7:19', 'Marcos 2:27-28', 'Hechos 15:1-29', 'Gálatas 3:24-25', 'Hebreos 10:1']
@@ -119,7 +119,7 @@ Q({ id: 'messiah-not-come', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
       ['Honesty', 'The objection has real force if the Messiah comes only once. Say so. The Christian answer is not a dodge but a reading: the same prophets who promised peace also promised the pierced one, and the timing of Daniel 9 closes the gap.']
     ],
     comebacks: [
-      ['Daniel 9 was written after the fact, so the timing is rigged.', 'Even the mainstream critical date, c. 165 BC, is two centuries before Jesus and three before the temple\'s destruction. The countdown runs past the book\'s own writing either way.'],
+      ['Daniel 9 was written after the fact, so the timing is rigged.', 'Even the mainstream critical date, c. 165 BC, is about two centuries before Jesus and more than two before the temple\'s destruction. The countdown runs past the book\'s own writing either way.'],
       ['The two-comings idea is a Christian invention.', 'It grows from the texts themselves: how else do you hold Isaiah 53 and Isaiah 11 together? The surprise was not the two pictures; it was their order.']
     ],
     defuse: 'Never triumphalist: Jews have paid in blood for being the people of these promises. Say: "I am not here to claim your inheritance, but to tell you I believe your King has come, and I want you to test it."',
@@ -142,7 +142,7 @@ Q({ id: 'messiah-not-come', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
       ['Honestidad', 'La objeción tiene fuerza real si el Mesías viene solo una vez. Dilo. La respuesta cristiana no es una escapatoria, sino una lectura: los mismos profetas que prometieron la paz prometieron también al traspasado, y el calendario de Daniel 9 cierra la brecha.']
     ],
     comebacks: [
-      ['Daniel 9 se escribió después de los hechos; la cuenta está trucada.', 'Incluso la fecha crítica habitual, hacia el 165 a. C., es dos siglos anterior a Jesús y tres a la destrucción del templo. La cuenta corre más allá de la escritura del libro en cualquier caso.'],
+      ['Daniel 9 se escribió después de los hechos; la cuenta está trucada.', 'Incluso la fecha crítica habitual, hacia el 165 a. C., es unos dos siglos anterior a Jesús y más de dos a la destrucción del templo. La cuenta corre más allá de la escritura del libro en cualquier caso.'],
       ['Lo de las dos venidas es un invento cristiano.', 'Nace de los propios textos: ¿cómo sostener juntos Isaías 53 e Isaías 11 de otro modo? La sorpresa no fueron los dos retratos; fue su orden.']
     ],
     defuse: 'Nada de triunfalismo: los judíos han pagado con sangre ser el pueblo de estas promesas. Di: «No vengo a reclamar tu herencia, sino a decirte que creo que vuestro Rey ha venido, y quiero que lo examines».',

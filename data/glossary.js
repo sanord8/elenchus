@@ -27,8 +27,8 @@ GL({ id: 'pleroo', lang: 'grc', term: 'πληρόω', tr: 'plēroō', strong: 'G
   en: { gloss: 'to fulfil, fill up', note: 'Jesus came to "fulfil" the Law and the prophets: fill their meaning to the brim, not cancel it.' },
   es: { gloss: 'cumplir, llenar hasta el borde', note: 'Jesús vino a «cumplir» la Ley y los profetas: llenar su sentido hasta el borde, no cancelarlo.' } });
 GL({ id: 'gehenna', lang: 'grc', term: 'γέεννα', tr: 'gehenna', strong: 'G1067', refs: ['Mark 9:43', 'Matthew 5:22'], qs: ['hell-invention', 'hell-loving-god'],
-  en: { gloss: 'hell, valley of Hinnom', note: 'The valley south of Jerusalem where refuse burned; Jesus uses it as an image of final judgment.' },
-  es: { gloss: 'infierno, valle de Hinom', note: 'El valle al sur de Jerusalén donde ardían los desechos; Jesús lo usa como imagen del juicio final.' } });
+  en: { gloss: 'hell, valley of Hinnom', note: 'The valley of Hinnom beside Jerusalem, where children were once sacrificed (Jer 7:31). Jesus uses it as an image of final judgment. The common idea that it was a burning rubbish dump is a medieval explanation, not an ancient one.' },
+  es: { gloss: 'infierno, valle de Hinom', note: 'El valle de Hinom, junto a Jerusalén, donde en otro tiempo se sacrificaban niños (Jer 7:31). Jesús lo usa como imagen del juicio final. La idea de que era un vertedero en llamas es una explicación medieval, no antigua.' } });
 GL({ id: 'pneuma', lang: 'grc', term: 'πνεῦμα', tr: 'pneuma', strong: 'G4151', refs: ['John 14:26', 'Acts 13:2'], qs: ['jw-holy-spirit-force'],
   en: { gloss: 'spirit, wind, breath', note: 'Grammatically neuter, yet John uses the masculine "he" (ekeinos) for the Spirit in John 14-16.' },
   es: { gloss: 'espíritu, viento, aliento', note: 'Gramaticalmente neutro, pero Juan usa el masculino «él» (ekeinos) para el Espíritu en Juan 14-16.' } });

@@ -7,8 +7,8 @@ import { dirname, join } from 'node:path';
 import vm from 'node:vm';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2', 'q-bible3', 'q-skeptic3', 'q-difficulties', 'q-progressive', 'q-jewish', 'q-oneness',
-  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'voices5', 'traditions', 'councils', 'resources', 'glossary'].map(f => `data/${f}.js`);
+const files = ['core', 'q-skeptic', 'q-culture', 'q-bible', 'q-faiths', 'q-more', 'q-skeptic2', 'q-culture2', 'q-bible2', 'q-salvation', 'q-faiths2', 'q-doubts', 'q-more2', 'q-bible3', 'q-skeptic3', 'q-difficulties', 'q-progressive', 'q-jewish', 'q-oneness', 'q-islam',
+  'comebacks', 'voices', 'reading', 'library', 'books', 'paths', 'voices2', 'voices3', 'voices4', 'voices5', 'traditions', 'councils', 'resources', 'glossary', 'hardtexts'].map(f => `data/${f}.js`);
 for (const f of readdirSync(join(root, 'data'))) if (f.endsWith('.js') && !files.includes(`data/${f}`)) { console.error(`data/${f} is not listed in tools/build.mjs`); process.exit(1); }
 const ctx = vm.createContext({});
 for (const f of files) vm.runInContext(readFileSync(join(root, f), 'utf8'), ctx, { filename: f });
@@ -156,8 +156,26 @@ for (const g of QA.glossary || []) {
   for (const t of g.trads || []) if (!tradIds.has(t)) errs.push(`${w} unknown tradition ${t}`);
   checkQs(w, g.qs);
 }
+/* hard texts */
+const hardIds = new Set((QA.hard || []).map(h => h.id)), hardTopics = new Set((QA.hardTopics || []).map(t => t.id));
+if (hardIds.size !== (QA.hard || []).length) errs.push('duplicate hard-text id');
+for (const h of QA.hard || []) {
+  const w = `[hard ${h.id}]`;
+  if (!hardTopics.has(h.topic)) errs.push(`${w} unknown topic ${h.topic}`);
+  if (!tradIds.has(h.trad)) errs.push(`${w} unknown tradition ${h.trad}`);
+  if (!/^https:\/\//.test(h.url || '')) errs.push(`${w} url must be https`);
+  if (!h.ref?.en || !h.ref?.es) errs.push(`${w} ref needs en and es`);
+  for (const L of ['en', 'es']) for (const k of ['title', 'sum', 'read', 'ask']) if (h[L]?.[k] == null) errs.push(`${w}.${L} missing ${k}`);
+  for (const k of ['read', 'ask']) if (h.en?.[k]?.length !== h.es?.[k]?.length) errs.push(`${w} ${k} length en/es differs`);
+  for (const k of ['text', 'care']) if (!!h.en?.[k] !== !!h.es?.[k]) errs.push(`${w} ${k} in one language only`);
+  if (h.en?.text && !h.tr) errs.push(`${w} quoted text needs tr (translation)`);
+  if (h.grade && !(h.grade.en && h.grade.es)) errs.push(`${w} grade needs en and es`);
+  checkQs(w, h.qs);
+  for (const x of h.see || []) if (!hardIds.has(x) || x === h.id) errs.push(`${w} bad see ${x}`);
+}
 if (errs.length) { console.error(errs.join('\n')); process.exit(1); }
 const nVoices = QA.questions.reduce((n, q) => n + (q.voices?.length || 0), 0), nCb = QA.questions.reduce((n, q) => n + (q.es.comebacks?.length || 0), 0);
+console.log(`hard texts: ${QA.hard?.length || 0}`);
 console.log(`traditions: ${QA.traditions?.length || 0}, councils: ${QA.councils?.length || 0}`);
 console.log(`library OK: ${QA.thinkers?.length || 0} thinkers, ${QA.args?.length || 0} arguments, ${QA.witnesses?.length || 0} witnesses, ${QA.books.length} books, ${QA.paths?.length || 0} paths`);
 console.log(`answers: ${nVoices} by other authors, ${nCb} comebacks, ${QA.questions.filter(q => !q.es.comebacks?.length).length} questions without comebacks, ${QA.questions.filter(q => !q.read?.length).length} without reading`);

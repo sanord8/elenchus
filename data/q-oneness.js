@@ -14,11 +14,11 @@ Q({ id: 'jesus-is-the-father', g: 'oneness', heat: 2, moves: ['clarify', 'facts'
     answers: [
       ['Concede', 'Oneness believers are not polytheists; they fight for the shema with everything they have (Deut 6:4). Start there: we are on the same side. The question is whether "one" describes God\'s being or also His persons.'],
       ['The texts', 'Scripture shows the persons relating to each other: the Word was "with God" and was God (John 1:1); the Son prays to the Father and asks for the glory He had "before the world existed" (John 17:5); at the baptism the Father speaks from heaven while the Son is in the water and the Spirit descends (Matt 3:16-17). That is not one person in three modes; it is three who share one being.'],
-      ['The distinction', 'A contradiction would be one being and three beings. The Trinity says one being, three persons — just as one marriage can be two persons, and one company, three partners. If God is love, He loved before creation; love needs another. The Trinity says God has always had someone to love.']
+      ['The distinction', 'A contradiction would be one being and three beings, or one person and three persons. The Trinity says one being, three persons. Every analogy limps (a marriage or a company suggests three gods), so stay with what the texts show. And if God is love, He loved before creation; love needs another. The Trinity says God has always had someone to love.']
     ],
     comebacks: [
       ['The word "Trinity" is not in the Bible.', 'Neither is "incarnation" or "omnipotence"; words can name what texts teach. The question is whether the texts show Father, Son and Spirit as distinct persons who are each God — they do (John 1:1; 20:28; Acts 5:3-4).'],
-      ['"One God, three persons" is a contradiction.', 'Only if person and being are the same word. The creed says one what, three whos. Modalism says one who in three modes — but the modes are not simultaneous: the Son cannot pray to the Father at His baptism if He is the Father.']
+      ['"One God, three persons" is a contradiction.', 'Only if person and being are the same word. The creed says one what, three whos. If the Father and the Son are one person, who speaks from heaven while the Son stands in the water (Matt 3:16-17)?']
     ],
     defuse: 'Honour their zeal for God\'s oneness: "You are defending the most important verse in the Bible (Deut 6:4). I defend it too. Let us see together how the Son relates to the Father."',
     refs: ['Deuteronomy 6:4', 'John 1:1-2', 'John 17:5', 'Matthew 3:16-17', 'John 20:28', 'Acts 5:3-4']
@@ -37,11 +37,11 @@ Q({ id: 'jesus-is-the-father', g: 'oneness', heat: 2, moves: ['clarify', 'facts'
     answers: [
       ['Concede', 'Los unicitarios no son politeístas; defienden el Shemá con todo lo que tienen (Dt 6:4). Empieza ahí: estamos del mismo lado. La cuestión es si «uno» describe el ser de Dios o también sus personas.'],
       ['Los textos', 'La Escritura muestra a las personas relacionándose: el Verbo «estaba con Dios» y era Dios (Jn 1:1); el Hijo ora al Padre y pide la gloria que tenía «antes de que el mundo existiera» (Jn 17:5); en el bautismo, el Padre habla desde el cielo mientras el Hijo está en el agua y el Espíritu desciende (Mt 3:16-17). Eso no es una persona en tres modos; son tres que comparten un solo ser.'],
-      ['La distinción', 'Una contradicción sería un ser y tres seres. La Trinidad dice un ser, tres personas; igual que un matrimonio puede ser dos personas, y una empresa, tres socios. Si Dios es amor, amaba antes de crear; el amor necesita otro. La Trinidad dice que Dios siempre ha tenido a quién amar.']
+      ['La distinción', 'Una contradicción sería un ser y tres seres, o una persona y tres personas. La Trinidad dice un ser, tres personas. Toda analogía cojea (un matrimonio o una empresa sugieren tres dioses), así que quédate con lo que muestran los textos. Y si Dios es amor, amaba antes de crear; el amor necesita otro. La Trinidad dice que Dios siempre ha tenido a quién amar.']
     ],
     comebacks: [
       ['La palabra «Trinidad» no está en la Biblia.', 'Tampoco «encarnación» ni «omnipotencia»; las palabras pueden nombrar lo que los textos enseñan. La cuestión es si los textos muestran al Padre, al Hijo y al Espíritu como personas distintas que son cada uno Dios, y lo hacen (Jn 1:1; 20:28; Hch 5:3-4).'],
-      ['«Un Dios en tres personas» es una contradicción.', 'Solo si persona y ser son la misma palabra. El credo dice un qué, tres quiénes. El modalismo dice un quién en tres modos, pero los modos no son simultáneos: el Hijo no puede orar al Padre en su bautismo si Él es el Padre.']
+      ['«Un Dios en tres personas» es una contradicción.', 'Solo si persona y ser son la misma palabra. El credo dice un qué, tres quiénes. Si el Padre y el Hijo son una sola persona, ¿quién habla desde el cielo mientras el Hijo está en el agua (Mt 3:16-17)?']
     ],
     defuse: 'Honra su celo por la unidad de Dios: «Estás defendiendo el versículo más importante de la Biblia (Dt 6:4). Yo también lo defiendo. Veamos juntos cómo se relaciona el Hijo con el Padre».',
     refs: ['Deuteronomio 6:4', 'Juan 1:1-2', 'Juan 17:5', 'Mateo 3:16-17', 'Juan 20:28', 'Hechos 5:3-4']
@@ -67,7 +67,7 @@ Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts']
       ['The name', 'God\'s "name" in the Old Testament is not a syllable; it is His revealed identity (Exod 3:14-15). Jesus places Father, Son and Spirit inside the one name in the baptism command. Baptising in Jesus\' name and in the triune name are the same thing: the name is one.']
     ],
     comebacks: [
-      ['Matthew 28:19 was added later by trinitarians.', 'No manuscript of Matthew lacks the verse, and the Didache (c. 100) already uses the formula. The claim that the verse was altered has no textual support; it is asserted, not evidenced.'],
+      ['Matthew 28:19 was added later by trinitarians.', 'No manuscript of Matthew lacks the verse. Eusebius sometimes quotes it in a shorter form, but he also quotes the full formula, and the Didache (c. 100) already uses it. The claim that the verse was altered has no manuscript support.'],
       ['There is no trinitarian baptism in Acts.', 'The only baptism narrative with a formula is Jesus\' own command; Acts summarises "in the name of Jesus". The two summaries need not contradict, and the next generation\'s manual shows which reading the apostles\' churches kept.']
     ],
     defuse: 'These are brothers and sisters in the gospel. Say it: "We agree baptism matters and Jesus\' name is central. The question is only what He commanded."',
@@ -90,7 +90,7 @@ Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts']
       ['El nombre', 'El «nombre» de Dios en el Antiguo Testamento no es una sílaba; es su identidad revelada (Éx 3:14-15). Jesús coloca al Padre, al Hijo y al Espíritu dentro del único nombre en el mandato del bautismo. Bautizar en el nombre de Jesús y en el nombre trino es lo mismo: el nombre es uno.']
     ],
     comebacks: [
-      ['Mateo 28:19 lo añadieron después los trinitarios.', 'Ningún manuscrito de Mateo carece del versículo, y la Didaché (c. 100) ya usa la fórmula. La afirmación de que el versículo fue alterado no tiene apoyo textual; se afirma, no se evidencia.'],
+      ['Mateo 28:19 lo añadieron después los trinitarios.', 'Ningún manuscrito de Mateo carece del versículo. Eusebio lo cita a veces de forma abreviada, pero también con la fórmula completa, y la Didaché (c. 100) ya la usa. La afirmación de que el versículo fue alterado no tiene apoyo en los manuscritos.'],
       ['En Hechos no hay ningún bautismo trinitario.', 'El único relato de bautismo con fórmula es el mandato del propio Jesús; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.']
     ],
     defuse: 'Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él al bautizar».',

@@ -89,40 +89,42 @@
   - [76. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).](#76-jesus-no-fue-crucificado-solo-lo-parecio-coran-4157)
   - [77. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.](#77-la-biblia-anuncia-a-mahoma-el-profeta-como-moises-y-el-consolador-que-prometio-jesus)
   - [78. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.](#78-nadie-puede-escribir-una-sura-como-las-del-coran-eso-prueba-que-viene-de-dios)
+  - [79. El islam dio derechos a la mujer catorce siglos antes que Occidente.](#79-el-islam-dio-derechos-a-la-mujer-catorce-siglos-antes-que-occidente)
+  - [80. Mahoma es el modelo perfecto para toda la humanidad.](#80-mahoma-es-el-modelo-perfecto-para-toda-la-humanidad)
 - **Testigos de Jehová**
-  - [79. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».](#79-jesus-es-un-ser-creado-juan-11-dice-la-palabra-era-un-dios)
-  - [80. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».](#80-el-cuerpo-gobernante-es-el-canal-de-dios-el-esclavo-fiel-y-prudente)
-  - [81. El espíritu santo es la fuerza activa de Dios, no una persona.](#81-el-espiritu-santo-es-la-fuerza-activa-de-dios-no-una-persona)
-  - [82. Jesús es el arcángel Miguel.](#82-jesus-es-el-arcangel-miguel)
+  - [81. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».](#81-jesus-es-un-ser-creado-juan-11-dice-la-palabra-era-un-dios)
+  - [82. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».](#82-el-cuerpo-gobernante-es-el-canal-de-dios-el-esclavo-fiel-y-prudente)
+  - [83. El espíritu santo es la fuerza activa de Dios, no una persona.](#83-el-espiritu-santo-es-la-fuerza-activa-de-dios-no-una-persona)
+  - [84. Jesús es el arcángel Miguel.](#84-jesus-es-el-arcangel-miguel)
 - **Santos de los Últimos Días**
-  - [83. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.](#83-ora-sobre-el-libro-de-mormon-y-dios-te-lo-confirmara-con-un-sentimiento)
-  - [84. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.](#84-como-el-hombre-es-dios-fue-como-dios-es-el-hombre-puede-llegar-a-ser)
-  - [85. La iglesia cayó en una apostasía total y tuvo que ser restaurada.](#85-la-iglesia-cayo-en-una-apostasia-total-y-tuvo-que-ser-restaurada)
-  - [86. El Libro de Mormón es la verdadera historia de la América antigua.](#86-el-libro-de-mormon-es-la-verdadera-historia-de-la-america-antigua)
+  - [85. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.](#85-ora-sobre-el-libro-de-mormon-y-dios-te-lo-confirmara-con-un-sentimiento)
+  - [86. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.](#86-como-el-hombre-es-dios-fue-como-dios-es-el-hombre-puede-llegar-a-ser)
+  - [87. La iglesia cayó en una apostasía total y tuvo que ser restaurada.](#87-la-iglesia-cayo-en-una-apostasia-total-y-tuvo-que-ser-restaurada)
+  - [88. El Libro de Mormón es la verdadera historia de la América antigua.](#88-el-libro-de-mormon-es-la-verdadera-historia-de-la-america-antigua)
 - **Católicos**
-  - [87. ¿Dónde enseña la Biblia la «sola Scriptura»?](#87-donde-ensena-la-biblia-la-sola-scriptura)
-  - [88. La Iglesia católica te dio la Biblia.](#88-la-iglesia-catolica-te-dio-la-biblia)
-  - [89. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.](#89-por-que-no-rezas-a-maria-y-a-los-santos-tu-pides-a-tus-amigos-que-oren-por-ti)
-  - [90. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.](#90-santiago-224-dice-que-somos-justificados-por-las-obras-no-solo-por-la-fe)
-  - [91. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).](#91-jesus-hizo-a-pedro-la-roca-de-la-iglesia-y-el-primer-papa-mateo-1618)
+  - [89. ¿Dónde enseña la Biblia la «sola Scriptura»?](#89-donde-ensena-la-biblia-la-sola-scriptura)
+  - [90. La Iglesia católica te dio la Biblia.](#90-la-iglesia-catolica-te-dio-la-biblia)
+  - [91. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.](#91-por-que-no-rezas-a-maria-y-a-los-santos-tu-pides-a-tus-amigos-que-oren-por-ti)
+  - [92. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.](#92-santiago-224-dice-que-somos-justificados-por-las-obras-no-solo-por-la-fe)
+  - [93. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).](#93-jesus-hizo-a-pedro-la-roca-de-la-iglesia-y-el-primer-papa-mateo-1618)
 - **Dificultades bíblicas**
-  - [92. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.](#92-judas-murio-dos-veces-ahorcado-en-mateo-reventado-en-hechos)
-  - [93. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.](#93-ocozias-tenia-22-anos-en-reyes-y-42-en-cronicas-error-claro)
-  - [94. El censo de Lucas bajo Quirinio es históricamente imposible.](#94-el-censo-de-lucas-bajo-quirinio-es-historicamente-imposible)
-  - [95. La historia de la mujer adúltera se añadió a la Biblia después.](#95-la-historia-de-la-mujer-adultera-se-anadio-a-la-biblia-despues)
-  - [96. El final de Marcos se añadió después. La resurrección no está en el original.](#96-el-final-de-marcos-se-anadio-despues-la-resurreccion-no-esta-en-el-original)
-  - [97. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.](#97-1-juan-57-se-invento-para-demostrar-la-trinidad-hasta-vuestras-propias-biblias-lo-quitaron)
+  - [94. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.](#94-judas-murio-dos-veces-ahorcado-en-mateo-reventado-en-hechos)
+  - [95. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.](#95-ocozias-tenia-22-anos-en-reyes-y-42-en-cronicas-error-claro)
+  - [96. El censo de Lucas bajo Quirinio es históricamente imposible.](#96-el-censo-de-lucas-bajo-quirinio-es-historicamente-imposible)
+  - [97. La historia de la mujer adúltera se añadió a la Biblia después.](#97-la-historia-de-la-mujer-adultera-se-anadio-a-la-biblia-despues)
+  - [98. El final de Marcos se añadió después. La resurrección no está en el original.](#98-el-final-de-marcos-se-anadio-despues-la-resurreccion-no-esta-en-el-original)
+  - [99. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.](#99-1-juan-57-se-invento-para-demostrar-la-trinidad-hasta-vuestras-propias-biblias-lo-quitaron)
 - **Cristianismo progresista**
-  - [98. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.](#98-jesus-fue-solo-un-revolucionario-social-la-iglesia-lo-convirtio-en-una-religion)
-  - [99. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.](#99-la-moral-de-la-biblia-evoluciona-asi-que-sigamos-evolucionando-mas-alla-de-ella-el-amor-gana-a-las-viejas-reglas)
-  - [100. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.](#100-el-infierno-lo-invento-la-iglesia-para-controlar-a-la-gente-un-dios-de-amor-no-haria-eso)
+  - [100. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.](#100-jesus-fue-solo-un-revolucionario-social-la-iglesia-lo-convirtio-en-una-religion)
+  - [101. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.](#101-la-moral-de-la-biblia-evoluciona-asi-que-sigamos-evolucionando-mas-alla-de-ella-el-amor-gana-a-las-viejas-reglas)
+  - [102. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.](#102-el-infierno-lo-invento-la-iglesia-para-controlar-a-la-gente-un-dios-de-amor-no-haria-eso)
 - **Amigos judíos**
-  - [101. Isaías 53 habla de Israel, no de un Mesías.](#101-isaias-53-habla-de-israel-no-de-un-mesias)
-  - [102. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?](#102-jesus-no-abolio-la-ley-por-que-los-cristianos-no-guardan-lo-kosher-ni-el-sabado)
-  - [103. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.](#103-el-mesias-no-ha-venido-no-hay-paz-mundial-ni-templo-reconstruido-asi-que-jesus-no-fue-el-mesias)
+  - [103. Isaías 53 habla de Israel, no de un Mesías.](#103-isaias-53-habla-de-israel-no-de-un-mesias)
+  - [104. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?](#104-jesus-no-abolio-la-ley-por-que-los-cristianos-no-guardan-lo-kosher-ni-el-sabado)
+  - [105. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.](#105-el-mesias-no-ha-venido-no-hay-paz-mundial-ni-templo-reconstruido-asi-que-jesus-no-fue-el-mesias)
 - **Pentecostales unicitarios**
-  - [104. Jesús es el Padre. Dios es una sola Persona, no tres.](#104-jesus-es-el-padre-dios-es-una-sola-persona-no-tres)
-  - [105. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.](#105-el-bautismo-debe-ser-solo-en-el-nombre-de-jesus-como-en-hechos-no-con-la-formula-trinitaria)
+  - [106. Jesús es el Padre. Dios es una sola Persona, no tres.](#106-jesus-es-el-padre-dios-es-una-sola-persona-no-tres)
+  - [107. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.](#107-el-bautismo-debe-ser-solo-en-el-nombre-de-jesus-como-en-hechos-no-con-la-formula-trinitaria)
 - [Glosario de jugadas](#glosario-de-jugadas)
 
 ## Escépticos y ateos
@@ -383,7 +385,7 @@ flowchart TD
   N2["Tú: ¿Qué hace que algo sea malo y no solo desagradable?"]
   N3["Él / ella: Que está mal. Las cosas no deberían ser así."]
   N4["Tú: ¿«No deberían» según qué criterio?"]
-  N5(["Aterrizaje: El mal es apartarse de cómo deberían ser las cosas. Un «debería» exige un diseño y un Diseñador. El mal es prueba a favor de Dios, no en contra."])
+  N5(["Aterrizaje: Si el mal es real, existe un «debería», y un «debería» apunta más allá de nosotros. El mal sigue doliendo, pero deja de ser una prueba contra Dios."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -393,11 +395,11 @@ flowchart TD
 
 **Respuestas**
 
-- **Lógica** (Santi). Para llamar malo a algo necesitas un criterio de bien del que se aparta. Sin Dios no hay «debería», solo lo que ocurre. C. S. Lewis lo vio: su argumento contra Dios era que el universo parecía cruel e injusto, pero tuvo que preguntarse de dónde había sacado la idea de «justo».
-- **Pastoral** (Santi). Si la persona sufre, no discutas. Llora con los que lloran (Rom 12:15). El cristianismo es la única fe cuyo Dios entró Él mismo en el sufrimiento. La cruz no explica cada dolor, pero demuestra que a Dios no le es indiferente.
-- **Razones** (Santi). Un Dios que concede libertad real permite un mal real. Y no ver una razón no significa que no la haya: un niño pequeño no entiende por qué el médico le vacuna. Una mente limitada es mal juez de una infinita.
+- **Lógica** (Santi). Para llamar malo a algo necesitas un criterio de bien del que se aparta. Sin Dios cuesta explicar de dónde sale un «debería»: solo queda lo que ocurre. C. S. Lewis lo vio: su argumento contra Dios era que el universo parecía cruel e injusto, pero tuvo que preguntarse de dónde había sacado la idea de «justo».
+- **Pastoral** (Santi). Si la persona sufre, no discutas. Llora con los que lloran (Rom 12:15). En el cristianismo, Dios mismo entra en el sufrimiento. La cruz no explica cada dolor, pero demuestra que a Dios no le es indiferente.
+- **Razones** (Santi). Un Dios que concede libertad real permite un mal real. Y no ver una razón no significa que no la haya: un niño pequeño no entiende por qué sus padres dejan que el médico le haga daño. No ver la razón no prueba que no exista.
 - **Tomás de Aquino**, _Suma teológica_, I, q. 2, a. 3, ad 1 (cita literal). «Como dice Agustín: «Siendo Dios el sumo bien, no permitiría que hubiera mal alguno en sus obras si no fuera tan omnipotente y bueno que del mal sacara bien». Pertenece, pues, a la infinita bondad de Dios permitir que existan males para sacar de ellos bienes.»
-- **C. S. Lewis**, _Mero cristianismo_, libro II, cap. 1 (cita literal). «Mi argumento contra Dios era que el universo parecía muy cruel e injusto. Pero ¿de dónde había sacado yo esa idea de justo e injusto? Nadie llama torcida a una línea si no tiene idea de una línea recta.»
+- **C. S. Lewis**, _Mero cristianismo_, libro II, cap. 1 (cita literal). «Mi argumento contra Dios era que el universo parecía tan cruel e injusto. Pero ¿de dónde había sacado yo esa idea de justo e injusto? Nadie llama torcida a una línea si no tiene idea de una línea recta.»
 - **Alvin Plantinga**, _God, Freedom, and Evil_ (paráfrasis). La defensa del libre albedrío de Plantinga: un mundo con criaturas que eligen libremente el bien vale más que un mundo de robots. Pero Dios no puede hacer que criaturas libres hagan siempre el bien; si lo causa Él, no son libres. Así que es posible que Dios tenga una buena razón para permitir el mal.
 - **Ravi Zacharias** (paráfrasis). La respuesta de Zacharias en muchas charlas universitarias: cuando dices que hay mal, supones que hay bien. Cuando dices que hay bien, supones una ley moral para distinguirlo del mal. Una ley moral implica un legislador moral, justo aquel a quien la objeción quería eliminar.
 - **Fiódor Dostoievski**, _Los hermanos Karamázov_, libro V, cap. 4 («La rebelión»); libro VI (paráfrasis). Dostoievski, creyente, puso el argumento más fuerte contra Dios en boca de Iván Karamázov: ninguna armonía futura vale las lágrimas de un solo niño torturado, así que Iván «devuelve su entrada». Dostoievski no respondió con un argumento sino con vidas: el stárets Zósima y Aliosha, que responden al sufrimiento con amor.
@@ -411,7 +413,7 @@ flowchart TD
 
 **Datos y fuentes**
 
-- «Mi argumento contra Dios era que el universo parecía muy cruel e injusto. Pero ¿de dónde había sacado yo la idea de justo e injusto?» — _C. S. Lewis, Mero cristianismo, libro 2, cap. 1 (1952)_
+- «Mi argumento contra Dios era que el universo parecía tan cruel e injusto. Pero ¿de dónde había sacado yo la idea de justo e injusto?» — _C. S. Lewis, Mero cristianismo, libro 2, cap. 1 (1952)_
 
 **Para leer más**
 
@@ -435,7 +437,7 @@ flowchart TD
 
 **Pregunta primero**
 
-- ¿Crees que el Dios de la Biblia es el mismo tipo de cosa que Zeus?
+- ¿Crees que el Dios de la Biblia es un ser del mismo tipo que Zeus?
 - ¿Por qué rechazas a Zeus? ¿Por las mismas razones?
 
 **Supuestos que quizá está haciendo**
@@ -1208,7 +1210,7 @@ flowchart TD
 
 - **Breve** (Santi). No sé por qué este niño, este terremoto. Nadie lo sabe. Pero la respuesta cristiana no es una teoría; es una persona. Dios no se quedó fuera del sufrimiento: lo cargó, en la cruz. Y promete un mundo donde «ya no habrá muerte» (Ap 21:4).
 - **Leyes estables** (Santi). Un mundo con leyes fijas, donde el fuego calienta, es un mundo donde el fuego puede quemar. La misma tectónica de placas que causa terremotos recicla el carbono y mantiene el planeta habitable. Eso no hace menos dolorosa ninguna pérdida, pero muestra que la elección no es tan simple como «un mundo sin peligros».
-- **El criterio** (Santi). Si no hay Dios, el cáncer no es injusto. Es química con mala suerte. Tu indignación es correcta, y apunta más allá de la naturaleza, a una justicia que la naturaleza no puede dar. La Escritura comparte esa indignación: la muerte es «el postrer enemigo» (1 Cor 15:26).
+- **El criterio** (Santi). Si no hay Dios, el cáncer de un niño es terrible, pero no injusto: no hay nadie ante quien reclamar. Tu indignación es correcta, y apunta más allá de la naturaleza, a una justicia que la naturaleza no puede dar. La Escritura comparte esa indignación: la muerte es «el postrer enemigo» (1 Cor 15:26).
 - **C. S. Lewis**, _El problema del dolor_, cap. 6 (cita literal). «Dios nos susurra en nuestros placeres, nos habla en nuestra conciencia, pero nos grita en nuestros dolores: es su megáfono para despertar a un mundo sordo.»
 - **Agustín de Hipona**, _Enquiridión: manual de fe, esperanza y caridad_, cap. 11 (paráfrasis). Agustín sostiene que el mal no es una cosa creada por Dios sino una falta de bien, como la enfermedad y las heridas son ausencia de salud. Y Dios, siendo sumamente bueno, no permitiría mal alguno en sus obras si no fuera tan poderoso y bueno como para sacar bien incluso del mal.
 - **Tomás de Aquino**, _Suma teológica_, I, q. 48, a. 2, ad 3 (paráfrasis). Tomás señala que desaparecerían muchos bienes si Dios no permitiera ningún defecto en la naturaleza: no hay fuego sin que algo se consuma, ni vive el león si no muere el asno. Un mundo de seres vivos y cambiantes incluye pérdidas.
@@ -1744,7 +1746,7 @@ flowchart TD
   N1["Él / ella: Claro."]
   N2["Tú: Entonces todo depende de una pregunta: ¿qué es el no nacido?"]
   N3a["Si… Si no es un ser humano, no hace falta justificación."]
-  N3b["Si… Si lo es, ninguna justificación basta."]
+  N3b["Si… Si lo es, haría falta una razón que también justificara matar a un niño ya nacido."]
   N4["Tú: ¿Dirías lo mismo de un niño de dos años? ¿«Mi casa, mi decisión»?"]
   N5(["Aterrizaje: La cuestión no es elegir, sino qué se elige."])
   N0 --> N1
@@ -1758,9 +1760,9 @@ flowchart TD
 
 **Respuestas**
 
-- **Breve** (Santi). La ciencia dice que el no nacido es un organismo humano distinto, vivo y completo desde la concepción, con su propio ADN y, a menudo, su propio grupo sanguíneo y sexo. «Mi cuerpo» supone un solo cuerpo. Hay dos.
+- **Breve** (Santi). La ciencia dice que el no nacido es un organismo humano vivo y distinto desde la concepción, con su propio ADN y, a menudo, su propio grupo sanguíneo y sexo. «Mi cuerpo» supone un solo cuerpo. Hay dos.
 - **TDAD** (Santi). ¿Qué te separa de un feto? Solo cuatro cosas: **T**amaño, **D**esarrollo, **A**mbiente (lugar), **D**ependencia. Ninguna decide el valor tras el nacimiento. Un niño pequeño está menos desarrollado que un adolescente; un paciente con respirador es dependiente. ¿Por qué lo decidirían antes de nacer?
-- **El niño de dos años** (Santi). Toma cualquier argumento a favor del aborto y aplícalo a un niño de dos años. «Es muy caro.» «Interrumpe mi carrera.» Si el argumento no justifica matar al niño, no justifica el aborto, salvo que el no nacido no sea humano. Así que la pregunta siempre es: ¿qué es?
+- **El niño de dos años** (Santi). Toma cualquier argumento a favor del aborto y aplícalo a un niño de dos años. «Es muy caro». «Interrumpe mi carrera». Si el argumento no justifica matar al niño, no justifica el aborto, salvo que el no nacido no sea humano. Así que la pregunta siempre es: ¿qué es?
 - **Greg Koukl**, _Precious Unborn Human Persons_ (paráfrasis). El resumen de Koukl, muy repetido: si el no nacido no es un ser humano, el aborto no necesita ninguna justificación. Pero si es un ser humano, ninguna justificación es suficiente. Así que todo depende de una pregunta: ¿qué es?
 - **Didaché** (cita literal). _Uno de los textos cristianos más antiguos fuera del Nuevo Testamento, frente a prácticas comunes en el mundo romano._ «No matarás al niño por medio del aborto, ni darás muerte al recién nacido.»
 
@@ -1821,7 +1823,7 @@ flowchart TD
 
 **Respuestas**
 
-- **Breve** (Santi). La violación es un mal gravísimo, y la víctima merece apoyo, justicia y cuidado. Pero una segunda víctima no deshace la primera. El niño no hizo nada malo. No castigamos a un hijo por el crimen de su padre.
+- **Breve** (Santi). La violación es un mal gravísimo, y la víctima merece apoyo, justicia y cuidado. Pero quitar una segunda vida no deshace el daño del primer crimen. El niño no hizo nada malo. No castigamos a un hijo por el crimen de su padre.
 - **Aclarar** (Santi). Pregunta: «Si hiciéramos una excepción por violación, ¿apoyarías proteger al no nacido en todos los demás casos?». Normalmente la respuesta es no. Entonces el caso no es la verdadera razón; es el ejemplo más duro de una postura general.
 - **Scott Klusendorf**, _The Case for Life_, capítulo sobre los casos difíciles (paráfrasis). Klusendorf reconoce que la violación es un crimen horrible y que la mujer merece todo el apoyo. Después aplica su prueba: ¿permitiríamos a una madre matar a un niño de dos años que le recuerda al violador? Si no, y si el no nacido es igualmente un ser humano, cómo fue concebido no cambia lo que es.
 
@@ -1877,13 +1879,13 @@ flowchart TD
 
 - **Breve** (Santi). Algunas costumbres sobre hombres y mujeres son culturales, y los cristianos podemos admitirlo. Pero varón y mujer no son costumbres. Están escritos en el cuerpo: la anatomía reproductiva, los cromosomas y el tipo de gametos que el cuerpo está organizado para producir. Como la edad, el sexo es dado, no elegido.
 - **Espejo** (Santi). En 2018 un holandés pidió a un tribunal cambiar su edad legal de 69 a 49 años porque se sentía más joven. El tribunal lo rechazó: sentirse joven no cambia la fecha de nacimiento. Casi todos estamos de acuerdo. La pregunta es por qué los sentimientos decidirían el sexo pero no la edad.
-- **Pastoral** (Santi). Quienes luchan con su sexo a menudo sufren profundamente. La compasión no consiste en aceptar toda interpretación de ese sufrimiento, sino en cuidar a la persona entera. Dios nos hizo «varón y mujer» (Gén 1:27), y el cuerpo es un regalo, no un error que corregir.
+- **Pastoral** (Santi). Quienes sufren disforia de género a menudo lo pasan muy mal. La compasión no consiste en aceptar toda interpretación de ese sufrimiento, sino en cuidar a la persona entera. Dios nos hizo «varón y mujer» (Gn 1:27), y el cuerpo no es un envoltorio ajeno a quien eres de verdad: es parte de ti.
 - **Carl R. Trueman**, _The Rise and Triumph of the Modern Self_ (paráfrasis). Trueman empieza con la frase de Caitlyn Jenner «A todos los efectos, soy una mujer» y pregunta cómo llegó una frase así a parecer evidente a tantos. Su respuesta es histórica: durante tres siglos Occidente fue situando el verdadero yo en el sentimiento interior, lo que él llama «individualismo expresivo», hasta que el cuerpo se convirtió en algo que hay que corregir.
 
 **Si te responde…**
 
 - «Estás negando la existencia de las personas.» → No. Creo que la persona existe, es amada por Dios y merece respeto. Discrepo sobre qué hace a alguien hombre o mujer. Es un desacuerdo de ideas, no la negación de una persona.
-- «La ciencia dice que el género es un espectro.» → La biología dice que el sexo en los humanos es binario, con raros trastornos del desarrollo que no crean un tercer sexo. Los roles de género varían según la cultura. ¿A cuál de las dos cosas te refieres?
+- «La ciencia dice que el género es un espectro.» → La biología dice que el sexo en los humanos es binario, con raras diferencias del desarrollo sexual que no crean un tercer sexo. Los roles de género varían según la cultura. ¿A cuál de las dos cosas te refieres?
 
 > **Baja la temperatura:** Pregunta: «¿Te consideras una persona tolerante? Entonces, ¿podemos discrepar y seguir siendo amigos?». Deja claro que hablas de ideas, no atacas a nadie presente.
 
@@ -1924,7 +1926,7 @@ flowchart TD
   N0["Él / ella: El amor es amor."]
   N1["Tú: De acuerdo, el amor es real. Pero ¿el matrimonio es solo amor?"]
   N2["Él / ella: Sí, dos personas que se quieren."]
-  N3["Tú: ¿Por qué dos? ¿Por qué no tres? ¿Por qué no dos hermanos que se quieren?"]
+  N3["Tú: ¿Por qué dos? ¿Por qué no tres personas que se quieren?"]
   N4["Él / ella: Eso es distinto."]
   N5["Tú: ¿Por qué? No por el amor. Así que algo más que el amor define el matrimonio."]
   N6(["Aterrizaje: El matrimonio es la unión de un hombre y una mujer, la clase de unión que por su naturaleza puede engendrar hijos."])
@@ -1938,8 +1940,8 @@ flowchart TD
 
 **Respuestas**
 
-- **Breve** (Santi). Nadie niega que dos personas del mismo sexo puedan quererse. La cuestión es qué es el matrimonio. Si fuera solo amor, no habría razón para limitarlo a dos, ni para excluir a familiares. Toda definición traza límites. El límite cristiano sigue al cuerpo: un hombre y una mujer, la unión que genera vida nueva.
-- **Por qué le importa al Estado** (Santi). El Estado no registra amistades, por profundas que sean. Registra el matrimonio porque el matrimonio produce hijos que necesitan un padre y una madre. Es un interés público, no un sentimiento privado.
+- **Breve** (Santi). Nadie niega que dos personas del mismo sexo puedan quererse. La cuestión es qué es el matrimonio. Si fuera solo amor, no habría razón para limitarlo a dos, ni para que fuera para toda la vida. Toda definición traza límites. El límite cristiano sigue al cuerpo: un hombre y una mujer, la unión que genera vida nueva.
+- **Por qué le importa al Estado** (Santi). El Estado no registra amistades, por profundas que sean. Registra el matrimonio porque de esa unión nacen hijos, y a la sociedad le importa que crezcan con su padre y su madre. Es un interés público, no un sentimiento privado.
 - **G. K. Chesterton**, _La cosa_, «La deriva del hogar» (paráfrasis). La valla de Chesterton: un reformista encuentra una valla que cruza un camino y, como no le ve utilidad, quiere quitarla. El reformista más sensato le responde que, si no le ve utilidad, desde luego no le dejará quitarla: que vaya y piense, y vuelva cuando sepa para qué servía.
 - **Rebecca McLaughlin**, _El credo secular_ (paráfrasis). _Del capítulo «El amor es amor»._ McLaughlin responde al lema con otro más antiguo: Dios es amor. Los cristianos coinciden en que el amor importa por encima de todo, pero aprenden qué es el amor de Jesús, que dio su vida, y no de la fuerza de un deseo.
 
@@ -1981,7 +1983,7 @@ flowchart TD
 ```mermaid
 flowchart TD
   N0["Él / ella: Jesús nunca mencionó la homosexualidad."]
-  N1["Tú: ¿Mencionó Jesús por su nombre el incesto o el abuso de menores?"]
+  N1["Tú: ¿Habló Jesús alguna vez de la esclavitud o del maltrato animal? ¿Significa eso que le parecían bien?"]
   N2["Él / ella: No..."]
   N3["Tú: Entonces el silencio no es aprobación. ¿Qué dijo sobre el matrimonio?"]
   N4(["Aterrizaje: Jesús definió el matrimonio en positivo: varón y mujer, una sola carne, para toda la vida (Mt 19:4-6)."])
@@ -2035,9 +2037,9 @@ flowchart TD
 ```mermaid
 flowchart TD
   N0["Él / ella: El cristianismo es misógino."]
-  N1["Tú: ¿Quién defendió primero, en la Europa moderna, la igualdad de los sexos?"]
+  N1["Tú: ¿Sabes quién escribió en 1673 un libro titulado La igualdad de los dos sexos?"]
   N2["Él / ella: ¿Algún filósofo de la Ilustración?"]
-  N3["Tú: Un sacerdote: François Poullain de la Barre, en 1673. Después se hizo protestante."]
+  N3["Tú: François Poullain de la Barre, un francés formado en teología. Más tarde fue sacerdote católico, y después se hizo protestante."]
   N4(["Aterrizaje: La idea de que hombre y mujer valen lo mismo es cristiana antes que moderna."])
   N0 --> N1
   N1 --> N2
@@ -2049,7 +2051,7 @@ flowchart TD
 
 - **Historia** (Santi). En el mundo romano, a las niñas no deseadas se las abandonaba con frecuencia. Una carta del año 1 a. C. dice a una esposa: «si es niño, quédatelo; si es niña, deshazte de ella». Los cristianos rechazaron el infanticidio y recogían a los niños abandonados. El sociólogo Rodney Stark señala que las mujeres acudieron en gran número a la Iglesia primitiva, en parte porque allí tenían más dignidad y seguridad.
 - **Jesús** (Santi). Jesús enseñó a mujeres como discípulas (Lc 10:39), habló en público con una samaritana (Jn 4) y eligió a mujeres como primeras testigos de su resurrección, cuando el testimonio de una mujer apenas valía ante un tribunal. Pablo escribió: «ya no hay varón ni mujer, porque todos sois uno en Cristo Jesús» (Gál 3:28).
-- **Feminismo moderno** (Santi). Uno de los primeros defensores modernos de la igualdad de los sexos fue François Poullain de la Barre, sacerdote católico que después se convirtió al calvinismo, en *De l'égalité des deux sexes* (1673). Simone de Beauvoir lo cita en el epígrafe de *El segundo sexo*.
+- **Feminismo moderno** (Santi). Uno de los primeros defensores modernos de la igualdad de los sexos fue François Poullain de la Barre, en *De l'égalité des deux sexes* (1673). Se había formado en teología; más tarde fue sacerdote católico, y después calvinista. Simone de Beauvoir lo cita en el epígrafe de *El segundo sexo*. (Antes que él, la escritora católica Marie de Gournay ya había defendido la igualdad en 1622.)
 - **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, cap. 8 (paráfrasis). _Del capítulo «¿No denigra el cristianismo a la mujer?»_ McLaughlin responde que no: seguir a Cristo ha dado fuerza a las mujeres, muchas veces de formas revolucionarias para su cultura. En un libro posterior, Jesus Through the Eyes of Women (2022), recorre los Evangelios a través de las mujeres a las que Jesús enseñó, sanó y defendió.
 
 **Si te responde…**
@@ -2166,7 +2168,7 @@ flowchart TD
 **Respuestas**
 
 - **Techo** (Santi). Si el principio es la autonomía, ningún límite tiene sentido: cualquier adulto que desee morir debería recibir ayuda. Si el principio es el sufrimiento, el consentimiento deja de ser esencial. La mayoría de quienes la apoyan no aceptan ninguna de las dos conclusiones, lo que muestra que el principio es inestable. Donde hay leyes, los límites se han ampliado: Bélgica eliminó el límite de edad para menores en 2014, y Países Bajos y Bélgica la permiten por sufrimiento psiquiátrico.
-- **Presión** (Santi). Un «derecho a morir» se convierte en silencio en un deber de plantearse morir. Los mayores, los discapacitados y los pobres lo sienten primero. La respuesta al sufrimiento son unos buenos cuidados paliativos, que en muchas regiones de España aún faltan, no una inyección letal.
+- **Presión** (Santi). Un «derecho a morir» acaba convirtiéndose, sin que nadie lo diga, en el deber de planteárselo. Los mayores, los discapacitados y los pobres lo sienten primero. La respuesta al sufrimiento son unos buenos cuidados paliativos, que en España todavía no llegan a todos los que los necesitan, no una inyección letal.
 - **Tomás de Aquino**, _Suma teológica_, II-II, q. 64, a. 5 (paráfrasis). _Sobre una pregunta cercana: si es lícito quitarse la propia vida._ Tomás da tres razones en contra: va contra el amor natural que cada uno tiene a su propia vida; hiere a la comunidad a la que cada persona pertenece; y la vida es un don de Dios, a quien corresponde darla y quitarla.
 
 **Si te responde…**
@@ -2286,7 +2288,7 @@ flowchart TD
 **Si te responde…**
 
 - «La religión siempre acaba en violencia.» → El siglo XX probó sociedades sin religión. La Unión Soviética y la China de Mao mataron a muchos millones. Eso no demuestra que el ateísmo sea falso, igual que la Inquisición no demuestra que lo sea el cristianismo. El abuso es un problema humano. La pregunta es qué cosmovisión lo condena desde dentro.
-- «La Iglesia pidió perdón siglos después.» → Cierto, y es una crítica justa. Pero también hubo cristianos que se opusieron entonces: humanistas españoles y muchas familias de conversos la sufrieron, y la crítica salía siempre del propio Evangelio.
+- «La Iglesia pidió perdón siglos después.» → Cierto, y es una crítica justa. Pero ya entonces hubo cristianos que se opusieron, y muchos conversos del judaísmo, cristianos también, la sufrieron. La crítica salía del propio Evangelio.
 
 > **Baja la temperatura:** No defiendas lo indefendible. Empieza reconociendo que estuvo mal; eso baja la guardia. Luego separa al fundador del abuso.
 
@@ -2671,7 +2673,7 @@ flowchart TD
   N0["Él / ella: El cristianismo es una religión blanca y occidental."]
   N1["Tú: ¿Dónde crees que empezó?"]
   N2["Él / ella: En Europa, con Roma."]
-  N3["Tú: Empezó con un judío de Galilea, llegó a Etiopía, Egipto, Siria y la India antes que a casi toda Europa, y hoy la mayoría de los cristianos vive en África, América Latina y Asia."]
+  N3["Tú: Empezó con un judío de Galilea, llegó pronto a Etiopía, Egipto, Siria y, según una antigua tradición, a la India, antes que a gran parte de Europa, y hoy la mayoría de los cristianos vive en África, América Latina y Asia."]
   N4(["Aterrizaje: El cristianismo no es occidental. Es la fe más extendida de la historia, y Occidente también la recibió."])
   N0 --> N1
   N1 --> N2
@@ -2681,7 +2683,7 @@ flowchart TD
 
 **Respuestas**
 
-- **Breve** (Santi). Jesús era un judío de Oriente Medio. El primer converso de África, un alto funcionario etíope, se bautizó en Hechos 8. El rey de Etiopía adoptó el cristianismo en el siglo IV, siglos antes que muchos pueblos europeos. Hoy la mayoría de los cristianos vive en el Sur global. La fe nunca fue propiedad de Occidente.
+- **Breve** (Santi). Jesús era un judío de Oriente Medio. Uno de los primeros conversos, un alto funcionario etíope, se bautizó en Hechos 8. El rey de Etiopía adoptó el cristianismo en el siglo IV, siglos antes que muchos pueblos europeos. Hoy la mayoría de los cristianos vive en el Sur global. La fe nunca fue propiedad de Occidente.
 - **El abuso** (Santi). Algunos colonizadores usaron el nombre de Cristo para justificar crueldades, y hay que llamarlo por su nombre. Pero los críticos más duros de esa crueldad, como Bartolomé de las Casas y Francisco de Vitoria, eran cristianos que argumentaban desde el Evangelio.
 - **Bartolomé de las Casas**, _Brevísima relación de la destrucción de las Indias_ (paráfrasis). Las Casas, antiguo encomendero convertido en fraile, escribió esta relación para la Corona española denunciando las matanzas y la esclavitud de los pueblos indígenas. Sostuvo que la conquista violenta era contraria al Evangelio, que solo debe ofrecerse con persuasión y ejemplo.
 - **Rebecca McLaughlin**, _Confronting Christianity: 12 Hard Questions for the World's Largest Religion_, cap. 2 (cita literal). _Del capítulo «¿No aplasta el cristianismo la diversidad?»_ «El cristianismo es el sistema de creencias más diverso étnica, cultural, socioeconómica y racialmente de toda la historia.»
@@ -2967,7 +2969,7 @@ flowchart TD
   N2["Él / ella: No lo sé."]
   N3["Tú: Que se castigaba con la muerte (Éx 21:16). Esa era la base de la trata atlántica."]
   N4["Tú: ¿Y por qué crees tú que la esclavitud está mal?"]
-  N5(["Aterrizaje: La convicción de que todo ser humano tiene igual dignidad viene de la imagen de Dios. Es lo que abolió la esclavitud."])
+  N5(["Aterrizaje: La convicción de que todo ser humano tiene igual dignidad viene de la imagen de Dios. Es la convicción que movió a los abolicionistas."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -2977,7 +2979,7 @@ flowchart TD
 
 **Respuestas**
 
-- **Aclarar** (Santi). En Israel, la «servidumbre» era sobre todo una forma de pagar deudas, normalmente temporal (Éx 21:2; Dt 15:12-15). El secuestro de personas se castigaba con la muerte (Éx 21:16) y no se debía devolver al esclavo fugitivo (Dt 23:15-16). Pablo incluye a los «secuestradores» entre los transgresores (1 Tim 1:10). No es la esclavitud racial de la época moderna.
+- **Aclarar** (Santi). En Israel, la «servidumbre» era sobre todo una forma de pagar deudas, normalmente temporal (Éx 21:2; Dt 15:12-15). El secuestro de personas se castigaba con la muerte (Éx 21:16) y no se debía devolver al esclavo fugitivo (Dt 23:15-16). Pablo incluye a los «secuestradores» entre los transgresores (1 Tim 1:10). Los esclavos extranjeros, en cambio, podían serlo de por vida (Lv 25:44-46), y no hay que esconderlo. No es la esclavitud racial de la época moderna.
 - **Historia** (Santi). Hubo cristianos en ambos bandos, y algunos usaron la Biblia para defender la esclavitud. Pero los movimientos que acabaron con ella los encabezaron sobre todo cristianos: Bartolomé de las Casas defendió a los indígenas de América; William Wilberforce dedicó décadas a acabar con la trata británica, por razones expresamente cristianas. En 1537 el papa Pablo III condenó la esclavización de los indígenas americanos.
 - **Fundamento** (Santi). Si la esclavitud está objetivamente mal, y no solo nos desagrada, existe una ley moral objetiva. Es una idea teísta. La Biblia dio a los abolicionistas su premisa: todos hechos a imagen de Dios y uno en Cristo (Gál 3:28; Flm 16).
 - **Francisco de Vitoria**, _Relectio de Indis_ (paráfrasis). Vitoria defendió en Salamanca que los pueblos indígenas de América eran verdaderos dueños de sus tierras y gobiernos. Ni la infidelidad ni el pecado quitan a nadie sus derechos por ley natural, así que la conquista no podía justificarse por esos motivos.
@@ -3019,7 +3021,7 @@ flowchart TD
 
 **Supuestos que quizá está haciendo**
 
-- Que existe un criterio moral objetivo (que el ateo no puede fundamentar).
+- Que existe un criterio moral objetivo con el que juzgar a Dios.
 - Que Dios actuó por impulso, sin aviso ni razón.
 - Que el lenguaje bélico antiguo es literal en cada detalle.
 
@@ -3044,14 +3046,14 @@ flowchart TD
 **Respuestas**
 
 - **Fundamento** (Santi). Llamar «monstruo» a Dios supone una ley moral objetiva que Dios estaría violando. ¿De dónde sale esa ley si no hay Dios? La objeción toma prestada la seriedad moral que recibe de la Biblia.
-- **Contexto** (Santi). Dios esperó más de 400 años antes de juzgar a los cananeos, «porque aún no ha llegado a su colmo la maldad del amorreo» (Gén 15:16). Sus prácticas incluían el sacrificio de niños (Lv 18:21; Dt 12:31). Dios también juzgó a Israel cuando hizo lo mismo. Y dice: «No quiero la muerte del impío» (Ez 33:11).
+- **Contexto** (Santi). Dios esperó más de 400 años antes de juzgar a los cananeos, «porque aún no ha llegado a su colmo la maldad del amorreo» (Gn 15:16). Sus prácticas incluían el sacrificio de niños (Lv 18:21; Dt 12:31). Dios también juzgó a Israel cuando hizo lo mismo. Y dice: «No quiero la muerte del impío» (Ez 33:11).
 - **Lenguaje** (Santi). Los relatos bélicos del antiguo Oriente Próximo usaban un lenguaje hiperbólico («destruyó por completo») que aparece también en crónicas de otros pueblos. Los mismos libros que dicen que «todos» fueron destruidos mencionan después supervivientes. Véase Paul Copan, *Is God a Moral Monster?*
 - **R. C. Sproul**, _La santidad de Dios_, cap. 6, «La justicia santa» (paráfrasis). Sproul afronta los casos más duros sin rodeos: Nadab y Abiú, Uza, los cananeos. Sostiene que esos juicios no fueron capricho sino justicia contra un pecado real, y que lo que debería asombrarnos no es que un Dios santo juzgue, sino que tenga misericordia de alguien.
 - **Michael Ots**, _¿Qué tipo de Dios…? Respuestas a 10 de las acusaciones más comunes_ (paráfrasis). Ots observa que la mayoría de las preguntas que le hacen no son sobre si Dios existe, sino sobre cómo es. Tras responder a diez acusaciones contra el carácter de Dios, da la vuelta a la pregunta: ¿qué clase de persona rechazaría a un Dios tan bueno?
 
 **Si te responde…**
 
-- «Nada justifica matar niños.» → Siento el peso de eso, y la Escritura también. Dios, que da cada vida, tiene derecho a quitarla en juicio, como ocurre en cada muerte. Y los textos dicen que antes esperó siglos al arrepentimiento.
+- «Nada justifica matar niños.» → Siento el peso de eso, y la Escritura también. Dios, que da cada vida, tiene sobre ella un derecho que nosotros no tenemos: toda vida acaba en sus manos. Y los textos dicen que antes esperó siglos al arrepentimiento.
 - «El Dios de Jesús es distinto del Dios del Antiguo Testamento.» → Jesús no lo pensaba. Llamó Padre al Dios de Abraham y citó el Antiguo Testamento como palabra de Dios. El mismo Dios muestra juicio y misericordia en ambos.
 
 > **Baja la temperatura:** Admite que son textos difíciles. Los cristianos también luchamos con ellos. Esa honestidad te gana que te escuchen.
@@ -3788,7 +3790,7 @@ flowchart TD
 
 **Respuestas**
 
-- **Breve** (Santi). Comparados con otros, muchos salimos bien parados. Comparados con la bondad de Dios, nadie: «todos pecaron, y están destituidos de la gloria de Dios» (Rom 3:23). La buena noticia es que el cristianismo es la única fe en la que no te lo ganas. «Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios» (Ef 2:8).
+- **Breve** (Santi). Comparados con otros, muchos salimos bien parados. Comparados con la bondad de Dios, nadie: «todos pecaron, y están destituidos de la gloria de Dios» (Rom 3:23). La buena noticia es que en el cristianismo no te lo ganas: se te regala. «Por gracia sois salvos por medio de la fe; y esto no de vosotros, pues es don de Dios» (Ef 2:8).
 - **El juez** (Santi). Un buen juez no puede ignorar un delito porque el culpable también diera a una ONG. Sería injusto con la víctima. Entonces, ¿cómo puede perdonar un Dios justo? La cruz es la respuesta: paga Él mismo la pena. Se hace justicia y se da misericordia.
 - **Martín Lutero**, _La libertad cristiana_ (paráfrasis). Lutero describe un «feliz intercambio»: como el novio que asume las deudas de la novia y comparte con ella todo lo suyo, Cristo toma nuestros pecados como propios y nos da su justicia. Las buenas obras no hacen buena a una persona; una persona hecha buena por la gracia hace buenas obras.
 - **Timothy Keller**, _El Dios pródigo_ (paráfrasis). En la parábola de los dos hijos, señala Keller, los dos están perdidos: el menor por saltarse las normas, el mayor por cumplirlas para controlar al padre. Puedes evitar a Dios siendo muy malo, o siendo muy bueno y apoyándote en ello.
@@ -3888,7 +3890,7 @@ flowchart TD
   N1["Tú: ¿Crees que tu postura, que no hay un solo camino, es correcta y la mía equivocada?"]
   N2["Él / ella: Pues sí."]
   N3["Tú: Entonces los dos hacemos afirmaciones excluyentes. La pregunta no es quién es humilde, sino quién tiene razón."]
-  N4(["Aterrizaje: El cristianismo es un mendigo que le dice a otro dónde encontró pan."])
+  N4(["Aterrizaje: Como decía D. T. Niles, evangelizar es un mendigo que le dice a otro dónde encontrar pan."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -3898,7 +3900,7 @@ flowchart TD
 **Respuestas**
 
 - **Breve** (Santi). Toda postura excluye algo, también «todas las religiones llevan a Dios». Así que la pregunta no es si una afirmación es excluyente, sino si es verdad. Y esta no es mía: Jesús dijo «yo soy el camino, y la verdad, y la vida; nadie viene al Padre, sino por mí» (Jn 14:6).
-- **Humilde** (Santi). Arrogancia sería «somos mejores, así que entramos». El cristianismo dice lo contrario: nadie se lo gana, y yo menos que nadie. El único camino está abierto a todos en las mismas condiciones, como regalo. Es la afirmación menos arrogante que hace ninguna religión.
+- **Humilde** (Santi). Arrogancia sería «somos mejores, así que entramos». El cristianismo dice lo contrario: nadie se lo gana, y yo menos que nadie. El único camino está abierto a todos en las mismas condiciones, como regalo. Eso no es arrogancia; es lo contrario.
 - **C. S. Lewis**, _Dios en el banquillo_, «Apologética cristiana» (1945) (cita literal). «El cristianismo es una afirmación que, si es falsa, no tiene ninguna importancia y, si es verdadera, tiene una importancia infinita. Lo único que no puede ser es moderadamente importante.»
 
 **Si te responde…**
@@ -4114,7 +4116,7 @@ flowchart TD
 
 **Respuestas**
 
-- **Breve** (Santi). La Biblia está llena de creyentes que dudaron: Tomás (Jn 20), Juan el Bautista en la cárcel (Mt 11:3), los salmistas (Sal 13; 88). Un padre le dijo a Jesús: «Creo; ayuda mi incredulidad» (Mc 9:24), y Jesús sanó a su hijo. Judas nos pide tener «misericordia de algunos que dudan» (Jud 22). La duda no es lo contrario de la fe; lo es la incredulidad, negarse a confiar.
+- **Breve** (Santi). La Biblia está llena de creyentes que dudaron: Tomás (Jn 20), Juan el Bautista en la cárcel (Mt 11:3), los salmistas (Sal 13; 88). Un padre le dijo a Jesús: «Creo; ayuda mi incredulidad» (Mc 9:24), y Jesús sanó a su hijo. La carta de Judas nos pide tener «misericordia de algunos que dudan» (Jud 22). La duda no es lo contrario de la fe; lo es la incredulidad, negarse a confiar.
 - **Quién te sujeta** (Santi). La salvación no depende de lo fuerte que te agarres, sino de quién te sujeta: «nadie las arrebatará de mi mano» (Jn 10:28). En los días malos tu fe puede ser débil. El Cristo en quien confía, no.
 - **Miguel de Unamuno**, _La agonía del cristianismo_ (paráfrasis). Unamuno sostiene que la fe viva es la que lucha: «agonía» en su sentido griego, combate. Se le suele resumir con la frase «fe que no duda es fe muerta», y escribió este libro desde dentro de esa lucha, no desde fuera.
 - **Timothy Keller**, _¿Es razonable creer en Dios?_, Introducción (cita literal). «Una fe sin algunas dudas es como un cuerpo humano sin anticuerpos.»
@@ -4181,7 +4183,7 @@ flowchart TD
 - «Si Dios me quisiera, me dejaría sentirlo.» → Los sentimientos son una forma en que se muestra el amor, no su prueba. Un padre que enseña a su hijo a montar en bici suelta el sillín precisamente porque le quiere.
 - «Otros sienten a Dios. Yo no.» → Los sentimientos dependen del carácter. La fe descansa en lo que Dios hizo, «siendo aún pecadores, Cristo murió por nosotros» (Rom 5:8), y eso no cambia con tu ánimo.
 
-> **Baja la temperatura:** Si menciona desesperación o hacerse daño, esto no es una conversación teológica. Quédate con esa persona y ayúdale a contactar hoy con un profesional y con alguien de confianza.
+> **Baja la temperatura:** Si menciona desesperación o hacerse daño, esto no es una conversación teológica. Quédate con esa persona y ayúdale a contactar hoy con un profesional y con alguien de confianza. En España, la línea 024 atiende las 24 horas; en una emergencia, llama al 112.
 
 **Datos y fuentes**
 
@@ -4272,7 +4274,7 @@ flowchart TD
   N0["Él / ella: La Biblia ha sido corrompida."]
   N1["Tú: ¿Cuándo? ¿Antes o después de la época de Mahoma?"]
   N2a["Si… Antes: entonces, ¿por qué el Corán manda a los cristianos juzgar según el Evangelio que tienen (5:47)?"]
-  N2b["Si… Después: tenemos Biblias completas del siglo IV, siglos antes. Dicen lo mismo que las nuestras."]
+  N2b["Si… Después: tenemos Biblias completas del siglo IV, siglos antes. En lo esencial dicen lo que dicen las nuestras; las diferencias son pequeñas y están documentadas."]
   N3["Tú: Y el Corán dice que nadie puede cambiar las palabras de Dios (6:115). ¿Es el Evangelio palabra de Dios?"]
   N4(["Aterrizaje: Si el Evangelio era palabra de Dios y nadie puede cambiarla, el Evangelio que leemos es fiable."])
   N0 --> N1
@@ -4285,13 +4287,13 @@ flowchart TD
 
 **Respuestas**
 
-- **El dilema** (Santi). El Corán manda a la «gente del Evangelio» juzgar según lo que Dios reveló en él (sura 5:47), y dice a Mahoma que, si duda, pregunte a quienes leían la Escritura antes que él (10:94). Eso supone que la Escritura del siglo VII era fiable. Tenemos manuscritos completos de hacia el 350 d. C. (Códice Sinaítico, Códice Vaticano). El texto era el mismo antes y después.
+- **El dilema** (Santi). El Corán manda a la «gente del Evangelio» juzgar según lo que Dios reveló en él (sura 5:47), y dice a Mahoma que, si duda, pregunte a quienes leían la Escritura antes que él (10:94). Eso supone que la Escritura del siglo VII era fiable. Tenemos manuscritos completos de hacia el 350 d. C. (Códice Sinaítico, Códice Vaticano). En lo esencial, el texto era el mismo antes y después; las diferencias son pequeñas y están documentadas.
 - **Techo** (Santi). El Corán dice que «nadie puede cambiar sus palabras» (6:115; 18:27). Si la Torá y el Evangelio eran palabra de Dios (5:46), y la palabra de Dios no puede cambiarse, la acusación de corrupción contradice al propio Corán.
 - **Nabeel Qureshi**, _No God but One: Allah or Jesus?_ (paráfrasis). _Sobre la pregunta espejo: ¿cómo se conservó el texto del propio Corán?_ Qureshi cuenta cómo el califa Uthmán (gobernó 644-656) reunió los manuscritos del Corán, mandó quemar las demás copias y difundió un texto oficial. Con ello, sostiene, Uthmán dejó a los historiadores sin forma de comprobar si el Corán actual se remonta palabra por palabra a Mahoma.
 
 **Si te responde…**
 
-- «Se corrompió después de Mahoma.» → Tenemos Biblias completas de siglos antes de Mahoma, como los códices Sinaítico y Vaticano (siglo IV). Dicen lo que dicen nuestras Biblias.
+- «Se corrompió después de Mahoma.» → Tenemos Biblias completas de siglos antes de Mahoma, como los códices Sinaítico y Vaticano (siglo IV). En lo esencial dicen lo que dicen nuestras Biblias; las diferencias son pequeñas, están documentadas y ninguna toca la cruz ni la resurrección.
 - «Solo se deformó el sentido, no el texto.» → Entonces el texto que tenemos es el que confirma el Corán, y podemos leer juntos su sentido. Es claro sobre la cruz y la resurrección.
 
 > **Baja la temperatura:** Agradécele que se tome en serio la Escritura. Muchos musulmanes honran profundamente a Jesús; empieza por ahí.
@@ -4457,7 +4459,7 @@ flowchart TD
 **Si te responde…**
 
 - «Dios nunca dejaría que humillaran a su profeta.» → Los profetas fueron a menudo rechazados y asesinados (Mt 23:37). Y la cruz no fue una derrota de Dios, sino su plan: Jesús lo dijo antes de que ocurriera (Mc 10:45).
-- «Los Evangelios los escribió gente que no estaba allí.» → Juan dice que estaba junto a la cruz (Jn 19:26, 35). Y historiadores no cristianos como Tácito y Josefo también recogen la ejecución.
+- «Los Evangelios los escribió gente que no estaba allí.» → El Evangelio de Juan dice apoyarse en un testigo que estuvo junto a la cruz (Jn 19:26, 35). Y historiadores no cristianos como Tácito y Josefo también recogen la ejecución.
 
 > **Baja la temperatura:** Evita el triunfalismo. Muchos musulmanes aman a Jesús como profeta. Di: «Déjame mostrarte por qué la cruz me importa tanto».
 
@@ -4583,9 +4585,135 @@ flowchart TD
 
 ---
 
+### 79. El islam dio derechos a la mujer catorce siglos antes que Occidente.
+
+`Musulmanes` · ●●○ tensa · Jugadas: Puente, Aclarar, Solo los hechos, Espejo
+
+**Pregunta primero**
+
+- ¿En qué derechos estás pensando?
+- ¿Comparado con qué: con la Arabia de antes del islam o con las mujeres de hoy?
+
+**Supuestos que quizá está haciendo**
+
+- Que una reforma del siglo VII zanja lo que es justo para todos los siglos.
+- Que «más derechos que antes» equivale a «igual dignidad».
+- Que todas las normas de entonces siguen sirviendo hoy a la mujer.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: El islam dio derechos a la mujer catorce siglos antes que Occidente."]
+  N1["Tú: ¿En cuáles estás pensando?"]
+  N2["Él / ella: La herencia, su propia dote, el consentimiento para casarse."]
+  N3["Tú: Eso fue un avance real para la Arabia del siglo VII. ¿Significa que todas las normas de entonces son justas hoy, como la de 4:34?"]
+  N4a["Si… Si dice que sí: «Entonces, ¿cómo lees 'pegadles'? Me gustaría entenderlo»."]
+  N4b["Si… Si dice que no: «Entonces, ¿cómo decides qué normas eran para aquella época?»."]
+  N5(["Aterrizaje: El valor de la mujer quedó fijado antes que cualquier ley: está hecha a imagen de Dios (Génesis 1:27)."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Respuestas**
+
+- **Breve** (Santi). Empieza reconociendo lo que es verdad. El Corán dio a la mujer una parte de la herencia (4:7), su propia dote (4:4), y condenó que se enterrara vivas a las niñas (81:8-9). Eso importó. Pero el mismo libro da al hijo el doble que a la hija (4:11), cuenta a dos mujeres como un testigo en los contratos (2:282) y permite al marido pegar a su mujer (4:34). La pregunta no es si el islam mejoró las cosas entonces. Es si esas normas son la última palabra de Dios sobre la mujer.
+- **Jesús y las mujeres** (Santi). En un mundo donde el testimonio de una mujer valía poco, Jesús eligió a mujeres como primeras testigos de su resurrección (Juan 20:11-18). Dejó que María se sentara a sus pies como discípula (Lucas 10:39) y habló largo y tendido con una samaritana (Juan 4). Pablo escribió que en Cristo «no hay varón ni mujer» (Gálatas 3:28). Los cristianos muchas veces no hemos estado a la altura. Pero el listón estaba en el texto desde el principio.
+
+**Si te responde…**
+
+- «Occidente no dio el voto a la mujer hasta el siglo XX.» → Es verdad, y los cristianos también fuimos lentos. En España llegó en 1931. Pero la pregunta no es quién fue primero. Es qué criterio es el justo y de dónde sale.
+- «Estás sacando el Corán de contexto.» → Pues ayúdame con el contexto. ¿Qué le pide 4:34 a un marido hoy?
+- «La Biblia también dice que la mujer se someta.» → Lo dice (Efesios 5:22). Sigue leyendo hasta el versículo 25: el marido debe amar como Cristo, que murió por su esposa. Ninguno de los dos textos es fácil. Comparémoslos enteros.
+
+> **Baja la temperatura:** Antes que nada, reconoce lo que el islam sí mejoró. Pregunta en lugar de lanzarle citas: «¿Cómo lees 4:34? Me gustaría entender cómo lo ves tú».
+
+**Datos y fuentes**
+
+- El Corán da a la mujer una parte de la herencia y su propia dote (mahr). — _Corán 4:7; 4:4_
+- El hijo hereda el doble que la hija. — _Corán 4:11_
+- Aisha cuenta que el Profeta nunca pegó a una mujer ni a un sirviente. — _Sahih Muslim 2328_
+- Las españolas obtuvieron el voto con la Constitución de 1931. — _Constitución española de 1931, art. 36_
+
+**Para leer más**
+
+- _Buscando a Alá, encontré a Jesús_ (Nabeel Qureshi)
+
+**Escritura y referencias:** Génesis 1:27 · Gálatas 3:28 · Efesios 5:25 · Corán 4:34
+
+**Ver también:** El cristianismo oprime a la mujer.
+
+---
+
+### 80. Mahoma es el modelo perfecto para toda la humanidad.
+
+`Musulmanes` · ●●○ tensa · Jugadas: Aclarar, Carga de la prueba, Quitar el techo
+
+**Pregunta primero**
+
+- ¿Perfecto en todo, o en lo que enseñó?
+- ¿Cómo distingues qué actos suyos son para todos y cuáles eran de su época?
+
+**Supuestos que quizá está haciendo**
+
+- Que todo acto recogido en los hadices auténticos es un modelo que seguir.
+- Que una vida en la Arabia del siglo VII puede servir de modelo para todas las épocas sin dejar nada a un lado.
+- Que los hadices recogen su vida de forma fiable.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: Mahoma es el modelo perfecto para toda la humanidad (Corán 33:21)."]
+  N1["Tú: ¿En todo, o en lo que enseñó?"]
+  N2["Él / ella: En todo. Por eso seguimos la Sunna."]
+  N3["Tú: Entonces, ¿cómo ves su matrimonio con Aisha, a los seis y a los nueve años? ¿Forma parte del modelo?"]
+  N4a["Si… Si dice «era normal entonces»: «Entonces algunas cosas eran de su época. ¿Quién decide cuáles?»."]
+  N4b["Si… Si dice «era mayor»: «Entonces tú también juzgas los hadices con un criterio. ¿Cuál?»."]
+  N5(["Aterrizaje: La pregunta no es si Mahoma fue admirable en muchas cosas. Es si alguien que no sea Dios hecho hombre puede ser el modelo para todas las épocas."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4a
+  N3 --> N4b
+  N4a --> N5
+  N4b --> N5
+```
+
+**Respuestas**
+
+- **Breve** (Santi). Los musulmanes admiran con razón muchas cosas de Mahoma: su cuidado de los huérfanos, su vida sencilla, su oración. Pero «el modelo perfecto para toda la humanidad» es mucho decir. En la práctica, todo musulmán elige: casi nadie hoy se casaría con una niña de nueve años ni tendría concubinas, y las dos cosas están en los relatos auténticos. Si hay que elegir, el criterio con el que elegimos está por encima del modelo. ¿De dónde sale ese criterio?
+- **Jesús** (Santi). Los cristianos dicen que Jesús es el modelo perfecto por otra razón: no por ser el mejor hombre de su tiempo, sino por ser Dios hecho hombre, sin pecado (Hebreos 4:15; 1 Pedro 2:22). El propio Corán pide a Mahoma que pida perdón por su pecado (47:19; 48:2), y nunca dice eso de Jesús. Los eruditos musulmanes entienden esa palabra (*dhanb*) como faltas menores, no pecados graves. Aun así, merece la pena preguntarse por qué la diferencia.
+
+**Si te responde…**
+
+- «Lo juzgas con criterios modernos.» → Intento no hacerlo. Pero eres tú quien dice que su ejemplo vale para todas las épocas, y eso incluye la nuestra.
+- «Esos versículos hablan de pequeños errores, no de pecados.» → Es justo; muchos eruditos lo dicen. Entonces no estaba libre de faltas. Y en tu propio libro a Jesús nunca se le pide que pida perdón. ¿Por qué crees que es así?
+- «Aisha era mayor. Esos hadices están mal.» → Entonces tú también juzgas los hadices con un criterio de fuera. Estoy de acuerdo en que hace falta uno. ¿Cuál es?
+
+> **Baja la temperatura:** Di primero lo que admiras de Mahoma, y que sea verdad. Nunca te burles de él. Pregunta cómo decide tu amigo qué seguir: la mayoría lo ha pensado.
+
+**Datos y fuentes**
+
+- Los hadices canónicos dicen que Aisha tenía seis años al casarse y nueve al consumarse el matrimonio; una versión de Muslim dice siete. — _Sahih al-Bujari 5133; Sahih Muslim 1422_
+- El Corán pide a Mahoma que pida perdón por su pecado (dhanb); los comentaristas lo explican como faltas menores. — _Corán 47:19; 48:2_
+
+**Para leer más**
+
+- _Buscando a Alá, encontré a Jesús_ (Nabeel Qureshi)
+
+**Escritura y referencias:** Hebreos 4:15 · 1 Pedro 2:21-22 · Corán 33:21 · Corán 47:19
+
+---
+
 ## Testigos de Jehová
 
-### 79. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
+### 81. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -4640,7 +4768,7 @@ flowchart TD
 
 ---
 
-### 80. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».
+### 82. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».
 
 `Testigos de Jehová` · ●●○ tensa · Jugadas: Carga de la prueba, Espejo, Puente, Solo los hechos
 
@@ -4700,7 +4828,7 @@ flowchart TD
 
 ---
 
-### 81. El espíritu santo es la fuerza activa de Dios, no una persona.
+### 83. El espíritu santo es la fuerza activa de Dios, no una persona.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -4748,7 +4876,7 @@ flowchart TD
 
 ---
 
-### 82. Jesús es el arcángel Miguel.
+### 84. Jesús es el arcángel Miguel.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -4799,7 +4927,7 @@ flowchart TD
 
 ## Santos de los Últimos Días
 
-### 83. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.
+### 85. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Puente
 
@@ -4853,7 +4981,7 @@ flowchart TD
 
 ---
 
-### 84. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.
+### 86. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Quitar el techo, Solo los hechos, Aclarar
 
@@ -4908,7 +5036,7 @@ flowchart TD
 
 ---
 
-### 85. La iglesia cayó en una apostasía total y tuvo que ser restaurada.
+### 87. La iglesia cayó en una apostasía total y tuvo que ser restaurada.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo
 
@@ -4956,7 +5084,7 @@ flowchart TD
 
 ---
 
-### 86. El Libro de Mormón es la verdadera historia de la América antigua.
+### 88. El Libro de Mormón es la verdadera historia de la América antigua.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -5014,7 +5142,7 @@ flowchart TD
 
 _Respondido desde una perspectiva protestante evangélica, como conversación entre quienes comparten los credos. El objetivo es aclarar, no ganar._
 
-### 87. ¿Dónde enseña la Biblia la «sola Scriptura»?
+### 89. ¿Dónde enseña la Biblia la «sola Scriptura»?
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -5071,7 +5199,7 @@ flowchart TD
 
 ---
 
-### 88. La Iglesia católica te dio la Biblia.
+### 90. La Iglesia católica te dio la Biblia.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -5126,7 +5254,7 @@ flowchart TD
 
 ---
 
-### 89. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.
+### 91. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -5179,7 +5307,7 @@ flowchart TD
 
 ---
 
-### 90. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.
+### 92. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -5233,7 +5361,7 @@ flowchart TD
 
 ---
 
-### 91. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).
+### 93. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -5287,7 +5415,7 @@ flowchart TD
 
 _Contradicciones aparentes famosas, resueltas con honestidad: qué dice el texto, qué dicen los manuscritos y qué diferencia real supone._
 
-### 92. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.
+### 94. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -5339,7 +5467,7 @@ flowchart TD
 
 ---
 
-### 93. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.
+### 95. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -5391,7 +5519,7 @@ flowchart TD
 
 ---
 
-### 94. El censo de Lucas bajo Quirinio es históricamente imposible.
+### 96. El censo de Lucas bajo Quirinio es históricamente imposible.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -5443,7 +5571,7 @@ flowchart TD
 
 ---
 
-### 95. La historia de la mujer adúltera se añadió a la Biblia después.
+### 97. La historia de la mujer adúltera se añadió a la Biblia después.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -5496,7 +5624,7 @@ flowchart TD
 
 ---
 
-### 96. El final de Marcos se añadió después. La resurrección no está en el original.
+### 98. El final de Marcos se añadió después. La resurrección no está en el original.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -5548,7 +5676,7 @@ flowchart TD
 
 ---
 
-### 97. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.
+### 99. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -5605,7 +5733,7 @@ flowchart TD
 
 _Objeciones de amigos que conservan el nombre de Cristo pero quieren ir más allá de la enseñanza de la Biblia. Concede lo que haya de verdad en su inquietud antes de discrepar._
 
-### 98. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.
+### 100. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.
 
 `Cristianismo progresista` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -5655,7 +5783,7 @@ flowchart TD
 
 ---
 
-### 99. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.
+### 101. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.
 
 `Cristianismo progresista` · ●●○ tensa · Jugadas: Terreno prestado, Aclarar
 
@@ -5706,7 +5834,7 @@ flowchart TD
 
 ---
 
-### 100. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.
+### 102. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.
 
 `Cristianismo progresista` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos, Terreno prestado
 
@@ -5744,7 +5872,7 @@ flowchart TD
 **Si te responde…**
 
 - «Un castigo eterno por pecados finitos es injusto.» → La gravedad de una falta depende de contra quién se comete, no solo de cuánto duró. Y la puerta, como decía Lewis, está cerrada por dentro: la Escritura sugiere que los del infierno siguen eligiendo contra Dios.
-- «El universalismo es más bondadoso. Dios salvará a todos al final.» → Entonces salvaría a la gente contra su voluntad, y eso no es amor, es fuerza. Y convertiría en mentira cada advertencia de la Escritura. Una bondad que tiene que ser verdad por la fuerza de nuestros deseos no es honestidad.
+- «El universalismo es más bondadoso. Dios salvará a todos al final.» → Hay cristianos serios que lo han esperado; la pregunta merece cuidado. Pero pregúntate: ¿salva Dios también a quien le sigue rechazando? O pasa por encima de su voluntad, y eso no es amor, o el «no» de alguien puede ser definitivo. Y las advertencias de Jesús tendrían que significar menos de lo que dicen. Desear que algo sea verdad no lo hace verdad.
 
 > **Baja la temperatura:** La objeción no suele ser un silogismo; es una herida o un temor por alguien querido. Pregunta: «¿Hay alguien por quien tienes miedo?» antes de argumentar.
 
@@ -5761,7 +5889,7 @@ flowchart TD
 
 _Objeciones antiguas de un pueblo que lee las mismas Escrituras. Habla de amigo a amigo; recuerda la historia de persecución cristiana contra los judíos._
 
-### 101. Isaías 53 habla de Israel, no de un Mesías.
+### 103. Isaías 53 habla de Israel, no de un Mesías.
 
 `Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -5780,7 +5908,7 @@ _Objeciones antiguas de un pueblo que lee las mismas Escrituras. Habla de amigo 
 ```mermaid
 flowchart TD
   N0["Él / ella: Isaías 53 habla de Israel sufriendo entre las naciones."]
-  N1["Tú: Sé que buenos lectores judíos lo dicen. Pero fíjate por quién sufre el siervo: por los pecados de «nosotros», las iniquidades de «nosotros». La nación es el «nosotros», no el siervo."]
+  N1["Tú: Sé que buenos lectores judíos lo dicen. Pero mira 53:8: fue herido «por la rebelión de mi pueblo». Si «mi pueblo» es Israel, el siervo sufre por Israel. ¿Puede Israel sufrir por Israel?"]
   N2["Él / ella: Entonces, ¿quién es?"]
   N3["Tú: Esa es la pregunta que nos deja el texto. Algunos de vuestros propios sabios lo leyeron como el Mesías."]
   N4(["Aterrizaje: Sea quien sea el siervo, muere por los pecados del pueblo y es vindicado. Los cristianos solo decimos: es Jesús, y es la lectura más profunda del texto."])
@@ -5792,8 +5920,8 @@ flowchart TD
 
 **Respuestas**
 
-- **El texto** (Santi). En Isaías 53 el siervo sufre por las transgresiones de «nosotros» y es cortado de la tierra de los vivientes (Is 53:5, 8). Si el siervo fuera Israel, Israel moriría por los pecados de Israel y resucitaría como premio para otros, algo que nadie sostiene. El capítulo distingue al siervo del pueblo al que salva.
-- **Vuestros propios sabios** (Santi). El Targum de Isaías presenta al siervo de 52:13 como «mi siervo el Mesías», y comentaristas posteriores, de Rashi a los modernos, debatieron aquí un Mesías individual. Los cristianos no inventaron la lectura mesiánica; la encontraron en textos judíos.
+- **El texto** (Santi). En Isaías 53 el siervo sufre por las transgresiones de otros y es cortado de la tierra de los vivientes (Is 53:5, 8). En 53:8 es herido «por la rebelión de mi pueblo»: en boca del profeta, Israel. Un siervo que sufre por Israel difícilmente es el propio Israel. El capítulo parece distinguir al siervo del pueblo al que salva.
+- **Vuestros propios sabios** (Santi). El Targum de Isaías presenta al siervo de 52:13 como «mi siervo el Mesías», y el Talmud (Sanedrín 98b) llama al Mesías «el leproso», citando Isaías 53:4. Rashi leyó al siervo como Israel, y muchos lectores judíos le siguen. Pero los cristianos no inventaron la lectura mesiánica; la encontraron en textos judíos.
 - **La esperanza** (Santi). La afirmación cristiana no es que los lectores judíos estén ciegos, sino que el siervo es el Mesías, y que su modo de vencer es sufrir por otros. Es un rey extraño. Pero es exactamente el rey que los profetas siguen describiendo (Zac 12:10; Sal 22).
 
 **Si te responde…**
@@ -5811,7 +5939,7 @@ flowchart TD
 
 ---
 
-### 102. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?
+### 104. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?
 
 `Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -5833,7 +5961,7 @@ flowchart TD
   N1["Tú: No la abolió; dijo que venía a cumplirla (Mt 5:17). La cuestión es qué aspecto tiene el cumplimiento."]
   N2["Él / ella: A mí me parece comodidad."]
   N3["Tú: Los primeros creyentes eran todos judíos, y debatieron esto con los apóstoles. La decisión está en Hechos 15, y no es comodidad."]
-  N4(["Aterrizaje: La Ley fue ayo hasta Cristo (Gál 3:24). Al ayo se le honra; no se le sigue siguiendo por la casa para siempre."])
+  N4(["Aterrizaje: La Ley fue ayo hasta Cristo (Gál 3:24). Al ayo se le honra, pero el hijo ya crecido no sigue yendo de su mano."])
   N0 --> N1
   N1 --> N2
   N2 --> N3
@@ -5849,7 +5977,7 @@ flowchart TD
 **Si te responde…**
 
 - «Eso es teología del reemplazo.» → Es cumplimiento, no reemplazo: el Dios de Israel cumple sus promesas por medio del Mesías de Israel, y los gentiles se injertan en el mismo árbol (Rom 11:17-24). La iglesia no es un nuevo Israel que descarta al antiguo; son las promesas antiguas abriéndose hacia fuera.
-- «Pablo contradijo a Jesús.» → Pablo cita la enseñanza de Jesús (1 Cor 7:10; 9:14) y coincide en que la ley es buena (Rom 7:12); sostiene que está cumplida, no abolida. Y Pedro, que vivió con Jesús, estaba de acuerdo con él (Gál 2).
+- «Pablo contradijo a Jesús.» → Pablo cita la enseñanza de Jesús (1 Cor 7:10; 9:14) y coincide en que la ley es buena (Rom 7:12); sostiene que está cumplida, no abolida. Y Pedro, Santiago y Juan, que conocieron a Jesús, le dieron la mano en señal de comunión (Gál 2:9).
 
 > **Baja la temperatura:** Trata la Ley como un don, no como una carga: «Sé que la Torá es sabiduría de Dios. Estamos hablando de cómo se relaciona con ella el Mesías de Israel, y esa es una pregunta judía que quiero responder como tal».
 
@@ -5861,7 +5989,7 @@ flowchart TD
 
 ---
 
-### 103. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.
+### 105. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.
 
 `Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -5899,7 +6027,7 @@ flowchart TD
 
 **Si te responde…**
 
-- «Daniel 9 se escribió después de los hechos; la cuenta está trucada.» → Incluso la fecha crítica habitual, hacia el 165 a. C., es dos siglos anterior a Jesús y tres a la destrucción del templo. La cuenta corre más allá de la escritura del libro en cualquier caso.
+- «Daniel 9 se escribió después de los hechos; la cuenta está trucada.» → Incluso la fecha crítica habitual, hacia el 165 a. C., es unos dos siglos anterior a Jesús y más de dos a la destrucción del templo. La cuenta corre más allá de la escritura del libro en cualquier caso.
 - «Lo de las dos venidas es un invento cristiano.» → Nace de los propios textos: ¿cómo sostener juntos Isaías 53 e Isaías 11 de otro modo? La sorpresa no fueron los dos retratos; fue su orden.
 
 > **Baja la temperatura:** Nada de triunfalismo: los judíos han pagado con sangre ser el pueblo de estas promesas. Di: «No vengo a reclamar tu herencia, sino a decirte que creo que vuestro Rey ha venido, y quiero que lo examines».
@@ -5916,7 +6044,7 @@ flowchart TD
 
 _Iglesias pentecostales que bautizan en el nombre de Jesús y confiesan una sola persona divina. Conversación de familia: compartimos mucho y discrepamos en cómo el único Dios es tres._
 
-### 104. Jesús es el Padre. Dios es una sola Persona, no tres.
+### 106. Jesús es el Padre. Dios es una sola Persona, no tres.
 
 `Pentecostales unicitarios` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -5949,12 +6077,12 @@ flowchart TD
 
 - **Concede** (Santi). Los unicitarios no son politeístas; defienden el Shemá con todo lo que tienen (Dt 6:4). Empieza ahí: estamos del mismo lado. La cuestión es si «uno» describe el ser de Dios o también sus personas.
 - **Los textos** (Santi). La Escritura muestra a las personas relacionándose: el Verbo «estaba con Dios» y era Dios (Jn 1:1); el Hijo ora al Padre y pide la gloria que tenía «antes de que el mundo existiera» (Jn 17:5); en el bautismo, el Padre habla desde el cielo mientras el Hijo está en el agua y el Espíritu desciende (Mt 3:16-17). Eso no es una persona en tres modos; son tres que comparten un solo ser.
-- **La distinción** (Santi). Una contradicción sería un ser y tres seres. La Trinidad dice un ser, tres personas; igual que un matrimonio puede ser dos personas, y una empresa, tres socios. Si Dios es amor, amaba antes de crear; el amor necesita otro. La Trinidad dice que Dios siempre ha tenido a quién amar.
+- **La distinción** (Santi). Una contradicción sería un ser y tres seres, o una persona y tres personas. La Trinidad dice un ser, tres personas. Toda analogía cojea (un matrimonio o una empresa sugieren tres dioses), así que quédate con lo que muestran los textos. Y si Dios es amor, amaba antes de crear; el amor necesita otro. La Trinidad dice que Dios siempre ha tenido a quién amar.
 
 **Si te responde…**
 
 - «La palabra «Trinidad» no está en la Biblia.» → Tampoco «encarnación» ni «omnipotencia»; las palabras pueden nombrar lo que los textos enseñan. La cuestión es si los textos muestran al Padre, al Hijo y al Espíritu como personas distintas que son cada uno Dios, y lo hacen (Jn 1:1; 20:28; Hch 5:3-4).
-- ««Un Dios en tres personas» es una contradicción.» → Solo si persona y ser son la misma palabra. El credo dice un qué, tres quiénes. El modalismo dice un quién en tres modos, pero los modos no son simultáneos: el Hijo no puede orar al Padre en su bautismo si Él es el Padre.
+- ««Un Dios en tres personas» es una contradicción.» → Solo si persona y ser son la misma palabra. El credo dice un qué, tres quiénes. Si el Padre y el Hijo son una sola persona, ¿quién habla desde el cielo mientras el Hijo está en el agua (Mt 3:16-17)?
 
 > **Baja la temperatura:** Honra su celo por la unidad de Dios: «Estás defendiendo el versículo más importante de la Biblia (Dt 6:4). Yo también lo defiendo. Veamos juntos cómo se relaciona el Hijo con el Padre».
 
@@ -5966,7 +6094,7 @@ flowchart TD
 
 ---
 
-### 105. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.
+### 107. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.
 
 `Pentecostales unicitarios` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -6003,7 +6131,7 @@ flowchart TD
 
 **Si te responde…**
 
-- «Mateo 28:19 lo añadieron después los trinitarios.» → Ningún manuscrito de Mateo carece del versículo, y la Didaché (c. 100) ya usa la fórmula. La afirmación de que el versículo fue alterado no tiene apoyo textual; se afirma, no se evidencia.
+- «Mateo 28:19 lo añadieron después los trinitarios.» → Ningún manuscrito de Mateo carece del versículo. Eusebio lo cita a veces de forma abreviada, pero también con la fórmula completa, y la Didaché (c. 100) ya la usa. La afirmación de que el versículo fue alterado no tiene apoyo en los manuscritos.
 - «En Hechos no hay ningún bautismo trinitario.» → El único relato de bautismo con fórmula es el mandato del propio Jesús; Hechos resume «en el nombre de Jesús». Los dos resúmenes no tienen por qué contradecirse, y el manual de la generación siguiente muestra qué lectura guardaron las iglesias de los apóstoles.
 
 > **Baja la temperatura:** Son hermanos y hermanas en el evangelio. Dilo: «Coincidimos en que el bautismo importa y en que el nombre de Jesús es central. La cuestión es solo qué mandó Él al bautizar».

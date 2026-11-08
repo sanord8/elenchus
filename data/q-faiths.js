@@ -9,12 +9,12 @@ Q({ id: 'bible-corrupted', g: 'islam', heat: 2, moves: ['clarify', 'facts', 'roo
     flow: [
       ['them', 'The Bible has been corrupted.'],
       ['you', 'When? Before or after the time of Muhammad?'],
-      ['fork', ['Before: then why does the Qur\'an tell Christians to judge by the Gospel they have (5:47)?', 'After: we have complete Bibles from the 4th century, centuries earlier. They say the same as ours.']],
+      ['fork', ['Before: then why does the Qur\'an tell Christians to judge by the Gospel they have (5:47)?', 'After: we have complete Bibles from the 4th century, centuries earlier. In substance they say what ours say; the differences are small and documented.']],
       ['you', 'And the Qur\'an says no one can change the words of God (6:115). Is the Gospel the word of God?'],
       ['land', 'If the Gospel was God\'s word and no one can change God\'s word, then the Gospel we read is reliable.']
     ],
     answers: [
-      ['The dilemma', 'The Qur\'an tells the "People of the Gospel" to judge by what God revealed in it (Surah 5:47), and tells Muhammad to ask those who read the Scripture before him if he is in doubt (10:94). That assumes the Scripture of the 7th century was reliable. We have full manuscripts from about AD 350 (Codex Sinaiticus, Codex Vaticanus). So the text was the same before and after.'],
+      ['The dilemma', 'The Qur\'an tells the "People of the Gospel" to judge by what God revealed in it (Surah 5:47), and tells Muhammad to ask those who read the Scripture before him if he is in doubt (10:94). That assumes the Scripture of the 7th century was reliable. We have full manuscripts from about AD 350 (Codex Sinaiticus, Codex Vaticanus). In substance, the text was the same before and after; the differences are small and documented.'],
       ['Roof', 'The Qur\'an says "none can change His words" (6:115; 18:27). If the Torah and Gospel were God\'s word (5:46), and God\'s word cannot be changed, then the claim of corruption contradicts the Qur\'an itself.']
     ],
     defuse: 'Thank them for taking Scripture seriously. Many Muslims honour Jesus deeply; start there.',
@@ -28,12 +28,12 @@ Q({ id: 'bible-corrupted', g: 'islam', heat: 2, moves: ['clarify', 'facts', 'roo
     flow: [
       ['them', 'La Biblia ha sido corrompida.'],
       ['you', '¿Cuándo? ¿Antes o después de la época de Mahoma?'],
-      ['fork', ['Antes: entonces, ¿por qué el Corán manda a los cristianos juzgar según el Evangelio que tienen (5:47)?', 'Después: tenemos Biblias completas del siglo IV, siglos antes. Dicen lo mismo que las nuestras.']],
+      ['fork', ['Antes: entonces, ¿por qué el Corán manda a los cristianos juzgar según el Evangelio que tienen (5:47)?', 'Después: tenemos Biblias completas del siglo IV, siglos antes. En lo esencial dicen lo que dicen las nuestras; las diferencias son pequeñas y están documentadas.']],
       ['you', 'Y el Corán dice que nadie puede cambiar las palabras de Dios (6:115). ¿Es el Evangelio palabra de Dios?'],
       ['land', 'Si el Evangelio era palabra de Dios y nadie puede cambiarla, el Evangelio que leemos es fiable.']
     ],
     answers: [
-      ['El dilema', 'El Corán manda a la «gente del Evangelio» juzgar según lo que Dios reveló en él (sura 5:47), y dice a Mahoma que, si duda, pregunte a quienes leían la Escritura antes que él (10:94). Eso supone que la Escritura del siglo VII era fiable. Tenemos manuscritos completos de hacia el 350 d. C. (Códice Sinaítico, Códice Vaticano). El texto era el mismo antes y después.'],
+      ['El dilema', 'El Corán manda a la «gente del Evangelio» juzgar según lo que Dios reveló en él (sura 5:47), y dice a Mahoma que, si duda, pregunte a quienes leían la Escritura antes que él (10:94). Eso supone que la Escritura del siglo VII era fiable. Tenemos manuscritos completos de hacia el 350 d. C. (Códice Sinaítico, Códice Vaticano). En lo esencial, el texto era el mismo antes y después; las diferencias son pequeñas y están documentadas.'],
       ['Techo', 'El Corán dice que «nadie puede cambiar sus palabras» (6:115; 18:27). Si la Torá y el Evangelio eran palabra de Dios (5:46), y la palabra de Dios no puede cambiarse, la acusación de corrupción contradice al propio Corán.']
     ],
     defuse: 'Agradécele que se tome en serio la Escritura. Muchos musulmanes honran profundamente a Jesús; empieza por ahí.',

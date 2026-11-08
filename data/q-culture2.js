@@ -18,7 +18,7 @@ Q({ id: 'inquisition', g: 'culture', heat: 2, moves: ['facts', 'mirror', 'clarif
     defuse: 'Do not defend the indefensible. Start by agreeing it was wrong; that lowers the guard. Then separate the founder from the abuse.',
     comebacks: [
       ['Religion always ends in violence.', 'The twentieth century tried societies without religion. The Soviet Union and Maoist China killed many millions. That does not prove atheism false, just as the Inquisition does not prove Christianity false. Abuse is a human problem. The question is which worldview condemns it from within.'],
-      ['The Church only apologised centuries later.', 'True, and that is a fair criticism. But Christians also opposed it at the time: Spanish humanists and many converts\' families suffered under it, and the critique always came from the Gospel itself.']
+      ['The Church only apologised centuries later.', 'True, and that is a fair criticism. But there were Christians who opposed it at the time, and many converts from Judaism, Christians too, suffered under it. The critique came from the Gospel itself.']
     ],
     facts: [['Of about 44,000 cases tried by the Spanish Inquisition in 1540-1700, around 1.8 % ended in execution in person.', 'Gustav Henningsen, Jaime Contreras, "Forty-four Thousand Cases of the Spanish Inquisition (1540-1700)", in The Inquisition in Early Modern Europe (1986)'], ['Most executions came in the first decades after 1478.', 'Henry Kamen, The Spanish Inquisition: A Historical Revision (1997)']],
     refs: ['John 18:36', 'Matthew 26:52', 'Luke 9:54-55', 'Matthew 5:44']
@@ -41,7 +41,7 @@ Q({ id: 'inquisition', g: 'culture', heat: 2, moves: ['facts', 'mirror', 'clarif
     defuse: 'No defiendas lo indefendible. Empieza reconociendo que estuvo mal; eso baja la guardia. Luego separa al fundador del abuso.',
     comebacks: [
       ['La religión siempre acaba en violencia.', 'El siglo XX probó sociedades sin religión. La Unión Soviética y la China de Mao mataron a muchos millones. Eso no demuestra que el ateísmo sea falso, igual que la Inquisición no demuestra que lo sea el cristianismo. El abuso es un problema humano. La pregunta es qué cosmovisión lo condena desde dentro.'],
-      ['La Iglesia pidió perdón siglos después.', 'Cierto, y es una crítica justa. Pero también hubo cristianos que se opusieron entonces: humanistas españoles y muchas familias de conversos la sufrieron, y la crítica salía siempre del propio Evangelio.']
+      ['La Iglesia pidió perdón siglos después.', 'Cierto, y es una crítica justa. Pero ya entonces hubo cristianos que se opusieron, y muchos conversos del judaísmo, cristianos también, la sufrieron. La crítica salía del propio Evangelio.']
     ],
     facts: [['De unas 44.000 causas de la Inquisición española entre 1540 y 1700, en torno al 1,8 % acabó en ejecución en persona.', 'Gustav Henningsen, Jaime Contreras, «Forty-four Thousand Cases of the Spanish Inquisition (1540-1700)», en The Inquisition in Early Modern Europe (1986)'], ['La mayoría de las ejecuciones se concentró en las primeras décadas tras 1478.', 'Henry Kamen, La Inquisición española: una revisión histórica (1997)']],
     refs: ['Juan 18:36', 'Mateo 26:52', 'Lucas 9:54-55', 'Mateo 5:44']
