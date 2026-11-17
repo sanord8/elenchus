@@ -56,7 +56,7 @@ QA.paths = [
     en: { name: 'The good news', sum: 'Grace, judgment and the only way: how the gospel answers the hardest questions about salvation.' },
     es: { name: 'La buena noticia', sum: 'La gracia, el juicio y el único camino: cómo el evangelio responde a las preguntas más duras sobre la salvación.' },
     steps: [
-      ['good-person-heaven'], ['grace-unfair'], ['never-heard'], ['only-way-arrogant'], ['assurance']
+      ['good-person-heaven'], ['grace-unfair'], ['karma-grace'], ['never-heard'], ['only-way-arrogant'], ['assurance']
     ] },
   { id: 'spiritual-path',
     en: { name: 'Spiritual, not religious', sum: 'For the friend who wants God without religion, and meaning without rules.' },

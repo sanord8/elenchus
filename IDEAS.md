@@ -94,7 +94,7 @@ New questions (gaps, Spain first)
 - [x] JW: 1914, blood transfusions; LDS: baptism for the dead, Book of Mormon as "another testament" (4 each)
 - [x] Skeptic: multiverse vs fine-tuning, "the soul is just the brain", near-death experiences
 - [x] Bible: Exodus and archaeology, Noah's flood, virgin birth borrowed
-- [x] (karma: covered by reincarnation + grace-unfair; Upanishad source added) Other faiths: Buddhism ("no God needed"), "karma is fairer than grace"
+- [x] Other faiths: Buddhism ("no God needed"), "karma is fairer than grace"
 - [x] Doubts: unpardonable sin, depression and faith, friends deconstructing, porn and shame
 
 Study cards (Practice)

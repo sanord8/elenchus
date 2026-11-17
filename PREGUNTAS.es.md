@@ -88,67 +88,68 @@
   - [77. Soy espiritual, pero no religioso.](#77-soy-espiritual-pero-no-religioso)
   - [78. Yo creo en la reencarnación y en el karma. Lo que das, vuelve.](#78-yo-creo-en-la-reencarnacion-y-en-el-karma-lo-que-das-vuelve)
   - [79. Me gusta el budismo. No hace falta un Dios, solo un camino hacia la paz.](#79-me-gusta-el-budismo-no-hace-falta-un-dios-solo-un-camino-hacia-la-paz)
+  - [80. El karma es más justo que la gracia. Recibes lo que mereces.](#80-el-karma-es-mas-justo-que-la-gracia-recibes-lo-que-mereces)
 - **Dudas de creyentes**
-  - [80. Tengo dudas. Quizá no soy un cristiano de verdad.](#80-tengo-dudas-quiza-no-soy-un-cristiano-de-verdad)
-  - [81. Oro y no siento nada. Quizá Dios no está.](#81-oro-y-no-siento-nada-quiza-dios-no-esta)
-  - [82. ¿Cómo puedo saber que de verdad soy salvo?](#82-como-puedo-saber-que-de-verdad-soy-salvo)
-  - [83. Tengo miedo de haber cometido el pecado imperdonable.](#83-tengo-miedo-de-haber-cometido-el-pecado-imperdonable)
-  - [84. Si fuera un cristiano de verdad, no estaría deprimido.](#84-si-fuera-un-cristiano-de-verdad-no-estaria-deprimido)
-  - [85. Mis amigos están dejando la fe. Quizá tengan razón.](#85-mis-amigos-estan-dejando-la-fe-quiza-tengan-razon)
-  - [86. Vuelvo a caer en el porno una y otra vez. Dios debe de estar harto de mí.](#86-vuelvo-a-caer-en-el-porno-una-y-otra-vez-dios-debe-de-estar-harto-de-mi)
+  - [81. Tengo dudas. Quizá no soy un cristiano de verdad.](#81-tengo-dudas-quiza-no-soy-un-cristiano-de-verdad)
+  - [82. Oro y no siento nada. Quizá Dios no está.](#82-oro-y-no-siento-nada-quiza-dios-no-esta)
+  - [83. ¿Cómo puedo saber que de verdad soy salvo?](#83-como-puedo-saber-que-de-verdad-soy-salvo)
+  - [84. Tengo miedo de haber cometido el pecado imperdonable.](#84-tengo-miedo-de-haber-cometido-el-pecado-imperdonable)
+  - [85. Si fuera un cristiano de verdad, no estaría deprimido.](#85-si-fuera-un-cristiano-de-verdad-no-estaria-deprimido)
+  - [86. Mis amigos están dejando la fe. Quizá tengan razón.](#86-mis-amigos-estan-dejando-la-fe-quiza-tengan-razon)
+  - [87. Vuelvo a caer en el porno una y otra vez. Dios debe de estar harto de mí.](#87-vuelvo-a-caer-en-el-porno-una-y-otra-vez-dios-debe-de-estar-harto-de-mi)
 - **Musulmanes**
-  - [87. La Biblia ha sido corrompida.](#87-la-biblia-ha-sido-corrompida)
-  - [88. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.](#88-como-puede-dios-ser-tres-1-1-1-3)
-  - [89. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».](#89-muestrame-donde-dijo-jesus-yo-soy-dios-adoradme)
-  - [90. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).](#90-jesus-no-fue-crucificado-solo-lo-parecio-coran-4157)
-  - [91. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.](#91-la-biblia-anuncia-a-mahoma-el-profeta-como-moises-y-el-consolador-que-prometio-jesus)
-  - [92. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.](#92-nadie-puede-escribir-una-sura-como-las-del-coran-eso-prueba-que-viene-de-dios)
-  - [93. El islam dio derechos a la mujer catorce siglos antes que Occidente.](#93-el-islam-dio-derechos-a-la-mujer-catorce-siglos-antes-que-occidente)
-  - [94. Mahoma es el modelo perfecto para toda la humanidad.](#94-mahoma-es-el-modelo-perfecto-para-toda-la-humanidad)
+  - [88. La Biblia ha sido corrompida.](#88-la-biblia-ha-sido-corrompida)
+  - [89. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.](#89-como-puede-dios-ser-tres-1-1-1-3)
+  - [90. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».](#90-muestrame-donde-dijo-jesus-yo-soy-dios-adoradme)
+  - [91. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).](#91-jesus-no-fue-crucificado-solo-lo-parecio-coran-4157)
+  - [92. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.](#92-la-biblia-anuncia-a-mahoma-el-profeta-como-moises-y-el-consolador-que-prometio-jesus)
+  - [93. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.](#93-nadie-puede-escribir-una-sura-como-las-del-coran-eso-prueba-que-viene-de-dios)
+  - [94. El islam dio derechos a la mujer catorce siglos antes que Occidente.](#94-el-islam-dio-derechos-a-la-mujer-catorce-siglos-antes-que-occidente)
+  - [95. Mahoma es el modelo perfecto para toda la humanidad.](#95-mahoma-es-el-modelo-perfecto-para-toda-la-humanidad)
 - **Testigos de Jehová**
-  - [95. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».](#95-jesus-es-un-ser-creado-juan-11-dice-la-palabra-era-un-dios)
-  - [96. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».](#96-el-cuerpo-gobernante-es-el-canal-de-dios-el-esclavo-fiel-y-prudente)
-  - [97. El espíritu santo es la fuerza activa de Dios, no una persona.](#97-el-espiritu-santo-es-la-fuerza-activa-de-dios-no-una-persona)
-  - [98. Jesús es el arcángel Miguel.](#98-jesus-es-el-arcangel-miguel)
-  - [99. La Biblia prohíbe la sangre. Por eso nunca aceptaría una transfusión.](#99-la-biblia-prohibe-la-sangre-por-eso-nunca-aceptaria-una-transfusion)
-  - [100. Jesús empezó a reinar de forma invisible en 1914. Los problemas del mundo desde entonces lo demuestran.](#100-jesus-empezo-a-reinar-de-forma-invisible-en-1914-los-problemas-del-mundo-desde-entonces-lo-demuestran)
+  - [96. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».](#96-jesus-es-un-ser-creado-juan-11-dice-la-palabra-era-un-dios)
+  - [97. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».](#97-el-cuerpo-gobernante-es-el-canal-de-dios-el-esclavo-fiel-y-prudente)
+  - [98. El espíritu santo es la fuerza activa de Dios, no una persona.](#98-el-espiritu-santo-es-la-fuerza-activa-de-dios-no-una-persona)
+  - [99. Jesús es el arcángel Miguel.](#99-jesus-es-el-arcangel-miguel)
+  - [100. La Biblia prohíbe la sangre. Por eso nunca aceptaría una transfusión.](#100-la-biblia-prohibe-la-sangre-por-eso-nunca-aceptaria-una-transfusion)
+  - [101. Jesús empezó a reinar de forma invisible en 1914. Los problemas del mundo desde entonces lo demuestran.](#101-jesus-empezo-a-reinar-de-forma-invisible-en-1914-los-problemas-del-mundo-desde-entonces-lo-demuestran)
 - **Santos de los Últimos Días**
-  - [101. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.](#101-ora-sobre-el-libro-de-mormon-y-dios-te-lo-confirmara-con-un-sentimiento)
-  - [102. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.](#102-como-el-hombre-es-dios-fue-como-dios-es-el-hombre-puede-llegar-a-ser)
-  - [103. La iglesia cayó en una apostasía total y tuvo que ser restaurada.](#103-la-iglesia-cayo-en-una-apostasia-total-y-tuvo-que-ser-restaurada)
-  - [104. El Libro de Mormón es la verdadera historia de la América antigua.](#104-el-libro-de-mormon-es-la-verdadera-historia-de-la-america-antigua)
-  - [105. Bautizamos por los muertos para que puedan aceptar el evangelio. Pablo lo menciona en 1 Corintios 15:29.](#105-bautizamos-por-los-muertos-para-que-puedan-aceptar-el-evangelio-pablo-lo-menciona-en-1-corintios-1529)
-  - [106. El Libro de Mormón es otro testamento de Jesucristo. No sustituye a la Biblia: la completa.](#106-el-libro-de-mormon-es-otro-testamento-de-jesucristo-no-sustituye-a-la-biblia-la-completa)
+  - [102. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.](#102-ora-sobre-el-libro-de-mormon-y-dios-te-lo-confirmara-con-un-sentimiento)
+  - [103. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.](#103-como-el-hombre-es-dios-fue-como-dios-es-el-hombre-puede-llegar-a-ser)
+  - [104. La iglesia cayó en una apostasía total y tuvo que ser restaurada.](#104-la-iglesia-cayo-en-una-apostasia-total-y-tuvo-que-ser-restaurada)
+  - [105. El Libro de Mormón es la verdadera historia de la América antigua.](#105-el-libro-de-mormon-es-la-verdadera-historia-de-la-america-antigua)
+  - [106. Bautizamos por los muertos para que puedan aceptar el evangelio. Pablo lo menciona en 1 Corintios 15:29.](#106-bautizamos-por-los-muertos-para-que-puedan-aceptar-el-evangelio-pablo-lo-menciona-en-1-corintios-1529)
+  - [107. El Libro de Mormón es otro testamento de Jesucristo. No sustituye a la Biblia: la completa.](#107-el-libro-de-mormon-es-otro-testamento-de-jesucristo-no-sustituye-a-la-biblia-la-completa)
 - **Católicos**
-  - [107. ¿Dónde enseña la Biblia la «sola Scriptura»?](#107-donde-ensena-la-biblia-la-sola-scriptura)
-  - [108. La Iglesia católica te dio la Biblia.](#108-la-iglesia-catolica-te-dio-la-biblia)
-  - [109. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.](#109-por-que-no-rezas-a-maria-y-a-los-santos-tu-pides-a-tus-amigos-que-oren-por-ti)
-  - [110. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.](#110-santiago-224-dice-que-somos-justificados-por-las-obras-no-solo-por-la-fe)
-  - [111. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).](#111-jesus-hizo-a-pedro-la-roca-de-la-iglesia-y-el-primer-papa-mateo-1618)
-  - [112. Soy católico, pero no practicante.](#112-soy-catolico-pero-no-practicante)
-  - [113. ¿Por qué no crees en el purgatorio? Nadie es tan puro como para ir directo al cielo.](#113-por-que-no-crees-en-el-purgatorio-nadie-es-tan-puro-como-para-ir-directo-al-cielo)
-  - [114. ¿Por qué no te confiesas con un sacerdote? Jesús dio a los apóstoles poder para perdonar pecados.](#114-por-que-no-te-confiesas-con-un-sacerdote-jesus-dio-a-los-apostoles-poder-para-perdonar-pecados)
-  - [115. Los evangélicos no respetáis a la Virgen María.](#115-los-evangelicos-no-respetais-a-la-virgen-maria)
-  - [116. Jesús dijo «Esto es mi cuerpo». ¿Por qué no crees que el pan se convierte en su cuerpo?](#116-jesus-dijo-esto-es-mi-cuerpo-por-que-no-crees-que-el-pan-se-convierte-en-su-cuerpo)
-  - [117. El Papa es infalible. Sin él, cada uno lee la Biblia a su manera.](#117-el-papa-es-infalible-sin-el-cada-uno-lee-la-biblia-a-su-manera)
+  - [108. ¿Dónde enseña la Biblia la «sola Scriptura»?](#108-donde-ensena-la-biblia-la-sola-scriptura)
+  - [109. La Iglesia católica te dio la Biblia.](#109-la-iglesia-catolica-te-dio-la-biblia)
+  - [110. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.](#110-por-que-no-rezas-a-maria-y-a-los-santos-tu-pides-a-tus-amigos-que-oren-por-ti)
+  - [111. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.](#111-santiago-224-dice-que-somos-justificados-por-las-obras-no-solo-por-la-fe)
+  - [112. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).](#112-jesus-hizo-a-pedro-la-roca-de-la-iglesia-y-el-primer-papa-mateo-1618)
+  - [113. Soy católico, pero no practicante.](#113-soy-catolico-pero-no-practicante)
+  - [114. ¿Por qué no crees en el purgatorio? Nadie es tan puro como para ir directo al cielo.](#114-por-que-no-crees-en-el-purgatorio-nadie-es-tan-puro-como-para-ir-directo-al-cielo)
+  - [115. ¿Por qué no te confiesas con un sacerdote? Jesús dio a los apóstoles poder para perdonar pecados.](#115-por-que-no-te-confiesas-con-un-sacerdote-jesus-dio-a-los-apostoles-poder-para-perdonar-pecados)
+  - [116. Los evangélicos no respetáis a la Virgen María.](#116-los-evangelicos-no-respetais-a-la-virgen-maria)
+  - [117. Jesús dijo «Esto es mi cuerpo». ¿Por qué no crees que el pan se convierte en su cuerpo?](#117-jesus-dijo-esto-es-mi-cuerpo-por-que-no-crees-que-el-pan-se-convierte-en-su-cuerpo)
+  - [118. El Papa es infalible. Sin él, cada uno lee la Biblia a su manera.](#118-el-papa-es-infalible-sin-el-cada-uno-lee-la-biblia-a-su-manera)
 - **Dificultades bíblicas**
-  - [118. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.](#118-judas-murio-dos-veces-ahorcado-en-mateo-reventado-en-hechos)
-  - [119. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.](#119-ocozias-tenia-22-anos-en-reyes-y-42-en-cronicas-error-claro)
-  - [120. El censo de Lucas bajo Quirinio es históricamente imposible.](#120-el-censo-de-lucas-bajo-quirinio-es-historicamente-imposible)
-  - [121. La historia de la mujer adúltera se añadió a la Biblia después.](#121-la-historia-de-la-mujer-adultera-se-anadio-a-la-biblia-despues)
-  - [122. El final de Marcos se añadió después. La resurrección no está en el original.](#122-el-final-de-marcos-se-anadio-despues-la-resurreccion-no-esta-en-el-original)
-  - [123. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.](#123-1-juan-57-se-invento-para-demostrar-la-trinidad-hasta-vuestras-propias-biblias-lo-quitaron)
+  - [119. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.](#119-judas-murio-dos-veces-ahorcado-en-mateo-reventado-en-hechos)
+  - [120. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.](#120-ocozias-tenia-22-anos-en-reyes-y-42-en-cronicas-error-claro)
+  - [121. El censo de Lucas bajo Quirinio es históricamente imposible.](#121-el-censo-de-lucas-bajo-quirinio-es-historicamente-imposible)
+  - [122. La historia de la mujer adúltera se añadió a la Biblia después.](#122-la-historia-de-la-mujer-adultera-se-anadio-a-la-biblia-despues)
+  - [123. El final de Marcos se añadió después. La resurrección no está en el original.](#123-el-final-de-marcos-se-anadio-despues-la-resurreccion-no-esta-en-el-original)
+  - [124. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.](#124-1-juan-57-se-invento-para-demostrar-la-trinidad-hasta-vuestras-propias-biblias-lo-quitaron)
 - **Cristianismo progresista**
-  - [124. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.](#124-jesus-fue-solo-un-revolucionario-social-la-iglesia-lo-convirtio-en-una-religion)
-  - [125. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.](#125-la-moral-de-la-biblia-evoluciona-asi-que-sigamos-evolucionando-mas-alla-de-ella-el-amor-gana-a-las-viejas-reglas)
-  - [126. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.](#126-el-infierno-lo-invento-la-iglesia-para-controlar-a-la-gente-un-dios-de-amor-no-haria-eso)
+  - [125. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.](#125-jesus-fue-solo-un-revolucionario-social-la-iglesia-lo-convirtio-en-una-religion)
+  - [126. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.](#126-la-moral-de-la-biblia-evoluciona-asi-que-sigamos-evolucionando-mas-alla-de-ella-el-amor-gana-a-las-viejas-reglas)
+  - [127. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.](#127-el-infierno-lo-invento-la-iglesia-para-controlar-a-la-gente-un-dios-de-amor-no-haria-eso)
 - **Amigos judíos**
-  - [127. Isaías 53 habla de Israel, no de un Mesías.](#127-isaias-53-habla-de-israel-no-de-un-mesias)
-  - [128. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?](#128-jesus-no-abolio-la-ley-por-que-los-cristianos-no-guardan-lo-kosher-ni-el-sabado)
-  - [129. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.](#129-el-mesias-no-ha-venido-no-hay-paz-mundial-ni-templo-reconstruido-asi-que-jesus-no-fue-el-mesias)
+  - [128. Isaías 53 habla de Israel, no de un Mesías.](#128-isaias-53-habla-de-israel-no-de-un-mesias)
+  - [129. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?](#129-jesus-no-abolio-la-ley-por-que-los-cristianos-no-guardan-lo-kosher-ni-el-sabado)
+  - [130. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.](#130-el-mesias-no-ha-venido-no-hay-paz-mundial-ni-templo-reconstruido-asi-que-jesus-no-fue-el-mesias)
 - **Pentecostales unicitarios**
-  - [130. Jesús es el Padre. Dios es una sola Persona, no tres.](#130-jesus-es-el-padre-dios-es-una-sola-persona-no-tres)
-  - [131. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.](#131-el-bautismo-debe-ser-solo-en-el-nombre-de-jesus-como-en-hechos-no-con-la-formula-trinitaria)
+  - [131. Jesús es el Padre. Dios es una sola Persona, no tres.](#131-jesus-es-el-padre-dios-es-una-sola-persona-no-tres)
+  - [132. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.](#132-el-bautismo-debe-ser-solo-en-el-nombre-de-jesus-como-en-hechos-no-con-la-formula-trinitaria)
 - [Glosario de jugadas](#glosario-de-jugadas)
 
 ## Escépticos y ateos
@@ -4627,7 +4628,6 @@ flowchart TD
 
 **Datos y fuentes**
 
-- Una de las primeras Upanishads enuncia el principio del karma: según actúa una persona, así llega a ser; quien hace el bien se vuelve bueno, quien hace el mal se vuelve malo. — _Bṛhadāraṇyaka Upaniṣad 4.4.5_
 - La Bhagavad Gita compara el renacer con cambiar la ropa gastada por otra nueva. — _Bhagavad Gita 2.22_
 - «Está establecido para los hombres que mueran una sola vez, y después de esto el juicio». — _Hebreos 9:27_
 
@@ -4690,11 +4690,61 @@ flowchart TD
 
 ---
 
+### 80. El karma es más justo que la gracia. Recibes lo que mereces.
+
+`Espirituales sin religión` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo
+
+**Pregunta primero**
+
+- ¿Querrías recibir exactamente lo que mereces por todo lo que has hecho?
+- Si el karma es una ley, ¿quién decide qué cuenta como bueno?
+
+**Supuestos que quizá está haciendo**
+
+- Que saldríamos bien parados si recibiéramos lo que merecemos.
+- Que la gracia significa que Dios pasa por alto el mal.
+- Que una ley sin nadie detrás puede ser justa o injusta.
+
+**Mapa de la conversación**
+
+```mermaid
+flowchart TD
+  N0["Él / ella: El karma es más justo que la gracia. Recibes lo que mereces."]
+  N1["Tú: ¿Querrías recibir exactamente lo que mereces, por todo?"]
+  N2["Él / ella: Bueno, en general soy buena persona."]
+  N3["Tú: Y cuando alguien te hace daño, ¿solo quieres karma para él, o también la posibilidad de perdonar?"]
+  N4(["Aterrizaje: El karma solo puede darnos lo que merecemos. La gracia nos da lo que necesitamos, y Alguien lo pagó."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Respuestas**
+
+- **Breve** (Santi). El karma parece justo hasta que se nos aplica a nosotros: cada palabra dura y cada mentira vuelven enteras. Y el karma no puede perdonar; solo puede cuadrar las cuentas. La gracia no es Dios pasando por alto el mal. En la cruz lo juzgó por completo, en Cristo, «a fin de que él sea el justo, y el que justifica al que es de la fe de Jesús» (Rom 3:26).
+- **Quién decide** (Santi). El karma es una ley moral sin legislador: nadie decide qué cuenta como bueno y nadie puede tener misericordia. La Biblia está de acuerdo en que «todo lo que el hombre sembrare, eso también segará» (Gál 6:7). Pero añade a una Persona que puede cargar con la cosecha por nosotros: «por gracia sois salvos por medio de la fe… pues es don de Dios» (Ef 2:8).
+
+**Si te responde…**
+
+- «La gracia deja libres a los malos.» → La gracia no es barata. Le costó la vida a Jesús, y cambia a quien la recibe. Y quien es perdonado por Dios sigue respondiendo ante la justicia humana.
+- «Entonces, ¿para qué ser bueno?» → No para ganar nada, sino por gratitud. Jesús dijo que a quien se le perdona mucho, ama mucho (Lc 7:47).
+
+**Datos y fuentes**
+
+- Una de las primeras Upanishads enuncia el principio del karma: según actúa una persona, así llega a ser; quien hace el bien se vuelve bueno, quien hace el mal se vuelve malo. — _Bṛhadāraṇyaka Upaniṣad 4.4.5_
+
+**Escritura y referencias:** Romanos 3:23-26 · Gálatas 6:7 · Efesios 2:8-9 · Lucas 7:47 · Romanos 6:23
+
+**Ver también:** Yo creo en la reencarnación y en el karma. Lo que das, vuelve. · ¿Así que un asesino puede arrepentirse en su lecho de muerte e ir al cielo? Eso es injusto. · Me gusta el budismo. No hace falta un Dios, solo un camino hacia la paz.
+
+---
+
 ## Dudas de creyentes
 
 _Preguntas que se hacen los propios cristianos. Responde como amigo, no como polemista._
 
-### 80. Tengo dudas. Quizá no soy un cristiano de verdad.
+### 81. Tengo dudas. Quizá no soy un cristiano de verdad.
 
 `Dudas de creyentes` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -4757,7 +4807,7 @@ flowchart TD
 
 ---
 
-### 81. Oro y no siento nada. Quizá Dios no está.
+### 82. Oro y no siento nada. Quizá Dios no está.
 
 `Dudas de creyentes` · ●●○ tensa · Jugadas: Aclarar, Espejo
 
@@ -4817,7 +4867,7 @@ flowchart TD
 
 ---
 
-### 82. ¿Cómo puedo saber que de verdad soy salvo?
+### 83. ¿Cómo puedo saber que de verdad soy salvo?
 
 `Dudas de creyentes` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -4874,7 +4924,7 @@ flowchart TD
 
 ---
 
-### 83. Tengo miedo de haber cometido el pecado imperdonable.
+### 84. Tengo miedo de haber cometido el pecado imperdonable.
 
 `Dudas de creyentes` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -4927,7 +4977,7 @@ flowchart TD
 
 ---
 
-### 84. Si fuera un cristiano de verdad, no estaría deprimido.
+### 85. Si fuera un cristiano de verdad, no estaría deprimido.
 
 `Dudas de creyentes` · ●●● delicada · Jugadas: Aclarar, Solo los hechos
 
@@ -4981,7 +5031,7 @@ flowchart TD
 
 ---
 
-### 85. Mis amigos están dejando la fe. Quizá tengan razón.
+### 86. Mis amigos están dejando la fe. Quizá tengan razón.
 
 `Dudas de creyentes` · ●●○ tensa · Jugadas: Aclarar, Puente
 
@@ -5040,7 +5090,7 @@ flowchart TD
 
 ---
 
-### 86. Vuelvo a caer en el porno una y otra vez. Dios debe de estar harto de mí.
+### 87. Vuelvo a caer en el porno una y otra vez. Dios debe de estar harto de mí.
 
 `Dudas de creyentes` · ●●● delicada · Jugadas: Aclarar, Terreno prestado
 
@@ -5098,7 +5148,7 @@ flowchart TD
 
 ## Musulmanes
 
-### 87. La Biblia ha sido corrompida.
+### 88. La Biblia ha sido corrompida.
 
 `Musulmanes` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos, Quitar el techo
 
@@ -5160,7 +5210,7 @@ flowchart TD
 
 ---
 
-### 88. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.
+### 89. ¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Terreno prestado
 
@@ -5220,7 +5270,7 @@ flowchart TD
 
 ---
 
-### 89. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».
+### 90. Muéstrame dónde dijo Jesús «Yo soy Dios, adoradme».
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Espejo, Aclarar, Solo los hechos
 
@@ -5275,7 +5325,7 @@ flowchart TD
 
 ---
 
-### 90. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).
+### 91. Jesús no fue crucificado. Solo lo pareció (Corán 4:157).
 
 `Musulmanes` · ●●○ tensa · Jugadas: Solo los hechos, Quitar el techo
 
@@ -5332,7 +5382,7 @@ flowchart TD
 
 ---
 
-### 91. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.
+### 92. La Biblia anuncia a Mahoma: el profeta como Moisés y el Consolador que prometió Jesús.
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -5387,7 +5437,7 @@ flowchart TD
 
 ---
 
-### 92. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.
+### 93. Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.
 
 `Musulmanes` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Carga de la prueba
 
@@ -5441,7 +5491,7 @@ flowchart TD
 
 ---
 
-### 93. El islam dio derechos a la mujer catorce siglos antes que Occidente.
+### 94. El islam dio derechos a la mujer catorce siglos antes que Occidente.
 
 `Musulmanes` · ●●○ tensa · Jugadas: Puente, Aclarar, Solo los hechos, Espejo
 
@@ -5506,7 +5556,7 @@ flowchart TD
 
 ---
 
-### 94. Mahoma es el modelo perfecto para toda la humanidad.
+### 95. Mahoma es el modelo perfecto para toda la humanidad.
 
 `Musulmanes` · ●●○ tensa · Jugadas: Aclarar, Carga de la prueba, Quitar el techo
 
@@ -5572,7 +5622,7 @@ flowchart TD
 
 ## Testigos de Jehová
 
-### 95. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
+### 96. Jesús es un ser creado. Juan 1:1 dice «la Palabra era un dios».
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -5631,7 +5681,7 @@ flowchart TD
 
 ---
 
-### 96. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».
+### 97. El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».
 
 `Testigos de Jehová` · ●●○ tensa · Jugadas: Carga de la prueba, Espejo, Puente, Solo los hechos
 
@@ -5691,7 +5741,7 @@ flowchart TD
 
 ---
 
-### 97. El espíritu santo es la fuerza activa de Dios, no una persona.
+### 98. El espíritu santo es la fuerza activa de Dios, no una persona.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -5744,7 +5794,7 @@ flowchart TD
 
 ---
 
-### 98. Jesús es el arcángel Miguel.
+### 99. Jesús es el arcángel Miguel.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -5798,7 +5848,7 @@ flowchart TD
 
 ---
 
-### 99. La Biblia prohíbe la sangre. Por eso nunca aceptaría una transfusión.
+### 100. La Biblia prohíbe la sangre. Por eso nunca aceptaría una transfusión.
 
 `Testigos de Jehová` · ●●● delicada · Jugadas: Aclarar, Solo los hechos
 
@@ -5854,7 +5904,7 @@ flowchart TD
 
 ---
 
-### 100. Jesús empezó a reinar de forma invisible en 1914. Los problemas del mundo desde entonces lo demuestran.
+### 101. Jesús empezó a reinar de forma invisible en 1914. Los problemas del mundo desde entonces lo demuestran.
 
 `Testigos de Jehová` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -5909,7 +5959,7 @@ flowchart TD
 
 ## Santos de los Últimos Días
 
-### 101. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.
+### 102. Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Puente
 
@@ -5968,7 +6018,7 @@ flowchart TD
 
 ---
 
-### 102. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.
+### 103. Como el hombre es, Dios fue; como Dios es, el hombre puede llegar a ser.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Quitar el techo, Solo los hechos, Aclarar
 
@@ -6023,7 +6073,7 @@ flowchart TD
 
 ---
 
-### 103. La iglesia cayó en una apostasía total y tuvo que ser restaurada.
+### 104. La iglesia cayó en una apostasía total y tuvo que ser restaurada.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo
 
@@ -6076,7 +6126,7 @@ flowchart TD
 
 ---
 
-### 104. El Libro de Mormón es la verdadera historia de la América antigua.
+### 105. El Libro de Mormón es la verdadera historia de la América antigua.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos, Espejo
 
@@ -6131,7 +6181,7 @@ flowchart TD
 
 ---
 
-### 105. Bautizamos por los muertos para que puedan aceptar el evangelio. Pablo lo menciona en 1 Corintios 15:29.
+### 106. Bautizamos por los muertos para que puedan aceptar el evangelio. Pablo lo menciona en 1 Corintios 15:29.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6186,7 +6236,7 @@ flowchart TD
 
 ---
 
-### 106. El Libro de Mormón es otro testamento de Jesucristo. No sustituye a la Biblia: la completa.
+### 107. El Libro de Mormón es otro testamento de Jesucristo. No sustituye a la Biblia: la completa.
 
 `Santos de los Últimos Días` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6246,7 +6296,7 @@ flowchart TD
 
 _Respondido desde una perspectiva protestante evangélica, como conversación entre quienes comparten los credos. El objetivo es aclarar, no ganar._
 
-### 107. ¿Dónde enseña la Biblia la «sola Scriptura»?
+### 108. ¿Dónde enseña la Biblia la «sola Scriptura»?
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -6308,7 +6358,7 @@ flowchart TD
 
 ---
 
-### 108. La Iglesia católica te dio la Biblia.
+### 109. La Iglesia católica te dio la Biblia.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Espejo, Solo los hechos
 
@@ -6363,7 +6413,7 @@ flowchart TD
 
 ---
 
-### 109. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.
+### 110. ¿Por qué no rezas a María y a los santos? Tú pides a tus amigos que oren por ti.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Quitar el techo, Solo los hechos
 
@@ -6423,7 +6473,7 @@ flowchart TD
 
 ---
 
-### 110. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.
+### 111. Santiago 2:24 dice que somos justificados por las obras, no solo por la fe.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6477,7 +6527,7 @@ flowchart TD
 
 ---
 
-### 111. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).
+### 112. Jesús hizo a Pedro la roca de la Iglesia y el primer papa (Mateo 16:18).
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6532,7 +6582,7 @@ flowchart TD
 
 ---
 
-### 112. Soy católico, pero no practicante.
+### 113. Soy católico, pero no practicante.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Puente
 
@@ -6586,7 +6636,7 @@ flowchart TD
 
 ---
 
-### 113. ¿Por qué no crees en el purgatorio? Nadie es tan puro como para ir directo al cielo.
+### 114. ¿Por qué no crees en el purgatorio? Nadie es tan puro como para ir directo al cielo.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6638,7 +6688,7 @@ flowchart TD
 
 ---
 
-### 114. ¿Por qué no te confiesas con un sacerdote? Jesús dio a los apóstoles poder para perdonar pecados.
+### 115. ¿Por qué no te confiesas con un sacerdote? Jesús dio a los apóstoles poder para perdonar pecados.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6690,7 +6740,7 @@ flowchart TD
 
 ---
 
-### 115. Los evangélicos no respetáis a la Virgen María.
+### 116. Los evangélicos no respetáis a la Virgen María.
 
 `Católicos` · ●●○ tensa · Jugadas: Aclarar, Puente
 
@@ -6744,7 +6794,7 @@ flowchart TD
 
 ---
 
-### 116. Jesús dijo «Esto es mi cuerpo». ¿Por qué no crees que el pan se convierte en su cuerpo?
+### 117. Jesús dijo «Esto es mi cuerpo». ¿Por qué no crees que el pan se convierte en su cuerpo?
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6800,7 +6850,7 @@ flowchart TD
 
 ---
 
-### 117. El Papa es infalible. Sin él, cada uno lee la Biblia a su manera.
+### 118. El Papa es infalible. Sin él, cada uno lee la Biblia a su manera.
 
 `Católicos` · ●○○ tranquila · Jugadas: Aclarar, Solo los hechos
 
@@ -6859,7 +6909,7 @@ flowchart TD
 
 _Contradicciones aparentes famosas, resueltas con honestidad: qué dice el texto, qué dicen los manuscritos y qué diferencia real supone._
 
-### 118. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.
+### 119. Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -6913,7 +6963,7 @@ flowchart TD
 
 ---
 
-### 119. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.
+### 120. Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -6968,7 +7018,7 @@ flowchart TD
 
 ---
 
-### 120. El censo de Lucas bajo Quirinio es históricamente imposible.
+### 121. El censo de Lucas bajo Quirinio es históricamente imposible.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -7023,7 +7073,7 @@ flowchart TD
 
 ---
 
-### 121. La historia de la mujer adúltera se añadió a la Biblia después.
+### 122. La historia de la mujer adúltera se añadió a la Biblia después.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -7078,7 +7128,7 @@ flowchart TD
 
 ---
 
-### 122. El final de Marcos se añadió después. La resurrección no está en el original.
+### 123. El final de Marcos se añadió después. La resurrección no está en el original.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -7133,7 +7183,7 @@ flowchart TD
 
 ---
 
-### 123. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.
+### 124. 1 Juan 5:7 se inventó para demostrar la Trinidad. Hasta vuestras propias Biblias lo quitaron.
 
 `Dificultades bíblicas` · ●○○ tranquila · Jugadas: Solo los hechos, Aclarar
 
@@ -7193,7 +7243,7 @@ flowchart TD
 
 _Objeciones de amigos que conservan el nombre de Cristo pero quieren ir más allá de la enseñanza de la Biblia. Concede lo que haya de verdad en su inquietud antes de discrepar._
 
-### 124. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.
+### 125. Jesús fue solo un revolucionario social. La Iglesia lo convirtió en una religión.
 
 `Cristianismo progresista` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -7251,7 +7301,7 @@ flowchart TD
 
 ---
 
-### 125. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.
+### 126. La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.
 
 `Cristianismo progresista` · ●●○ tensa · Jugadas: Terreno prestado, Aclarar
 
@@ -7304,7 +7354,7 @@ flowchart TD
 
 ---
 
-### 126. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.
+### 127. El infierno lo inventó la Iglesia para controlar a la gente. Un Dios de amor no haría eso.
 
 `Cristianismo progresista` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos, Terreno prestado
 
@@ -7366,7 +7416,7 @@ flowchart TD
 
 _Objeciones antiguas de un pueblo que lee las mismas Escrituras. Habla de amigo a amigo; recuerda la historia de persecución cristiana contra los judíos._
 
-### 127. Isaías 53 habla de Israel, no de un Mesías.
+### 128. Isaías 53 habla de Israel, no de un Mesías.
 
 `Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -7424,7 +7474,7 @@ flowchart TD
 
 ---
 
-### 128. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?
+### 129. Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?
 
 `Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -7482,7 +7532,7 @@ flowchart TD
 
 ---
 
-### 129. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.
+### 130. El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.
 
 `Amigos judíos` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -7543,7 +7593,7 @@ flowchart TD
 
 _Iglesias pentecostales que bautizan en el nombre de Jesús y confiesan una sola persona divina. Conversación de familia: compartimos mucho y discrepamos en cómo el único Dios es tres._
 
-### 130. Jesús es el Padre. Dios es una sola Persona, no tres.
+### 131. Jesús es el Padre. Dios es una sola Persona, no tres.
 
 `Pentecostales unicitarios` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 
@@ -7601,7 +7651,7 @@ flowchart TD
 
 ---
 
-### 131. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.
+### 132. El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.
 
 `Pentecostales unicitarios` · ●●○ tensa · Jugadas: Aclarar, Solo los hechos
 

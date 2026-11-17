@@ -376,9 +376,52 @@ Q({ id: 'porn-shame', g: 'doubts', heat: 3, moves: ['clarify', 'ground'],
   read: [['love-thy-body', null, 'Why the body matters in a Christian view of sex.', 'Por qué importa el cuerpo en una visión cristiana del sexo.']]
 });
 
-/* ================= Karma (covered by reincarnation and grace-unfair): one more primary source ================= */
+/* ================= Spiritual ================= */
 
-X('reincarnation', {
-  en: { facts: [['An early Upanishad states the principle of karma: as a person acts, so he becomes; the doer of good becomes good, the doer of evil becomes evil.', 'Bṛhadāraṇyaka Upaniṣad 4.4.5']] },
-  es: { facts: [['Una de las primeras Upanishads enuncia el principio del karma: según actúa una persona, así llega a ser; quien hace el bien se vuelve bueno, quien hace el mal se vuelve malo.', 'Bṛhadāraṇyaka Upaniṣad 4.4.5']] }
+Q({ id: 'karma-grace', g: 'spiritual', heat: 1, moves: ['clarify', 'roof'],
+  en: {
+    q: 'Karma is fairer than grace. You get what you deserve.',
+    clarify: ['Would you want to get exactly what you deserve, for everything you have done?', 'If karma is a law, who decides what counts as good?'],
+    assume: ['That we would come out well if we got what we deserve.', 'That grace means God ignores wrongdoing.', 'That a law with no one behind it can be fair or unfair.'],
+    flow: [
+      ['them', 'Karma is fairer than grace. You get what you deserve.'],
+      ['you', 'Would you want to get exactly what you deserve, for everything?'],
+      ['them', 'Well, I\'m mostly a good person.'],
+      ['you', 'And when someone hurts you, do you only want karma for them, or also the chance to forgive?'],
+      ['land', 'Karma can only give us what we deserve. Grace gives us what we need, and Someone paid for it.']
+    ],
+    answers: [
+      ['Short', 'Karma sounds fair until it is applied to us: every unkind word and every lie comes back in full. And karma cannot forgive; it can only balance the accounts. Grace is not God ignoring evil. At the cross He judged it fully, in Christ, so that He can be "just and the justifier of the one who has faith in Jesus" (Rom 3:26).'],
+      ['Who decides', 'Karma is a moral law with no lawgiver: no one decides what counts as good, and no one can show mercy. The Bible agrees that "whatever one sows, that will he also reap" (Gal 6:7). But it adds a Person who can carry the harvest for us: "by grace you have been saved through faith… it is the gift of God" (Eph 2:8).']
+    ],
+    comebacks: [
+      ['Grace lets bad people off the hook.', 'Grace is not cheap. It cost Jesus His life, and it changes the person who receives it. And someone forgiven by God still faces human justice.'],
+      ['Then why should I be good?', 'Not to earn anything, but out of gratitude. Jesus said that whoever is forgiven much, loves much (Luke 7:47).']
+    ],
+    facts: [['An early Upanishad states the principle of karma: as a person acts, so he becomes; the doer of good becomes good, the doer of evil becomes evil.', 'Bṛhadāraṇyaka Upaniṣad 4.4.5']],
+    refs: ['Romans 3:23-26', 'Galatians 6:7', 'Ephesians 2:8-9', 'Luke 7:47', 'Romans 6:23']
+  },
+  es: {
+    q: 'El karma es más justo que la gracia. Recibes lo que mereces.',
+    clarify: ['¿Querrías recibir exactamente lo que mereces por todo lo que has hecho?', 'Si el karma es una ley, ¿quién decide qué cuenta como bueno?'],
+    assume: ['Que saldríamos bien parados si recibiéramos lo que merecemos.', 'Que la gracia significa que Dios pasa por alto el mal.', 'Que una ley sin nadie detrás puede ser justa o injusta.'],
+    flow: [
+      ['them', 'El karma es más justo que la gracia. Recibes lo que mereces.'],
+      ['you', '¿Querrías recibir exactamente lo que mereces, por todo?'],
+      ['them', 'Bueno, en general soy buena persona.'],
+      ['you', 'Y cuando alguien te hace daño, ¿solo quieres karma para él, o también la posibilidad de perdonar?'],
+      ['land', 'El karma solo puede darnos lo que merecemos. La gracia nos da lo que necesitamos, y Alguien lo pagó.']
+    ],
+    answers: [
+      ['Breve', 'El karma parece justo hasta que se nos aplica a nosotros: cada palabra dura y cada mentira vuelven enteras. Y el karma no puede perdonar; solo puede cuadrar las cuentas. La gracia no es Dios pasando por alto el mal. En la cruz lo juzgó por completo, en Cristo, «a fin de que él sea el justo, y el que justifica al que es de la fe de Jesús» (Rom 3:26).'],
+      ['Quién decide', 'El karma es una ley moral sin legislador: nadie decide qué cuenta como bueno y nadie puede tener misericordia. La Biblia está de acuerdo en que «todo lo que el hombre sembrare, eso también segará» (Gál 6:7). Pero añade a una Persona que puede cargar con la cosecha por nosotros: «por gracia sois salvos por medio de la fe… pues es don de Dios» (Ef 2:8).']
+    ],
+    comebacks: [
+      ['La gracia deja libres a los malos.', 'La gracia no es barata. Le costó la vida a Jesús, y cambia a quien la recibe. Y quien es perdonado por Dios sigue respondiendo ante la justicia humana.'],
+      ['Entonces, ¿para qué ser bueno?', 'No para ganar nada, sino por gratitud. Jesús dijo que a quien se le perdona mucho, ama mucho (Lc 7:47).']
+    ],
+    facts: [['Una de las primeras Upanishads enuncia el principio del karma: según actúa una persona, así llega a ser; quien hace el bien se vuelve bueno, quien hace el mal se vuelve malo.', 'Bṛhadāraṇyaka Upaniṣad 4.4.5']],
+    refs: ['Romanos 3:23-26', 'Gálatas 6:7', 'Efesios 2:8-9', 'Lucas 7:47', 'Romanos 6:23']
+  },
+  see: ['reincarnation', 'grace-unfair', 'buddhism-no-god']
 });
