@@ -2,7 +2,7 @@
 Q({ id: 'judas-death', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   en: {
     q: 'Judas died twice: hanged in Matthew, burst open in Acts.',
-    clarify: ['Why can\'t the same death be described twice, from different moments?', 'What exactly do the two verses claim?'],
+    clarify: ['Can\'t two texts tell of the same death by focusing on different moments?', 'What exactly do the two verses claim?'],
     assume: ['That two descriptions of one death are two deaths.', 'That the accounts were written to agree word for word.'],
     flow: [
       ['them', 'Matthew says Judas hanged himself; Acts says he fell and burst open. Contradiction.'],
@@ -24,7 +24,7 @@ Q({ id: 'judas-death', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   },
   es: {
     q: 'Judas murió dos veces: ahorcado en Mateo, reventado en Hechos.',
-    clarify: ['¿Por qué no puede describirse la misma muerte dos veces, desde momentos distintos?', '¿Qué afirman exactamente los dos versículos?'],
+    clarify: ['¿No pueden dos textos contar la misma muerte fijándose en momentos distintos?', '¿Qué afirman exactamente los dos versículos?'],
     assume: ['Que dos descripciones de una muerte son dos muertes.', 'Que los relatos se escribieron para coincidir palabra por palabra.'],
     flow: [
       ['them', 'Mateo dice que Judas se ahorcó; Hechos, que cayó y se reventó. Contradicción.'],
@@ -54,7 +54,7 @@ Q({ id: 'judas-death', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
 Q({ id: 'ahaziah-age', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   en: {
     q: 'Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.',
-    clarify: ['If it is a copyist\'s slip in one verse, does that make the Bible "full of errors"?', 'How do we normally treat number variants in ancient manuscripts?'],
+    clarify: ['If it is a copyist\'s slip in one verse, does that make the Bible "full of errors"?', 'What do scholars do when two ancient copies give different numbers?'],
     assume: ['That a number slip in one copy means the whole text is unreliable.', 'That the two verses cannot be reconciled.'],
     flow: [
       ['them', '2 Kings 8:26 says Ahaziah was 22; 2 Chronicles 22:2 says 42. One of them is wrong.'],
@@ -76,7 +76,7 @@ Q({ id: 'ahaziah-age', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   },
   es: {
     q: 'Ocozías tenía 22 años en Reyes y 42 en Crónicas. Error claro.',
-    clarify: ['Si es un desliz de copista en un versículo, ¿hace eso que la Biblia esté «llena de errores»?', '¿Cómo tratamos normalmente las variantes numéricas en manuscritos antiguos?'],
+    clarify: ['Si es un desliz de copista en un versículo, ¿hace eso que la Biblia esté «llena de errores»?', '¿Qué hacen los expertos cuando dos copias antiguas dan números distintos?'],
     assume: ['Que un desliz de número en una copia hace poco fiable todo el texto.', 'Que los dos versículos no se pueden conciliar.'],
     flow: [
       ['them', '2 Reyes 8:26 dice que Ocozías tenía 22 años; 2 Crónicas 22:2, que 42. Uno de los dos se equivoca.'],
@@ -150,8 +150,8 @@ Q({ id: 'census-quirinius', g: 'difficulties', heat: 1, moves: ['facts', 'clarif
 Q({ id: 'adulteress-pericope', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   en: {
     q: 'The story of the woman caught in adultery was added to the Bible later.',
-    clarify: ['What does "added later" mean: not written by John, or invented?', 'Does your Bible hide the question, or footnote it?'],
-    assume: ['That a passage not original to John must be a later invention.', 'That any textual question destroys the Bible\'s reliability.'],
+    clarify: ['What does "added later" mean: not written by John, or invented?', 'Does your Bible hide it, or explain it in a footnote?'],
+    assume: ['That if John did not write the passage, the story must be made up.', 'That any doubt about the text destroys the Bible\'s reliability.'],
     flow: [
       ['them', 'John 7:53-8:11 isn\'t in the oldest manuscripts. It was added later.'],
       ['you', 'Correct: the oldest copies of John do not have it, and modern Bibles say so in a footnote.'],
@@ -172,8 +172,8 @@ Q({ id: 'adulteress-pericope', g: 'difficulties', heat: 1, moves: ['facts', 'cla
   },
   es: {
     q: 'La historia de la mujer adúltera se añadió a la Biblia después.',
-    clarify: ['¿Qué significa «añadida después»: que no la escribió Juan, o que se inventó?', '¿Tu Biblia oculta la cuestión, o la indica en nota?'],
-    assume: ['Que un pasaje no original de Juan debe ser una invención posterior.', 'Que cualquier cuestión textual destruye la fiabilidad de la Biblia.'],
+    clarify: ['¿Qué significa «añadida después»: que no la escribió Juan, o que se inventó?', '¿Tu Biblia lo esconde, o lo explica en una nota?'],
+    assume: ['Que, si Juan no escribió ese pasaje, la historia tiene que ser inventada.', 'Que cualquier duda sobre el texto destruye la fiabilidad de la Biblia.'],
     flow: [
       ['them', 'Juan 7:53-8:11 no está en los manuscritos más antiguos. Lo añadieron después.'],
       ['you', 'Correcto: las copias más antiguas de Juan no lo tienen, y las Biblias modernas lo dicen en una nota al pie.'],
@@ -202,7 +202,7 @@ Q({ id: 'adulteress-pericope', g: 'difficulties', heat: 1, moves: ['facts', 'cla
 Q({ id: 'mark-ending', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   en: {
     q: 'The ending of Mark was added later. The resurrection isn\'t in the original.',
-    clarify: ['Does Mark report the resurrection in chapter 16 before the disputed verses?', 'What do the other Gospels say?'],
+    clarify: ['Does Mark announce the resurrection in chapter 16, before the disputed verses (16:6)?', 'What do the other Gospels say?'],
     assume: ['That the resurrection depends on Mark 16:9-20.', 'That a disputed ending means a disputed resurrection.'],
     flow: [
       ['them', 'Mark 16:9-20 is missing from the oldest manuscripts. The original ends at verse 8, with the women afraid.'],
@@ -224,7 +224,7 @@ Q({ id: 'mark-ending', g: 'difficulties', heat: 1, moves: ['facts', 'clarify'],
   },
   es: {
     q: 'El final de Marcos se añadió después. La resurrección no está en el original.',
-    clarify: ['¿Informa Marcos de la resurrección en el capítulo 16, antes de los versículos discutidos?', '¿Qué dicen los demás Evangelios?'],
+    clarify: ['¿Anuncia Marcos la resurrección en el capítulo 16, antes de los versículos que se discuten (16:6)?', '¿Qué dicen los demás Evangelios?'],
     assume: ['Que la resurrección depende de Marcos 16:9-20.', 'Que un final discutido significa una resurrección discutida.'],
     flow: [
       ['them', 'Marcos 16:9-20 falta en los manuscritos más antiguos. El original termina en el versículo 8, con las mujeres asustadas.'],

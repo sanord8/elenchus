@@ -2,8 +2,8 @@
 Q({ id: 'prophecy-after-fact', g: 'bible', heat: 1, moves: ['facts', 'burden'],
   en: {
     q: 'The prophecies were written after the events they "predict".',
-    clarify: ['Which prophecy do you have in mind?', 'How late would a text have to be for the objection to work?'],
-    assume: ['That every predictive text was written after the fact.', 'That prophecy is the only reason Christians trust the Bible.'],
+    clarify: ['Which prophecy do you have in mind?', 'When would the text have to have been written for your objection to hold?'],
+    assume: ['That every text that predicts something was written after it happened.', 'That prophecy is the only reason Christians trust the Bible.'],
     flow: [
       ['them', 'The prophecies were written after the events.'],
       ['you', 'Which one? Isaiah 53, or Daniel 9?'],
@@ -26,8 +26,8 @@ Q({ id: 'prophecy-after-fact', g: 'bible', heat: 1, moves: ['facts', 'burden'],
   },
   es: {
     q: 'Las profecías se escribieron después de los hechos que «predicen».',
-    clarify: ['¿En qué profecía piensas?', '¿Cómo de tardío tendría que ser el texto para que la objeción funcionara?'],
-    assume: ['Que todo texto predictivo se escribió a posteriori.', 'Que la profecía es la única razón por la que los cristianos confían en la Biblia.'],
+    clarify: ['¿En qué profecía piensas?', '¿Cuándo tendría que haberse escrito el texto para que tu objeción fuera cierta?'],
+    assume: ['Que todos los textos que predicen algo se escribieron después de que ocurriera.', 'Que la profecía es la única razón por la que los cristianos confían en la Biblia.'],
     flow: [
       ['them', 'Las profecías se escribieron después de los hechos.'],
       ['you', '¿Cuál? ¿Isaías 53, o Daniel 9?'],
@@ -54,8 +54,8 @@ Q({ id: 'prophecy-after-fact', g: 'bible', heat: 1, moves: ['facts', 'burden'],
 Q({ id: 'bible-facts-wrong', g: 'bible', heat: 1, moves: ['clarify', 'facts'],
   en: {
     q: 'The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.',
-    clarify: ['Do you read ancient texts by their own categories, or by ours?', 'Which of these bothers you most?'],
-    assume: ['That ancient categories must match modern taxonomy.', 'That proverbial or rounded language is an error.', 'That the Bible claims to be a science textbook.'],
+    clarify: ['Should an ancient text be read by its own way of classifying things, or by ours?', 'Which of these bothers you most?'],
+    assume: ['That an ancient text must classify animals the way modern biology does.', 'That rounding a number or using a common saying is making a mistake.', 'That the Bible claims to be a science textbook.'],
     flow: [
       ['them', 'The Bible says bats are birds and pi is 3. Wrong.'],
       ['you', 'What does "bird" mean in Leviticus 11?'],
@@ -78,8 +78,8 @@ Q({ id: 'bible-facts-wrong', g: 'bible', heat: 1, moves: ['clarify', 'facts'],
   },
   es: {
     q: 'La Biblia se equivoca en datos: dice que el murciélago es un ave, que pi vale 3 y que la semilla de mostaza es la más pequeña.',
-    clarify: ['¿Lees los textos antiguos con sus categorías, o con las nuestras?', '¿Cuál de estos casos te molesta más?'],
-    assume: ['Que las categorías antiguas deben coincidir con la taxonomía moderna.', 'Que el lenguaje proverbial o redondeado es un error.', 'Que la Biblia pretende ser un libro de ciencias.'],
+    clarify: ['¿Hay que leer un texto antiguo con su forma de clasificar las cosas, o con la nuestra?', '¿Cuál de estos casos te molesta más?'],
+    assume: ['Que un texto antiguo tiene que clasificar los animales como la biología moderna.', 'Que redondear una cifra o usar un dicho popular es cometer un error.', 'Que la Biblia pretende ser un libro de ciencias.'],
     flow: [
       ['them', 'La Biblia dice que los murciélagos son aves y que pi es 3. Mal.'],
       ['you', '¿Qué significa «ave» en Levítico 11?'],

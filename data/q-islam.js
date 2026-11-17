@@ -4,7 +4,7 @@ Q({ id: 'islam-liberated-women', g: 'islam', heat: 2, moves: ['bridge', 'clarify
   en: {
     q: 'Islam gave women rights fourteen centuries before the West.',
     clarify: ['Which rights are you thinking of?', 'Compared with what: Arabia before Islam, or women today?'],
-    assume: ['That a reform in the seventh century settles what is right for every century.', 'That "more rights than before" means "equal dignity".', 'That every rule given then still serves women now.'],
+    assume: ['That what was improved in the seventh century is what is right for every age.', 'That "more rights than before" means "equal dignity".', 'That every rule given then still serves women now.'],
     flow: [
       ['them', 'Islam gave women rights fourteen centuries before the West.'],
       ['you', 'Which ones are you thinking of?'],
@@ -34,7 +34,7 @@ Q({ id: 'islam-liberated-women', g: 'islam', heat: 2, moves: ['bridge', 'clarify
   es: {
     q: 'El islam dio derechos a la mujer catorce siglos antes que Occidente.',
     clarify: ['¿En qué derechos estás pensando?', '¿Comparado con qué: con la Arabia de antes del islam o con las mujeres de hoy?'],
-    assume: ['Que una reforma del siglo VII zanja lo que es justo para todos los siglos.', 'Que «más derechos que antes» equivale a «igual dignidad».', 'Que todas las normas de entonces siguen sirviendo hoy a la mujer.'],
+    assume: ['Que lo que mejoró en el siglo VII es lo justo para todas las épocas.', 'Que «más derechos que antes» equivale a «igual dignidad».', 'Que todas las normas de entonces siguen sirviendo hoy a la mujer.'],
     flow: [
       ['them', 'El islam dio derechos a la mujer catorce siglos antes que Occidente.'],
       ['you', '¿En cuáles estás pensando?'],
@@ -67,8 +67,8 @@ Q({ id: 'islam-liberated-women', g: 'islam', heat: 2, moves: ['bridge', 'clarify
 Q({ id: 'muhammad-best-example', g: 'islam', heat: 2, moves: ['clarify', 'burden', 'roof'],
   en: {
     q: 'Muhammad is the perfect example for all humanity.',
-    clarify: ['Perfect in everything, or in what he taught?', 'How do you tell which of his actions are for everyone and which were for his time?'],
-    assume: ['That every act in the authentic hadith is a model to follow.', 'That one life in seventh-century Arabia can model every age without anything being set aside.', 'That the hadith record his life reliably.'],
+    clarify: ['Do you mean he was perfect in everything he did, or only in what he taught?', 'How do you tell which of his actions are for everyone and which were for his time?'],
+    assume: ['That every act in the authentic hadith is a model to follow.', 'That the life of one man in seventh-century Arabia is a model, in everything, for every age.', 'That the hadith record his life reliably.'],
     flow: [
       ['them', 'Muhammad is the perfect example for all humanity (Qur\'an 33:21).'],
       ['you', 'In everything, or in what he taught?'],
@@ -95,8 +95,8 @@ Q({ id: 'muhammad-best-example', g: 'islam', heat: 2, moves: ['clarify', 'burden
   },
   es: {
     q: 'Mahoma es el modelo perfecto para toda la humanidad.',
-    clarify: ['¿Perfecto en todo, o en lo que enseñó?', '¿Cómo distingues qué actos suyos son para todos y cuáles eran de su época?'],
-    assume: ['Que todo acto recogido en los hadices auténticos es un modelo que seguir.', 'Que una vida en la Arabia del siglo VII puede servir de modelo para todas las épocas sin dejar nada a un lado.', 'Que los hadices recogen su vida de forma fiable.'],
+    clarify: ['¿Quieres decir que fue perfecto en todo lo que hizo, o solo en lo que enseñó?', '¿Cómo distingues qué actos suyos son para todos y cuáles eran de su época?'],
+    assume: ['Que todo acto recogido en los hadices auténticos es un modelo que seguir.', 'Que la vida de un hombre de la Arabia del siglo VII sirve de modelo, en todo, para cualquier época.', 'Que los hadices recogen su vida de forma fiable.'],
     flow: [
       ['them', 'Mahoma es el modelo perfecto para toda la humanidad (Corán 33:21).'],
       ['you', '¿En todo, o en lo que enseñó?'],

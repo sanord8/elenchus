@@ -52,7 +52,7 @@ Q({ id: 'jesus-is-the-father', g: 'oneness', heat: 2, moves: ['clarify', 'facts'
 Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts'],
   en: {
     q: 'Baptism must be in Jesus\' name only, as in Acts, not the Trinity formula.',
-    clarify: ['If "in the name of Jesus" means His authority, what did Jesus command at the baptism?', 'How did the very first Christians after the apostles baptise?'],
+    clarify: ['If "in the name of Jesus" means "by His authority", what did Jesus Himself command in Matthew 28:19?', 'How did the very first Christians after the apostles baptise?'],
     assume: ['That Acts 2:38 and Matthew 28:19 contradict each other.', 'That the church lost the original formula for centuries.'],
     flow: [
       ['them', 'The apostles baptised in the name of Jesus (Acts 2:38), not "Father, Son and Holy Spirit".'],
@@ -75,7 +75,7 @@ Q({ id: 'baptism-jesus-name', g: 'oneness', heat: 2, moves: ['clarify', 'facts']
   },
   es: {
     q: 'El bautismo debe ser solo en el nombre de Jesús, como en Hechos, no con la fórmula trinitaria.',
-    clarify: ['Si «en el nombre de Jesús» significa su autoridad, ¿qué mandó Jesús al bautizar?', '¿Cómo bautizaban los primeros cristianos después de los apóstoles?'],
+    clarify: ['Si «en el nombre de Jesús» significa «con su autoridad», ¿qué mandó el propio Jesús en Mateo 28:19?', '¿Cómo bautizaban los primeros cristianos después de los apóstoles?'],
     assume: ['Que Hechos 2:38 y Mateo 28:19 se contradicen.', 'Que la iglesia perdió la fórmula original durante siglos.'],
     flow: [
       ['them', 'Los apóstoles bautizaban en el nombre de Jesús (Hch 2:38), no «Padre, Hijo y Espíritu Santo».'],

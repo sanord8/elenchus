@@ -3,7 +3,7 @@ Q({ id: 'show-yourself', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror', 'fa
   en: {
     q: 'If God exists, why doesn\'t He just show Himself? Then I\'d believe.',
     clarify: ['What would count as God showing Himself?', 'If it happened tomorrow, how would you rule out a hallucination?'],
-    assume: ['That the only obstacle to belief is a lack of evidence.', 'That God has not already shown Himself.', 'That more spectacular evidence would be accepted.'],
+    assume: ['That the only obstacle to belief is a lack of evidence.', 'That God has never shown Himself (Christians say He did, in Jesus).', 'That more spectacular evidence would be accepted.'],
     flow: [
       ['them', 'If God showed Himself, I\'d believe.'],
       ['you', 'What would that look like for you?'],
@@ -22,7 +22,7 @@ Q({ id: 'show-yourself', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror', 'fa
   es: {
     q: 'Si Dios existe, ¿por qué no se muestra? Entonces creería.',
     clarify: ['¿Qué contaría como que Dios se muestra?', 'Si ocurriera mañana, ¿cómo descartarías una alucinación?'],
-    assume: ['Que el único obstáculo para creer es la falta de pruebas.', 'Que Dios no se ha mostrado ya.', 'Que una prueba más espectacular sería aceptada.'],
+    assume: ['Que el único obstáculo para creer es la falta de pruebas.', 'Que Dios nunca se ha mostrado (los cristianos dicen que lo hizo en Jesús).', 'Que una prueba más espectacular sería aceptada.'],
     flow: [
       ['them', 'Si Dios se mostrara, creería.'],
       ['you', '¿Cómo sería eso para ti?'],
@@ -44,7 +44,7 @@ Q({ id: 'crutch', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify', 'facts'],
   en: {
     q: 'Religion is a crutch. You believe because you want it to be true.',
     clarify: ['Does wanting something to be true make it false?', 'Could someone also disbelieve because they want God not to exist?'],
-    assume: ['That the origin of a belief decides its truth.', 'That only believers have motives.', 'That the Christian God is what people would naturally wish for.'],
+    assume: ['That the origin of a belief decides its truth.', 'That only believers believe for personal reasons.', 'That the Christian God is what people would naturally wish for.'],
     flow: [
       ['them', 'Religion is a crutch. Wish-fulfilment.'],
       ['you', 'If I want something to be true, does that make it false?'],
@@ -62,7 +62,7 @@ Q({ id: 'crutch', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify', 'facts'],
   es: {
     q: 'La religión es una muleta. Crees porque quieres que sea verdad.',
     clarify: ['¿Querer que algo sea verdad lo hace falso?', '¿No podría alguien también no creer porque quiere que Dios no exista?'],
-    assume: ['Que el origen de una creencia decide si es verdad.', 'Que solo los creyentes tienen motivos.', 'Que el Dios cristiano es lo que la gente desearía de forma natural.'],
+    assume: ['Que el origen de una creencia decide si es verdad.', 'Que solo los creyentes creen por motivos personales.', 'Que el Dios cristiano es lo que la gente desearía de forma natural.'],
     flow: [
       ['them', 'La religión es una muleta. Un deseo cumplido.'],
       ['you', 'Si quiero que algo sea verdad, ¿eso lo hace falso?'],
@@ -83,7 +83,7 @@ Q({ id: 'pagan-copycat', g: 'bible', heat: 1, moves: ['burden', 'facts'],
   en: {
     q: 'Jesus is a copy of Horus, Mithras and other pagan gods.',
     clarify: ['Which ancient text says Horus was born of a virgin, or crucified?', 'Where did you first see this?'],
-    assume: ['That the parallels come from ancient sources rather than modern popular ones.', 'That any similarity implies copying.'],
+    assume: ['That these parallels come from ancient texts, not from modern books and videos.', 'That any similarity implies copying.'],
     flow: [
       ['them', 'Horus was born of a virgin on 25 December, had 12 disciples, was crucified and rose again.'],
       ['you', 'Interesting. Which ancient source says that?'],
@@ -100,7 +100,7 @@ Q({ id: 'pagan-copycat', g: 'bible', heat: 1, moves: ['burden', 'facts'],
   es: {
     q: 'Jesús es una copia de Horus, Mitra y otros dioses paganos.',
     clarify: ['¿Qué texto antiguo dice que Horus nació de una virgen o fue crucificado?', '¿Dónde lo viste por primera vez?'],
-    assume: ['Que los paralelos vienen de fuentes antiguas y no de divulgación moderna.', 'Que cualquier parecido implica copia.'],
+    assume: ['Que esos parecidos salen de textos antiguos, y no de libros y vídeos modernos.', 'Que cualquier parecido implica copia.'],
     flow: [
       ['them', 'Horus nació de una virgen el 25 de diciembre, tuvo 12 discípulos, fue crucificado y resucitó.'],
       ['you', 'Interesante. ¿Qué fuente antigua lo dice?'],
@@ -137,7 +137,7 @@ Q({ id: 'universe-from-nothing', g: 'skeptic', heat: 1, moves: ['clarify', 'suic
   },
   es: {
     q: 'La física demuestra que el universo puede surgir de la nada. No hace falta Dios.',
-    clarify: ['¿Qué entiendes por «nada»?', '¿Una ley de la física es la nada?'],
+    clarify: ['¿Qué entiendes por «nada»?', '¿Una ley de la física es «nada»?'],
     assume: ['Que la «nada» de la física es literalmente nada.', 'Que las leyes de la naturaleza pueden hacer que algo exista.'],
     flow: [
       ['them', 'El universo puede surgir de la nada. Lo dijo Hawking.'],
@@ -199,7 +199,7 @@ Q({ id: 'morality-evolution', g: 'skeptic', heat: 1, moves: ['ground', 'roof', '
 Q({ id: 'euthanasia', g: 'culture', heat: 3, moves: ['bridge', 'clarify', 'roof', 'facts'],
   en: {
     q: 'Euthanasia: my life, my choice. It\'s compassion.',
-    clarify: ['Is the reason autonomy, or suffering?', 'If it is autonomy, why limit it to the terminally ill?'],
+    clarify: ['Is the main reason that each person decides about their own life, or that suffering must be avoided?', 'If it is about deciding for yourself, why limit it to the sick?'],
     assume: ['That the safeguards will stay where they are drawn today.', 'That the choice is free of pressure from family, cost or feeling like a burden.', 'That the only alternatives are suffering or death.'],
     flow: [
       ['you', 'I agree that no one should suffer alone or without care. Can I ask why you support it?'],
@@ -219,7 +219,7 @@ Q({ id: 'euthanasia', g: 'culture', heat: 3, moves: ['bridge', 'clarify', 'roof'
   },
   es: {
     q: 'Eutanasia: mi vida, mi decisión. Es compasión.',
-    clarify: ['¿La razón es la autonomía, o el sufrimiento?', 'Si es la autonomía, ¿por qué limitarla a enfermos terminales?'],
+    clarify: ['¿La razón principal es que cada uno decide sobre su vida, o que hay que evitar el sufrimiento?', 'Si es que cada uno decide, ¿por qué limitarla a los enfermos?'],
     assume: ['Que las salvaguardas se quedarán donde se fijan hoy.', 'Que la decisión está libre de presión familiar, económica o de sentirse una carga.', 'Que las únicas alternativas son sufrir o morir.'],
     flow: [
       ['you', 'Estoy de acuerdo en que nadie debería sufrir solo ni sin cuidados. ¿Puedo preguntarte por qué la apoyas?'],

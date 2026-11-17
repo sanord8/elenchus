@@ -124,7 +124,7 @@ V('jesus-myth', { by: 'lewis', book: 'christian-reflections', loc: { en: '"Moder
   ctx: { en: 'A professor of literature on whether the Gospels read like legend.', es: 'Un profesor de literatura sobre si los Evangelios se leen como una leyenda.' },
   en: 'I have been reading poems, romances, vision-literature, legends, myths all my life. I know what they are like. I know that not one of them is like this.',
   es: 'Llevo toda la vida leyendo poemas, novelas de caballerías, literatura de visiones, leyendas y mitos. Sé cómo son. Sé que ninguno de ellos se parece a esto.' });
-V('just-animals', { by: 'lewis', book: 'weight-of-glory', exact: true,
+V('just-animals', { by: 'lewis', book: 'weight-of-glory', loc: { en: 'sermon "The Weight of Glory", Oxford, 8 June 1941, closing paragraphs', es: 'sermón «El peso de la gloria», Oxford, 8 de junio de 1941, párrafos finales' }, exact: true,
   en: 'There are no ordinary people. You have never talked to a mere mortal.',
   es: 'No hay gente corriente. Nunca has hablado con un simple mortal.' });
 V('crutch', { by: 'lewis', book: 'god-in-the-dock', loc: { en: '"Answers to Questions on Christianity" (1944)', es: '«Respuestas a preguntas sobre el cristianismo» (1944)' }, exact: true,

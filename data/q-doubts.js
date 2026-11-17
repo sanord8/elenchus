@@ -120,7 +120,7 @@ Q({ id: 'assurance', g: 'doubts', heat: 1, moves: ['clarify', 'facts'],
   en: {
     q: 'How can I know I\'m really saved?',
     clarify: ['What makes you wonder?', 'What are you trusting in: your feelings, your record, or Christ?'],
-    assume: ['That assurance depends on my performance.', 'That a Christian who still sins was never saved.', 'That salvation needs the right words in a prayer.'],
+    assume: ['That being sure of my salvation depends on how well I perform.', 'That a Christian who still sins was never saved.', 'That salvation needs the right words in a prayer.'],
     flow: [
       ['them', 'How can I know I\'m really saved?'],
       ['you', 'What makes you wonder?'],
@@ -141,7 +141,7 @@ Q({ id: 'assurance', g: 'doubts', heat: 1, moves: ['clarify', 'facts'],
   es: {
     q: '¿Cómo puedo saber que de verdad soy salvo?',
     clarify: ['¿Qué te hace dudarlo?', '¿En qué confías: en lo que sientes, en lo que haces, o en Cristo?'],
-    assume: ['Que la seguridad depende de mi rendimiento.', 'Que un cristiano que sigue pecando nunca fue salvo.', 'Que la salvación requiere las palabras correctas en una oración.'],
+    assume: ['Que estar seguro de mi salvación depende de lo bien que lo haga.', 'Que un cristiano que sigue pecando nunca fue salvo.', 'Que la salvación requiere las palabras correctas en una oración.'],
     flow: [
       ['them', '¿Cómo sé que de verdad soy salvo?'],
       ['you', '¿Qué te hace dudarlo?'],

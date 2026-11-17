@@ -61,3 +61,46 @@ Every idea goes here first. `[x]` = built, `[ ]` = later. Newest at the bottom o
 - [ ] Smart search: understands the words people actually use, not just our titles. "mormón" → La Iglesia de Jesucristo de los Santos de los Últimos Días; "atalaya" → Testigos de Jehová; "evangélico" → Protestantes; "Filadelfia", "culto gitano" → Pentecostales; "Calvino" → Reformadas; "chiíta" → Islam chií. Accent- and typo-tolerant ("mormon", "testijos"). Searches everything (questions, traditions, councils, glossary, resources, thinkers) with results grouped by type. Likely shape: an `aka` list per tradition/question in `data/`, plus a small fuzzy matcher; ES and EN aliases.
 - [ ] Deeper tradition pages: each religion and denomination gets its story, not just its tenets. Origins and founders, key dates and splits, how it reached Spain and its presence today (with a sourced figure), what a service looks like, key texts, notable figures, common misconceptions (in their own words), and how to start a good conversation with a member. Same two-layer voice and source rules as now.
 
+
+## Growth audit (2026-11-17)
+Numbers: 107 questions, 153 voices (52 exact), 18 witnesses, 116 books, 13 paths, 22 hard texts, 40 glossary terms.
+
+Refine what we have
+- [x] Exact voices with no locator (quote rule): lennox/god-hawking, kuyper/sphere-sovereignty, lewis/weight-of-glory ×2. Add the place or downgrade to `exact: false`
+- [x] (16 of 18 done; lds-archaeology and islam-liberated-women still open: no verifiable source yet) 18 questions with no voice: muhammad-foretold, lds-archaeology, prophecy-after-fact, bible-facts-wrong, free-will-illusion, nihilism-fine, ahaziah-age, census-quirinius, mark-ending, comma-johanneum, jesus-social-revolutionary, hell-invention, isaiah-53-israel, why-not-torah, jesus-is-the-father, baptism-jesus-name, islam-liberated-women, muhammad-best-example
+- [x] (now 16 left; years added to the main sources) 44 questions with no `facts` (culture 11/20 is the weakest group); 35 fact sources carry no year
+- [x] (every question now has a link either way and sits on a path) 62 questions with no `see` links; 47 questions on no reading path
+- [ ] Witnesses: 17/18 without a link (video timestamps idea above)
+- [x] Unused book: can-man-live
+
+Sources to check before citing (candidates, nothing verified yet)
+- Textual cases (mark-ending, comma-johanneum, adulteress): Metzger, *A Textual Commentary on the Greek NT* (2nd ed. 1994), entries by verse
+- isaiah-53-israel: Driver & Neubauer, *The Fifty-Third Chapter of Isaiah according to the Jewish Interpreters* (1876-77); Michael Brown, *Answering Jewish Objections to Jesus* vol. 3 (2003)
+- Oneness: Gregory Boyd, *Oneness Pentecostals and the Trinity* (1992; author is a former Oneness member)
+- census-quirinius: Darrell Bock, *Luke* (BECNT, 1994), excursus on the census
+- jesus-social-revolutionary: Martin Hengel, *Was Jesus a Revolutionist?* (1971); N. T. Wright, *Jesus and the Victory of God* (1996)
+- hell-invention: Francis Chan & Preston Sprinkle, *Erasing Hell* (2011); Rob Bell, *Love Wins* (2011) stated at its strongest, with `ctx`
+- free-will-illusion: Sam Harris, *Free Will* (2012) as the view (ctx: non-believer); Lewis, *Miracles* ch. 3
+- muhammad-foretold / Islam: Nabeel Qureshi, *No God but One* (2016); D. A. Carson, *The Gospel according to John* (1991) on paraklētos
+- lds-archaeology: Smithsonian statement on the Book of Mormon (1996) as a fact
+- Spain figures: CIS barómetro (religiosity), Observatorio del Pluralismo Religioso, FEREDE (evangelical count)
+
+New questions (gaps, Spain first)
+- [x] "Los evangélicos sois una secta" (the most common one a Spanish evangelical hears)
+- [x] "Soy católico, pero no practicante" (cultural Catholicism)
+- [x] The Church and Franco / nacionalcatolicismo (incl. how Spanish Protestants fared)
+- [x] Church abuse scandals (Defensor del Pueblo report, 2023)
+- [ ] Catholic: ~~Mary, purgatory, confession to a priest~~ (done); the Eucharist, papal infallibility (group has 5)
+- [ ] ~~JW: 1914, blood transfusions; LDS: baptism for the dead~~ (done); Book of Mormon as "another testament" (4 each)
+- [ ] Skeptic: ~~multiverse vs fine-tuning, "the soul is just the brain"~~ (done); near-death experiences
+- [ ] Bible: ~~Exodus and archaeology~~ (done); Noah's flood, virgin birth borrowed
+- [ ] Other faiths: ~~Buddhism ("no God needed")~~ (done); "karma is fairer than grace"
+- [ ] Doubts: ~~unpardonable sin, depression and faith, friends deconstructing~~ (done); porn and shame
+
+Study cards (Practice)
+- [ ] Deck filter: group, path, saved
+- [ ] Comeback cards: every "if they reply" pair (~300 cards, not just the first)
+- [ ] Glossary cards (40) and hard-text cards (22)
+- [ ] Quiz "spot the assumption": pick the load-bearing one from 3
+- [ ] Spaced repetition (Leitner boxes, stored locally)
+- [ ] Printable pocket-card deck per path

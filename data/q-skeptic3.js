@@ -3,7 +3,7 @@ Q({ id: 'free-will-illusion', g: 'skeptic', heat: 1, moves: ['mirror', 'facts', 
   en: {
     q: 'Free will is an illusion. The brain decides before you know it.',
     clarify: ['Do you hold people responsible for their choices?', 'If your brain "made you" say that, should I believe it?'],
-    assume: ['That experiments on small movements settle the free-will debate.', 'That determinism can be lived consistently.'],
+    assume: ['That experiments about moving a wrist or a finger settle the question of free will.', 'That a person can live consistently while believing that no one chooses anything.'],
     flow: [
       ['them', 'Free will is an illusion: neurons fire before you decide.'],
       ['you', 'Then why do you blame anyone for anything — including people who disagree with you?'],
@@ -26,7 +26,7 @@ Q({ id: 'free-will-illusion', g: 'skeptic', heat: 1, moves: ['mirror', 'facts', 
   es: {
     q: 'El libre albedrío es una ilusión. El cerebro decide antes de que tú lo sepas.',
     clarify: ['¿Consideras a las personas responsables de sus decisiones?', 'Si tu cerebro «te hizo» decir eso, ¿debo creerlo?'],
-    assume: ['Que los experimentos con movimientos pequeños zanjan el debate del libre albedrío.', 'Que el determinismo se puede vivir de forma coherente.'],
+    assume: ['Que unos experimentos sobre mover la muñeca o un dedo resuelven la cuestión del libre albedrío.', 'Que se puede vivir de forma coherente creyendo que nadie elige nada.'],
     flow: [
       ['them', 'El libre albedrío es una ilusión: las neuronas se disparan antes de que decidas.'],
       ['you', 'Entonces, ¿por qué culpas a alguien de algo, incluidos los que no piensan como tú?'],
@@ -95,8 +95,8 @@ Q({ id: 'religion-anti-intellectual', g: 'skeptic', heat: 1, moves: ['facts', 's
   },
   voices: [
     { by: 'balmes', book: 'cartas-esceptico', exact: false,
-      en: 'Balmes, a philosopher and priest, meets the skeptic on his own ground: he never asks him to set reason aside, only to follow it all the way. Religion, he argues, is not the enemy of thought but its full conclusion.',
-      es: 'Balmes, filósofo y sacerdote, sale al encuentro del escéptico en su propio terreno: nunca le pide que deje la razón, solo que la siga hasta el final. La religión, sostiene, no es enemiga del pensamiento, sino su conclusión plena.' }
+      en: 'Balmes, a philosopher and priest, meets the skeptic on his own ground: he never asks him to set reason aside, only to follow it all the way.',
+      es: 'Balmes, filósofo y sacerdote, sale al encuentro del escéptico en su propio terreno: nunca le pide que deje la razón, solo que la siga hasta el final.' }
   ]
 });
 
@@ -104,7 +104,7 @@ Q({ id: 'nihilism-fine', g: 'skeptic', heat: 1, moves: ['roof', 'ground'],
   en: {
     q: 'If nothing matters, that\'s fine. I\'ll just enjoy life while I can.',
     clarify: ['Fine for whom, and by what standard?', 'Does "enjoy" keep its meaning if nothing matters?'],
-    assume: ['That enjoyment has value in a valueless universe.', 'That a life without meaning can still be judged good.'],
+    assume: ['That enjoying life is worth it even if nothing has value.', 'That a life without meaning can still be judged good.'],
     flow: [
       ['them', 'If there\'s no God, nothing matters — and that\'s fine. I\'ll just enjoy life.'],
       ['you', 'If nothing matters, what does "fine" mean?'],
@@ -120,13 +120,13 @@ Q({ id: 'nihilism-fine', g: 'skeptic', heat: 1, moves: ['roof', 'ground'],
       ['I don\'t need "meaning". Meaning is a religious word.', 'Then you don\'t need it the way you don\'t need water in a dream. But the moment you call your life good, you are using the thing you denied.'],
       ['Honesty beats comfort. I prefer the cold truth.', 'Then prefer it all the way: the cold truth has no "prefer", no "better". You are comparing two options as if one were more worth having. That is meaning.']
     ],
-    facts: [['The argument that a desire nothing on earth satisfies points beyond this world.', 'C. S. Lewis, Mere Christianity, book III, ch. 10']],
+    facts: [['The argument that a desire nothing on earth satisfies points beyond this world.', 'C. S. Lewis, Mere Christianity (1952), book III, ch. 10']],
     refs: ['Ecclesiastes 2:10-11', 'Romans 8:20-21']
   },
   es: {
     q: 'Si nada importa, no pasa nada. Disfrutaré de la vida mientras pueda.',
-    clarify: ['¿No pasa nada según qué criterio?', '¿Sigue significando algo «disfrutar» si nada importa?'],
-    assume: ['Que el disfrute tiene valor en un universo sin valores.', 'Que una vida sin sentido puede aun así considerarse buena.'],
+    clarify: ['Dices que «no pasa nada». ¿Según qué criterio?', '¿Sigue significando algo «disfrutar» si nada importa?'],
+    assume: ['Que disfrutar vale la pena aunque nada tenga valor.', 'Que una vida sin sentido puede aun así considerarse buena.'],
     flow: [
       ['them', 'Si no hay Dios, nada importa, y no pasa nada. Disfrutaré de la vida.'],
       ['you', 'Si nada importa, ¿qué significa «no pasa nada»?'],
@@ -142,7 +142,7 @@ Q({ id: 'nihilism-fine', g: 'skeptic', heat: 1, moves: ['roof', 'ground'],
       ['No necesito «sentido». El sentido es una palabra religiosa.', 'Entonces no lo necesitas como no se necesita el agua en un sueño. Pero en cuanto llamas buena a tu vida, estás usando lo que negaste.'],
       ['La honestidad vale más que el consuelo. Prefiero la verdad fría.', 'Entonces prefíerela hasta el final: la verdad fría no tiene «preferir» ni «mejor». Estás comparando dos opciones como si una mereciera más la pena. Eso es sentido.']
     ],
-    facts: [['El argumento de que un deseo que nada en la tierra satisface apunta más allá de este mundo.', 'C. S. Lewis, Mere Christianity, libro III, cap. 10']],
+    facts: [['El argumento de que un deseo que nada en la tierra satisface apunta más allá de este mundo.', 'C. S. Lewis, Mero cristianismo (1952), libro III, cap. 10']],
     refs: ['Eclesiastés 2:10-11', 'Romanos 8:20-21']
   }
 });

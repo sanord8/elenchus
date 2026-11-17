@@ -102,7 +102,7 @@ await go('#/thinkers/craig');
 check('thinkers page renders 29', await ev(`return document.querySelectorAll('.item').length`) === 29);
 check('Zacharias card carries the note', await ev(`return !!document.querySelector('#item-zacharias .note')`));
 await go('#/paths');
-check('paths index lists 13', await ev(`return document.querySelectorAll('.doors.paths a').length`) === 13);
+check('paths index lists every path', await ev(`return document.querySelectorAll('.doors.paths a').length === QA.paths.length`));
 await go('#/path/first-week');
 check('path shows 7 numbered steps', await ev(`return document.querySelectorAll('.steps > li').length`) === 7);
 check('path step has a Spanish discussion prompt', await ev(`return [...document.querySelectorAll('.steps dt')].some(d=>d.textContent==='Para hablarlo')`));

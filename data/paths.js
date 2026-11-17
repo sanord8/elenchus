@@ -17,7 +17,7 @@ QA.paths = [
     en: { name: 'For a sceptical friend', sum: 'Science, evidence and meaning, in an order that builds.' },
     es: { name: 'Para un amigo escéptico', sum: 'Ciencia, pruebas y sentido, en un orden que va construyendo.' },
     steps: [
-      ['science-only'], ['god-of-gaps'], ['atheism-lack-belief'], ['show-yourself'], ['extraordinary-claims'], ['meaning-you-give']
+      ['science-only'], ['god-of-gaps'], ['atheism-lack-belief'], ['spaghetti-monster'], ['show-yourself'], ['extraordinary-claims'], ['meaning-you-give']
     ] },
   { id: 'other-faiths',
     en: { name: 'Other faiths', sum: 'From "all religions are the same" to talking with Muslims, Jehovah\'s Witnesses and Latter-day Saints.' },
@@ -62,7 +62,7 @@ QA.paths = [
     en: { name: 'Spiritual, not religious', sum: 'For the friend who wants God without religion, and meaning without rules.' },
     es: { name: 'Espirituales sin religión', sum: 'Para el amigo que quiere a Dios sin religión, y sentido sin reglas.' },
     steps: [
-      ['spiritual-not-religious'], ['indifferent'], ['reincarnation'], ['religion-private']
+      ['spiritual-not-religious'], ['indifferent'], ['reincarnation'], ['buddhism-no-god'], ['religion-private']
     ] },
   { id: 'progressive-path',
     en: { name: 'Progressive Christianity', sum: 'The questions of friends who keep Christ but want to move past the Bible. Concede first, then disagree gently.' },

@@ -2,8 +2,8 @@
 Q({ id: 'telephone-game', g: 'bible', heat: 1, moves: ['facts', 'clarify'],
   en: {
     q: 'The Bible has been translated and changed so many times, we can\'t know what it said.',
-    clarify: ['How do you think translation works? A copy of a copy of a translation?', 'Which changes do you have in mind?'],
-    assume: ['That each translation is made from the previous one (like the telephone game).', 'That there is a single chain of copies.', 'That we have no early manuscripts.'],
+    clarify: ['How do you think a Bible translation is made? Is it translated from another translation?', 'Which changes do you have in mind?'],
+    assume: ['That each translation is made from the previous one (like the telephone game).', 'That all the copies come down in one single line, one after another.', 'That we have no early manuscripts.'],
     flow: [
       ['them', 'It\'s been changed over centuries, like the telephone game.'],
       ['you', 'In the telephone game, how many lines are there? And can you check the first person?'],
@@ -22,8 +22,8 @@ Q({ id: 'telephone-game', g: 'bible', heat: 1, moves: ['facts', 'clarify'],
   },
   es: {
     q: 'La Biblia se ha traducido y cambiado tantas veces que no podemos saber qué decía.',
-    clarify: ['¿Cómo crees que se traduce? ¿Copia de copia de una traducción?', '¿En qué cambios piensas?'],
-    assume: ['Que cada traducción se hace a partir de la anterior (como el «teléfono escacharrado»).', 'Que hay una sola cadena de copias.', 'Que no tenemos manuscritos antiguos.'],
+    clarify: ['¿Cómo crees que se hace una traducción de la Biblia? ¿Se traduce de otra traducción?', '¿En qué cambios piensas?'],
+    assume: ['Que cada traducción se hace a partir de la anterior (como el «teléfono escacharrado»).', 'Que todas las copias vienen de una sola línea, una detrás de otra.', 'Que no tenemos manuscritos antiguos.'],
     flow: [
       ['them', 'Se ha ido cambiando durante siglos, como el teléfono escacharrado.'],
       ['you', 'En el teléfono escacharrado, ¿cuántas filas hay? ¿Puedes comprobar lo que dijo el primero?'],
@@ -46,7 +46,7 @@ Q({ id: 'jesus-myth', g: 'bible', heat: 1, moves: ['facts', 'burden'],
   en: {
     q: 'Jesus never existed.',
     clarify: ['Where did you hear that?', 'Which historians hold that view?'],
-    assume: ['That the New Testament documents are not historical sources.', 'That there are no non-Christian references to Jesus.', 'That scholars are divided on the question.'],
+    assume: ['That the New Testament documents are not historical sources.', 'That there are no non-Christian references to Jesus.', 'That historians are divided on whether Jesus existed.'],
     flow: [
       ['them', 'Jesus never existed.'],
       ['you', 'How did you come to that conclusion?'],
@@ -58,13 +58,13 @@ Q({ id: 'jesus-myth', g: 'bible', heat: 1, moves: ['facts', 'burden'],
       ['Facts', 'The Roman historian Tacitus (c. AD 116) writes that "Christus" was executed under Pontius Pilate in Tiberius\'s reign. The Jewish historian Josephus mentions "James, the brother of Jesus who was called Christ". The New Testament itself is a collection of first-century sources, not one book.'],
       ['Scholars', 'Bart Ehrman, an agnostic New Testament scholar and a well-known critic of Christianity, wrote a whole book defending the historical existence of Jesus. The "myth" view has almost no support among specialists, believing or not.']
     ],
-    facts: [['Tacitus on Christus executed under Pilate.', 'Tacitus, Annals 15.44'], ['"James, the brother of Jesus who was called Christ."', 'Josephus, Antiquities 20.200'], ['An agnostic scholar\'s defence of Jesus\'s existence.', 'B. Ehrman, Did Jesus Exist? (2012)'], ['A non-believing historian\'s full-length defence of Jesus\'s existence.', 'M. Casey, Jesus of Nazareth: An Independent Historian\'s Account (2010)']],
+    facts: [['Tacitus on Christus executed under Pilate.', 'Tacitus, Annals 15.44 (c. AD 116)'], ['"James, the brother of Jesus who was called Christ."', 'Josephus, Antiquities 20.200 (c. AD 93)'], ['An agnostic scholar\'s defence of Jesus\'s existence.', 'B. Ehrman, Did Jesus Exist? (2012)'], ['A non-believing historian\'s full-length defence of Jesus\'s existence.', 'M. Casey, Jesus of Nazareth: An Independent Historian\'s Account (2010)']],
     refs: ['Luke 1:1-4', '1 Corinthians 15:3-8', '2 Peter 1:16']
   },
   es: {
     q: 'Jesús nunca existió.',
     clarify: ['¿Dónde lo has oído?', '¿Qué historiadores defienden eso?'],
-    assume: ['Que los documentos del Nuevo Testamento no son fuentes históricas.', 'Que no hay referencias no cristianas a Jesús.', 'Que los expertos están divididos.'],
+    assume: ['Que los documentos del Nuevo Testamento no son fuentes históricas.', 'Que no hay referencias no cristianas a Jesús.', 'Que los historiadores están divididos sobre si Jesús existió.'],
     flow: [
       ['them', 'Jesús nunca existió.'],
       ['you', '¿Cómo has llegado a esa conclusión?'],
@@ -76,7 +76,7 @@ Q({ id: 'jesus-myth', g: 'bible', heat: 1, moves: ['facts', 'burden'],
       ['Hechos', 'El historiador romano Tácito (c. 116 d. C.) escribe que «Cristo» fue ejecutado bajo Poncio Pilato en el reinado de Tiberio. El historiador judío Josefo menciona a «Santiago, hermano de Jesús, llamado el Cristo». El Nuevo Testamento es una colección de fuentes del siglo I, no un solo libro.'],
       ['Expertos', 'Bart Ehrman, especialista agnóstico en el Nuevo Testamento y conocido crítico del cristianismo, escribió un libro entero defendiendo la existencia histórica de Jesús. La tesis del «mito» apenas tiene apoyo entre especialistas, creyentes o no.']
     ],
-    facts: [['Tácito: Cristo ejecutado bajo Pilato.', 'Tácito, Anales 15.44'], ['«Santiago, hermano de Jesús, llamado el Cristo.»', 'Josefo, Antigüedades 20.200'], ['Defensa de la existencia de Jesús por un agnóstico.', 'B. Ehrman, Did Jesus Exist? (2012)'], ['La defensa de la existencia de Jesús por un historiador no creyente.', 'M. Casey, Jesus of Nazareth: An Independent Historian\'s Account (2010)']],
+    facts: [['Tácito: Cristo ejecutado bajo Pilato.', 'Tácito, Anales 15.44 (h. 116 d. C.)'], ['«Santiago, hermano de Jesús, llamado el Cristo.»', 'Josefo, Antigüedades 20.200 (h. 93 d. C.)'], ['Defensa de la existencia de Jesús por un agnóstico.', 'B. Ehrman, Did Jesus Exist? (2012)'], ['La defensa de la existencia de Jesús por un historiador no creyente.', 'M. Casey, Jesus of Nazareth: An Independent Historian\'s Account (2010)']],
     refs: ['Lucas 1:1-4', '1 Corintios 15:3-8', '2 Pedro 1:16']
   }
 });
@@ -85,7 +85,7 @@ Q({ id: 'contradictions', g: 'bible', heat: 1, moves: ['burden', 'clarify'],
   en: {
     q: 'The Bible is full of contradictions.',
     clarify: ['Which one do you have in mind?', 'What is a contradiction?'],
-    assume: ['That differences between accounts are contradictions.', 'That the person has examined specific cases.'],
+    assume: ['That differences between accounts are contradictions.', 'That the person saying it has studied specific cases.'],
     flow: [
       ['them', 'The Bible is full of contradictions.'],
       ['you', 'Really? Which one bothers you most?'],
@@ -104,7 +104,7 @@ Q({ id: 'contradictions', g: 'bible', heat: 1, moves: ['burden', 'clarify'],
   es: {
     q: 'La Biblia está llena de contradicciones.',
     clarify: ['¿En cuál piensas?', '¿Qué es una contradicción?'],
-    assume: ['Que las diferencias entre relatos son contradicciones.', 'Que la persona ha examinado casos concretos.'],
+    assume: ['Que las diferencias entre relatos son contradicciones.', 'Que quien lo dice ha estudiado casos concretos.'],
     flow: [
       ['them', 'La Biblia está llena de contradicciones.'],
       ['you', '¿Sí? ¿Cuál te preocupa más?'],
@@ -214,7 +214,7 @@ Q({ id: 'all-religions-same', g: 'bible', heat: 2, moves: ['clarify', 'suicide',
   en: {
     q: 'All religions are basically the same. Isn\'t it arrogant to say Jesus is the only way?',
     clarify: ['Same in what sense? Same moral teaching, or same claims about God?', 'Is your view, that all are equally valid, the only right one?'],
-    assume: ['That religions agree on essentials.', 'That claiming truth is arrogant, except for the one making the objection.'],
+    assume: ['That all religions agree on what matters most.', 'That saying "this is the truth" is arrogant, but only when other people say it.'],
     flow: [
       ['them', 'All religions lead to God.'],
       ['you', 'Christianity says Jesus died on a cross. Islam says He didn\'t. Can both be true?'],
@@ -235,7 +235,7 @@ Q({ id: 'all-religions-same', g: 'bible', heat: 2, moves: ['clarify', 'suicide',
   es: {
     q: 'Todas las religiones son básicamente iguales. ¿No es arrogante decir que Jesús es el único camino?',
     clarify: ['¿Iguales en qué? ¿En moral, o en lo que dicen de Dios?', '¿Tu visión, que todas valen lo mismo, es la única correcta?'],
-    assume: ['Que las religiones coinciden en lo esencial.', 'Que afirmar una verdad es arrogante, salvo para quien hace la objeción.'],
+    assume: ['Que las religiones coinciden en lo esencial.', 'Que decir «esto es la verdad» es arrogante, pero solo cuando lo dicen otros.'],
     flow: [
       ['them', 'Todas las religiones llevan a Dios.'],
       ['you', 'El cristianismo dice que Jesús murió en una cruz. El islam dice que no. ¿Pueden ser ciertas ambas?'],
@@ -259,7 +259,7 @@ Q({ id: 'jesus-never-claimed-god', g: 'bible', heat: 1, moves: ['facts', 'clarif
   en: {
     q: 'Jesus never claimed to be God. That was invented later.',
     clarify: ['How would a first-century Jew claim to be God?', 'Why was Jesus executed for blasphemy?'],
-    assume: ['That only the exact words "I am God" count.', 'That the divine claims appear only in late texts.'],
+    assume: ['That only the exact words "I am God" count.', 'That Jesus claims to be God only in texts written much later.'],
     flow: [
       ['them', 'Jesus never said He was God.'],
       ['you', 'Who can forgive sins against God?'],
@@ -278,7 +278,7 @@ Q({ id: 'jesus-never-claimed-god', g: 'bible', heat: 1, moves: ['facts', 'clarif
   es: {
     q: 'Jesús nunca dijo ser Dios. Eso se inventó después.',
     clarify: ['¿Cómo afirmaría un judío del siglo I ser Dios?', '¿Por qué ejecutaron a Jesús por blasfemia?'],
-    assume: ['Que solo cuentan las palabras exactas «soy Dios».', 'Que las afirmaciones divinas solo aparecen en textos tardíos.'],
+    assume: ['Que solo cuentan las palabras exactas «soy Dios».', 'Que Jesús solo dice ser Dios en textos escritos mucho después.'],
     flow: [
       ['them', 'Jesús nunca dijo que era Dios.'],
       ['you', '¿Quién puede perdonar pecados cometidos contra Dios?'],
@@ -300,7 +300,7 @@ Q({ id: 'resurrection-impossible', g: 'bible', heat: 1, moves: ['clarify', 'fact
   en: {
     q: 'Dead people don\'t rise. The resurrection is impossible.',
     clarify: ['Do you mean dead people don\'t rise naturally, or that God could not raise them?', 'If God exists, is a resurrection impossible?'],
-    assume: ['That miracles are ruled out before examining evidence.', 'That Christians claim Jesus rose by natural means.'],
+    assume: ['That a miracle can be ruled out before looking at the evidence.', 'That Christians claim Jesus rose by natural means.'],
     flow: [
       ['them', 'Dead people don\'t rise.'],
       ['you', 'Agreed. Naturally, they don\'t. Christians don\'t claim Jesus rose naturally.'],
@@ -319,7 +319,7 @@ Q({ id: 'resurrection-impossible', g: 'bible', heat: 1, moves: ['clarify', 'fact
   es: {
     q: 'Los muertos no resucitan. La resurrección es imposible.',
     clarify: ['¿Quieres decir que no resucitan de forma natural, o que Dios no podría resucitarlos?', 'Si Dios existe, ¿es imposible una resurrección?'],
-    assume: ['Que los milagros se descartan antes de examinar las pruebas.', 'Que los cristianos dicen que Jesús resucitó por medios naturales.'],
+    assume: ['Que se puede descartar un milagro antes de mirar las pruebas.', 'Que los cristianos dicen que Jesús resucitó por medios naturales.'],
     flow: [
       ['them', 'Los muertos no resucitan.'],
       ['you', 'De acuerdo. De forma natural, no. Los cristianos no decimos que Jesús resucitara de forma natural.'],

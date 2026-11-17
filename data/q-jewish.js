@@ -53,7 +53,7 @@ Q({ id: 'isaiah-53-israel', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
 Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
   en: {
     q: 'Jesus didn\'t abolish the Law. Why don\'t Christians keep kosher and the Sabbath?',
-    clarify: ['Would it make more sense to you if the Law were fulfilled rather than thrown away?', 'What did the first followers of Jesus, all Jews, decide?'],
+    clarify: ['What if Jesus did not throw the Law away, but fulfilled it? Would that change things?', 'What did the first followers of Jesus, all Jews, decide?'],
     assume: ['That Christians claim the Law was evil.', 'That the early church was not Jewish.'],
     flow: [
       ['them', 'Jesus said He didn\'t come to abolish the Law. So why don\'t you keep it?'],
@@ -76,7 +76,7 @@ Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
   },
   es: {
     q: 'Jesús no abolió la Ley. ¿Por qué los cristianos no guardan lo kosher ni el sábado?',
-    clarify: ['¿Te encajaría mejor si la Ley estuviera cumplida en vez de tirada?', '¿Qué decidieron los primeros seguidores de Jesús, todos judíos?'],
+    clarify: ['¿Y si Jesús no tiró la Ley, sino que la cumplió? ¿Cambiaría eso las cosas?', '¿Qué decidieron los primeros seguidores de Jesús, todos judíos?'],
     assume: ['Que los cristianos dicen que la Ley era mala.', 'Que la iglesia primitiva no era judía.'],
     flow: [
       ['them', 'Jesús dijo que no venía a abolir la Ley. Entonces, ¿por qué no la guardáis?'],
@@ -104,8 +104,8 @@ Q({ id: 'why-not-torah', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
 Q({ id: 'messiah-not-come', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
   en: {
     q: 'The Messiah hasn\'t come: no world peace, no rebuilt temple. So Jesus wasn\'t the Messiah.',
-    clarify: ['If there are two pictures of the Messiah in the prophets — a sufferer and a king — could they be one person at two comings?', 'How do you read Daniel 9\'s countdown?'],
-    assume: ['That the prophets show only a triumphant Messiah.', 'That the timing in Daniel 9 is irrelevant.'],
+    clarify: ['If there are two pictures of the Messiah in the prophets — a sufferer and a king — could they be one person at two comings?', 'How do you understand the "seventy weeks" countdown in Daniel 9?'],
+    assume: ['That the prophets show only a triumphant Messiah.', 'That the dates in Daniel 9 do not matter for this question.'],
     flow: [
       ['them', 'The Messiah brings peace and rebuilds the temple. None of that happened.'],
       ['you', 'Fair: that is the picture in Isaiah 11. But the prophets also show a servant who suffers and dies for sins (Isa 53), and a pierced one whom the house of David mourns (Zech 12:10).'],
@@ -127,8 +127,8 @@ Q({ id: 'messiah-not-come', g: 'jewish', heat: 2, moves: ['clarify', 'facts'],
   },
   es: {
     q: 'El Mesías no ha venido: no hay paz mundial ni templo reconstruido. Así que Jesús no fue el Mesías.',
-    clarify: ['Si en los profetas hay dos retratos del Mesías —un sufriente y un rey—, ¿podrían ser una persona en dos venidas?', '¿Cómo lees la cuenta de Daniel 9?'],
-    assume: ['Que los profetas solo muestran un Mesías triunfante.', 'Que el cómputo de Daniel 9 es irrelevante.'],
+    clarify: ['Si en los profetas hay dos retratos del Mesías —un sufriente y un rey—, ¿podrían ser una persona en dos venidas?', '¿Cómo entiendes la cuenta de las «setenta semanas» de Daniel 9?'],
+    assume: ['Que los profetas solo muestran un Mesías triunfante.', 'Que las fechas de Daniel 9 no importan para esta pregunta.'],
     flow: [
       ['them', 'El Mesías trae la paz y reconstruye el templo. Nada de eso ocurrió.'],
       ['you', 'Justo: ese es el retrato de Isaías 11. Pero los profetas también muestran a un siervo que sufre y muere por los pecados (Is 53), y a un traspasado al que llora la casa de David (Zac 12:10).'],

@@ -107,7 +107,7 @@ V('contradictions', { by: 'wallace', book: 'cold-case', exact: false,
   es: 'Como detective, Wallace aprendió que los testigos fiables nunca cuentan historias idénticas. Cada uno se fija en detalles distintos. Cuando los relatos coinciden palabra por palabra, sospecha que se han puesto de acuerdo. Los Evangelios parecen relatos de testigos independientes: detalles distintos, el mismo núcleo.' });
 
 /* John Lennox */
-V('universe-from-nothing', { by: 'lennox', book: 'god-hawking', exact: true,
+V('universe-from-nothing', { by: 'lennox', book: 'god-hawking', loc: { en: 'p. 32 (Lion, 2011)', es: 'p. 32 (Lion, 2011)' }, exact: true,
   en: 'Nonsense remains nonsense, even when talked by world-famous scientists.',
   es: 'Un sinsentido sigue siendo un sinsentido aunque lo digan científicos de fama mundial.' });
 V('science-only', { by: 'lennox', book: 'gods-undertaker', exact: false,
@@ -134,5 +134,5 @@ V('sola-scriptura', { by: 'luther', loc: { en: 'Diet of Worms (1521)', es: 'Diet
   en: 'Luther\'s reply at Worms, as reported: unless he was convinced by the testimony of Scripture or by clear reason, since popes and councils had erred and contradicted each other, his conscience was captive to the Word of God, and he could not recant.',
   es: 'La respuesta de Lutero en Worms, según las crónicas: a menos que le convencieran con el testimonio de la Escritura o con razones claras, puesto que papas y concilios se habían equivocado y contradicho, su conciencia estaba cautiva de la Palabra de Dios, y no podía retractarse.' });
 V('morality-evolution', { by: 'plantinga', book: 'where-conflict', loc: 10, exact: false,
-  en: 'Plantinga argues that if our minds were shaped only for survival, not for truth, we would have no reason to trust them, including when they tell us that naturalism and evolution are true. Naturalism saws off the branch it sits on.',
-  es: 'Plantinga sostiene que si nuestra mente se formó solo para sobrevivir, y no para la verdad, no tendríamos motivo para fiarnos de ella, tampoco cuando nos dice que el naturalismo y la evolución son verdad. El naturalismo sierra la rama en la que está sentado.' });
+  en: 'Plantinga argues that if our minds were shaped only for survival, not for truth, we would have no reason to trust them, including when they tell us that naturalism and evolution are true. So naturalism, he argues, defeats itself.',
+  es: 'Plantinga sostiene que si nuestra mente se formó solo para sobrevivir, y no para la verdad, no tendríamos motivo para fiarnos de ella, tampoco cuando nos dice que el naturalismo y la evolución son verdad. Así, sostiene, el naturalismo se refuta a sí mismo.' });

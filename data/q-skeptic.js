@@ -77,7 +77,7 @@ Q({ id: 'science-only', g: 'skeptic', heat: 1, moves: ['suicide', 'facts'],
   en: {
     q: 'I only believe what science can prove.',
     clarify: ['Can science prove that statement?', 'Do you believe your mind is reliable? Can you prove that scientifically?'],
-    assume: ['That science is the only source of knowledge (scientism).', 'That science and faith have been enemies.', 'That logic, mathematics and ethics are "scientific".'],
+    assume: ['That science is the only source of knowledge (scientism).', 'That science and faith have been enemies.', 'That logic, mathematics and ethics can be proved by scientific experiments.'],
     flow: [
       ['them', 'I only believe what science can prove.'],
       ['you', 'Which experiment proved that sentence?'],
@@ -98,7 +98,7 @@ Q({ id: 'science-only', g: 'skeptic', heat: 1, moves: ['suicide', 'facts'],
   es: {
     q: 'Solo creo lo que la ciencia puede demostrar.',
     clarify: ['¿Puede la ciencia demostrar esa frase?', '¿Crees que tu mente es fiable? ¿Puedes demostrarlo científicamente?'],
-    assume: ['Que la ciencia es la única fuente de conocimiento (cientificismo).', 'Que ciencia y fe han sido enemigas.', 'Que la lógica, las matemáticas y la ética son «científicas».'],
+    assume: ['Que la ciencia es la única fuente de conocimiento (cientificismo).', 'Que ciencia y fe han sido enemigas.', 'Que la lógica, las matemáticas y la ética se pueden demostrar con experimentos científicos.'],
     flow: [
       ['them', 'Solo creo lo que la ciencia puede demostrar.'],
       ['you', '¿Qué experimento demostró esa frase?'],
@@ -122,7 +122,7 @@ Q({ id: 'who-made-god', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
   en: {
     q: 'If everything needs a cause, who created God?',
     clarify: ['Who said everything needs a cause?', 'Do you mean everything, or everything that begins to exist?'],
-    assume: ['That the argument says "everything has a cause" (it says: whatever begins to exist).', 'That God is one more thing inside the universe.', 'That the atheist needs no uncaused starting point.'],
+    assume: ['That the Christian argument says "everything has a cause". It does not: it says "whatever begins to exist has a cause".', 'That God is one more thing inside the universe.', 'That the atheist does not also need something that exists without a cause, something at the start of everything.'],
     flow: [
       ['them', 'Who created God?'],
       ['you', 'What do you mean by "God"?'],
@@ -140,7 +140,7 @@ Q({ id: 'who-made-god', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
   es: {
     q: 'Si todo necesita una causa, ¿quién creó a Dios?',
     clarify: ['¿Quién ha dicho que todo necesita una causa?', '¿Quieres decir todo, o todo lo que empieza a existir?'],
-    assume: ['Que el argumento dice «todo tiene causa» (dice: todo lo que comienza a existir).', 'Que Dios es una cosa más dentro del universo.', 'Que el ateo no necesita un punto de partida sin causa.'],
+    assume: ['Que el argumento cristiano dice «todo tiene una causa». No dice eso: dice «todo lo que empieza a existir tiene una causa».', 'Que Dios es una cosa más dentro del universo.', 'Que el ateo no necesita también algo que exista sin causa, algo que esté al principio de todo.'],
     flow: [
       ['them', '¿Quién creó a Dios?'],
       ['you', '¿Qué entiendes por «Dios»?'],
@@ -205,8 +205,8 @@ Q({ id: 'problem-of-evil', g: 'skeptic', heat: 2, moves: ['clarify', 'ground', '
 Q({ id: 'one-god-further', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
   en: {
     q: 'You don\'t believe in Zeus or Thor. I just go one god further.',
-    clarify: ['Do you think the God of the Bible is the same kind of being as Zeus?', 'Why do you reject Zeus? For the same reasons?'],
-    assume: ['That all gods belong to one category.', 'That rejecting some answers means rejecting all answers.'],
+    clarify: ['Do you think the God of the Bible is the same kind of being as Zeus?', 'Why don\'t you believe in Zeus? Do you reject the God of the Bible for the same reasons?'],
+    assume: ['That all gods belong to one category.', 'That if we reject some gods, we must reject them all.'],
     flow: [
       ['them', 'I just go one god further than you.'],
       ['you', 'Was Zeus the creator of the universe, or a character inside it?'],
@@ -222,8 +222,8 @@ Q({ id: 'one-god-further', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
   },
   es: {
     q: 'Tú no crees en Zeus ni en Thor. Yo solo voy un dios más allá.',
-    clarify: ['¿Crees que el Dios de la Biblia es un ser del mismo tipo que Zeus?', '¿Por qué rechazas a Zeus? ¿Por las mismas razones?'],
-    assume: ['Que todos los dioses pertenecen a la misma categoría.', 'Que rechazar algunas respuestas obliga a rechazarlas todas.'],
+    clarify: ['¿Crees que el Dios de la Biblia es un ser del mismo tipo que Zeus?', '¿Por qué no crees en Zeus? ¿Rechazas al Dios de la Biblia por las mismas razones?'],
+    assume: ['Que todos los dioses pertenecen a la misma categoría.', 'Que, si rechazamos algunos dioses, hay que rechazarlos todos.'],
     flow: [
       ['them', 'Yo solo voy un dios más allá que tú.'],
       ['you', '¿Zeus creó el universo, o era un personaje dentro de él?'],
@@ -242,7 +242,7 @@ Q({ id: 'one-god-further', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror'],
 Q({ id: 'born-christian', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify'],
   en: {
     q: 'You\'re only a Christian because you were born in Spain.',
-    clarify: ['Does where I learned a belief tell us whether it is true?', 'Where did you learn your own view?'],
+    clarify: ['Does the place where I learned something tell us whether it is true?', 'Where did you learn your own view?'],
     assume: ['That the origin of a belief decides its truth (the genetic fallacy).', 'That the skeptic\'s own view has no cultural origin.'],
     flow: [
       ['them', 'You only believe because of where you were born.'],
@@ -260,7 +260,7 @@ Q({ id: 'born-christian', g: 'skeptic', heat: 1, moves: ['mirror', 'clarify'],
   },
   es: {
     q: 'Solo eres cristiano porque naciste en España.',
-    clarify: ['¿Dónde aprendí algo me dice si es verdad?', '¿Dónde aprendiste tú tu propia visión?'],
+    clarify: ['¿El lugar donde aprendí algo dice si es verdad o no?', '¿Dónde aprendiste tú tu propia visión?'],
     assume: ['Que el origen de una creencia decide si es verdadera (falacia genética).', 'Que la visión del escéptico no tiene origen cultural.'],
     flow: [
       ['them', 'Solo crees por dónde naciste.'],
@@ -323,7 +323,7 @@ Q({ id: 'heavy-rock', g: 'skeptic', heat: 1, moves: ['clarify'],
   en: {
     q: 'Can God make a rock so heavy He cannot lift it?',
     clarify: ['What do you mean by "all-powerful"?', 'Can God make a square circle?'],
-    assume: ['That omnipotence means doing logically impossible things.', 'That a self-contradictory phrase names a real task.'],
+    assume: ['That being all-powerful means being able to do things that are logically impossible.', 'That a phrase that contradicts itself describes something that can be done.'],
     flow: [
       ['them', 'Can God make a rock He can\'t lift?'],
       ['you', 'Can He make a married bachelor?'],
@@ -341,7 +341,7 @@ Q({ id: 'heavy-rock', g: 'skeptic', heat: 1, moves: ['clarify'],
   es: {
     q: '¿Puede Dios crear una piedra tan pesada que no pueda levantarla?',
     clarify: ['¿Qué entiendes por «todopoderoso»?', '¿Puede Dios hacer un círculo cuadrado?'],
-    assume: ['Que la omnipotencia consiste en hacer cosas lógicamente imposibles.', 'Que una frase contradictoria nombra una tarea real.'],
+    assume: ['Que ser todopoderoso significa poder hacer cosas lógicamente imposibles.', 'Que una frase que se contradice a sí misma describe algo que se puede hacer.'],
     flow: [
       ['them', '¿Puede Dios hacer una piedra que no pueda levantar?'],
       ['you', '¿Puede hacer un soltero casado?'],
@@ -362,7 +362,7 @@ Q({ id: 'good-without-god', g: 'skeptic', heat: 1, moves: ['clarify', 'ground'],
   en: {
     q: 'I don\'t need God to be a good person.',
     clarify: ['Do you mean you can *know* right from wrong without believing in God, or that right and wrong *exist* without God?', 'What makes something good, in your view?'],
-    assume: ['That the theist claims atheists cannot be moral (we do not).', 'That knowing morality and grounding it are the same question.'],
+    assume: ['That Christians say atheists cannot be good people.', 'That knowing what is right and explaining why right exists at all are the same question.'],
     flow: [
       ['them', 'I don\'t need God to be good.'],
       ['you', 'I agree you can be good. My question is different: what makes good *good*?'],
@@ -379,7 +379,7 @@ Q({ id: 'good-without-god', g: 'skeptic', heat: 1, moves: ['clarify', 'ground'],
   es: {
     q: 'No necesito a Dios para ser buena persona.',
     clarify: ['¿Quieres decir que puedes *conocer* el bien sin creer en Dios, o que el bien *existe* sin Dios?', '¿Qué hace que algo sea bueno, según tú?'],
-    assume: ['Que el creyente dice que los ateos no pueden ser morales (no lo decimos).', 'Que conocer la moral y fundamentarla son la misma pregunta.'],
+    assume: ['Que los cristianos dicen que los ateos no pueden ser buenas personas.', 'Que saber qué está bien y explicar por qué existe el bien son la misma pregunta.'],
     flow: [
       ['them', 'No necesito a Dios para ser bueno.'],
       ['you', 'Estoy de acuerdo en que puedes serlo. Mi pregunta es otra: ¿qué hace que lo bueno sea *bueno*?'],

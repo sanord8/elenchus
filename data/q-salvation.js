@@ -3,7 +3,7 @@ Q({ id: 'good-person-heaven', g: 'salvation', heat: 2, moves: ['clarify', 'mirro
   en: {
     q: 'I\'m a good person. If there is a God, He\'ll let me in.',
     clarify: ['Good compared to whom?', 'How good would you need to be?'],
-    assume: ['That God grades on a curve, against other people.', 'That good deeds can cancel out wrong ones.', 'That God\'s standard is roughly our own.'],
+    assume: ['That God judges us by comparing us with other people.', 'That good deeds can cancel out wrong ones.', 'That God\'s standard is roughly our own.'],
     flow: [
       ['them', 'I\'m a good person. God will let me in.'],
       ['you', 'Good by whose standard?'],
@@ -27,7 +27,7 @@ Q({ id: 'good-person-heaven', g: 'salvation', heat: 2, moves: ['clarify', 'mirro
   es: {
     q: 'Soy buena persona. Si hay Dios, me dejará entrar.',
     clarify: ['¿Bueno comparado con quién?', '¿Cómo de bueno tendrías que ser?'],
-    assume: ['Que Dios corrige por comparación con los demás.', 'Que las buenas obras compensan las malas.', 'Que el criterio de Dios es más o menos el nuestro.'],
+    assume: ['Que Dios nos juzga comparándonos con los demás.', 'Que las buenas obras compensan las malas.', 'Que el criterio de Dios es más o menos el nuestro.'],
     flow: [
       ['them', 'Soy buena persona. Dios me dejará entrar.'],
       ['you', '¿Bueno según qué criterio?'],
@@ -116,7 +116,7 @@ Q({ id: 'only-way-arrogant', g: 'salvation', heat: 2, moves: ['clarify', 'suicid
   en: {
     q: 'It\'s arrogant to say Jesus is the only way.',
     clarify: ['Is it arrogant to say anything is the only way, or just this?', 'Is your view, that no religion is the only way, the right one?'],
-    assume: ['That holding a claim to be true is arrogant in itself.', 'That the claim comes from Christians rather than from Jesus.', 'That the speaker\'s own view is not exclusive.'],
+    assume: ['That holding a claim to be true is arrogant in itself.', 'That the claim comes from Christians rather than from Jesus.', 'That the speaker\'s own view leaves no one out.'],
     flow: [
       ['them', 'It\'s arrogant to say Jesus is the only way.'],
       ['you', 'Do you think your view, that there is no one way, is right and mine is wrong?'],
@@ -138,7 +138,7 @@ Q({ id: 'only-way-arrogant', g: 'salvation', heat: 2, moves: ['clarify', 'suicid
   es: {
     q: 'Es arrogante decir que Jesús es el único camino.',
     clarify: ['¿Es arrogante decir que algo es el único camino, o solo esto?', 'Tu postura, que ninguna religión es el único camino, ¿es la correcta?'],
-    assume: ['Que sostener que algo es verdad es arrogante en sí mismo.', 'Que la afirmación viene de los cristianos y no de Jesús.', 'Que la postura de quien lo dice no es excluyente.'],
+    assume: ['Que sostener que algo es verdad es arrogante en sí mismo.', 'Que la afirmación viene de los cristianos y no de Jesús.', 'Que la propia postura de quien lo dice no deja fuera a nadie.'],
     flow: [
       ['them', 'Es arrogante decir que Jesús es el único camino.'],
       ['you', '¿Crees que tu postura, que no hay un solo camino, es correcta y la mía equivocada?'],
@@ -217,7 +217,7 @@ Q({ id: 'spiritual-not-religious', g: 'spiritual', heat: 1, moves: ['clarify', '
   en: {
     q: 'I\'m spiritual, but not religious.',
     clarify: ['What does "spiritual" mean for you?', 'Is there someone there, or is it a feeling?'],
-    assume: ['That religion means rules and institutions, and spirituality means personal experience.', 'That a spirituality can be shaped to fit me and still be true.', 'That the hunger for something more says nothing about what exists.'],
+    assume: ['That religion means rules and institutions, and spirituality means personal experience.', 'That I can make a spirituality to fit me and it can still be true.', 'That the longing for "something more" points to nothing real.'],
     flow: [
       ['them', 'I\'m spiritual but not religious.'],
       ['you', 'I like that you take that side of life seriously. What does spiritual mean for you?'],
@@ -238,7 +238,7 @@ Q({ id: 'spiritual-not-religious', g: 'spiritual', heat: 1, moves: ['clarify', '
   es: {
     q: 'Soy espiritual, pero no religioso.',
     clarify: ['¿Qué significa para ti «espiritual»?', '¿Hay alguien ahí, o es un sentimiento?'],
-    assume: ['Que religión significa normas e instituciones, y espiritualidad experiencia personal.', 'Que una espiritualidad puede ajustarse a mí y seguir siendo verdad.', 'Que el anhelo de algo más no dice nada sobre lo que existe.'],
+    assume: ['Que religión significa normas e instituciones, y espiritualidad experiencia personal.', 'Que puedo hacerme una espiritualidad a mi medida y que siga siendo verdad.', 'Que el deseo de «algo más» no apunta a nada real.'],
     flow: [
       ['them', 'Soy espiritual, pero no religioso.'],
       ['you', 'Me gusta que te tomes en serio esa parte de la vida. ¿Qué significa para ti espiritual?'],

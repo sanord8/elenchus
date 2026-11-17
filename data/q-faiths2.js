@@ -19,7 +19,7 @@ Q({ id: 'muhammad-foretold', g: 'islam', heat: 1, moves: ['clarify', 'facts'],
       ['Christians changed the text.', 'We have Gospel manuscripts from centuries before Muhammad, such as Codex Sinaiticus (4th century). They read "Paraclete". No manuscript reads "periklytos" (praised one, Ahmad).'],
       ['The Ishmaelites are Israel\'s brothers.', 'In Deuteronomy "your brothers" means fellow Israelites. The king must be "from among your brothers" too (Deut 17:15), and no one thinks an Ishmaelite king was meant.']
     ],
-    facts: [['All Greek manuscripts of John 14-16 read "parakletos"; none reads "periklytos".', 'NA28 Greek New Testament, apparatus on John 14:16'], ['The Qur\'an claims Muhammad is described in the Torah and the Gospel.', "Qur'an 7:157; 61:6"]],
+    facts: [['All Greek manuscripts of John 14-16 read "parakletos"; none reads "periklytos".', 'Nestle-Aland, Novum Testamentum Graece, 28th ed. (2012), apparatus on John 14:16'], ['The Qur\'an claims Muhammad is described in the Torah and the Gospel.', "Qur'an 7:157; 61:6"]],
     refs: ['Deuteronomy 18:15-18', 'Deuteronomy 17:15', 'Acts 3:22-26', 'John 14:16-17', 'John 14:26', 'Acts 1:4-8', "Qur'an 5:47"]
   },
   es: {
@@ -41,7 +41,7 @@ Q({ id: 'muhammad-foretold', g: 'islam', heat: 1, moves: ['clarify', 'facts'],
       ['Los cristianos cambiaron el texto.', 'Tenemos manuscritos de los Evangelios de siglos antes de Mahoma, como el Códice Sinaítico (siglo IV). Dicen «Paráclito». Ningún manuscrito dice «periklytos» (el alabado, Ahmad).'],
       ['Los ismaelitas son hermanos de Israel.', 'En Deuteronomio «tus hermanos» significa compatriotas israelitas. El rey también debe ser «de entre tus hermanos» (Dt 17:15), y nadie piensa que se refiera a un rey ismaelita.']
     ],
-    facts: [['Todos los manuscritos griegos de Juan 14-16 dicen «parákletos»; ninguno dice «periklytos».', 'Nuevo Testamento griego NA28, aparato crítico de Juan 14:16'], ['El Corán afirma que Mahoma está descrito en la Torá y el Evangelio.', 'Corán 7:157; 61:6']],
+    facts: [['Todos los manuscritos griegos de Juan 14-16 dicen «parákletos»; ninguno dice «periklytos».', 'Nestle-Aland, Novum Testamentum Graece, 28.ª ed. (2012), aparato crítico de Juan 14:16'], ['El Corán afirma que Mahoma está descrito en la Torá y el Evangelio.', 'Corán 7:157; 61:6']],
     refs: ['Deuteronomio 18:15-18', 'Deuteronomio 17:15', 'Hechos 3:22-26', 'Juan 14:16-17', 'Juan 14:26', 'Hechos 1:4-8', 'Corán 5:47']
   },
   read: [['answering-islam'], ['seeking-allah', null, 'A former Muslim\'s honest search.', 'La búsqueda sincera de un antiguo musulmán.']]
@@ -51,7 +51,7 @@ Q({ id: 'quran-challenge', g: 'islam', heat: 1, moves: ['clarify', 'mirror', 'bu
   en: {
     q: 'No one can produce a chapter like the Qur\'an. That proves it is from God.',
     clarify: ['What would count as a chapter "like" it, and who decides?', 'Would the same test work for any other masterpiece?'],
-    assume: ['That literary excellence proves divine origin.', 'That the criteria for "like it" are clear and neutral.', 'That a sign for all humanity can be judged only in one language.'],
+    assume: ['That a beautifully written book must come from God.', 'That the criteria for "like it" are clear and neutral.', 'That a sign for all humanity can be judged only by those who read Arabic.'],
     flow: [
       ['them', 'No one can produce a sura like the Qur\'an.'],
       ['you', 'Who decides whether an attempt is "like" it?'],
@@ -73,7 +73,7 @@ Q({ id: 'quran-challenge', g: 'islam', heat: 1, moves: ['clarify', 'mirror', 'bu
   es: {
     q: 'Nadie puede escribir una sura como las del Corán. Eso prueba que viene de Dios.',
     clarify: ['¿Qué contaría como una sura «como» esas, y quién lo decide?', '¿Funcionaría la misma prueba con cualquier otra obra maestra?'],
-    assume: ['Que la excelencia literaria demuestra un origen divino.', 'Que los criterios de «como esa» son claros y neutrales.', 'Que una señal para toda la humanidad solo puede juzgarse en un idioma.'],
+    assume: ['Que un libro muy bien escrito tiene que venir de Dios.', 'Que los criterios de «como esa» son claros y neutrales.', 'Que una señal para toda la humanidad solo pueden juzgarla quienes leen árabe.'],
     flow: [
       ['them', 'Nadie puede escribir una sura como las del Corán.'],
       ['you', '¿Quién decide si un intento es «como» ellas?'],
@@ -145,7 +145,7 @@ Q({ id: 'lds-archaeology', g: 'lds', heat: 1, moves: ['clarify', 'facts', 'mirro
   en: {
     q: 'The Book of Mormon is the true history of ancient America.',
     clarify: ['What evidence outside the book have you seen for its peoples and cities?', 'Would you apply the same test to the Bible?'],
-    assume: ['That history this large can leave no trace.', 'That a spiritual witness settles historical questions.', 'That the Bible and the Book of Mormon have the same kind of evidence.'],
+    assume: ['That peoples and cities this large can vanish without leaving any trace.', 'That a spiritual witness settles historical questions.', 'That the Bible and the Book of Mormon have the same kind of evidence.'],
     flow: [
       ['them', 'The Book of Mormon is true history.'],
       ['you', 'Can we test it the way we test the Bible, with places and archaeology?'],
@@ -167,7 +167,7 @@ Q({ id: 'lds-archaeology', g: 'lds', heat: 1, moves: ['clarify', 'facts', 'mirro
   es: {
     q: 'El Libro de Mormón es la verdadera historia de la América antigua.',
     clarify: ['¿Qué pruebas, fuera del libro, has visto de sus pueblos y ciudades?', '¿Aplicarías la misma prueba a la Biblia?'],
-    assume: ['Que una historia tan grande puede no dejar rastro.', 'Que un testimonio espiritual resuelve cuestiones históricas.', 'Que la Biblia y el Libro de Mormón tienen el mismo tipo de pruebas.'],
+    assume: ['Que pueblos y ciudades tan grandes pueden desaparecer sin dejar ningún rastro.', 'Que un testimonio espiritual resuelve cuestiones históricas.', 'Que la Biblia y el Libro de Mormón tienen el mismo tipo de pruebas.'],
     flow: [
       ['them', 'El Libro de Mormón es historia verdadera.'],
       ['you', '¿Podemos ponerlo a prueba como a la Biblia, con lugares y arqueología?'],

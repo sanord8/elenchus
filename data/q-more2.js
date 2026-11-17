@@ -103,8 +103,8 @@ Q({ id: 'church-money', g: 'culture', heat: 1, moves: ['clarify', 'mirror', 'fac
 Q({ id: 'prayer-useless', g: 'skeptic', heat: 2, moves: ['clarify', 'facts', 'mirror'],
   en: {
     q: 'Prayer doesn\'t work. Studies have proved it.',
-    clarify: ['Which study do you have in mind?', 'What would "prayer working" look like?'],
-    assume: ['That prayer is a technique for getting outcomes.', 'That God would agree to be a variable in an experiment.', 'That an unanswered request means no one heard.'],
+    clarify: ['Which study do you have in mind?', 'What would have to happen for you to say that prayer "works"?'],
+    assume: ['That prayer is a technique for getting outcomes.', 'That God would let Himself be tested like a laboratory experiment.', 'That an unanswered request means no one heard.'],
     flow: [
       ['them', 'Prayer doesn\'t work. Studies prove it.'],
       ['you', 'Which study? And what would "working" mean?'],
@@ -126,8 +126,8 @@ Q({ id: 'prayer-useless', g: 'skeptic', heat: 2, moves: ['clarify', 'facts', 'mi
   },
   es: {
     q: 'La oración no funciona. Hay estudios que lo demuestran.',
-    clarify: ['¿Qué estudio tienes en mente?', '¿Cómo sería que la oración «funcione»?'],
-    assume: ['Que la oración es una técnica para conseguir resultados.', 'Que Dios aceptaría ser una variable en un experimento.', 'Que una petición no concedida significa que nadie la oyó.'],
+    clarify: ['¿Qué estudio tienes en mente?', '¿Qué tendría que pasar para que digas que la oración «funciona»?'],
+    assume: ['Que la oración es una técnica para conseguir resultados.', 'Que Dios se dejaría poner a prueba como en un experimento de laboratorio.', 'Que una petición no concedida significa que nadie la oyó.'],
     flow: [
       ['them', 'La oración no funciona. Los estudios lo demuestran.'],
       ['you', '¿Qué estudio? ¿Y qué significaría «funcionar»?'],
@@ -158,11 +158,11 @@ Q({ id: 'prayer-useless', g: 'skeptic', heat: 2, moves: ['clarify', 'facts', 'mi
 Q({ id: 'old-book', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror', 'ground'],
   en: {
     q: 'The Bible is an old book. We\'ve moved on.',
-    clarify: ['Moved on towards what?', 'Which part of it do you think is out of date?'],
-    assume: ['That newer ideas are better because they are newer.', 'That moral progress needs no fixed standard.', 'That modern values did not come from that old book.'],
+    clarify: ['If we have moved on, where have we moved to?', 'Which part of it do you think is out of date?'],
+    assume: ['That newer ideas are better because they are newer.', 'That we can speak of moral progress without a fixed standard that says what is better.', 'That modern values did not come from that old book.'],
     flow: [
       ['them', 'The Bible is an old book. We\'ve moved on.'],
-      ['you', 'Moved on towards what?'],
+      ['you', 'If we have moved on, where have we moved to?'],
       ['them', 'Equality, human rights, compassion.'],
       ['you', 'Where do you think those ideas came from? Historians trace many of them to that old book.'],
       ['land', 'Old is not the same as false, and new is not the same as true.']
@@ -180,11 +180,11 @@ Q({ id: 'old-book', g: 'skeptic', heat: 1, moves: ['clarify', 'mirror', 'ground'
   },
   es: {
     q: 'La Biblia es un libro antiguo. Ya lo hemos superado.',
-    clarify: ['¿Superado hacia dónde?', '¿Qué parte crees que está desfasada?'],
-    assume: ['Que las ideas nuevas son mejores por ser nuevas.', 'Que el progreso moral no necesita un criterio fijo.', 'Que los valores modernos no vienen de ese libro antiguo.'],
+    clarify: ['Si lo hemos superado, ¿hacia dónde hemos avanzado?', '¿Qué parte crees que está desfasada?'],
+    assume: ['Que las ideas nuevas son mejores por ser nuevas.', 'Que podemos hablar de progreso moral sin un criterio fijo que diga qué es mejor.', 'Que los valores modernos no vienen de ese libro antiguo.'],
     flow: [
       ['them', 'La Biblia es un libro antiguo. Ya lo hemos superado.'],
-      ['you', '¿Superado hacia dónde?'],
+      ['you', 'Si lo hemos superado, ¿hacia dónde hemos avanzado?'],
       ['them', 'Hacia la igualdad, los derechos humanos, la compasión.'],
       ['you', '¿De dónde crees que salieron esas ideas? Los historiadores rastrean muchas de ellas hasta ese libro antiguo.'],
       ['land', 'Antiguo no es lo mismo que falso, y nuevo no es lo mismo que verdadero.']
@@ -215,7 +215,7 @@ Q({ id: 'indifferent', g: 'skeptic', heat: 1, moves: ['clarify', 'roof'],
   en: {
     q: 'I don\'t really care whether God exists. It doesn\'t affect my life.',
     clarify: ['If you found out tomorrow that it was true, would nothing change?', 'Is it that you don\'t care, or that you think it can\'t be known?'],
-    assume: ['That the question has no consequences.', 'That not deciding is a neutral option.', 'That a busy, happy life answers the big questions.'],
+    assume: ['That the question has no consequences.', 'That not deciding is a neutral option.', 'That being busy and happy answers the big questions of life.'],
     flow: [
       ['them', 'I don\'t care whether God exists.'],
       ['you', 'If you found out tomorrow that He does, would anything change?'],
@@ -236,7 +236,7 @@ Q({ id: 'indifferent', g: 'skeptic', heat: 1, moves: ['clarify', 'roof'],
   es: {
     q: 'Me da igual si Dios existe. No afecta a mi vida.',
     clarify: ['Si mañana descubrieras que es verdad, ¿no cambiaría nada?', '¿Te da igual, o crees que no se puede saber?'],
-    assume: ['Que la pregunta no tiene consecuencias.', 'Que no decidir es una opción neutral.', 'Que una vida ocupada y feliz responde a las grandes preguntas.'],
+    assume: ['Que la pregunta no tiene consecuencias.', 'Que no decidir es una opción neutral.', 'Que estar ocupado y ser feliz responde a las grandes preguntas de la vida.'],
     flow: [
       ['them', 'Me da igual si Dios existe.'],
       ['you', 'Si mañana descubrieras que existe, ¿cambiaría algo?'],
@@ -256,8 +256,8 @@ Q({ id: 'indifferent', g: 'skeptic', heat: 1, moves: ['clarify', 'roof'],
   },
   voices: [
     { by: 'pascal', book: 'pensees', loc: { en: 'fr. 418 (Lafuma)', es: 'fr. 418 (Lafuma)' }, exact: false,
-      en: 'Pascal\'s wager begins here: you must wager; it is not optional, you are already embarked. Since you must choose, weigh what is at stake. If you bet on God and win, you win everything; if you lose, you lose nothing that matters.',
-      es: 'Así empieza la apuesta de Pascal: hay que apostar; no es opcional, ya estás embarcado. Puesto que tienes que elegir, sopesa lo que está en juego. Si apuestas por Dios y ganas, lo ganas todo; si pierdes, no pierdes nada que importe.' },
+      en: 'Pascal\'s wager begins here: you must wager; it is not optional, you are already embarked. Since you must choose, weigh what is at stake. If you bet on God and win, you win everything; if you lose, you lose nothing.',
+      es: 'Así empieza la apuesta de Pascal: hay que apostar; no es opcional, ya estás embarcado. Puesto que tienes que elegir, sopesa lo que está en juego. Si apuestas por Dios y ganas, lo ganas todo; si pierdes, no pierdes nada.' },
     { by: 'lewis', book: 'god-in-the-dock', loc: { en: '"Christian Apologetics" (1945)', es: '«Apologética cristiana» (1945)' }, exact: true,
       en: 'Christianity is a statement which, if false, is of no importance, and, if true, of infinite importance. The only thing it cannot be is moderately important.',
       es: 'El cristianismo es una afirmación que, si es falsa, no tiene ninguna importancia y, si es verdadera, tiene una importancia infinita. Lo único que no puede ser es moderadamente importante.' }

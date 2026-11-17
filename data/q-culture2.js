@@ -105,7 +105,7 @@ Q({ id: 'church-vs-science', g: 'culture', heat: 1, moves: ['facts', 'clarify'],
 Q({ id: 'true-for-you', g: 'culture', heat: 1, moves: ['clarify', 'suicide', 'mirror'],
   en: {
     q: 'That may be true for you, but not for me.',
-    clarify: ['Do you mean it is true for me, or that I believe it?', 'Is the statement "truth is relative" true for everyone?'],
+    clarify: ['Do you mean it is true only for me, or simply that I believe it and you don\'t?', 'Is the statement "truth is relative" true for everyone?'],
     assume: ['That claims about God are like tastes in food.', 'That believing something makes it true for the believer.', 'That holding a view firmly is the same as being arrogant.'],
     flow: [
       ['them', 'That may be true for you, but not for me.'],
@@ -126,7 +126,7 @@ Q({ id: 'true-for-you', g: 'culture', heat: 1, moves: ['clarify', 'suicide', 'mi
   },
   es: {
     q: 'Eso será verdad para ti, pero no para mí.',
-    clarify: ['¿Quieres decir que es verdad para mí, o que yo lo creo?', 'La frase «la verdad es relativa», ¿es verdad para todos?'],
+    clarify: ['¿Quieres decir que es verdad solo para mí, o simplemente que yo lo creo y tú no?', 'La frase «la verdad es relativa», ¿es verdad para todos?'],
     assume: ['Que las afirmaciones sobre Dios son como los gustos en la comida.', 'Que creer algo lo hace verdad para el que lo cree.', 'Que sostener algo con firmeza es lo mismo que ser arrogante.'],
     flow: [
       ['them', 'Eso será verdad para ti, pero no para mí.'],
@@ -201,7 +201,7 @@ Q({ id: 'religion-private', g: 'culture', heat: 2, moves: ['clarify', 'mirror', 
     refs: ['Mateo 5:13-16', 'Mateo 22:21', 'Jeremías 29:7', 'Hechos 5:29']
   },
   voices: [
-    { by: 'kuyper', book: 'sphere-sovereignty', exact: true,
+    { by: 'kuyper', book: 'sphere-sovereignty', loc: { en: 'inaugural address, Free University of Amsterdam, 20 Oct. 1880; tr. in J. D. Bratt (ed.), Abraham Kuyper: A Centennial Reader (1998), p. 488', es: 'discurso inaugural, Universidad Libre de Ámsterdam, 20 oct. 1880; trad. inglesa en J. D. Bratt (ed.), Abraham Kuyper: A Centennial Reader (1998), p. 488' }, exact: true,
       en: 'There is not a square inch in the whole domain of our human existence over which Christ, who is Sovereign over all, does not cry: "Mine!"',
       es: 'No hay un solo centímetro cuadrado en todo el ámbito de nuestra existencia humana sobre el que Cristo, que es soberano de todo, no clame: «¡Mío!».' }
   ],
@@ -212,7 +212,7 @@ Q({ id: 'just-animals', g: 'culture', heat: 1, moves: ['clarify', 'roof', 'groun
   en: {
     q: 'Humans are just animals.',
     clarify: ['What do you mean by "just"?', 'If we are just animals, are human rights real or a useful fiction?'],
-    assume: ['That sharing biology means sharing value.', 'That human dignity can survive the claim.', 'That the person saying it lives as if it were true.'],
+    assume: ['That having a biology like the animals\' means being worth the same as them.', 'That, if this is true, human dignity still has a foundation.', 'That the person saying it lives as if it were true.'],
     flow: [
       ['them', 'Humans are just animals.'],
       ['you', 'We are animals, biologically. What does "just" add?'],
@@ -234,7 +234,7 @@ Q({ id: 'just-animals', g: 'culture', heat: 1, moves: ['clarify', 'roof', 'groun
   es: {
     q: 'Los humanos solo somos animales.',
     clarify: ['¿Qué quieres decir con «solo»?', 'Si solo somos animales, ¿los derechos humanos son reales o una ficción útil?'],
-    assume: ['Que compartir biología es compartir valor.', 'Que la dignidad humana sobrevive a esa afirmación.', 'Que quien lo dice vive como si fuera verdad.'],
+    assume: ['Que tener una biología parecida a la de los animales significa valer lo mismo que ellos.', 'Que, si eso es verdad, la dignidad humana sigue teniendo base.', 'Que quien lo dice vive como si fuera verdad.'],
     flow: [
       ['them', 'Los humanos solo somos animales.'],
       ['you', 'Somos animales, biológicamente. ¿Qué añade el «solo»?'],
@@ -264,7 +264,7 @@ Q({ id: 'just-animals', g: 'culture', heat: 1, moves: ['clarify', 'roof', 'groun
 Q({ id: 'sex-before-marriage', g: 'culture', heat: 3, moves: ['clarify', 'mirror'],
   en: {
     q: 'If we love each other, why should we wait until marriage?',
-    clarify: ['What do you think sex says between two people?', 'What do you mean by love: a feeling, or a commitment?'],
+    clarify: ['What do you think sex means between two people? What are they saying to each other?', 'What do you mean by love: a feeling, or a commitment?'],
     assume: ['That love is mainly a feeling.', 'That sex is only physical, without meaning beyond the moment.', 'That marriage is just a piece of paper.'],
     flow: [
       ['them', 'If we love each other, why wait?'],
@@ -288,7 +288,7 @@ Q({ id: 'sex-before-marriage', g: 'culture', heat: 3, moves: ['clarify', 'mirror
   },
   es: {
     q: 'Si nos queremos, ¿por qué tenemos que esperar al matrimonio?',
-    clarify: ['¿Qué crees que dice el sexo entre dos personas?', '¿Qué quieres decir con amor: un sentimiento o un compromiso?'],
+    clarify: ['¿Qué crees que significa el sexo entre dos personas? ¿Qué se están diciendo?', '¿Qué quieres decir con amor: un sentimiento o un compromiso?'],
     assume: ['Que el amor es sobre todo un sentimiento.', 'Que el sexo es solo físico, sin significado más allá del momento.', 'Que el matrimonio es solo un papel.'],
     flow: [
       ['them', 'Si nos queremos, ¿por qué esperar?'],
@@ -312,8 +312,8 @@ Q({ id: 'sex-before-marriage', g: 'culture', heat: 3, moves: ['clarify', 'mirror
   },
   voices: [
     { by: 'keller', book: 'meaning-of-marriage', exact: false,
-      en: 'Keller argues that sex is God\'s appointed way for two people to say to each other with their bodies "I belong completely and exclusively to you". Used inside marriage, it renews the covenant; used outside it, the body says something the life has not promised.',
-      es: 'Keller sostiene que el sexo es la forma que Dios ha dado para que dos personas se digan con el cuerpo «te pertenezco por completo y en exclusiva». Dentro del matrimonio renueva el pacto; fuera de él, el cuerpo dice algo que la vida no ha prometido.' }
+      en: 'Keller argues that sex is God\'s appointed way for two people to say to each other with their bodies "I belong completely, permanently and exclusively to you". Used inside marriage, it renews the covenant; used outside it, the body says something the life has not promised.',
+      es: 'Keller sostiene que el sexo es la forma que Dios ha dado para que dos personas se digan con el cuerpo «te pertenezco por completo, para siempre y en exclusiva». Dentro del matrimonio renueva el pacto; fuera de él, el cuerpo dice algo que la vida no ha prometido.' }
   ],
   read: [['meaning-of-marriage'], ['mere-christianity', [3, 5], '"Sexual Morality".', '«La moral sexual».']]
 });
@@ -362,7 +362,7 @@ Q({ id: 'rules-no-fun', g: 'culture', heat: 1, moves: ['clarify', 'mirror', 'roo
     refs: ['Juan 10:10', 'Juan 8:34-36', 'Salmos 16:11', 'Gálatas 5:1', 'Mateo 11:28-30']
   },
   voices: [
-    { by: 'lewis', book: 'weight-of-glory', exact: true,
+    { by: 'lewis', book: 'weight-of-glory', loc: { en: 'sermon "The Weight of Glory", Oxford, 8 June 1941, opening paragraphs', es: 'sermón «El peso de la gloria», Oxford, 8 de junio de 1941, párrafos iniciales' }, exact: true,
       en: 'We are half-hearted creatures, fooling about with drink and sex and ambition when infinite joy is offered us, like an ignorant child who wants to go on making mud pies in a slum because he cannot imagine what is meant by the offer of a holiday at the sea. We are far too easily pleased.',
       es: 'Somos criaturas tibias, que juegan con la bebida, el sexo y la ambición cuando se nos ofrece una alegría infinita, como un niño ignorante que quiere seguir haciendo pasteles de barro en un barrio miserable porque no puede imaginar qué significa que le ofrezcan unas vacaciones en el mar. Nos conformamos con demasiado poco.' },
     { by: 'chesterton', book: 'orthodoxy', loc: 9, exact: false,

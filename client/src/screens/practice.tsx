@@ -14,7 +14,7 @@ const shuffle = <T,>(a: T[]) => a.map(x => [Math.random(), x] as const).sort((x,
 const buzz = (ok: boolean) => Platform.OS !== 'web' && Haptics.notificationAsync(ok ? Haptics.NotificationFeedbackType.Success : Haptics.NotificationFeedbackType.Warning);
 
 function Flashcard() {
-  const { t, lang } = usePrefs();
+  const { t, lang } = usePrefs(), c = useColors();
   const [q, setQ] = useState(questionOfDay), [open, setOpen] = useState(false), d = q[lang];
   return (
     <Card>
@@ -23,7 +23,7 @@ function Flashcard() {
       {open && <>
         <Txt v="label" style={{ marginTop: space.m }}>{t.firstQ}</Txt><Md>{d.clarify[0]}</Md>
         <Txt v="label" style={{ marginTop: space.m }}>{t.landing}</Txt><Md>{d.flow[d.flow.length - 1][1] as string}</Md>
-        {d.comebacks?.[0] && <><Txt v="label" style={{ marginTop: space.m }}>{t.comebacks}</Txt><Md v="italic">{quote(d.comebacks[0][0], lang)}</Md><Md>{d.comebacks[0][1]}</Md></>}
+        {d.comebacks?.[0] && <><Txt v="label" style={{ marginTop: space.m, color: c.pink }}>{t.comebacks}</Txt><Md v="italic">{quote(d.comebacks[0][0], lang)}</Md><Md>{d.comebacks[0][1]}</Md></>}
         <Link href={`/q/${q.id}`}><Txt v="link">{t.openFull}</Txt></Link>
       </>}
       <Row style={{ marginTop: space.m }}>

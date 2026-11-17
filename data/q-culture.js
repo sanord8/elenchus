@@ -3,7 +3,7 @@ Q({ id: 'dont-judge', g: 'culture', heat: 2, moves: ['suicide', 'clarify', 'fact
   en: {
     q: 'Who are you to judge? Jesus said "do not judge".',
     clarify: ['What do you mean by "judge"? Condemning, or saying something is wrong?', 'Do you think I\'m wrong to judge?'],
-    assume: ['That every moral claim is a condemnation.', 'That Matthew 7:1 forbids all moral evaluation.', 'That saying "you shouldn\'t judge" is not itself a judgment.'],
+    assume: ['That saying "that is wrong" is the same as condemning the person.', 'That Matthew 7:1 forbids all moral evaluation.', 'That saying "you shouldn\'t judge" is not itself a judgment.'],
     flow: [
       ['them', 'Who are you to judge?'],
       ['you', 'Are you saying I\'m wrong to judge?'],
@@ -21,7 +21,7 @@ Q({ id: 'dont-judge', g: 'culture', heat: 2, moves: ['suicide', 'clarify', 'fact
   es: {
     q: '¿Quién eres tú para juzgar? Jesús dijo «no juzguéis».',
     clarify: ['¿Qué entiendes por «juzgar»? ¿Condenar, o decir que algo está mal?', '¿Crees que hago mal en juzgar?'],
-    assume: ['Que toda afirmación moral es una condena.', 'Que Mateo 7:1 prohíbe toda evaluación moral.', 'Que decir «no deberías juzgar» no es en sí un juicio.'],
+    assume: ['Que decir «eso está mal» es lo mismo que condenar a la persona.', 'Que Mateo 7:1 prohíbe toda evaluación moral.', 'Que decir «no deberías juzgar» no es en sí un juicio.'],
     flow: [
       ['them', '¿Quién eres tú para juzgar?'],
       ['you', '¿Me estás diciendo que hago mal en juzgar?'],
@@ -169,7 +169,7 @@ Q({ id: 'gender-identity', g: 'culture', heat: 3, moves: ['bridge', 'mirror', 'c
   en: {
     q: 'Gender is a social construct. I am whatever I feel I am.',
     clarify: ['What do you mean by "gender": roles and customs, or male and female?', 'Do feelings decide reality in other areas?'],
-    assume: ['That inner feeling overrides bodily reality.', 'That sex (male/female) and cultural roles are the same thing.', 'That disagreeing means rejecting the person.'],
+    assume: ['That what a person feels inside counts for more than their body.', 'That being male or female and the roles each culture assigns are the same thing.', 'That disagreeing means rejecting the person.'],
     flow: [
       ['you', 'How old are you?'],
       ['them', 'Twenty-five.'],
@@ -190,7 +190,7 @@ Q({ id: 'gender-identity', g: 'culture', heat: 3, moves: ['bridge', 'mirror', 'c
   es: {
     q: 'El género es una construcción social. Soy lo que siento que soy.',
     clarify: ['¿Qué entiendes por «género»: roles y costumbres, o varón y mujer?', '¿Los sentimientos deciden la realidad en otros ámbitos?'],
-    assume: ['Que el sentimiento interior prevalece sobre la realidad corporal.', 'Que el sexo (varón/mujer) y los roles culturales son lo mismo.', 'Que discrepar es rechazar a la persona.'],
+    assume: ['Que lo que uno siente por dentro cuenta más que su cuerpo.', 'Que ser varón o mujer y los papeles que marca cada cultura son lo mismo.', 'Que discrepar es rechazar a la persona.'],
     flow: [
       ['you', '¿Cuántos años tienes?'],
       ['them', 'Veinticinco.'],
@@ -257,7 +257,7 @@ Q({ id: 'jesus-silent-homosexuality', g: 'culture', heat: 2, moves: ['clarify', 
   en: {
     q: 'Jesus never said anything about homosexuality.',
     clarify: ['Does silence on a topic mean approval?', 'What did Jesus say about marriage?'],
-    assume: ['That only words in red letters count.', 'That silence equals approval (argument from silence).'],
+    assume: ['That only the words Jesus spoke in the Gospels count (the "red letters" in some Bibles).', 'That silence equals approval (argument from silence).'],
     flow: [
       ['them', 'Jesus never mentioned homosexuality.'],
       ['you', 'Did Jesus ever speak about slavery, or cruelty to animals? Does that mean He approved of them?'],
@@ -275,7 +275,7 @@ Q({ id: 'jesus-silent-homosexuality', g: 'culture', heat: 2, moves: ['clarify', 
   es: {
     q: 'Jesús nunca dijo nada sobre la homosexualidad.',
     clarify: ['¿El silencio sobre un tema significa aprobación?', '¿Qué dijo Jesús sobre el matrimonio?'],
-    assume: ['Que solo cuentan las palabras en rojo.', 'Que el silencio equivale a aprobación (argumento del silencio).'],
+    assume: ['Que solo cuentan las palabras que dijo Jesús en los Evangelios (las «letras rojas» de algunas Biblias).', 'Que el silencio equivale a aprobación (argumento del silencio).'],
     flow: [
       ['them', 'Jesús nunca mencionó la homosexualidad.'],
       ['you', '¿Habló Jesús alguna vez de la esclavitud o del maltrato animal? ¿Significa eso que le parecían bien?'],
@@ -295,7 +295,7 @@ Q({ id: 'jesus-silent-homosexuality', g: 'culture', heat: 2, moves: ['clarify', 
 Q({ id: 'misogyny', g: 'culture', heat: 2, moves: ['facts', 'clarify'],
   en: {
     q: 'Christianity oppresses women.',
-    clarify: ['Compared to what? The world into which it was born?', 'Do you mean the teaching of Jesus, or the failures of Christians?'],
+    clarify: ['Compared to what? To how women were treated in the world where Christianity was born?', 'Do you mean the teaching of Jesus, or the failures of Christians?'],
     assume: ['That women\'s equality arose in opposition to Christianity.', 'That different roles imply unequal worth.'],
     flow: [
       ['them', 'Christianity is misogynist.'],
@@ -311,7 +311,7 @@ Q({ id: 'misogyny', g: 'culture', heat: 2, moves: ['facts', 'clarify'],
     ],
     facts: [
       ['François Poullain de la Barre, De l\'égalité des deux sexes (1673). Quoted in the epigraph of The Second Sex (1949).', 'S. de Beauvoir, Le Deuxième Sexe (1949)'],
-      ['"If it is a boy, keep it; if it is a girl, cast it out." Letter of Hilarion to Alis, 1 BC.', 'Papyrus Oxyrhynchus 744'],
+      ['"If it is a boy, keep it; if it is a girl, cast it out." Letter of Hilarion to Alis, 1 BC.', 'Papyrus Oxyrhynchus 744 (1 BC)'],
       ['Women over-represented in the early church.', 'R. Stark, The Rise of Christianity (1996), ch. 5']
     ],
     defuse: 'Grant the real failures: Christians have at times treated women unjustly. The question is whether that came from following Jesus, or from failing to.',
@@ -319,7 +319,7 @@ Q({ id: 'misogyny', g: 'culture', heat: 2, moves: ['facts', 'clarify'],
   },
   es: {
     q: 'El cristianismo oprime a la mujer.',
-    clarify: ['¿Comparado con qué? ¿Con el mundo en que nació?', '¿Hablas de la enseñanza de Jesús o de los fallos de los cristianos?'],
+    clarify: ['¿Comparado con qué? ¿Con cómo se trataba a la mujer en el mundo donde nació el cristianismo?', '¿Hablas de la enseñanza de Jesús o de los fallos de los cristianos?'],
     assume: ['Que la igualdad de la mujer surgió contra el cristianismo.', 'Que roles distintos implican valor desigual.'],
     flow: [
       ['them', 'El cristianismo es misógino.'],
@@ -335,7 +335,7 @@ Q({ id: 'misogyny', g: 'culture', heat: 2, moves: ['facts', 'clarify'],
     ],
     facts: [
       ['François Poullain de la Barre, De l\'égalité des deux sexes (1673). Citado en el epígrafe de El segundo sexo (1949).', 'S. de Beauvoir, Le Deuxième Sexe (1949)'],
-      ['«Si es niño, quédatelo; si es niña, deshazte de ella.» Carta de Hilarión a Alis, año 1 a. C.', 'Papiro de Oxirrinco 744'],
+      ['«Si es niño, quédatelo; si es niña, deshazte de ella.» Carta de Hilarión a Alis, año 1 a. C.', 'Papiro de Oxirrinco 744 (1 a. C.)'],
       ['Las mujeres, sobrerrepresentadas en la Iglesia primitiva.', 'R. Stark, La expansión del cristianismo (1996), cap. 5']
     ],
     defuse: 'Reconoce los fallos reales: los cristianos a veces han tratado injustamente a las mujeres. La cuestión es si eso vino de seguir a Jesús o de no seguirle.',

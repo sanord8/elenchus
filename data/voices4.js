@@ -33,7 +33,7 @@ X('science-only', { read: [['stealing-from-god', null, 'Chapters on Reason and S
 V('jesus-myth', { by: 'horn', book: 'counterfeit-christs', exact: false,
   en: 'Horn examines eighteen "counterfeit" versions of Jesus, from the mythical Jesus to the pagan copy, and tests each against the historical sources. His point: the real Jesus is the one the earliest sources describe, not the one built to fit a theory.',
   es: 'Horn examina dieciocho versiones «falsificadas» de Jesús, del Jesús mítico a la copia pagana, y contrasta cada una con las fuentes históricas. Su tesis: el Jesús real es el que describen las fuentes más antiguas, no el construido para encajar en una teoría.' });
-X('pagan-copycat', { read: [['counterfeit-christs', null, 'The "pagan copy" Jesus', 'El Jesús «copia pagana»']], see: ['jesus-myth'] });
+X('pagan-copycat', { read: [['counterfeit-christs', null, 'The "pagan copy" Jesus', 'El Jesús «copia pagana»']] });
 X('ot-moral-monster', { read: [['hard-sayings', null, 'Hard passages: the Mosaic law and the conquest of Canaan', 'Pasajes difíciles: la ley de Moisés y la conquista de Canaán']] });
 X('abortion-choice', { read: [['persuasive-pro-life', null, 'A case made without appeal to religion', 'Un argumento que no recurre a la religión']] });
 X('who-made-god', { read: [['answering-atheism', null, 'The case for a cause of the universe', 'El argumento de una causa del universo']] });

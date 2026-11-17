@@ -2,8 +2,8 @@
 Q({ id: 'genesis-literal', g: 'bible', heat: 1, moves: ['clarify', 'facts', 'mirror'],
   en: {
     q: 'Do you really believe in a talking snake and a world made in six days?',
-    clarify: ['Which part do you find hardest to believe?', 'Do you read every text the same way, poetry and news reports alike?'],
-    assume: ['That Christians must read every passage of Genesis as a modern scientific report.', 'That the Bible stands or falls with one reading of Genesis 1-3.', 'That the main point of Genesis is how, rather than who and why.'],
+    clarify: ['Which part do you find hardest to believe?', 'Do you read a poem the same way as a news report?'],
+    assume: ['That Christians must read every passage of Genesis as a modern scientific report.', 'That the Bible stands or falls with one reading of Genesis 1-3.', 'That Genesis mainly wants to explain how the world was made, rather than who made it and why.'],
     flow: [
       ['them', 'You believe in a talking snake and six-day creation?'],
       ['you', 'What do you think Genesis is trying to say?'],
@@ -24,8 +24,8 @@ Q({ id: 'genesis-literal', g: 'bible', heat: 1, moves: ['clarify', 'facts', 'mir
   },
   es: {
     q: '¿De verdad crees en una serpiente que habla y en un mundo hecho en seis días?',
-    clarify: ['¿Qué parte te cuesta más creer?', '¿Lees todos los textos igual, la poesía y las noticias?'],
-    assume: ['Que los cristianos deben leer cada pasaje del Génesis como un informe científico moderno.', 'Que la Biblia se sostiene o cae con una sola lectura de Génesis 1-3.', 'Que lo principal del Génesis es el cómo, y no el quién y el porqué.'],
+    clarify: ['¿Qué parte te cuesta más creer?', '¿Lees igual un poema que una noticia?'],
+    assume: ['Que los cristianos deben leer cada pasaje del Génesis como un informe científico moderno.', 'Que la Biblia se sostiene o cae con una sola lectura de Génesis 1-3.', 'Que el Génesis quiere sobre todo explicar cómo se hizo el mundo, y no quién lo hizo y para qué.'],
     flow: [
       ['them', '¿Crees en una serpiente que habla y en una creación en seis días?'],
       ['you', '¿Qué crees que intenta decir el Génesis?'],
@@ -109,7 +109,7 @@ Q({ id: 'gospels-anonymous', g: 'bible', heat: 1, moves: ['facts', 'clarify'],
   en: {
     q: 'The Gospels are anonymous, written decades later by people who never met Jesus.',
     clarify: ['How many decades is "decades later"?', 'Who do you think wrote them, and why would they choose those names?'],
-    assume: ['That anonymous in form means unknown in fact.', 'That a few decades is too long for accurate memory.', 'That later Christians attached names at random.'],
+    assume: ['That if the author does not put his name in the text, we cannot know who wrote it.', 'That a few decades is too long for accurate memory.', 'That later Christians attached names at random.'],
     flow: [
       ['them', 'The Gospels are anonymous and late.'],
       ['you', 'How late do you think they are?'],
@@ -131,7 +131,7 @@ Q({ id: 'gospels-anonymous', g: 'bible', heat: 1, moves: ['facts', 'clarify'],
   es: {
     q: 'Los Evangelios son anónimos, escritos décadas después por gente que nunca conoció a Jesús.',
     clarify: ['¿Cuántas décadas son «décadas después»?', '¿Quién crees que los escribió, y por qué elegirían esos nombres?'],
-    assume: ['Que anónimo en la forma significa desconocido de hecho.', 'Que unas décadas son demasiado para recordar con precisión.', 'Que los cristianos posteriores pusieron nombres al azar.'],
+    assume: ['Que, si el autor no pone su nombre en el texto, no podemos saber quién lo escribió.', 'Que unas décadas son demasiado para recordar con precisión.', 'Que los cristianos posteriores pusieron nombres al azar.'],
     flow: [
       ['them', 'Los Evangelios son anónimos y tardíos.'],
       ['you', '¿Cómo de tardíos crees que son?'],
@@ -215,7 +215,7 @@ Q({ id: 'written-by-men', g: 'bible', heat: 1, moves: ['clarify', 'mirror'],
   en: {
     q: 'The Bible was written by men.',
     clarify: ['Did you expect it to be written by someone else?', 'What would a book from God look like, in your view?'],
-    assume: ['That human authorship rules out divine authorship.', 'That "written by men" means "unreliable".', 'That a message from God would have to bypass human language and personality.'],
+    assume: ['That if humans wrote it, God cannot be its author.', 'That "written by men" means "unreliable".', 'That a message from God would have to bypass human language and personality.'],
     flow: [
       ['them', 'The Bible was written by men.'],
       ['you', 'Agreed. What follows from that?'],
@@ -236,7 +236,7 @@ Q({ id: 'written-by-men', g: 'bible', heat: 1, moves: ['clarify', 'mirror'],
   es: {
     q: 'La Biblia la escribieron hombres.',
     clarify: ['¿Esperabas que la escribiera otro?', '¿Cómo sería, para ti, un libro que viniera de Dios?'],
-    assume: ['Que la autoría humana excluye la autoría divina.', 'Que «escrito por hombres» significa «poco fiable».', 'Que un mensaje de Dios tendría que saltarse el lenguaje y la personalidad humanos.'],
+    assume: ['Que, si lo escribieron hombres, Dios no puede ser su autor.', 'Que «escrito por hombres» significa «poco fiable».', 'Que un mensaje de Dios tendría que saltarse el lenguaje y la personalidad humanos.'],
     flow: [
       ['them', 'La Biblia la escribieron hombres.'],
       ['you', 'De acuerdo. ¿Y qué se sigue de eso?'],

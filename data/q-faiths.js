@@ -5,7 +5,7 @@ Q({ id: 'bible-corrupted', g: 'islam', heat: 2, moves: ['clarify', 'facts', 'roo
   en: {
     q: 'The Bible has been corrupted.',
     clarify: ['When was it corrupted: before or after Muhammad?', 'Can anyone change the words of God?'],
-    assume: ['That the Qur\'an teaches the Bible was corrupted.', 'That corruption happened at a time we cannot check.'],
+    assume: ['That the Qur\'an teaches the Bible was corrupted.', 'That the Bible was changed at a time from which we have no copies to check.'],
     flow: [
       ['them', 'The Bible has been corrupted.'],
       ['you', 'When? Before or after the time of Muhammad?'],
@@ -24,7 +24,7 @@ Q({ id: 'bible-corrupted', g: 'islam', heat: 2, moves: ['clarify', 'facts', 'roo
   es: {
     q: 'La Biblia ha sido corrompida.',
     clarify: ['¿Cuándo se corrompió: antes o después de Mahoma?', '¿Puede alguien cambiar las palabras de Dios?'],
-    assume: ['Que el Corán enseña que la Biblia fue corrompida.', 'Que la corrupción ocurrió en una época que no podemos comprobar.'],
+    assume: ['Que el Corán enseña que la Biblia fue corrompida.', 'Que la Biblia se cambió en una época de la que no tenemos copias para comprobarlo.'],
     flow: [
       ['them', 'La Biblia ha sido corrompida.'],
       ['you', '¿Cuándo? ¿Antes o después de la época de Mahoma?'],
@@ -46,7 +46,7 @@ Q({ id: 'trinity-math', g: 'islam', heat: 1, moves: ['clarify', 'facts', 'ground
   en: {
     q: 'How can God be three? 1 + 1 + 1 = 3.',
     clarify: ['What do you think Christians mean by the Trinity?', 'Who are the three, in your understanding?'],
-    assume: ['That the Trinity means three gods.', 'That the Trinity is God, Jesus and Mary (cf. Qur\'an 5:116).', 'That "one" and "three" refer to the same thing.'],
+    assume: ['That the Trinity means three gods.', 'That the Trinity is God, Jesus and Mary (as Qur\'an 5:116 seems to say).', 'That Christians say God is one and three in the same sense.'],
     flow: [
       ['them', 'One plus one plus one is three, not one.'],
       ['you', 'What do you think the Trinity is?'],
@@ -65,7 +65,7 @@ Q({ id: 'trinity-math', g: 'islam', heat: 1, moves: ['clarify', 'facts', 'ground
   es: {
     q: '¿Cómo puede Dios ser tres? 1 + 1 + 1 = 3.',
     clarify: ['¿Qué crees que entendemos los cristianos por Trinidad?', '¿Quiénes son los tres, según tú?'],
-    assume: ['Que la Trinidad significa tres dioses.', 'Que la Trinidad es Dios, Jesús y María (cf. Corán 5:116).', 'Que «uno» y «tres» se refieren a lo mismo.'],
+    assume: ['Que la Trinidad significa tres dioses.', 'Que la Trinidad es Dios, Jesús y María (como parece decir Corán 5:116).', 'Que los cristianos dicen que Dios es uno y tres en el mismo sentido.'],
     flow: [
       ['them', 'Uno más uno más uno son tres, no uno.'],
       ['you', '¿Qué crees que es la Trinidad?'],
@@ -125,8 +125,8 @@ Q({ id: 'where-jesus-said-god', g: 'islam', heat: 1, moves: ['mirror', 'clarify'
 Q({ id: 'not-crucified', g: 'islam', heat: 2, moves: ['facts', 'roof'],
   en: {
     q: 'Jesus was not crucified. It only appeared so (Qur\'an 4:157).',
-    clarify: ['Which sources are closer to the event?', 'If God made it appear so, who was deceived?'],
-    assume: ['That a source written about 600 years later outweighs first-century sources.', 'That God would create the appearance of a crucifixion.'],
+    clarify: ['Which sources were written closer to the crucifixion?', 'If God only made it look as if Jesus died on the cross, who was He deceiving?'],
+    assume: ['That a source written about 600 years later outweighs first-century sources.', 'That God would make witnesses see a crucifixion that did not happen.'],
     flow: [
       ['them', 'Jesus was not crucified.'],
       ['you', 'Which sources are closest to the event: the 1st century, or the 7th?'],
@@ -145,8 +145,8 @@ Q({ id: 'not-crucified', g: 'islam', heat: 2, moves: ['facts', 'roof'],
   },
   es: {
     q: 'Jesús no fue crucificado. Solo lo pareció (Corán 4:157).',
-    clarify: ['¿Qué fuentes están más cerca del suceso?', 'Si Dios hizo que lo pareciera, ¿a quién engañó?'],
-    assume: ['Que una fuente escrita unos 600 años después pesa más que las del siglo I.', 'Que Dios fingiría una crucifixión.'],
+    clarify: ['¿Qué fuentes se escribieron más cerca de la crucifixión?', 'Si Dios hizo que solo pareciera que Jesús murió en la cruz, ¿a quién estaba engañando?'],
+    assume: ['Que una fuente escrita unos 600 años después pesa más que las del siglo I.', 'Que Dios haría que los testigos vieran una crucifixión que no ocurrió.'],
     flow: [
       ['them', 'Jesús no fue crucificado.'],
       ['you', '¿Qué fuentes están más cerca del suceso: las del siglo I o las del VII?'],
@@ -209,7 +209,7 @@ Q({ id: 'jw-governing-body', g: 'jw', heat: 2, moves: ['burden', 'mirror', 'brid
   en: {
     q: 'The Governing Body is God\'s channel, the "faithful and discreet slave".',
     clarify: ['How do you know they are God\'s channel?', 'How does the Bible tell us to test a prophet?'],
-    assume: ['That an organisation can be trusted without testing it by Scripture.', 'That past failed expectations do not matter.'],
+    assume: ['That an organisation can be trusted without testing it by Scripture.', 'That it does not matter that the organisation announced dates that did not come true (for example, 1925 and 1975).'],
     flow: [
       ['you', 'If your organisation were mistaken, would you want to know?'],
       ['them', 'Yes, but it isn\'t.'],
@@ -230,7 +230,7 @@ Q({ id: 'jw-governing-body', g: 'jw', heat: 2, moves: ['burden', 'mirror', 'brid
   es: {
     q: 'El Cuerpo Gobernante es el canal de Dios, el «esclavo fiel y prudente».',
     clarify: ['¿Cómo sabes que son el canal de Dios?', '¿Cómo nos dice la Biblia que probemos a un profeta?'],
-    assume: ['Que se puede confiar en una organización sin probarla con la Escritura.', 'Que las expectativas fallidas del pasado no importan.'],
+    assume: ['Que se puede confiar en una organización sin probarla con la Escritura.', 'Que no importa que la organización anunciara fechas que no se cumplieron (por ejemplo, 1925 y 1975).'],
     flow: [
       ['you', 'Si tu organización estuviera equivocada, ¿querrías saberlo?'],
       ['them', 'Sí, pero no lo está.'],
@@ -292,7 +292,7 @@ Q({ id: 'lds-burning-bosom', g: 'lds', heat: 1, moves: ['clarify', 'mirror', 'br
   en: {
     q: 'Pray about the Book of Mormon, and God will confirm it with a feeling.',
     clarify: ['If my feeling said it was false, would you accept that?', 'How would you know if a feeling was mistaken?'],
-    assume: ['That inner feelings are a reliable test of truth.', 'That God would confirm something that contradicts what He has already said.'],
+    assume: ['That inner feelings are a reliable test of truth.', 'That God would confirm something that contradicts what He has already said in the Bible.'],
     flow: [
       ['them', 'Pray, and you\'ll feel it\'s true (Moroni 10:4).'],
       ['you', 'Muslims and others report the same kind of confirmation for their books. Can they all be true?'],
@@ -311,7 +311,7 @@ Q({ id: 'lds-burning-bosom', g: 'lds', heat: 1, moves: ['clarify', 'mirror', 'br
   es: {
     q: 'Ora sobre el Libro de Mormón y Dios te lo confirmará con un sentimiento.',
     clarify: ['Si mi sentimiento dijera que es falso, ¿lo aceptarías?', '¿Cómo sabrías si un sentimiento está equivocado?'],
-    assume: ['Que los sentimientos interiores son una prueba fiable de la verdad.', 'Que Dios confirmaría algo que contradice lo que ya ha dicho.'],
+    assume: ['Que los sentimientos interiores son una prueba fiable de la verdad.', 'Que Dios confirmaría algo que contradice lo que ya dijo en la Biblia.'],
     flow: [
       ['them', 'Ora, y sentirás que es verdad (Moroni 10:4).'],
       ['you', 'Musulmanes y otros describen el mismo tipo de confirmación para sus libros. ¿Pueden ser todos verdad?'],
@@ -374,7 +374,7 @@ Q({ id: 'lds-great-apostasy', g: 'lds', heat: 1, moves: ['clarify', 'roof'],
   en: {
     q: 'The church fell into total apostasy and needed to be restored.',
     clarify: ['When did the church fall completely?', 'What did Jesus promise about His church?'],
-    assume: ['That Jesus\' promises about the church could fail.', 'That a later restoration would be more secure than the original.'],
+    assume: ['That Jesus\' promises about the church could fail.', 'That a church restored some 1,800 years later deserves more trust than the church of the apostles.'],
     flow: [
       ['them', 'After the apostles, the church fell away completely.'],
       ['you', 'Jesus said the gates of hell would not prevail against His church (Matt 16:18). Did they prevail?'],
@@ -391,7 +391,7 @@ Q({ id: 'lds-great-apostasy', g: 'lds', heat: 1, moves: ['clarify', 'roof'],
   es: {
     q: 'La iglesia cayó en una apostasía total y tuvo que ser restaurada.',
     clarify: ['¿Cuándo cayó la iglesia por completo?', '¿Qué prometió Jesús sobre su iglesia?'],
-    assume: ['Que las promesas de Jesús sobre la iglesia podían fallar.', 'Que una restauración posterior sería más segura que el original.'],
+    assume: ['Que las promesas de Jesús sobre la iglesia podían fallar.', 'Que una iglesia restaurada unos 1.800 años después merece más confianza que la de los apóstoles.'],
     flow: [
       ['them', 'Tras los apóstoles, la iglesia se apartó por completo.'],
       ['you', 'Jesús dijo que las puertas del infierno no prevalecerían contra su iglesia (Mt 16:18). ¿Prevalecieron?'],
@@ -412,7 +412,7 @@ Q({ id: 'sola-scriptura', g: 'catholic', heat: 1, moves: ['clarify', 'mirror', '
   en: {
     q: 'Where does the Bible teach "sola Scriptura"?',
     clarify: ['What do you understand by sola Scriptura?', 'Where does the Bible teach an infallible magisterium?'],
-    assume: ['That sola Scriptura means "the Bible is the only source of any truth".', 'That rejecting it leaves a clearer rule than accepting it.'],
+    assume: ['That sola Scriptura means "the Bible is the only source of any truth".', 'That without sola Scriptura it would be easier to know what is true.'],
     flow: [
       ['them', 'Sola Scriptura isn\'t in the Bible.'],
       ['you', 'What do you understand by it?'],
@@ -432,7 +432,7 @@ Q({ id: 'sola-scriptura', g: 'catholic', heat: 1, moves: ['clarify', 'mirror', '
   es: {
     q: '¿Dónde enseña la Biblia la «sola Scriptura»?',
     clarify: ['¿Qué entiendes por sola Scriptura?', '¿Dónde enseña la Biblia un magisterio infalible?'],
-    assume: ['Que sola Scriptura significa «la Biblia es la única fuente de toda verdad».', 'Que rechazarla deja una regla más clara que aceptarla.'],
+    assume: ['Que sola Scriptura significa «la Biblia es la única fuente de toda verdad».', 'Que sin la sola Scriptura sería más fácil saber qué es verdad.'],
     flow: [
       ['them', 'La sola Scriptura no está en la Biblia.'],
       ['you', '¿Qué entiendes por ella?'],
@@ -455,7 +455,7 @@ Q({ id: 'church-gave-bible', g: 'catholic', heat: 1, moves: ['clarify', 'mirror'
   en: {
     q: 'The Catholic Church gave you the Bible.',
     clarify: ['Did the Church create the authority of the books, or recognise it?', 'Who gave the Old Testament to the world?'],
-    assume: ['That recognising Scripture gives authority over Scripture.', 'That the canon was unknown until a council defined it.'],
+    assume: ['That whoever recognises which books are Scripture has authority over them.', 'That the canon was unknown until a council defined it.'],
     flow: [
       ['them', 'Without the Church, you wouldn\'t have a Bible.'],
       ['you', 'Who recognised the Old Testament books before Christ?'],
@@ -474,7 +474,7 @@ Q({ id: 'church-gave-bible', g: 'catholic', heat: 1, moves: ['clarify', 'mirror'
   es: {
     q: 'La Iglesia católica te dio la Biblia.',
     clarify: ['¿La Iglesia creó la autoridad de los libros, o la reconoció?', '¿Quién dio al mundo el Antiguo Testamento?'],
-    assume: ['Que reconocer la Escritura da autoridad sobre la Escritura.', 'Que el canon era desconocido hasta que un concilio lo definió.'],
+    assume: ['Que quien reconoce qué libros son Escritura tiene autoridad sobre ellos.', 'Que el canon era desconocido hasta que un concilio lo definió.'],
     flow: [
       ['them', 'Sin la Iglesia no tendrías Biblia.'],
       ['you', '¿Quién reconoció los libros del Antiguo Testamento antes de Cristo?'],

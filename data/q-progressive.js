@@ -52,8 +52,8 @@ Q({ id: 'jesus-social-revolutionary', g: 'progressive', heat: 2, moves: ['clarif
 Q({ id: 'bible-moral-arc', g: 'progressive', heat: 2, moves: ['ground', 'clarify'],
   en: {
     q: 'The Bible\'s morality evolves, so we should keep evolving past it. Love wins over the old rules.',
-    clarify: ['Evolves toward what standard?', 'Who decides which parts are outdated?'],
-    assume: ['That there is a moral arc independent of the Bible that judges the Bible.', 'That "love wins" is a standard found outside the Bible.'],
+    clarify: ['If it evolves, towards what? Who sets the direction?', 'Who decides which parts are outdated?'],
+    assume: ['That there is a moral direction, independent of the Bible, by which the Bible can be judged.', 'That the idea that love is above everything does not come from the Bible itself.'],
     flow: [
       ['them', 'The Bible\'s morality evolves, so let\'s keep going. Love wins over the old rules.'],
       ['you', 'Evolves toward what? What is the standard of "better"?'],
@@ -75,8 +75,8 @@ Q({ id: 'bible-moral-arc', g: 'progressive', heat: 2, moves: ['ground', 'clarify
   },
   es: {
     q: 'La moral de la Biblia evoluciona, así que sigamos evolucionando más allá de ella. El amor gana a las viejas reglas.',
-    clarify: ['¿Evoluciona hacia qué criterio?', '¿Quién decide qué partes están anticuadas?'],
-    assume: ['Que hay un arco moral independiente de la Biblia que juzga a la Biblia.', 'Que «el amor gana» es un criterio que se encuentra fuera de la Biblia.'],
+    clarify: ['Si evoluciona, ¿hacia dónde? ¿Quién marca la dirección?', '¿Quién decide qué partes están anticuadas?'],
+    assume: ['Que existe una dirección moral, independiente de la Biblia, con la que se puede juzgar a la Biblia.', 'Que la idea de que el amor está por encima de todo no viene de la propia Biblia.'],
     flow: [
       ['them', 'La moral de la Biblia evoluciona, así que sigamos. El amor gana a las viejas reglas.'],
       ['you', '¿Evoluciona hacia qué? ¿Cuál es el criterio de «mejor»?'],
@@ -98,8 +98,8 @@ Q({ id: 'bible-moral-arc', g: 'progressive', heat: 2, moves: ['ground', 'clarify
   },
   voices: [
     { by: 'machen', book: 'christianity-liberalism', exact: false,
-      en: 'Machen argued in 1923 that "liberal Christianity" is not a milder, modern Christianity but a different religion: it keeps the name of Christ while exchanging the gospel for the spirit of the age. The real question, he said, is not whether the church moves with the times but whether it keeps the message it was given.',
-      es: 'Machen sostenía en 1923 que el «cristianismo liberal» no es un cristianismo más suave y moderno, sino otra religión: conserva el nombre de Cristo mientras cambia el evangelio por el espíritu de la época. La verdadera pregunta, decía, no es si la iglesia avanza con los tiempos, sino si conserva el mensaje que recibió.' }
+      en: 'Machen argued in 1923 that "liberal Christianity" is not a milder, modern Christianity but a different religion: it keeps the name of Christ while exchanging the gospel for the spirit of the age.',
+      es: 'Machen sostenía en 1923 que el «cristianismo liberal» no es un cristianismo más suave y moderno, sino otra religión: conserva el nombre de Cristo mientras cambia el evangelio por el espíritu de la época.' }
   ]
 });
 

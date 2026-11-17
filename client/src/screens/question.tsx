@@ -95,8 +95,8 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
       {!!d.comebacks?.length && (
         <Section title={t.comebacks}>
           <Grid min={340} gap={space.s}>{d.comebacks.map(([they, you], i) => (
-            <Card key={i}>
-              <Txt v="label">{t.theySay}</Txt>
+            <Card key={i} style={{ borderLeftWidth: 4, borderLeftColor: c.pinkLine }}>
+              <Txt v="label" style={{ color: c.pink }}>{t.theySay}</Txt>
               <Md v="italic">{quote(they, lang)}</Md>
               <Txt v="label" style={{ marginTop: space.s }}>{t.youSay}</Txt>
               <Md>{you}</Md>

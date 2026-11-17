@@ -112,7 +112,7 @@ export function Talk({ q, step, onDone, onNext, nextLabel }: { q: Question; step
       </View>}
 
       {flowEnd && !!cbs.length && <View style={{ gap: space.m, marginTop: space.l }}>
-        <Txt v="h3">{t.pressTitle}</Txt>
+        <Txt v="h3" style={{ color: c.pink }}>{t.pressTitle}</Txt>
         {cbs.slice(0, Math.min(press + 1, cbs.length)).map(([them, reply], i) => <View key={i} style={{ gap: space.s }}>
           <Bubble who={t.skeptic}>{quote(them, lang)}</Bubble>
           {i < press && <Bubble who={t.you} mine>{reply}</Bubble>}

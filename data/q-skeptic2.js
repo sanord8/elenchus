@@ -56,7 +56,7 @@ Q({ id: 'evolution-disproves', g: 'skeptic', heat: 1, moves: ['clarify', 'facts'
   en: {
     q: 'Evolution has disproved God.',
     clarify: ['What do you mean by evolution: change over time, common descent, or a process that no mind is behind?', 'Which part of the evidence shows that no one is behind it?'],
-    assume: ['That "unguided" is a finding of biology rather than a philosophy added to it.', 'That Genesis must be read as a science textbook.', 'That if a process explains something, no one stands behind the process.'],
+    assume: ['That biology has shown there is no purpose behind evolution.', 'That Genesis must be read as a science textbook.', 'That if a process explains something, no one stands behind the process.'],
     flow: [
       ['them', 'Evolution has disproved God.'],
       ['you', 'Which part: that species change, or that no mind is behind it?'],
@@ -78,7 +78,7 @@ Q({ id: 'evolution-disproves', g: 'skeptic', heat: 1, moves: ['clarify', 'facts'
   es: {
     q: 'La evolución ha refutado a Dios.',
     clarify: ['¿Qué entiendes por evolución: cambio a lo largo del tiempo, ascendencia común, o un proceso sin ninguna mente detrás?', '¿Qué parte de las pruebas muestra que no hay nadie detrás?'],
-    assume: ['Que «no guiado» es un resultado de la biología y no una filosofía añadida a ella.', 'Que el Génesis debe leerse como un libro de ciencias.', 'Que si un proceso explica algo, nadie está detrás del proceso.'],
+    assume: ['Que la biología ha demostrado que no hay ningún propósito detrás de la evolución.', 'Que el Génesis debe leerse como un libro de ciencias.', 'Que si un proceso explica algo, nadie está detrás del proceso.'],
     flow: [
       ['them', 'La evolución ha refutado a Dios.'],
       ['you', '¿Qué parte: que las especies cambian, o que no hay ninguna mente detrás?'],
@@ -109,7 +109,7 @@ Q({ id: 'atheism-lack-belief', g: 'skeptic', heat: 1, moves: ['clarify', 'burden
   en: {
     q: 'Atheism is just a lack of belief. I don\'t have to prove anything.',
     clarify: ['Do you think God does not exist, or are you unsure?', 'Is your view that the universe is all there is?'],
-    assume: ['That a definition can settle who carries the burden of proof.', 'That the person holds no view about whether God exists.', 'That not believing is a neutral, cost-free position.'],
+    assume: ['That defining atheism differently is enough to avoid giving reasons.', 'That the person holds no view about whether God exists.', 'That not believing is a neutral, cost-free position.'],
     flow: [
       ['them', 'Atheism is just lack of belief. I don\'t need to prove anything.'],
       ['you', 'Fair enough. So do you think God does not exist, or are you unsure?'],
@@ -124,13 +124,13 @@ Q({ id: 'atheism-lack-belief', g: 'skeptic', heat: 1, moves: ['clarify', 'burden
       ['You can\'t prove a negative.', 'We prove negatives all the time: there is no elephant in this room. What you mean is that this one is hard. Then the honest position is "I don\'t know", not "there is no God".'],
       ['The burden is on whoever says something exists.', 'The burden is on whoever claims anything. "Matter and energy are all there is" is a claim about everything that exists. It needs support like any other.']
     ],
-    facts: [['The "lack of belief" definition was argued for influentially by philosopher Antony Flew.', 'Antony Flew, "The Presumption of Atheism" (1972; book 1976)'], ['Standard philosophy reference works define atheism as the claim that God does not exist.', 'Stanford Encyclopedia of Philosophy, "Atheism and Agnosticism"']],
+    facts: [['The "lack of belief" definition was argued for influentially by philosopher Antony Flew.', 'Antony Flew, "The Presumption of Atheism" (1972; book 1976)'], ['Standard philosophy reference works define atheism as the claim that God does not exist.', 'Paul Draper, "Atheism and Agnosticism", Stanford Encyclopedia of Philosophy (2017)']],
     refs: ['Psalm 14:1', 'Acts 17:27-28', 'Romans 1:20']
   },
   es: {
     q: 'El ateísmo es solo falta de creencia. Yo no tengo que demostrar nada.',
     clarify: ['¿Crees que Dios no existe, o no estás seguro?', '¿Tu postura es que el universo es todo lo que hay?'],
-    assume: ['Que una definición puede decidir quién carga con la prueba.', 'Que la persona no tiene ninguna postura sobre si Dios existe.', 'Que no creer es una posición neutral y sin coste.'],
+    assume: ['Que basta con definir el ateísmo de otra forma para no tener que dar razones.', 'Que la persona no tiene ninguna postura sobre si Dios existe.', 'Que no creer es una posición neutral y sin coste.'],
     flow: [
       ['them', 'El ateísmo es solo falta de creencia. No tengo que demostrar nada.'],
       ['you', 'Vale. Entonces, ¿crees que Dios no existe, o no estás seguro?'],
@@ -145,7 +145,7 @@ Q({ id: 'atheism-lack-belief', g: 'skeptic', heat: 1, moves: ['clarify', 'burden
       ['No se puede demostrar una negación.', 'Demostramos negaciones a diario: en esta habitación no hay un elefante. Lo que quieres decir es que esta es difícil. Entonces lo honesto es «no lo sé», no «Dios no existe».'],
       ['La carga es de quien dice que algo existe.', 'La carga es de quien afirma cualquier cosa. «La materia y la energía son todo lo que hay» es una afirmación sobre todo lo que existe. Necesita apoyo como cualquier otra.']
     ],
-    facts: [['La definición de «falta de creencia» la defendió con mucha influencia el filósofo Antony Flew.', 'Antony Flew, «The Presumption of Atheism» (1972; libro 1976)'], ['Las obras de referencia de filosofía definen el ateísmo como la afirmación de que Dios no existe.', 'Stanford Encyclopedia of Philosophy, «Atheism and Agnosticism»']],
+    facts: [['La definición de «falta de creencia» la defendió con mucha influencia el filósofo Antony Flew.', 'Antony Flew, «The Presumption of Atheism» (1972; libro 1976)'], ['Las obras de referencia de filosofía definen el ateísmo como la afirmación de que Dios no existe.', 'Paul Draper, «Atheism and Agnosticism», Stanford Encyclopedia of Philosophy (2017)']],
     refs: ['Salmos 14:1', 'Hechos 17:27-28', 'Romanos 1:20']
   },
   read: [['tactics', null, 'Columbo, step 2: "How did you come to that conclusion?"', 'Colombo, paso 2: «¿Cómo has llegado a esa conclusión?».'], ['enough-faith', null, 'Why atheism also requires faith.', 'Por qué el ateísmo también requiere fe.']]
@@ -203,7 +203,7 @@ Q({ id: 'natural-evil', g: 'skeptic', heat: 3, moves: ['bridge', 'clarify', 'gro
   en: {
     q: 'Why does God allow earthquakes and children with cancer?',
     clarify: ['Is this a question you are asking for someone you love?', 'What would you expect a good God to do?'],
-    assume: ['That a good God would prevent all suffering we cannot see a reason for.', 'That if we cannot see a reason, there is none.', 'That a world of stable laws could have all the goods with none of the dangers.'],
+    assume: ['That a good God would prevent all suffering we cannot see a reason for.', 'That if we cannot see a reason, there is none.', 'That a world with fixed natural laws could give us every good thing without any danger.'],
     flow: [
       ['them', 'Why does God allow earthquakes and children with cancer?'],
       ['you', 'Can I ask first: is this abstract for you, or has it touched someone you love?'],
@@ -227,7 +227,7 @@ Q({ id: 'natural-evil', g: 'skeptic', heat: 3, moves: ['bridge', 'clarify', 'gro
   es: {
     q: '¿Por qué permite Dios los terremotos y que haya niños con cáncer?',
     clarify: ['¿Es una pregunta que haces por alguien a quien quieres?', '¿Qué esperarías que hiciera un Dios bueno?'],
-    assume: ['Que un Dios bueno impediría todo sufrimiento cuyo motivo no vemos.', 'Que si no vemos un motivo, no lo hay.', 'Que un mundo con leyes estables podría tener todos los bienes sin ninguno de los peligros.'],
+    assume: ['Que un Dios bueno impediría todo sufrimiento cuyo motivo no vemos.', 'Que si no vemos un motivo, no lo hay.', 'Que un mundo con leyes naturales fijas podría darnos todo lo bueno sin ningún peligro.'],
     flow: [
       ['them', '¿Por qué permite Dios los terremotos y los niños con cáncer?'],
       ['you', 'Antes, ¿puedo preguntarte si es algo abstracto para ti, o te ha tocado con alguien a quien quieres?'],
@@ -260,7 +260,7 @@ Q({ id: 'extraordinary-claims', g: 'skeptic', heat: 1, moves: ['clarify', 'mirro
   en: {
     q: 'Extraordinary claims require extraordinary evidence.',
     clarify: ['What would count as extraordinary evidence for you?', 'Who decides in advance what is extraordinary?'],
-    assume: ['That "extraordinary" is set by what the skeptic finds unlikely beforehand.', 'That historical evidence must be of a special kind when the event is a miracle.', 'That the slogan itself is obviously true.'],
+    assume: ['That something is "extraordinary" simply because the skeptic finds it unlikely before looking at the evidence.', 'That historical evidence must be of a special kind when the event is a miracle.', 'That the slogan is obviously true and needs no explanation.'],
     flow: [
       ['them', 'Extraordinary claims require extraordinary evidence.'],
       ['you', 'What would count as extraordinary evidence for you?'],
@@ -282,7 +282,7 @@ Q({ id: 'extraordinary-claims', g: 'skeptic', heat: 1, moves: ['clarify', 'mirro
   es: {
     q: 'Las afirmaciones extraordinarias requieren pruebas extraordinarias.',
     clarify: ['¿Qué contaría para ti como prueba extraordinaria?', '¿Quién decide de antemano qué es extraordinario?'],
-    assume: ['Que lo «extraordinario» lo fija lo que el escéptico ve improbable de antemano.', 'Que las pruebas históricas deben ser de un tipo especial cuando se trata de un milagro.', 'Que el eslogan es evidentemente verdadero.'],
+    assume: ['Que algo es «extraordinario» simplemente porque al escéptico le parece improbable antes de mirar las pruebas.', 'Que las pruebas históricas deben ser de un tipo especial cuando se trata de un milagro.', 'Que la frase es obviamente verdadera y no hace falta explicarla.'],
     flow: [
       ['them', 'Las afirmaciones extraordinarias requieren pruebas extraordinarias.'],
       ['you', '¿Qué contaría para ti como prueba extraordinaria?'],

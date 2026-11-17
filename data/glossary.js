@@ -59,7 +59,7 @@ GL({ id: 'hilasterion', lang: 'grc', term: 'ἱλαστήριον', tr: 'hilast�
 GL({ id: 'homoousios', lang: 'grc', term: 'ὁμοούσιος', tr: 'homoousios', refs: ['Creed of Nicaea (325)'], qs: ['trinity-math'], trads: ['christianity'],
   en: { gloss: 'of the same substance', note: 'The Nicene word for the Son\'s relation to the Father; not in the Bible, but chosen to say what John 1:1 says.' },
   es: { gloss: 'de la misma sustancia', note: 'La palabra de Nicea para la relación del Hijo con el Padre; no está en la Biblia, pero se eligió para decir lo que dice Juan 1:1.' } });
-GL({ id: 'theotokos', lang: 'grc', term: 'Θεοτόκος', tr: 'Theotokos', refs: ['Council of Ephesus (431)'], qs: ['pray-to-saints'], trads: ['catholic', 'orthodox'],
+GL({ id: 'theotokos', lang: 'grc', term: 'Θεοτόκος', tr: 'Theotokos', refs: ['Council of Ephesus (431)'], qs: ['pray-to-saints', 'mary-honour'], trads: ['catholic', 'orthodox'],
   en: { gloss: 'God-bearer', note: 'A statement about Jesus (he is God from conception) before it is a statement about Mary.' },
   es: { gloss: 'Madre de Dios, la que da a luz a Dios', note: 'Una afirmación sobre Jesús (es Dios desde la concepción) antes que sobre María.' } });
 
@@ -123,9 +123,9 @@ GL({ id: 'karma', lang: 'sa', term: 'कर्म', tr: 'karma', refs: ['Bhagava
 GL({ id: 'moksha', lang: 'sa', term: 'मोक्ष', tr: 'mokṣa', refs: ['Bhagavad Gita 18'], qs: ['reincarnation', 'all-religions-same'], trads: ['hinduism'],
   en: { gloss: 'liberation', note: 'Release from the cycle of rebirth.' },
   es: { gloss: 'liberación', note: 'Salida del ciclo de renacimientos.' } });
-GL({ id: 'nibbana', lang: 'pi', term: 'nibbāna', tr: 'nibbāna (nirvāṇa)', refs: ['SN 56.11'], qs: ['reincarnation'], trads: ['buddhism'],
+GL({ id: 'nibbana', lang: 'pi', term: 'nibbāna', tr: 'nibbāna (nirvāṇa)', refs: ['SN 56.11'], qs: ['reincarnation', 'buddhism-no-god'], trads: ['buddhism'],
   en: { gloss: 'extinguishing', note: 'The end of craving and of rebirth.' },
   es: { gloss: 'extinción', note: 'El fin del deseo y del renacimiento.' } });
-GL({ id: 'anatta', lang: 'pi', term: 'anattā', tr: 'anattā', refs: ['SN 22.59'], qs: ['reincarnation'], trads: ['buddhism'],
+GL({ id: 'anatta', lang: 'pi', term: 'anattā', tr: 'anattā', refs: ['SN 22.59'], qs: ['reincarnation', 'buddhism-no-god'], trads: ['buddhism'],
   en: { gloss: 'not-self', note: 'No permanent self underlies the person.' },
   es: { gloss: 'no-yo', note: 'No hay un yo permanente debajo de la persona.' } });
