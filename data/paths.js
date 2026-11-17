@@ -62,7 +62,7 @@ QA.paths = [
     en: { name: 'Spiritual, not religious', sum: 'For the friend who wants God without religion, and meaning without rules.' },
     es: { name: 'Espirituales sin religión', sum: 'Para el amigo que quiere a Dios sin religión, y sentido sin reglas.' },
     steps: [
-      ['spiritual-not-religious'], ['indifferent'], ['reincarnation'], ['buddhism-no-god'], ['religion-private']
+      ['spiritual-not-religious'], ['indifferent'], ['reincarnation'], ['near-death'], ['buddhism-no-god'], ['religion-private']
     ] },
   { id: 'progressive-path',
     en: { name: 'Progressive Christianity', sum: 'The questions of friends who keep Christ but want to move past the Bible. Concede first, then disagree gently.' },

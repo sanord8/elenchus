@@ -90,12 +90,12 @@ New questions (gaps, Spain first)
 - [x] "Soy católico, pero no practicante" (cultural Catholicism)
 - [x] The Church and Franco / nacionalcatolicismo (incl. how Spanish Protestants fared)
 - [x] Church abuse scandals (Defensor del Pueblo report, 2023)
-- [ ] Catholic: ~~Mary, purgatory, confession to a priest~~ (done); the Eucharist, papal infallibility (group has 5)
-- [ ] ~~JW: 1914, blood transfusions; LDS: baptism for the dead~~ (done); Book of Mormon as "another testament" (4 each)
-- [ ] Skeptic: ~~multiverse vs fine-tuning, "the soul is just the brain"~~ (done); near-death experiences
-- [ ] Bible: ~~Exodus and archaeology~~ (done); Noah's flood, virgin birth borrowed
-- [ ] Other faiths: ~~Buddhism ("no God needed")~~ (done); "karma is fairer than grace"
-- [ ] Doubts: ~~unpardonable sin, depression and faith, friends deconstructing~~ (done); porn and shame
+- [x] Catholic: Mary, purgatory, confession to a priest, the Eucharist, papal infallibility (group has 5)
+- [x] JW: 1914, blood transfusions; LDS: baptism for the dead, Book of Mormon as "another testament" (4 each)
+- [x] Skeptic: multiverse vs fine-tuning, "the soul is just the brain", near-death experiences
+- [x] Bible: Exodus and archaeology, Noah's flood, virgin birth borrowed
+- [x] (karma: covered by reincarnation + grace-unfair; Upanishad source added) Other faiths: Buddhism ("no God needed"), "karma is fairer than grace"
+- [x] Doubts: unpardonable sin, depression and faith, friends deconstructing, porn and shame
 
 Study cards (Practice)
 - [ ] Deck filter: group, path, saved

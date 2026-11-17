@@ -45,6 +45,7 @@ QA.paths.push(
       ['depression-faith', 'How did God care for Elijah when he wanted to die?', '¿Cómo cuidó Dios de Elías cuando quería morirse?'],
       ['god-silent', 'Which psalm says what you feel right now?', '¿Qué salmo dice lo que sientes ahora mismo?'],
       ['friends-deconstructing', 'How can you stay a good friend to someone who is leaving?', '¿Cómo puedes seguir siendo buen amigo de alguien que se está yendo?'],
+      ['porn-shame', 'Why does hiding make a struggle stronger?', '¿Por qué esconder una lucha la hace más fuerte?'],
       ['assurance', 'Who is holding whom?', '¿Quién sujeta a quién?']
     ] },
 
@@ -77,6 +78,7 @@ QA.paths.push(
     es: { name: 'Misioneros mormones', sum: 'Para cuando los misioneros de camisa blanca se paran a hablar. Suelen ser jóvenes y estar lejos de casa: ofrece amistad además de preguntas.' },
     steps: [
       ['lds-burning-bosom', 'When has a strong feeling misled you?', '¿Cuándo te ha engañado un sentimiento fuerte?'],
+      ['book-of-mormon', 'How would you test a new book that claims to come from God?', '¿Cómo pondrías a prueba un libro nuevo que dice venir de Dios?'],
       ['lds-god-was-man', 'What changes if God has always been God?', '¿Qué cambia si Dios siempre ha sido Dios?'],
       ['lds-great-apostasy', 'If the church disappeared, what would Jesus\' promise mean?', 'Si la iglesia desapareció, ¿qué significaría la promesa de Jesús?'],
       ['lds-archaeology', 'Why do we expect history to leave traces?', '¿Por qué esperamos que la historia deje rastro?'],
@@ -84,16 +86,25 @@ QA.paths.push(
     ] },
 
   { id: 'catholic-family',
-    en: { name: 'A family conversation with Catholics', sum: 'Seven questions Catholic friends and relatives often ask evangelicals. We share the creeds; this is a conversation within the family, not a fight.' },
-    es: { name: 'Conversación en familia con católicos', sum: 'Siete preguntas que amigos y familiares católicos suelen hacer a los evangélicos. Compartimos los credos: es una conversación en familia, no una pelea.' },
+    en: { name: 'A family conversation with Catholics', sum: 'Five questions about authority that Catholic friends and relatives often ask evangelicals. We share the creeds; this is a conversation within the family, not a fight.' },
+    es: { name: 'Conversación en familia con católicos', sum: 'Cinco preguntas sobre la autoridad que amigos y familiares católicos suelen hacer a los evangélicos. Compartimos los credos: es una conversación en familia, no una pelea.' },
     steps: [
       ['sola-scriptura', 'What do we agree on before we disagree?', '¿En qué estamos de acuerdo antes de discrepar?'],
       ['church-gave-bible', 'Does recognising something give you authority over it?', '¿Reconocer algo te da autoridad sobre ello?'],
       ['peter-rock', 'What did Peter himself say about the rock (1 Peter 2:4-8)?', '¿Qué dijo el propio Pedro sobre la piedra (1 Pedro 2:4-8)?'],
-      ['james-faith-works', 'How can James and Paul both be right?', '¿Cómo pueden tener razón Santiago y Pablo a la vez?'],
+      ['papal-infallibility', 'Does an infallible teacher remove the need to interpret?', '¿Un maestro infalible quita la necesidad de interpretar?'],
+      ['james-faith-works', 'How can James and Paul both be right?', '¿Cómo pueden tener razón Santiago y Pablo a la vez?']
+    ] },
+
+  { id: 'catholic-practice',
+    en: { name: 'Mass, Mary and the saints', sum: 'Five questions about Catholic practice. Many Catholics live these with deep devotion: start from what you share, and keep pointing to Christ.' },
+    es: { name: 'La misa, la Virgen y los santos', sum: 'Cinco preguntas sobre la práctica católica. Muchos católicos las viven con mucha devoción: empieza por lo que compartís y sigue señalando a Cristo.' },
+    steps: [
+      ['eucharist', 'How do we meet Christ in the Lord\'s Supper?', '¿Cómo nos encontramos con Cristo en la Santa Cena?'],
+      ['mary-honour', 'What did Mary herself tell people to do?', '¿Qué le dijo la propia María a la gente que hiciera?'],
       ['pray-to-saints', 'Why do we go straight to the Father through Christ?', '¿Por qué vamos directamente al Padre por medio de Cristo?'],
-      ['purgatory', 'What did the cross pay for: part of our debt, or all of it?', '¿Qué pagó la cruz: parte de nuestra deuda, o toda?'],
-      ['confession-priest', 'Who have you confessed to, and what did it do for you?', '¿Con quién te has confesado alguna vez, y qué te aportó?']
+      ['confession-priest', 'Who have you confessed to, and what did it do for you?', '¿Con quién te has confesado alguna vez, y qué te aportó?'],
+      ['purgatory', 'What did the cross pay for: part of our debt, or all of it?', '¿Qué pagó la cruz: parte de nuestra deuda, o toda?']
     ] },
 
   { id: 'science-faith',
@@ -110,13 +121,14 @@ QA.paths.push(
     ] },
 
   { id: 'real-jesus',
-    en: { name: 'The Bible and history', sum: 'Six popular claims about the Bible, Jesus and the early church, and what the historical sources actually say.' },
-    es: { name: 'La Biblia y la historia', sum: 'Seis afirmaciones populares sobre la Biblia, Jesús y la iglesia primitiva, y lo que dicen de verdad las fuentes históricas.' },
+    en: { name: 'The Bible and history', sum: 'Seven popular claims about the Bible, Jesus and the early church, and what the historical sources actually say.' },
+    es: { name: 'La Biblia y la historia', sum: 'Siete afirmaciones populares sobre la Biblia, Jesús y la iglesia primitiva, y lo que dicen de verdad las fuentes históricas.' },
     steps: [
       ['jesus-myth', 'Which ancient sources outside the Bible mention Jesus?', '¿Qué fuentes antiguas fuera de la Biblia mencionan a Jesús?'],
       ['gospels-anonymous', 'How do we know who wrote any ancient book?', '¿Cómo sabemos quién escribió cualquier libro antiguo?'],
       ['constantine-canon', 'Which books did Christians already read before Nicaea?', '¿Qué libros leían ya los cristianos antes de Nicea?'],
       ['pagan-copycat', 'Where did the claim come from: an ancient text or a modern video?', '¿De dónde salió la afirmación: de un texto antiguo o de un vídeo moderno?'],
+      ['virgin-birth', 'What is the difference between a god who desires a woman and God who becomes a man?', '¿Qué diferencia hay entre un dios que desea a una mujer y Dios que se hace hombre?'],
       ['paul-invented', 'What did the first Christians believe before Paul wrote?', '¿Qué creían los primeros cristianos antes de que Pablo escribiera?'],
       ['exodus-archaeology', 'What is the difference between "not found" and "did not happen"?', '¿Qué diferencia hay entre «no se ha encontrado» y «no ocurrió»?']
     ] },
@@ -156,6 +168,7 @@ QA.paths.push(
       ['christianity-western', 'Where are most Christians in the world today?', '¿Dónde están hoy la mayoría de los cristianos del mundo?'],
       ['true-for-you', 'What is the difference between a taste and a truth?', '¿Qué diferencia hay entre un gusto y una verdad?'],
       ['ot-moral-monster', 'By what standard do we judge God?', '¿Con qué criterio juzgamos a Dios?'],
+      ['noah-flood', 'Is the story more about the water or about what God is like?', '¿El relato habla más del agua o de cómo es Dios?'],
       ['hell-loving-god', 'Can someone who loves also be just?', '¿Puede quien ama ser también justo?']
     ] }
 );
