@@ -3,6 +3,7 @@ import { useMemo, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 
 import { ExternalLink } from '@/components/external-link';
+import { GROUP_ICON, Icon, IconTile } from '@/components/icon';
 import { QuestionRow } from '@/components/question-row';
 import { SearchField } from '@/components/search-field';
 import { Card, Chip, Fold, Grid, Md, Row, Screen, Section, Txt, useWide } from '@/components/ui';
@@ -67,9 +68,10 @@ export function Home() {
     <Section title={wide ? t.groupsTitle : t.topicsTitle} style={wide ? { marginTop: space.xxl + space.s } : undefined}>
       <Grid min={wide ? 280 : 150} gap={space.s}>
         {shown.map(([g, qs]) => (
-          <Card key={g.id} href={{ pathname: '/questions', params: { g: g.id } }} style={{ paddingVertical: space.m, minHeight: wide ? undefined : 64, justifyContent: 'center' }}>
-            <Row style={{ flexWrap: 'nowrap' }}>
-              <Txt v="h3" style={{ flex: 1, fontSize: wide ? 17 : 15, lineHeight: wide ? 23 : 20 }}>{g[lang]}</Txt>
+          <Card key={g.id} href={{ pathname: '/questions', params: { g: g.id } }} style={{ paddingVertical: space.m, minHeight: wide ? undefined : 96, justifyContent: wide ? 'center' : 'space-between', gap: wide ? 0 : space.s }}>
+            <Row style={{ flexWrap: 'nowrap', justifyContent: 'space-between' }}>
+              <IconTile name={GROUP_ICON[g.id]} size={wide ? 32 : 34} />
+              {wide && <Txt v="h3" style={{ flex: 1, marginLeft: space.s }}>{g[lang]}</Txt>}
               {wide && (
                 <View style={{ width: 64, height: 6, backgroundColor: c.paper3, borderRadius: 3 }}>
                   <View style={{ width: `${(qs.length / max) * 100}%`, height: 6, backgroundColor: c.prussian, borderRadius: 3 }} />
@@ -77,6 +79,7 @@ export function Home() {
               )}
               <Txt v="muted" style={{ width: wide ? 24 : undefined, textAlign: 'right', fontSize: 14 }}>{qs.length}</Txt>
             </Row>
+            {!wide && <Txt v="h3" style={{ fontSize: 15, lineHeight: 20 }}>{g[lang]}</Txt>}
           </Card>
         ))}
       </Grid>
@@ -91,10 +94,10 @@ export function Home() {
   const study = (
     <Section title={t.studyTitle} style={wide ? { marginTop: space.xxl + space.s } : undefined}>
       <Grid min={wide ? 260 : 150} gap={space.s}>
-        <Card href="/paths"><Txt v="h3" style={{ fontSize: 16 }}>{t.pathsTitle2}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{t.pathsSub}</Txt></Card>
-        <Card href="/practice"><Txt v="h3" style={{ fontSize: 16 }}>{t.practiceTitle}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{t.practiceSub}</Txt></Card>
-        <Card href="/beliefs"><Txt v="h3" style={{ fontSize: 16 }}>{t.tabs.beliefs}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{t.beliefsSub}</Txt></Card>
-        <Card href="/saved"><Txt v="h3" style={{ fontSize: 16 }}>★ {t.savedLink}{nSaved ? ` · ${nSaved}` : ''}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{nSaved ? t.savedTitle : t.savedEmpty.split('.')[0] + '.'}</Txt></Card>
+        <Card href="/paths"><Icon name="route" size={24} /><Txt v="h3" style={{ fontSize: 16 }}>{t.pathsTitle2}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{t.pathsSub}</Txt></Card>
+        <Card href="/practice"><Icon name="cards" size={24} /><Txt v="h3" style={{ fontSize: 16 }}>{t.practiceTitle}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{t.practiceSub}</Txt></Card>
+        <Card href="/beliefs"><Icon name="globe" size={24} /><Txt v="h3" style={{ fontSize: 16 }}>{t.tabs.beliefs}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{t.beliefsSub}</Txt></Card>
+        <Card href="/saved"><Icon name="bookmark" size={24} /><Txt v="h3" style={{ fontSize: 16 }}>{t.savedLink}{nSaved ? ` · ${nSaved}` : ''}</Txt><Txt v="small" style={{ fontSize: 13, lineHeight: 18 }}>{nSaved ? t.savedTitle : t.savedEmpty.split('.')[0] + '.'}</Txt></Card>
       </Grid>
     </Section>
   );

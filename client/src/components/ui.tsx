@@ -2,7 +2,9 @@ import { Link, Stack, type Href } from 'expo-router';
 import { Children, cloneElement, isValidElement, useState, type ReactElement, type ReactNode } from 'react';
 import { Platform, Pressable, ScrollView, StyleSheet, Text, useWindowDimensions, View, type StyleProp, type TextProps, type TextStyle, type ViewStyle } from 'react-native';
 
+import { GridBg } from '@/components/icon';
 import { usePrefs } from '@/i18n';
+import { tap } from '@/utils/haptics';
 import { font, maxWidth, pageMax, radius, readable, space, useColors, WIDE } from '@/theme';
 
 type Variant = 'body' | 'h1' | 'h2' | 'h3' | 'label' | 'small' | 'muted' | 'italic' | 'link';
@@ -135,7 +137,7 @@ export function Fold({ title, count, open = false, children, style }: { title: s
   if (wide) return <Section title={title} style={style}>{children}</Section>;
   return (
     <View style={[{ marginTop: space.m, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: c.rule }, style]}>
-      <Pressable onPress={() => setOn(!on)} accessibilityRole="button" accessibilityState={{ expanded: on }}
+      <Pressable onPress={() => { tap(); setOn(!on); }} accessibilityRole="button" accessibilityState={{ expanded: on }}
         style={({ pressed }) => ({ minHeight: 52, flexDirection: 'row', alignItems: 'center', gap: space.s, opacity: pressed ? 0.6 : 1 })}>
         <Txt v="h3" style={{ flex: 1, color: c.head }}>{title}</Txt>
         {count ? <Txt v="muted" style={{ fontSize: 14 }}>{count}</Txt> : null}
@@ -148,21 +150,22 @@ export function Fold({ title, count, open = false, children, style }: { title: s
 
 
 export function Card({ children, href, onPress, style, accent }: { children: ReactNode; href?: Href | string; onPress?: () => void; style?: StyleProp<ViewStyle>; accent?: boolean }) {
-  const c = useColors(), [hover, setHover] = useState(false);
+  const c = useColors(), [hover, setHover] = useState(false), [down, setDown] = useState(false);
   const box = (pressed: boolean): StyleProp<ViewStyle> => [
-    s.card, { backgroundColor: accent ? c.prussian : hover ? c.paper3 : c.paper2, borderColor: accent ? c.prussian : hover ? c.prussian : c.rule, opacity: pressed ? 0.75 : 1 }, style,
+    s.card, { backgroundColor: accent ? c.prussian : hover ? c.paper3 : c.paper2, borderColor: accent ? c.prussian : hover ? c.prussian : c.rule, opacity: pressed ? 0.85 : 1, transform: [{ scale: pressed ? 0.98 : 1 }] }, accent && { overflow: 'hidden' }, style,
   ];
-  const h = { onHoverIn: () => setHover(true), onHoverOut: () => setHover(false) };
-  if (href) return <Link href={href as Href} asChild><Pressable accessibilityRole="link" {...h} style={StyleSheet.flatten(box(false))}>{children}</Pressable></Link>;
-  if (onPress) return <Pressable onPress={onPress} accessibilityRole="button" {...h} style={({ pressed }) => box(pressed)}>{children}</Pressable>;
-  return <View style={box(false)}>{children}</View>;
+  const h = { onHoverIn: () => setHover(true), onHoverOut: () => setHover(false), onPressIn: () => setDown(true), onPressOut: () => setDown(false) };
+  if (href) return <Link href={href as Href} asChild><Pressable accessibilityRole="link" {...h} style={StyleSheet.flatten(box(down))}>{accent && <GridBg />}{children}</Pressable></Link>;
+  if (onPress) return <Pressable onPress={onPress} accessibilityRole="button" {...h} style={StyleSheet.flatten(box(down))}>{accent && <GridBg />}{children}</Pressable>;
+  return <View style={box(false)}>{accent && <GridBg />}{children}</View>;
 }
 
 export function Chip({ label, on, onPress, href }: { label: string; on?: boolean; onPress?: () => void; href?: Href }) {
-  const c = useColors();
+  const c = useColors(), [down, setDown] = useState(false);
   const body = (
-    <Pressable onPress={onPress} accessibilityRole="button" accessibilityState={{ selected: !!on }}
-      style={StyleSheet.flatten([s.chip, { borderColor: on ? c.ink : c.rule, backgroundColor: on ? c.ink : 'transparent' }])}>
+    <Pressable onPress={onPress && (() => { tap(); onPress(); })} accessibilityRole="button" accessibilityState={{ selected: !!on }}
+      onPressIn={() => setDown(true)} onPressOut={() => setDown(false)}
+      style={StyleSheet.flatten([s.chip, { borderColor: on ? c.ink : c.rule, backgroundColor: on ? c.ink : 'transparent', transform: [{ scale: down ? 0.96 : 1 }] }])}>
       <Text style={{ fontFamily: font.display, fontSize: 14, color: on ? c.paper : c.ink }}>{label}</Text>
     </Pressable>
   );
