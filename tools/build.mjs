@@ -184,9 +184,26 @@ console.log(`answers: ${nVoices} by other authors, ${nCb} comebacks, ${QA.questi
 {
   const { finish, patches, done, unknown, ...data } = QA;
   const json = JSON.stringify(data);
+  // Spanish stays in qa.json; every English variant moves to qa.en.json, which the app loads only when needed (client/src/content/index.ts merges it back).
+  const split = v => {
+    if (Array.isArray(v)) { const r = v.map(split); return [r.map(x => x[0]), r.some(x => x[1] != null) ? r.map(x => x[1]) : null]; }
+    if (v && typeof v === 'object') {
+      const base = {}, tree = {}; let any = false;
+      for (const [k, x] of Object.entries(v)) {
+        if (k === 'en' && 'es' in v) { tree.en = x; any = true; continue; }
+        const [b, t] = split(x); base[k] = b; if (t != null) { tree[k] = t; any = true; }
+      }
+      return [base, any ? tree : null];
+    }
+    return [v, null];
+  };
+  const [base, enTree] = split(data);
   mkdirSync(join(root, 'client/content'), { recursive: true });
-  writeFileSync(join(root, 'client/content/qa.json'), JSON.stringify({ version: createHash('sha1').update(json).digest('hex').slice(0, 10), ...data }));
-  console.log(`wrote client/content/qa.json (${(json.length / 1024) | 0} KB)`);
+  const version = createHash('sha1').update(json).digest('hex').slice(0, 10);
+  const baseJson = JSON.stringify({ version, ...base }), enJson = JSON.stringify(enTree);
+  writeFileSync(join(root, 'client/content/qa.json'), baseJson);
+  writeFileSync(join(root, 'client/content/qa.en.json'), enJson);
+  console.log(`wrote client/content/qa.json (${(baseJson.length / 1024) | 0} KB) + qa.en.json (${(enJson.length / 1024) | 0} KB)`);
 }
 
 /* ---------- Markdown ---------- */

@@ -4,6 +4,16 @@ import type { Cell, Lang, Loc, Person, QA, Question, Resource, Tradition } from 
 export * from './types';
 export const qa = raw as unknown as QA;
 
+/* English text lives in qa.en.json (a separate chunk on web). It is merged into the Spanish tree the first time English is wanted. */
+type Tree = { [k: string]: unknown } | unknown[];
+const merge = (base: any, tree: any) => {
+  if (Array.isArray(tree)) tree.forEach((t, i) => t != null && merge(base[i], t));
+  else for (const k of Object.keys(tree)) (k === 'en' ? (base.en = tree.en) : merge(base[k], tree[k]));
+};
+let enPromise: Promise<void> | null = null;
+export let enLoaded = false;
+export const loadEnglish = () => (enPromise ??= import('../../content/qa.en.json').then(m => { merge(qa, (m.default ?? m) as Tree); enLoaded = true; }).catch(e => { enPromise = null; throw e; }));
+
 const index = <T extends { id: string }>(xs: T[]) => Object.fromEntries(xs.map(x => [x.id, x])) as Record<string, T>;
 
 export const order: Question[] = qa.groups.flatMap(g => qa.questions.filter(q => q.g === g.id));

@@ -42,9 +42,11 @@
     "react-native-worklets": "0.13.0"
   },
   "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
     "@types/react": "~19.3.0",
     "eslint": "^9.0.0",
     "eslint-config-expo": "~58.0.4",
+    "satori": "^0.65.0",
     "typescript": "~6.0.3"
   },
   "scripts": {
@@ -53,7 +55,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "export:web": "node ../tools/seo.mjs && expo export -p web && node ../tools/seo.mjs --inject",
+    "export:web": "node ../tools/seo.mjs && node ../tools/og.mjs && expo export -p web && node ../tools/seo.mjs --inject",
     "lint": "expo lint"
   },
   "private": true

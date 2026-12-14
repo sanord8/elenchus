@@ -5,6 +5,7 @@ import { Pressable, Text, View } from 'react-native';
 import { Seo } from '@/components/seo';
 import { ExternalLink } from '@/components/external-link';
 import { GROUP_ICON, Icon, IconTile } from '@/components/icon';
+import { InstallPrompt } from '@/components/install-prompt';
 import { QuestionRow } from '@/components/question-row';
 import { SearchField } from '@/components/search-field';
 import { Card, Chip, Fold, Grid, Md, Row, Screen, Section, Txt, useWide } from '@/components/ui';
@@ -123,6 +124,7 @@ export function Home() {
   return (
     <Screen>
       <Seo description={t.heroLede} path="/" />
+      <InstallPrompt />
       {wide ? <View style={{ flexDirection: 'row', gap: space.xxl + space.l, alignItems: 'stretch' }}>{hero}{qotd}</View> : <>{hero}{!searching && qotd}</>}
       {!(searching && !wide) && <>{topics}{study}{jesus}</>}
     </Screen>

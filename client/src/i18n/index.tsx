@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales } from 'expo-localization';
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 
-import type { Lang } from '@/content';
+import { enLoaded, loadEnglish, type Lang } from '@/content';
 import { U } from './app-strings';
 import { C } from './privacy-strings';
 import { T } from './strings';
@@ -17,7 +17,11 @@ const Ctx = createContext<Prefs | null>(null);
 const KEY = 'trq-prefs';
 
 export function PrefsProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>(deviceLang);
+  const [want, setLang] = useState<Lang>(deviceLang);
+  const [enOk, setEnOk] = useState(enLoaded);
+  // English text is a separate download: keep showing Spanish until it has arrived.
+  useEffect(() => { if (want === 'en' && !enOk) loadEnglish().then(() => setEnOk(true)).catch(() => {}); }, [want, enOk]);
+  const lang: Lang = want === 'en' && enOk ? 'en' : 'es';
   const [theme, setTheme] = useState<ThemePref>('auto');
   const [ready, setReady] = useState(false);
   useEffect(() => {
@@ -27,7 +31,7 @@ export function PrefsProvider({ children }: { children: ReactNode }) {
       if (['auto', 'light', 'dark'].includes(p.theme)) setTheme(p.theme);
     }).catch(() => {}).finally(() => setReady(true));
   }, []);
-  useEffect(() => { if (ready) AsyncStorage.setItem(KEY, JSON.stringify({ lang, theme })).catch(() => {}); }, [ready, lang, theme]);
+  useEffect(() => { if (ready) AsyncStorage.setItem(KEY, JSON.stringify({ lang: want, theme })).catch(() => {}); }, [ready, want, theme]);
   useEffect(() => { if (typeof document !== 'undefined') document.documentElement.lang = lang; }, [lang]);
   const value = useMemo(() => ({ lang, theme, setLang, setTheme, t: dict[lang] as Strings }), [lang, theme]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
