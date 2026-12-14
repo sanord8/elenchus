@@ -43,10 +43,12 @@ function CouncilRow({ c }: { c: Council }) {
   );
 }
 
+import { Seo } from '@/components/seo';
 export function Beliefs() {
   const { t } = usePrefs();
   return (
     <Screen title={t.tabs.beliefs}>
+      <Seo title={t.tabs.beliefs} description={t.beliefsLede} path="/beliefs" />
       <Txt v="small">{t.beliefsLede}</Txt>
       <Card href="/compare" accent style={{ marginTop: space.l }}>
         <Txt v="h3" style={{ color: '#ffd84d' }}>{t.compare}</Txt>
@@ -76,6 +78,7 @@ export function TraditionScreen({ id }: { id: string }) {
   const groupQs = x.g ? order.filter(q => q.g === x.g) : [];
   return (
     <Screen title={x[lang].name} h1={false}>
+      <Seo title={x[lang].name} description={x[lang].sum} path={`/tradition/${id}`} />
       <Row style={{ flexWrap: 'nowrap', gap: space.l }}>
         <Mark id={x.sym} size={56} />
         <View style={{ flex: 1 }}>
@@ -131,6 +134,7 @@ export function CouncilScreen({ id }: { id: string }) {
   const d = c[lang];
   return (
     <Screen title={d.name} narrow>
+      <Seo title={d.name} description={d.sum} path={`/council/${id}`} />
       <Txt v="muted">{yearFmt(c.year, c.end, lang)} · {place(c.place, lang)} · {tradById[c.trad][lang].name}</Txt>
       <Md style={{ marginTop: space.m }}>{d.sum}</Md>
       <Section title={t.decided}>{d.decided.map((x, i) => <Md key={i}>{`• ${x}`}</Md>)}</Section>

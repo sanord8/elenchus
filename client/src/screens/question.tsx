@@ -8,6 +8,7 @@ import { useSaved } from '@/state/saved';
 import { printableQ, printDoc } from '@/utils/printable';
 import { printHtml } from '@/utils/print';
 import { linkTo, shareText } from '@/utils/share';
+import { Seo } from '@/components/seo';
 import { ExternalLink } from '@/components/external-link';
 import { FlowSteps } from '@/components/flow-steps';
 import { TermCard } from '@/components/term-card';
@@ -158,6 +159,7 @@ export function QuestionScreen({ id, path }: { id: string; path?: string }) {
     <View style={{ flex: 1 }}>
     <Screen>
       <Stack.Screen options={{ title: groupById[q.g][lang] }} />
+      <Seo title={d.q} description={`${t.firstQ}: ${d.clarify[0]}`} path={`/q/${q.id}`} />
       <Row>
         <Txt v="label">{groupById[q.g][lang]}</Txt>
         <Heat h={q.heat} />

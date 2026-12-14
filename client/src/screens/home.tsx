@@ -2,6 +2,7 @@ import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Pressable, Text, View } from 'react-native';
 
+import { Seo } from '@/components/seo';
 import { ExternalLink } from '@/components/external-link';
 import { GROUP_ICON, Icon, IconTile } from '@/components/icon';
 import { QuestionRow } from '@/components/question-row';
@@ -121,6 +122,7 @@ export function Home() {
 
   return (
     <Screen>
+      <Seo description={t.heroLede} path="/" />
       {wide ? <View style={{ flexDirection: 'row', gap: space.xxl + space.l, alignItems: 'stretch' }}>{hero}{qotd}</View> : <>{hero}{!searching && qotd}</>}
       {!(searching && !wide) && <>{topics}{study}{jesus}</>}
     </Screen>

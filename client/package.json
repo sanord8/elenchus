@@ -53,6 +53,7 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
+    "export:web": "node ../tools/seo.mjs && expo export -p web && node ../tools/seo.mjs --inject",
     "lint": "expo lint"
   },
   "private": true

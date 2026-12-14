@@ -13,12 +13,14 @@ import { space } from '@/theme';
 const Missing = () => { const { t } = usePrefs(); return <Screen><Txt v="h2">{t.notFound}</Txt><Link href="/"><Txt v="link">{t.backHome}</Txt></Link></Screen>; };
 const Qs = ({ ids }: { ids?: string[] }) => <QList qs={(ids ?? []).filter(i => qById[i]).map(i => qById[i])} showGroup />;
 
+import { Seo } from '@/components/seo';
 export function ArgScreen({ id }: { id: string }) {
   const { t, lang } = usePrefs(), a = argById[id];
   if (!a) return <Missing />;
   return (
     <Screen>
       <Stack.Screen options={{ title: t.argsH }} />
+      <Seo title={a[lang].name} description={a[lang].sum} path={`/arg/${id}`} />
       <Txt v="h1">{a[lang].name}</Txt>
       <Txt v="small" style={{ marginTop: space.s }}>{a[lang].sum}</Txt>
       <Link href={`/thinker/${a.thinker}`}><Txt v="link">{personName(a.thinker, lang)}</Txt></Link>
@@ -38,6 +40,7 @@ export function ThinkerScreen({ id }: { id: string }) {
   return (
     <Screen>
       <Stack.Screen options={{ title: personName(id, lang) }} />
+      <Seo title={personName(id, lang)} description={x[lang].role} path={`/thinker/${id}`} />
       <Txt v="h1">{personName(id, lang)}</Txt>
       <Txt v="muted">{[x.years, x[lang].role].filter(Boolean).join(' · ')}</Txt>
       <Prose>
@@ -86,6 +89,7 @@ export function PathScreen({ id }: { id: string }) {
   return (
     <Screen>
       <Stack.Screen options={{ title: t.pathsTitle }} />
+      <Seo title={p[lang].name} description={p[lang].sum} path={`/path/${id}`} />
       <Txt v="h1">{p[lang].name}</Txt>
       <Txt v="small" style={{ marginTop: space.s }}>{p[lang].sum}</Txt>
       <Section>
