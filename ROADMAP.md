@@ -39,7 +39,7 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`, built but not yet liv
 ## Phase 4 · Community (Supabase)
 Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and consent timestamp, never a birth date); reading needs no account and collects nothing; Supabase EU region; email and display name only; no analytics; in-app export and delete. Contributions and original text CC BY-SA 4.0; code AGPL-3.0; quotations remain their authors'.
 
-- [~] L · Auth: email one-time code, profiles (14+ and licence consent), roles contributor/editor. Apple/Google later
+- [x] Community (accounts, submissions, moderation) removed from the app (2026-12-14); `supabase/` kept for history only
 - [~] L · Submit question/answer → moderation (editor approves/rejects with note) → public list with reporting; editor ports approved items into `data/`
 - [x] M · Security (live, tested by `supabase/tests/rls.sql`): RLS on every table, publishable key only on client, rate limits (5 submissions, 20 reports per day), DB-side validation, reports, audit log, self-promotion blocked (`supabase/migrations/`)
 - [~] M · Legal: privacy policy in app (ES/EN), CC BY-SA consent at sign-up, in-app export and delete

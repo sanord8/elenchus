@@ -4,7 +4,7 @@ import { createContext, useContext, useEffect, useMemo, useState, type ReactNode
 
 import type { Lang } from '@/content';
 import { U } from './app-strings';
-import { C } from './community-strings';
+import { C } from './privacy-strings';
 import { T } from './strings';
 
 export type ThemePref = 'auto' | 'light' | 'dark';

@@ -1,2 +1,2 @@
-import { Privacy } from '@/screens/community';
+import { Privacy } from '@/screens/privacy';
 export default Privacy;
