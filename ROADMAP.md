@@ -36,15 +36,8 @@ Ranked by dependency, then scope (S/M/L/XL). Done = `[x]`, built but not yet liv
 - [x] M · Role-play: Practice → Conversación walks each question's flow; at your turn pick the question, a premature answer, or a conversation-stopper; forks shown as two roads; comebacks to reveal; first-try score. "Ensayar" on every question
 - [x] S · Share question as image (web: canvas PNG via Web Share or download; native: view-shot + share sheet)
 
-## Phase 4 · Community (Supabase)
-Decisions (2026-11-06): accounts 14+ only (self-declared; store a yes/no and consent timestamp, never a birth date); reading needs no account and collects nothing; Supabase EU region; email and display name only; no analytics; in-app export and delete. Contributions and original text CC BY-SA 4.0; code AGPL-3.0; quotations remain their authors'.
-
-- [x] Community (accounts, submissions, moderation) removed from the app (2026-12-14); `supabase/` kept for history only
-- [~] L · Submit question/answer → moderation (editor approves/rejects with note) → public list with reporting; editor ports approved items into `data/`
-- [x] M · Security (live, tested by `supabase/tests/rls.sql`): RLS on every table, publishable key only on client, rate limits (5 submissions, 20 reports per day), DB-side validation, reports, audit log, self-promotion blocked (`supabase/migrations/`)
-- [~] M · Legal: privacy policy in app (ES/EN), CC BY-SA consent at sign-up, in-app export and delete
-- [~] M · Ship: web live at https://la-pregunta-correcta.expo.app (EAS Hosting, read-only). Native builds and store listings later
-- Read-only launch (2026-11-06): community hidden (`EXPO_PUBLIC_COMMUNITY=1` re-enables UI), sign-ups disabled, client writes revoked (`20261106000200_read_only.sql` has the reverse grants), no editors
+## Phase 4 · Community (dropped)
+Accounts, submissions and moderation were built on Supabase and then removed (2026-12-14): the app is read-only and collects nothing. Web is live at https://la-pregunta-correcta.expo.app (EAS Hosting). Native builds and store listings come later. Suggestions now go through GitHub issues.
 
 ## Follow-ups noted
 - Custom SMTP before launch: the built-in mailer only reaches project members, 2 emails/hour, and free tier cannot edit templates (code-in-email template is ready to apply once SMTP is set)

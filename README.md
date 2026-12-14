@@ -11,6 +11,9 @@ npx expo export -p web  # static site in client/dist
 ```
 `tools/app-shot.sh` exports and screenshots routes from WSL. Plan and status: `ROADMAP.md`.
 
+## Contributing
+The app is read-only: no accounts, no analytics, nothing stored on a server. Corrections and suggestions are welcome as GitHub issues or pull requests. Read `.claude/skills/tactica-qa/SKILL.md` first; every quotation needs its source and an exact/paraphrase flag.
+
 ## Use (legacy static site)
 Open `index.html` in a browser. No server, no build step, no dependencies (fonts load from Google Fonts when online; system fonts otherwise).
 
