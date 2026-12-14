@@ -129,6 +129,24 @@ export function Section({ title, children, style }: { title?: string; children: 
   );
 }
 
+/* Collapsible section for phones: a 48px header with a count and chevron; wide screens keep the plain open section. */
+export function Fold({ title, count, open = false, children, style }: { title: string; count?: number; open?: boolean; children: ReactNode; style?: StyleProp<ViewStyle> }) {
+  const c = useColors(), { wide } = useWide(), [on, setOn] = useState(open);
+  if (wide) return <Section title={title} style={style}>{children}</Section>;
+  return (
+    <View style={[{ marginTop: space.m, borderTopWidth: StyleSheet.hairlineWidth, borderTopColor: c.rule }, style]}>
+      <Pressable onPress={() => setOn(!on)} accessibilityRole="button" accessibilityState={{ expanded: on }}
+        style={({ pressed }) => ({ minHeight: 52, flexDirection: 'row', alignItems: 'center', gap: space.s, opacity: pressed ? 0.6 : 1 })}>
+        <Txt v="h3" style={{ flex: 1, color: c.head }}>{title}</Txt>
+        {count ? <Txt v="muted" style={{ fontSize: 14 }}>{count}</Txt> : null}
+        <Text style={{ fontFamily: font.display, fontSize: 18, color: c.ink2, width: 20, textAlign: 'center' }}>{on ? '▾' : '▸'}</Text>
+      </Pressable>
+      {on && <View style={{ gap: space.s, paddingBottom: space.m }}>{children}</View>}
+    </View>
+  );
+}
+
+
 export function Card({ children, href, onPress, style, accent }: { children: ReactNode; href?: Href | string; onPress?: () => void; style?: StyleProp<ViewStyle>; accent?: boolean }) {
   const c = useColors(), [hover, setHover] = useState(false);
   const box = (pressed: boolean): StyleProp<ViewStyle> => [
@@ -186,5 +204,5 @@ export function Bullets({ items, mark = '–' }: { items: string[]; mark?: strin
 const s = StyleSheet.create({
   page: { width: '100%', maxWidth, alignSelf: 'center', paddingHorizontal: space.l, paddingTop: space.l, paddingBottom: 96 },
   card: { borderWidth: StyleSheet.hairlineWidth, borderRadius: radius.m, padding: space.l, gap: space.xs },
-  chip: { borderWidth: 1, borderRadius: 999, paddingHorizontal: space.m, paddingVertical: 6 },
+  chip: { borderWidth: 1, borderRadius: 999, paddingHorizontal: space.m, paddingVertical: 9, minHeight: 40, justifyContent: 'center' },
 });

@@ -9,7 +9,7 @@ const OWNER: Record<string, string> = {
   questions: 'questions', beliefs: 'beliefs', compare: 'beliefs', tradition: 'beliefs', council: 'beliefs',
   library: 'library', resources: 'library', glossary: 'library', saved: 'library', witnesses: 'library', hard: 'library', book: 'library', thinker: 'library', arg: 'library',
   q: 'questions',
-  more: 'more', practice: 'more', path: 'more', account: 'more', submit: 'more', moderation: 'more', privacy: 'more', contributions: 'more',
+  more: 'more', practice: 'more', path: 'more', paths: 'more', privacy: 'more',
 };
 
 function TabButton({ children, isFocused: routed, tab, ...props }: TabTriggerSlotProps & { tab: string }) {
