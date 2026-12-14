@@ -91,5 +91,11 @@ QA.books.push(
   { id: 'counterfeit-gods', by: 'keller', year: 2009, en: 'Counterfeit Gods', es: 'Dioses falsos' },
   { id: 'whose-religion', author: 'Lamin Sanneh', year: 2003, en: 'Whose Religion Is Christianity?', es: 'Whose Religion Is Christianity?' },
   { id: 'love-thy-body', author: 'Nancy Pearcey', year: 2018, en: 'Love Thy Body', es: 'Love Thy Body' },
+  { id: 'cross-of-christ', author: 'John Stott', year: 1986, en: 'The Cross of Christ', es: 'La cruz de Cristo' },
+  { id: 'lost-message', author: 'Steve Chalke & Alan Mann', year: 2003, en: 'The Lost Message of Jesus', es: 'The Lost Message of Jesus' },
+  { id: 'did-god-command', author: 'Paul Copan & Matt Flannagan', year: 2014, en: 'Did God Really Command Genocide?', es: 'Did God Really Command Genocide?' },
+  { id: 'god-not-one', author: 'Stephen Prothero', year: 2010, en: 'God Is Not One', es: 'God Is Not One' },
+  { id: 'subtle-power', author: 'David Johnson & Jeff VanVonderen', year: 1991, en: 'The Subtle Power of Spiritual Abuse', es: 'The Subtle Power of Spiritual Abuse' },
+  { id: 'breaking-silence', author: 'Lisa Oakley & Kathryn Kinmond', year: 2013, en: 'Breaking the Silence on Spiritual Abuse', es: 'Breaking the Silence on Spiritual Abuse' },
   { id: 'modern-self', author: 'Carl R. Trueman', year: 2020, en: 'The Rise and Triumph of the Modern Self', es: 'The Rise and Triumph of the Modern Self' }
 );

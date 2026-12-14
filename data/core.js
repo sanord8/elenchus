@@ -58,6 +58,7 @@ var QA = {
   ],
   /* Who wrote an entry's own answers. Famous answers by others live in `voices` (see data/voices.js). */
   authors: [
+    { id: 'stott', name: 'John Stott', years: '1921–2011', en: { role: 'Anglican pastor and author' }, es: { role: 'Pastor anglicano y autor' } },
     { id: 'santi', name: 'Santi', en: { role: 'Author of La pregunta correcta' }, es: { role: 'Autor de La pregunta correcta' } },
     { id: 'galileo', name: 'Galileo Galilei', years: '1564–1642', en: { role: 'Astronomer and physicist' }, es: { role: 'Astrónomo y físico' } },
     { id: 'athanasius', name: 'Athanasius of Alexandria', years: 'c. 296–373', en: { role: 'Bishop of Alexandria' }, es: { name: 'Atanasio de Alejandría', role: 'Obispo de Alejandría' } },

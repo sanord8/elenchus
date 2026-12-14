@@ -34,122 +34,134 @@
   - [27. Fine-tuning proves nothing. There are infinite universes, and we live in the one that works.](#27-fine-tuning-proves-nothing-there-are-infinite-universes-and-we-live-in-the-one-that-works)
   - [28. There is no soul. You are just your brain.](#28-there-is-no-soul-you-are-just-your-brain)
   - [29. Near-death experiences are just the dying brain. There is nothing after death.](#29-near-death-experiences-are-just-the-dying-brain-there-is-nothing-after-death)
+  - [30. There are thousands of denominations and you cannot agree on anything. Why should I believe any of it?](#30-there-are-thousands-of-denominations-and-you-cannot-agree-on-anything-why-should-i-believe-any-of-it)
+  - [31. There are so many religions. How can you know yours is the true one?](#31-there-are-so-many-religions-how-can-you-know-yours-is-the-true-one)
 - **Culture & ethics**
-  - [30. Who are you to judge? Jesus said "do not judge".](#30-who-are-you-to-judge-jesus-said-do-not-judge)
-  - [31. You're intolerant.](#31-youre-intolerant)
-  - [32. Abortion: my body, my choice.](#32-abortion-my-body-my-choice)
-  - [33. What about pregnancy from rape?](#33-what-about-pregnancy-from-rape)
-  - [34. Gender is a social construct. I am whatever I feel I am.](#34-gender-is-a-social-construct-i-am-whatever-i-feel-i-am)
-  - [35. Love is love. Why oppose same-sex marriage?](#35-love-is-love-why-oppose-same-sex-marriage)
-  - [36. Jesus never said anything about homosexuality.](#36-jesus-never-said-anything-about-homosexuality)
-  - [37. Christianity oppresses women.](#37-christianity-oppresses-women)
-  - [38. The church is full of hypocrites.](#38-the-church-is-full-of-hypocrites)
-  - [39. Euthanasia: my life, my choice. It's compassion.](#39-euthanasia-my-life-my-choice-its-compassion)
-  - [40. Life has no built-in meaning. It means whatever you decide.](#40-life-has-no-built-in-meaning-it-means-whatever-you-decide)
-  - [41. What about the Inquisition? Look what Christians did.](#41-what-about-the-inquisition-look-what-christians-did)
-  - [42. The Church has always been against science. Look at Galileo.](#42-the-church-has-always-been-against-science-look-at-galileo)
-  - [43. That may be true for you, but not for me.](#43-that-may-be-true-for-you-but-not-for-me)
-  - [44. Religion should be private. Keep it out of politics and schools.](#44-religion-should-be-private-keep-it-out-of-politics-and-schools)
-  - [45. Humans are just animals.](#45-humans-are-just-animals)
-  - [46. If we love each other, why should we wait until marriage?](#46-if-we-love-each-other-why-should-we-wait-until-marriage)
-  - [47. Christianity is just a list of rules. It takes all the fun out of life.](#47-christianity-is-just-a-list-of-rules-it-takes-all-the-fun-out-of-life)
-  - [48. Christianity is a white Western religion, imposed by colonisers.](#48-christianity-is-a-white-western-religion-imposed-by-colonisers)
-  - [49. The Church only wants your money.](#49-the-church-only-wants-your-money)
-  - [50. You evangelicals are a sect.](#50-you-evangelicals-are-a-sect)
-  - [51. The Church supported Franco. Why should I listen to Christians?](#51-the-church-supported-franco-why-should-i-listen-to-christians)
-  - [52. After all the abuse in the Church, how can you defend it?](#52-after-all-the-abuse-in-the-church-how-can-you-defend-it)
+  - [32. Who are you to judge? Jesus said "do not judge".](#32-who-are-you-to-judge-jesus-said-do-not-judge)
+  - [33. You're intolerant.](#33-youre-intolerant)
+  - [34. Abortion: my body, my choice.](#34-abortion-my-body-my-choice)
+  - [35. What about pregnancy from rape?](#35-what-about-pregnancy-from-rape)
+  - [36. Gender is a social construct. I am whatever I feel I am.](#36-gender-is-a-social-construct-i-am-whatever-i-feel-i-am)
+  - [37. Love is love. Why oppose same-sex marriage?](#37-love-is-love-why-oppose-same-sex-marriage)
+  - [38. Jesus never said anything about homosexuality.](#38-jesus-never-said-anything-about-homosexuality)
+  - [39. Christianity oppresses women.](#39-christianity-oppresses-women)
+  - [40. The church is full of hypocrites.](#40-the-church-is-full-of-hypocrites)
+  - [41. Euthanasia: my life, my choice. It's compassion.](#41-euthanasia-my-life-my-choice-its-compassion)
+  - [42. Life has no built-in meaning. It means whatever you decide.](#42-life-has-no-built-in-meaning-it-means-whatever-you-decide)
+  - [43. What about the Inquisition? Look what Christians did.](#43-what-about-the-inquisition-look-what-christians-did)
+  - [44. The Church has always been against science. Look at Galileo.](#44-the-church-has-always-been-against-science-look-at-galileo)
+  - [45. That may be true for you, but not for me.](#45-that-may-be-true-for-you-but-not-for-me)
+  - [46. Religion should be private. Keep it out of politics and schools.](#46-religion-should-be-private-keep-it-out-of-politics-and-schools)
+  - [47. Humans are just animals.](#47-humans-are-just-animals)
+  - [48. If we love each other, why should we wait until marriage?](#48-if-we-love-each-other-why-should-we-wait-until-marriage)
+  - [49. Christianity is just a list of rules. It takes all the fun out of life.](#49-christianity-is-just-a-list-of-rules-it-takes-all-the-fun-out-of-life)
+  - [50. Christianity is a white Western religion, imposed by colonisers.](#50-christianity-is-a-white-western-religion-imposed-by-colonisers)
+  - [51. The Church only wants your money.](#51-the-church-only-wants-your-money)
+  - [52. You evangelicals are a sect.](#52-you-evangelicals-are-a-sect)
+  - [53. The Church supported Franco. Why should I listen to Christians?](#53-the-church-supported-franco-why-should-i-listen-to-christians)
+  - [54. After all the abuse in the Church, how can you defend it?](#54-after-all-the-abuse-in-the-church-how-can-you-defend-it)
 - **The Bible & Jesus**
-  - [53. The Bible has been translated and changed so many times, we can't know what it said.](#53-the-bible-has-been-translated-and-changed-so-many-times-we-cant-know-what-it-said)
-  - [54. Jesus never existed.](#54-jesus-never-existed)
-  - [55. The Bible is full of contradictions.](#55-the-bible-is-full-of-contradictions)
-  - [56. The Bible supports slavery.](#56-the-bible-supports-slavery)
-  - [57. The God of the Old Testament is a moral monster.](#57-the-god-of-the-old-testament-is-a-moral-monster)
-  - [58. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?](#58-all-religions-are-basically-the-same-isnt-it-arrogant-to-say-jesus-is-the-only-way)
-  - [59. Jesus never claimed to be God. That was invented later.](#59-jesus-never-claimed-to-be-god-that-was-invented-later)
-  - [60. Dead people don't rise. The resurrection is impossible.](#60-dead-people-dont-rise-the-resurrection-is-impossible)
-  - [61. Jesus is a copy of Horus, Mithras and other pagan gods.](#61-jesus-is-a-copy-of-horus-mithras-and-other-pagan-gods)
-  - [62. Do you really believe in a talking snake and a world made in six days?](#62-do-you-really-believe-in-a-talking-snake-and-a-world-made-in-six-days)
-  - [63. Constantine chose which books went into the Bible at the Council of Nicaea.](#63-constantine-chose-which-books-went-into-the-bible-at-the-council-of-nicaea)
-  - [64. The Gospels are anonymous, written decades later by people who never met Jesus.](#64-the-gospels-are-anonymous-written-decades-later-by-people-who-never-met-jesus)
-  - [65. Paul invented Christianity. Jesus was just a Jewish teacher.](#65-paul-invented-christianity-jesus-was-just-a-jewish-teacher)
-  - [66. The Bible was written by men.](#66-the-bible-was-written-by-men)
-  - [67. The prophecies were written after the events they "predict".](#67-the-prophecies-were-written-after-the-events-they-predict)
-  - [68. The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.](#68-the-bible-gets-its-facts-wrong-bats-are-birds-pi-equals-3-the-mustard-seed-is-the-smallest)
-  - [69. Archaeology shows the Exodus never happened.](#69-archaeology-shows-the-exodus-never-happened)
-  - [70. Noah's flood is impossible. And the story was copied from the Gilgamesh epic.](#70-noahs-flood-is-impossible-and-the-story-was-copied-from-the-gilgamesh-epic)
-  - [71. The virgin birth was borrowed from Greek myths. And Isaiah 7:14 only says "young woman".](#71-the-virgin-birth-was-borrowed-from-greek-myths-and-isaiah-714-only-says-young-woman)
+  - [55. The Bible has been translated and changed so many times, we can't know what it said.](#55-the-bible-has-been-translated-and-changed-so-many-times-we-cant-know-what-it-said)
+  - [56. Jesus never existed.](#56-jesus-never-existed)
+  - [57. The Bible is full of contradictions.](#57-the-bible-is-full-of-contradictions)
+  - [58. The Bible supports slavery.](#58-the-bible-supports-slavery)
+  - [59. The God of the Old Testament is a moral monster.](#59-the-god-of-the-old-testament-is-a-moral-monster)
+  - [60. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?](#60-all-religions-are-basically-the-same-isnt-it-arrogant-to-say-jesus-is-the-only-way)
+  - [61. Jesus never claimed to be God. That was invented later.](#61-jesus-never-claimed-to-be-god-that-was-invented-later)
+  - [62. Dead people don't rise. The resurrection is impossible.](#62-dead-people-dont-rise-the-resurrection-is-impossible)
+  - [63. Jesus is a copy of Horus, Mithras and other pagan gods.](#63-jesus-is-a-copy-of-horus-mithras-and-other-pagan-gods)
+  - [64. Do you really believe in a talking snake and a world made in six days?](#64-do-you-really-believe-in-a-talking-snake-and-a-world-made-in-six-days)
+  - [65. Constantine chose which books went into the Bible at the Council of Nicaea.](#65-constantine-chose-which-books-went-into-the-bible-at-the-council-of-nicaea)
+  - [66. The Gospels are anonymous, written decades later by people who never met Jesus.](#66-the-gospels-are-anonymous-written-decades-later-by-people-who-never-met-jesus)
+  - [67. Paul invented Christianity. Jesus was just a Jewish teacher.](#67-paul-invented-christianity-jesus-was-just-a-jewish-teacher)
+  - [68. The Bible was written by men.](#68-the-bible-was-written-by-men)
+  - [69. The prophecies were written after the events they "predict".](#69-the-prophecies-were-written-after-the-events-they-predict)
+  - [70. The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.](#70-the-bible-gets-its-facts-wrong-bats-are-birds-pi-equals-3-the-mustard-seed-is-the-smallest)
+  - [71. Archaeology shows the Exodus never happened.](#71-archaeology-shows-the-exodus-never-happened)
+  - [72. Noah's flood is impossible. And the story was copied from the Gilgamesh epic.](#72-noahs-flood-is-impossible-and-the-story-was-copied-from-the-gilgamesh-epic)
+  - [73. The virgin birth was borrowed from Greek myths. And Isaiah 7:14 only says "young woman".](#73-the-virgin-birth-was-borrowed-from-greek-myths-and-isaiah-714-only-says-young-woman)
+  - [74. Jesus was wrong. He said He would return within His generation, and He didn't.](#74-jesus-was-wrong-he-said-he-would-return-within-his-generation-and-he-didnt)
+  - [75. The disciples hallucinated, or they stole the body. There are plenty of explanations that don't need a miracle.](#75-the-disciples-hallucinated-or-they-stole-the-body-there-are-plenty-of-explanations-that-dont-need-a-miracle)
+  - [76. God told Abraham to kill his own son. What kind of God does that, and what kind of man obeys?](#76-god-told-abraham-to-kill-his-own-son-what-kind-of-god-does-that-and-what-kind-of-man-obeys)
+  - [77. God ordered the Israelites to wipe out the Canaanites, children included. How can I worship that God?](#77-god-ordered-the-israelites-to-wipe-out-the-canaanites-children-included-how-can-i-worship-that-god)
 - **Salvation & the gospel**
-  - [72. How can a loving God send people to hell?](#72-how-can-a-loving-god-send-people-to-hell)
-  - [73. I'm a good person. If there is a God, He'll let me in.](#73-im-a-good-person-if-there-is-a-god-hell-let-me-in)
-  - [74. What about people who never heard of Jesus? Do they go to hell?](#74-what-about-people-who-never-heard-of-jesus-do-they-go-to-hell)
-  - [75. It's arrogant to say Jesus is the only way.](#75-its-arrogant-to-say-jesus-is-the-only-way)
-  - [76. So a murderer can repent on his deathbed and go to heaven? That's unfair.](#76-so-a-murderer-can-repent-on-his-deathbed-and-go-to-heaven-thats-unfair)
+  - [78. How can a loving God send people to hell?](#78-how-can-a-loving-god-send-people-to-hell)
+  - [79. I'm a good person. If there is a God, He'll let me in.](#79-im-a-good-person-if-there-is-a-god-hell-let-me-in)
+  - [80. What about people who never heard of Jesus? Do they go to hell?](#80-what-about-people-who-never-heard-of-jesus-do-they-go-to-hell)
+  - [81. It's arrogant to say Jesus is the only way.](#81-its-arrogant-to-say-jesus-is-the-only-way)
+  - [82. So a murderer can repent on his deathbed and go to heaven? That's unfair.](#82-so-a-murderer-can-repent-on-his-deathbed-and-go-to-heaven-thats-unfair)
+  - [83. A father who kills his son to pay for my sins is a sadist. That is cosmic child abuse.](#83-a-father-who-kills-his-son-to-pay-for-my-sins-is-a-sadist-that-is-cosmic-child-abuse)
+  - [84. Why should I pay for what Adam did? A baby cannot be guilty.](#84-why-should-i-pay-for-what-adam-did-a-baby-cannot-be-guilty)
 - **Spiritual, not religious**
-  - [77. I'm spiritual, but not religious.](#77-im-spiritual-but-not-religious)
-  - [78. I believe in reincarnation and karma. What goes around comes around.](#78-i-believe-in-reincarnation-and-karma-what-goes-around-comes-around)
-  - [79. I like Buddhism. You don't need a God, just a path to peace.](#79-i-like-buddhism-you-dont-need-a-god-just-a-path-to-peace)
-  - [80. Karma is fairer than grace. You get what you deserve.](#80-karma-is-fairer-than-grace-you-get-what-you-deserve)
+  - [85. I'm spiritual, but not religious.](#85-im-spiritual-but-not-religious)
+  - [86. I believe in reincarnation and karma. What goes around comes around.](#86-i-believe-in-reincarnation-and-karma-what-goes-around-comes-around)
+  - [87. I like Buddhism. You don't need a God, just a path to peace.](#87-i-like-buddhism-you-dont-need-a-god-just-a-path-to-peace)
+  - [88. Karma is fairer than grace. You get what you deserve.](#88-karma-is-fairer-than-grace-you-get-what-you-deserve)
+  - [89. What is wrong with tarot, astrology or a ouija board? It's harmless fun.](#89-what-is-wrong-with-tarot-astrology-or-a-ouija-board-its-harmless-fun)
 - **Believers' doubts**
-  - [81. I have doubts. Maybe I'm not a real Christian.](#81-i-have-doubts-maybe-im-not-a-real-christian)
-  - [82. I pray and feel nothing. Maybe God isn't there.](#82-i-pray-and-feel-nothing-maybe-god-isnt-there)
-  - [83. How can I know I'm really saved?](#83-how-can-i-know-im-really-saved)
-  - [84. I'm afraid I have committed the unforgivable sin.](#84-im-afraid-i-have-committed-the-unforgivable-sin)
-  - [85. If I were a real Christian, I wouldn't be depressed.](#85-if-i-were-a-real-christian-i-wouldnt-be-depressed)
-  - [86. My friends are leaving the faith. Maybe they're right.](#86-my-friends-are-leaving-the-faith-maybe-theyre-right)
-  - [87. I keep falling into porn. God must be sick of me.](#87-i-keep-falling-into-porn-god-must-be-sick-of-me)
+  - [90. I have doubts. Maybe I'm not a real Christian.](#90-i-have-doubts-maybe-im-not-a-real-christian)
+  - [91. I pray and feel nothing. Maybe God isn't there.](#91-i-pray-and-feel-nothing-maybe-god-isnt-there)
+  - [92. How can I know I'm really saved?](#92-how-can-i-know-im-really-saved)
+  - [93. I'm afraid I have committed the unforgivable sin.](#93-im-afraid-i-have-committed-the-unforgivable-sin)
+  - [94. If I were a real Christian, I wouldn't be depressed.](#94-if-i-were-a-real-christian-i-wouldnt-be-depressed)
+  - [95. My friends are leaving the faith. Maybe they're right.](#95-my-friends-are-leaving-the-faith-maybe-theyre-right)
+  - [96. I keep falling into porn. God must be sick of me.](#96-i-keep-falling-into-porn-god-must-be-sick-of-me)
+  - [97. My grandfather died without believing. Is he in hell?](#97-my-grandfather-died-without-believing-is-he-in-hell)
+  - [98. The church I grew up in hurt me. How can I trust God, or any church, again?](#98-the-church-i-grew-up-in-hurt-me-how-can-i-trust-god-or-any-church-again)
 - **Muslims**
-  - [88. The Bible has been corrupted.](#88-the-bible-has-been-corrupted)
-  - [89. How can God be three? 1 + 1 + 1 = 3.](#89-how-can-god-be-three-1-1-1-3)
-  - [90. Show me where Jesus said "I am God, worship me".](#90-show-me-where-jesus-said-i-am-god-worship-me)
-  - [91. Jesus was not crucified. It only appeared so (Qur'an 4:157).](#91-jesus-was-not-crucified-it-only-appeared-so-quran-4157)
-  - [92. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.](#92-the-bible-foretells-muhammad-the-prophet-like-moses-and-the-comforter-jesus-promised)
-  - [93. No one can produce a chapter like the Qur'an. That proves it is from God.](#93-no-one-can-produce-a-chapter-like-the-quran-that-proves-it-is-from-god)
-  - [94. Islam gave women rights fourteen centuries before the West.](#94-islam-gave-women-rights-fourteen-centuries-before-the-west)
-  - [95. Muhammad is the perfect example for all humanity.](#95-muhammad-is-the-perfect-example-for-all-humanity)
+  - [99. The Bible has been corrupted.](#99-the-bible-has-been-corrupted)
+  - [100. How can God be three? 1 + 1 + 1 = 3.](#100-how-can-god-be-three-1-1-1-3)
+  - [101. Show me where Jesus said "I am God, worship me".](#101-show-me-where-jesus-said-i-am-god-worship-me)
+  - [102. Jesus was not crucified. It only appeared so (Qur'an 4:157).](#102-jesus-was-not-crucified-it-only-appeared-so-quran-4157)
+  - [103. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.](#103-the-bible-foretells-muhammad-the-prophet-like-moses-and-the-comforter-jesus-promised)
+  - [104. No one can produce a chapter like the Qur'an. That proves it is from God.](#104-no-one-can-produce-a-chapter-like-the-quran-that-proves-it-is-from-god)
+  - [105. Islam gave women rights fourteen centuries before the West.](#105-islam-gave-women-rights-fourteen-centuries-before-the-west)
+  - [106. Muhammad is the perfect example for all humanity.](#106-muhammad-is-the-perfect-example-for-all-humanity)
 - **Jehovah's Witnesses**
-  - [96. Jesus is a created being. John 1:1 says "the Word was a god".](#96-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
-  - [97. The Governing Body is God's channel, the "faithful and discreet slave".](#97-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
-  - [98. The holy spirit is God's active force, not a person.](#98-the-holy-spirit-is-gods-active-force-not-a-person)
-  - [99. Jesus is Michael the archangel.](#99-jesus-is-michael-the-archangel)
-  - [100. The Bible forbids blood. That's why I would never accept a transfusion.](#100-the-bible-forbids-blood-thats-why-i-would-never-accept-a-transfusion)
-  - [101. Jesus began to rule invisibly in 1914. The world's troubles since then prove it.](#101-jesus-began-to-rule-invisibly-in-1914-the-worlds-troubles-since-then-prove-it)
+  - [107. Jesus is a created being. John 1:1 says "the Word was a god".](#107-jesus-is-a-created-being-john-11-says-the-word-was-a-god)
+  - [108. The Governing Body is God's channel, the "faithful and discreet slave".](#108-the-governing-body-is-gods-channel-the-faithful-and-discreet-slave)
+  - [109. The holy spirit is God's active force, not a person.](#109-the-holy-spirit-is-gods-active-force-not-a-person)
+  - [110. Jesus is Michael the archangel.](#110-jesus-is-michael-the-archangel)
+  - [111. The Bible forbids blood. That's why I would never accept a transfusion.](#111-the-bible-forbids-blood-thats-why-i-would-never-accept-a-transfusion)
+  - [112. Jesus began to rule invisibly in 1914. The world's troubles since then prove it.](#112-jesus-began-to-rule-invisibly-in-1914-the-worlds-troubles-since-then-prove-it)
 - **Latter-day Saints**
-  - [102. Pray about the Book of Mormon, and God will confirm it with a feeling.](#102-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
-  - [103. As man now is, God once was; as God now is, man may become.](#103-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
-  - [104. The church fell into total apostasy and needed to be restored.](#104-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
-  - [105. The Book of Mormon is the true history of ancient America.](#105-the-book-of-mormon-is-the-true-history-of-ancient-america)
-  - [106. We baptise for the dead so they can accept the gospel. Paul mentions it in 1 Corinthians 15:29.](#106-we-baptise-for-the-dead-so-they-can-accept-the-gospel-paul-mentions-it-in-1-corinthians-1529)
-  - [107. The Book of Mormon is another testament of Jesus Christ. It doesn't replace the Bible; it completes it.](#107-the-book-of-mormon-is-another-testament-of-jesus-christ-it-doesnt-replace-the-bible-it-completes-it)
+  - [113. Pray about the Book of Mormon, and God will confirm it with a feeling.](#113-pray-about-the-book-of-mormon-and-god-will-confirm-it-with-a-feeling)
+  - [114. As man now is, God once was; as God now is, man may become.](#114-as-man-now-is-god-once-was-as-god-now-is-man-may-become)
+  - [115. The church fell into total apostasy and needed to be restored.](#115-the-church-fell-into-total-apostasy-and-needed-to-be-restored)
+  - [116. The Book of Mormon is the true history of ancient America.](#116-the-book-of-mormon-is-the-true-history-of-ancient-america)
+  - [117. We baptise for the dead so they can accept the gospel. Paul mentions it in 1 Corinthians 15:29.](#117-we-baptise-for-the-dead-so-they-can-accept-the-gospel-paul-mentions-it-in-1-corinthians-1529)
+  - [118. The Book of Mormon is another testament of Jesus Christ. It doesn't replace the Bible; it completes it.](#118-the-book-of-mormon-is-another-testament-of-jesus-christ-it-doesnt-replace-the-bible-it-completes-it)
 - **Catholics**
-  - [108. Where does the Bible teach "sola Scriptura"?](#108-where-does-the-bible-teach-sola-scriptura)
-  - [109. The Catholic Church gave you the Bible.](#109-the-catholic-church-gave-you-the-bible)
-  - [110. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#110-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
-  - [111. James 2:24 says we are justified by works, not by faith alone.](#111-james-224-says-we-are-justified-by-works-not-by-faith-alone)
-  - [112. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#112-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
-  - [113. I'm Catholic, but not practising.](#113-im-catholic-but-not-practising)
-  - [114. Why don't you believe in purgatory? Nobody is pure enough to go straight to heaven.](#114-why-dont-you-believe-in-purgatory-nobody-is-pure-enough-to-go-straight-to-heaven)
-  - [115. Why don't you confess to a priest? Jesus gave the apostles power to forgive sins.](#115-why-dont-you-confess-to-a-priest-jesus-gave-the-apostles-power-to-forgive-sins)
-  - [116. You evangelicals don't respect the Virgin Mary.](#116-you-evangelicals-dont-respect-the-virgin-mary)
-  - [117. Jesus said "This is my body". Why don't you believe the bread becomes His body?](#117-jesus-said-this-is-my-body-why-dont-you-believe-the-bread-becomes-his-body)
-  - [118. The Pope is infallible. Without him, everyone reads the Bible their own way.](#118-the-pope-is-infallible-without-him-everyone-reads-the-bible-their-own-way)
+  - [119. Where does the Bible teach "sola Scriptura"?](#119-where-does-the-bible-teach-sola-scriptura)
+  - [120. The Catholic Church gave you the Bible.](#120-the-catholic-church-gave-you-the-bible)
+  - [121. Why don't you pray to Mary and the saints? You ask friends to pray for you.](#121-why-dont-you-pray-to-mary-and-the-saints-you-ask-friends-to-pray-for-you)
+  - [122. James 2:24 says we are justified by works, not by faith alone.](#122-james-224-says-we-are-justified-by-works-not-by-faith-alone)
+  - [123. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).](#123-jesus-made-peter-the-rock-of-the-church-and-the-first-pope-matthew-1618)
+  - [124. I'm Catholic, but not practising.](#124-im-catholic-but-not-practising)
+  - [125. Why don't you believe in purgatory? Nobody is pure enough to go straight to heaven.](#125-why-dont-you-believe-in-purgatory-nobody-is-pure-enough-to-go-straight-to-heaven)
+  - [126. Why don't you confess to a priest? Jesus gave the apostles power to forgive sins.](#126-why-dont-you-confess-to-a-priest-jesus-gave-the-apostles-power-to-forgive-sins)
+  - [127. You evangelicals don't respect the Virgin Mary.](#127-you-evangelicals-dont-respect-the-virgin-mary)
+  - [128. Jesus said "This is my body". Why don't you believe the bread becomes His body?](#128-jesus-said-this-is-my-body-why-dont-you-believe-the-bread-becomes-his-body)
+  - [129. The Pope is infallible. Without him, everyone reads the Bible their own way.](#129-the-pope-is-infallible-without-him-everyone-reads-the-bible-their-own-way)
+  - [130. Why does your Bible have fewer books than ours? You took seven out.](#130-why-does-your-bible-have-fewer-books-than-ours-you-took-seven-out)
 - **Bible difficulties**
-  - [119. Judas died twice: hanged in Matthew, burst open in Acts.](#119-judas-died-twice-hanged-in-matthew-burst-open-in-acts)
-  - [120. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.](#120-ahaziah-was-22-in-kings-and-42-in-chronicles-clear-error)
-  - [121. Luke's census under Quirinius is historically impossible.](#121-lukes-census-under-quirinius-is-historically-impossible)
-  - [122. The story of the woman caught in adultery was added to the Bible later.](#122-the-story-of-the-woman-caught-in-adultery-was-added-to-the-bible-later)
-  - [123. The ending of Mark was added later. The resurrection isn't in the original.](#123-the-ending-of-mark-was-added-later-the-resurrection-isnt-in-the-original)
-  - [124. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.](#124-1-john-57-was-invented-to-prove-the-trinity-even-your-own-bibles-removed-it)
+  - [131. Judas died twice: hanged in Matthew, burst open in Acts.](#131-judas-died-twice-hanged-in-matthew-burst-open-in-acts)
+  - [132. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.](#132-ahaziah-was-22-in-kings-and-42-in-chronicles-clear-error)
+  - [133. Luke's census under Quirinius is historically impossible.](#133-lukes-census-under-quirinius-is-historically-impossible)
+  - [134. The story of the woman caught in adultery was added to the Bible later.](#134-the-story-of-the-woman-caught-in-adultery-was-added-to-the-bible-later)
+  - [135. The ending of Mark was added later. The resurrection isn't in the original.](#135-the-ending-of-mark-was-added-later-the-resurrection-isnt-in-the-original)
+  - [136. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.](#136-1-john-57-was-invented-to-prove-the-trinity-even-your-own-bibles-removed-it)
 - **Progressive Christianity**
-  - [125. Jesus was just a social revolutionary. The church turned Him into a religion.](#125-jesus-was-just-a-social-revolutionary-the-church-turned-him-into-a-religion)
-  - [126. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.](#126-the-bibles-morality-evolves-so-we-should-keep-evolving-past-it-love-wins-over-the-old-rules)
-  - [127. Hell was invented by the church to control people. A loving God wouldn't do that.](#127-hell-was-invented-by-the-church-to-control-people-a-loving-god-wouldnt-do-that)
+  - [137. Jesus was just a social revolutionary. The church turned Him into a religion.](#137-jesus-was-just-a-social-revolutionary-the-church-turned-him-into-a-religion)
+  - [138. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.](#138-the-bibles-morality-evolves-so-we-should-keep-evolving-past-it-love-wins-over-the-old-rules)
+  - [139. Hell was invented by the church to control people. A loving God wouldn't do that.](#139-hell-was-invented-by-the-church-to-control-people-a-loving-god-wouldnt-do-that)
 - **Jewish friends**
-  - [128. Isaiah 53 is about Israel, not a Messiah.](#128-isaiah-53-is-about-israel-not-a-messiah)
-  - [129. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?](#129-jesus-didnt-abolish-the-law-why-dont-christians-keep-kosher-and-the-sabbath)
-  - [130. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.](#130-the-messiah-hasnt-come-no-world-peace-no-rebuilt-temple-so-jesus-wasnt-the-messiah)
+  - [140. Isaiah 53 is about Israel, not a Messiah.](#140-isaiah-53-is-about-israel-not-a-messiah)
+  - [141. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?](#141-jesus-didnt-abolish-the-law-why-dont-christians-keep-kosher-and-the-sabbath)
+  - [142. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.](#142-the-messiah-hasnt-come-no-world-peace-no-rebuilt-temple-so-jesus-wasnt-the-messiah)
 - **Oneness Pentecostals**
-  - [131. Jesus is the Father. God is one Person, not three.](#131-jesus-is-the-father-god-is-one-person-not-three)
-  - [132. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.](#132-baptism-must-be-in-jesus-name-only-as-in-acts-not-the-trinity-formula)
+  - [143. Jesus is the Father. God is one Person, not three.](#143-jesus-is-the-father-god-is-one-person-not-three)
+  - [144. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.](#144-baptism-must-be-in-jesus-name-only-as-in-acts-not-the-trinity-formula)
 - [Moves glossary](#moves-glossary)
 
 ## Skeptics & atheists
@@ -1805,9 +1817,122 @@ flowchart TD
 
 ---
 
+### 30. There are thousands of denominations and you cannot agree on anything. Why should I believe any of it?
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- What would you expect if Christianity were true: no disagreement at all?
+- Which disagreements bother you most: ones about Jesus, or ones about church life?
+
+**Assumptions they may be making**
+
+- That disagreement about details means no truth can be known.
+- That the number of denominations equals the number of different beliefs.
+- That Christians disagree on the central claims as much as on the small ones.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Thousands of denominations. You cannot even agree among yourselves."]
+  N1["You: We have disagreements, that's true. Would you say that doctors, historians or scientists agree on everything?"]
+  N2["They: No, but they agree on the basics."]
+  N3["You: So do the great Christian traditions. Catholics, Orthodox and most Protestants confess the same creed: one God in three persons, Jesus crucified and risen. Which of those do you think is in dispute?"]
+  N4(["Landing: Disagreement about the details does not erase agreement on the centre. Ask what they disagree about, then what is shared."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The big number counts every group in every country, and many differ over church government or worship, not over Christ. Catholic, Orthodox and Protestant churches all confess the Nicene Creed. Other fields also disagree (medicine, history, philosophy), and nobody concludes there is no truth. The question is not "are there differences?" but "are the central claims true?"
+- **Sources** (Santi). Researchers count tens of thousands of "denominations", but the method adds up groups country by country and includes tiny independent churches, so the figure overstates real doctrinal difference. Jesus prayed that His followers be one (John 17:21). The unity we have is real but imperfect, and Scripture itself shows disagreement from the start (Acts 15; Gal 2).
+- **C. S. Lewis**, _Mere Christianity_, Preface (paraphrase). In the preface Lewis compares mere Christianity to a hall out of which doors open into several rooms. The rooms are the different communions. He urges readers to pick a room, but to treat those in other rooms as fellow believers who share the hall.
+
+**If they reply…**
+
+- «If the Spirit guides you, why do you disagree?» → The Spirit guides us into the truth, but we are still learners (1 Cor 13:12). Some disagreements are about secondary things and we hold them with humility. Others touch the centre, and there we go back to Scripture and the earliest creeds.
+- «The Catholic Church says it alone has unity.» → Catholics are unified in structure, yet millions of them disagree publicly on doctrine and practice. Unity on paper and unity in belief are different things. This is a family conversation, so ask them where they see the authority in the New Testament (see *Sola scriptura*).
+
+**Facts & sources**
+
+- The Center for the Study of Global Christianity counts tens of thousands of "denominations" worldwide. The method adds up denominations country by country, so a church present in 100 countries is counted 100 times. — _Pew Research Center, Global Christianity (2011), appendix B on methodology; Status of Global Christianity (CSGC, annual)_
+- The Nicene Creed (381) is confessed by Roman Catholics, Eastern Orthodox and most Protestants. — _Nicene-Constantinopolitan Creed (381); the Catechism of the Catholic Church §195 and the creeds of the major Protestant confessions_
+
+**Further reading**
+
+- _Mere Christianity_ (C. S. Lewis): The "hall and rooms" preface, on what Christians share.
+
+**Scripture & references:** John 17:20-23 · Ephesians 4:4-6 · 1 Corinthians 1:10 · Acts 15 · Galatians 2:11-14
+
+**See also:** Where does the Bible teach "sola Scriptura"? · All religions are basically the same. Isn't it arrogant to say Jesus is the only way? · I have doubts. Maybe I'm not a real Christian.
+
+---
+
+### 31. There are so many religions. How can you know yours is the true one?
+
+`Skeptics & atheists` · ●○○ calm · Moves: Clarify, Mirror, Burden of proof
+
+**Ask first**
+
+- Do you think all religions are equally true, equally false, or that none can be tested?
+- Is the question "how do I know?", or "how could anyone know?"
+
+**Assumptions they may be making**
+
+- That religions only differ in names and customs, not in what they claim.
+- That no religious claim can be tested.
+- That being born in a certain place is the reason anyone believes.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Everyone thinks theirs is true. How can you know yours is?"]
+  N1["You: Good question. Do you think they all say the same thing?"]
+  N2["They: More or less."]
+  N3["You: They differ on the basics: is there one God, many, or none? Is the problem sin, ignorance, or illusion? Did Jesus die and rise? They cannot all be right. So how could we check?"]
+  N4(["Landing: Many religions is a reason to check, not a reason to give up. Christianity stakes everything on an event you can investigate: did Jesus rise?"])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Many religions is not proof that none is true. Many answers to a math problem does not mean no answer is right. They disagree on what is wrong with us and how to fix it, so they cannot all be right. The question is which claims can be tested. Christianity rests on an event: Jesus' death and resurrection (1 Cor 15:14). Look at the evidence for that, and judge.
+- **The birthplace point** (Santi). "You only believe because you were born here" explains why someone holds a belief, not whether it is true. It also applies to the atheist who grew up in a secular home. Where you were born is a reason to examine your beliefs, not to dismiss all of them. Ask them: what would count as evidence for you?
+- **C. S. Lewis**, _Mere Christianity_, Book II, ch. 1 (paraphrase). Lewis argues that a Christian can hold that other religions contain at least some hint of truth, while an atheist must believe the main point of most religions in the whole world is one huge mistake. Christianity is not the odd one out, but the one that explains the rest.
+
+**If they reply…**
+
+- «Different roads up the same mountain.» → Whoever says that claims to see the whole mountain, which is exactly what each religion says it cannot do. And the roads lead to different places: nirvana, union with Brahman, the resurrection of the body. They are not a single destination.
+- «Christianity just copied older myths.» → Most historians of antiquity see the supposed parallels with dying-and-rising gods as late or loose. Ask them for a specific one, and check its date.
+
+**Facts & sources**
+
+- Religion scholar Stephen Prothero argues that the world religions do not teach the same thing: they diagnose a different problem and offer a different solution. — _Stephen Prothero, God Is Not One (HarperOne, 2010)_
+- Paul tied the truth of Christianity to a testable event: "If Christ has not been raised, your faith is futile" (1 Cor 15:17). — _1 Corinthians 15:14-20_
+
+**Further reading**
+
+- _God Is Not One_ (Stephen Prothero): A secular scholar on why the religions differ.
+- _Mere Christianity_, Book II, ch. 1 (C. S. Lewis): "The rival conceptions of God".
+
+**Scripture & references:** 1 Corinthians 15:14-20 · Acts 17:22-31 · John 14:6 · Luke 1:1-4
+
+**See also:** All religions are basically the same. Isn't it arrogant to say Jesus is the only way? · It's arrogant to say Jesus is the only way. · Dead people don't rise. The resurrection is impossible.
+
+---
+
 ## Culture & ethics
 
-### 30. Who are you to judge? Jesus said "do not judge".
+### 32. Who are you to judge? Jesus said "do not judge".
 
 `Culture & ethics` · ●●○ charged · Moves: Self-refuting, Clarify, Just the facts
 
@@ -1860,7 +1985,7 @@ flowchart TD
 
 ---
 
-### 31. You're intolerant.
+### 33. You're intolerant.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Bridge
 
@@ -1915,7 +2040,7 @@ flowchart TD
 
 ---
 
-### 32. Abortion: my body, my choice.
+### 34. Abortion: my body, my choice.
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Take the roof off, Bridge
 
@@ -1981,7 +2106,7 @@ flowchart TD
 
 ---
 
-### 33. What about pregnancy from rape?
+### 35. What about pregnancy from rape?
 
 `Culture & ethics` · ●●● sensitive · Moves: Bridge, Clarify, Mirror
 
@@ -2034,7 +2159,7 @@ flowchart TD
 
 ---
 
-### 34. Gender is a social construct. I am whatever I feel I am.
+### 36. Gender is a social construct. I am whatever I feel I am.
 
 `Culture & ethics` · ●●● sensitive · Moves: Bridge, Mirror, Clarify
 
@@ -2096,7 +2221,7 @@ flowchart TD
 
 ---
 
-### 35. Love is love. Why oppose same-sex marriage?
+### 37. Love is love. Why oppose same-sex marriage?
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Take the roof off, Bridge
 
@@ -2155,7 +2280,7 @@ flowchart TD
 
 ---
 
-### 36. Jesus never said anything about homosexuality.
+### 38. Jesus never said anything about homosexuality.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Just the facts
 
@@ -2214,7 +2339,7 @@ flowchart TD
 
 ---
 
-### 37. Christianity oppresses women.
+### 39. Christianity oppresses women.
 
 `Culture & ethics` · ●●○ charged · Moves: Just the facts, Clarify
 
@@ -2276,7 +2401,7 @@ flowchart TD
 
 ---
 
-### 38. The church is full of hypocrites.
+### 40. The church is full of hypocrites.
 
 `Culture & ethics` · ●○○ calm · Moves: Mirror, Clarify
 
@@ -2329,7 +2454,7 @@ flowchart TD
 
 ---
 
-### 39. Euthanasia: my life, my choice. It's compassion.
+### 41. Euthanasia: my life, my choice. It's compassion.
 
 `Culture & ethics` · ●●● sensitive · Moves: Bridge, Clarify, Take the roof off, Just the facts
 
@@ -2389,7 +2514,7 @@ flowchart TD
 
 ---
 
-### 40. Life has no built-in meaning. It means whatever you decide.
+### 42. Life has no built-in meaning. It means whatever you decide.
 
 `Culture & ethics` · ●○○ calm · Moves: Take the roof off, Clarify, Mirror
 
@@ -2445,7 +2570,7 @@ flowchart TD
 
 ---
 
-### 41. What about the Inquisition? Look what Christians did.
+### 43. What about the Inquisition? Look what Christians did.
 
 `Culture & ethics` · ●●○ charged · Moves: Just the facts, Mirror, Clarify
 
@@ -2503,7 +2628,7 @@ flowchart TD
 
 ---
 
-### 42. The Church has always been against science. Look at Galileo.
+### 44. The Church has always been against science. Look at Galileo.
 
 `Culture & ethics` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -2563,7 +2688,7 @@ flowchart TD
 
 ---
 
-### 43. That may be true for you, but not for me.
+### 45. That may be true for you, but not for me.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Self-refuting, Mirror
 
@@ -2615,7 +2740,7 @@ flowchart TD
 
 ---
 
-### 44. Religion should be private. Keep it out of politics and schools.
+### 46. Religion should be private. Keep it out of politics and schools.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Mirror, Self-refuting
 
@@ -2674,7 +2799,7 @@ flowchart TD
 
 ---
 
-### 45. Humans are just animals.
+### 47. Humans are just animals.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Take the roof off, Borrowed ground
 
@@ -2730,7 +2855,7 @@ flowchart TD
 
 ---
 
-### 46. If we love each other, why should we wait until marriage?
+### 48. If we love each other, why should we wait until marriage?
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Mirror
 
@@ -2791,7 +2916,7 @@ flowchart TD
 
 ---
 
-### 47. Christianity is just a list of rules. It takes all the fun out of life.
+### 49. Christianity is just a list of rules. It takes all the fun out of life.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Mirror, Take the roof off
 
@@ -2847,7 +2972,7 @@ flowchart TD
 
 ---
 
-### 48. Christianity is a white Western religion, imposed by colonisers.
+### 50. Christianity is a white Western religion, imposed by colonisers.
 
 `Culture & ethics` · ●●○ charged · Moves: Just the facts, Clarify
 
@@ -2907,7 +3032,7 @@ flowchart TD
 
 ---
 
-### 49. The Church only wants your money.
+### 51. The Church only wants your money.
 
 `Culture & ethics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -2960,7 +3085,7 @@ flowchart TD
 
 ---
 
-### 50. You evangelicals are a sect.
+### 52. You evangelicals are a sect.
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Just the facts, Mirror
 
@@ -3021,7 +3146,7 @@ flowchart TD
 
 ---
 
-### 51. The Church supported Franco. Why should I listen to Christians?
+### 53. The Church supported Franco. Why should I listen to Christians?
 
 `Culture & ethics` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -3075,7 +3200,7 @@ flowchart TD
 
 ---
 
-### 52. After all the abuse in the Church, how can you defend it?
+### 54. After all the abuse in the Church, how can you defend it?
 
 `Culture & ethics` · ●●● sensitive · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -3133,7 +3258,7 @@ flowchart TD
 
 ## The Bible & Jesus
 
-### 53. The Bible has been translated and changed so many times, we can't know what it said.
+### 55. The Bible has been translated and changed so many times, we can't know what it said.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3195,7 +3320,7 @@ flowchart TD
 
 ---
 
-### 54. Jesus never existed.
+### 56. Jesus never existed.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Burden of proof
 
@@ -3255,7 +3380,7 @@ flowchart TD
 
 ---
 
-### 55. The Bible is full of contradictions.
+### 57. The Bible is full of contradictions.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Burden of proof, Clarify
 
@@ -3316,7 +3441,7 @@ flowchart TD
 
 ---
 
-### 56. The Bible supports slavery.
+### 58. The Bible supports slavery.
 
 `The Bible & Jesus` · ●●○ charged · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -3381,7 +3506,7 @@ flowchart TD
 
 ---
 
-### 57. The God of the Old Testament is a moral monster.
+### 59. The God of the Old Testament is a moral monster.
 
 `The Bible & Jesus` · ●●○ charged · Moves: Borrowed ground, Just the facts, Clarify
 
@@ -3444,7 +3569,7 @@ flowchart TD
 
 ---
 
-### 58. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?
+### 60. All religions are basically the same. Isn't it arrogant to say Jesus is the only way?
 
 `The Bible & Jesus` · ●●○ charged · Moves: Clarify, Self-refuting, Just the facts
 
@@ -3505,7 +3630,7 @@ flowchart TD
 
 ---
 
-### 59. Jesus never claimed to be God. That was invented later.
+### 61. Jesus never claimed to be God. That was invented later.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3561,7 +3686,7 @@ flowchart TD
 
 ---
 
-### 60. Dead people don't rise. The resurrection is impossible.
+### 62. Dead people don't rise. The resurrection is impossible.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Burden of proof
 
@@ -3621,7 +3746,7 @@ flowchart TD
 
 ---
 
-### 61. Jesus is a copy of Horus, Mithras and other pagan gods.
+### 63. Jesus is a copy of Horus, Mithras and other pagan gods.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Burden of proof, Just the facts
 
@@ -3676,7 +3801,7 @@ flowchart TD
 
 ---
 
-### 62. Do you really believe in a talking snake and a world made in six days?
+### 64. Do you really believe in a talking snake and a world made in six days?
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -3733,7 +3858,7 @@ flowchart TD
 
 ---
 
-### 63. Constantine chose which books went into the Bible at the Council of Nicaea.
+### 65. Constantine chose which books went into the Bible at the Council of Nicaea.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3789,7 +3914,7 @@ flowchart TD
 
 ---
 
-### 64. The Gospels are anonymous, written decades later by people who never met Jesus.
+### 66. The Gospels are anonymous, written decades later by people who never met Jesus.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3845,7 +3970,7 @@ flowchart TD
 
 ---
 
-### 65. Paul invented Christianity. Jesus was just a Jewish teacher.
+### 67. Paul invented Christianity. Jesus was just a Jewish teacher.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -3899,7 +4024,7 @@ flowchart TD
 
 ---
 
-### 66. The Bible was written by men.
+### 68. The Bible was written by men.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Mirror
 
@@ -3953,7 +4078,7 @@ flowchart TD
 
 ---
 
-### 67. The prophecies were written after the events they "predict".
+### 69. The prophecies were written after the events they "predict".
 
 `The Bible & Jesus` · ●○○ calm · Moves: Just the facts, Burden of proof
 
@@ -4011,7 +4136,7 @@ flowchart TD
 
 ---
 
-### 68. The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.
+### 70. The Bible gets its facts wrong: bats are birds, pi equals 3, the mustard seed is the smallest.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4071,7 +4196,7 @@ flowchart TD
 
 ---
 
-### 69. Archaeology shows the Exodus never happened.
+### 71. Archaeology shows the Exodus never happened.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4123,7 +4248,7 @@ flowchart TD
 
 ---
 
-### 70. Noah's flood is impossible. And the story was copied from the Gilgamesh epic.
+### 72. Noah's flood is impossible. And the story was copied from the Gilgamesh epic.
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4174,7 +4299,7 @@ flowchart TD
 
 ---
 
-### 71. The virgin birth was borrowed from Greek myths. And Isaiah 7:14 only says "young woman".
+### 73. The virgin birth was borrowed from Greek myths. And Isaiah 7:14 only says "young woman".
 
 `The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4226,9 +4351,242 @@ flowchart TD
 
 ---
 
+### 74. Jesus was wrong. He said He would return within His generation, and He didn't.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- Which verse do you have in mind?
+- What did "this generation" mean in that sentence, and what is "all these things"?
+
+**Assumptions they may be making**
+
+- That "all these things" in Matthew 24:34 means the Second Coming.
+- That "this generation" has to mean the people then alive.
+- That the writers, if they had thought Jesus was wrong, would have kept the verse.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: Jesus said 'this generation will not pass away until all these things take place' (Mt 24:34). Two thousand years later we are still waiting."]
+  N1["You: That is a real objection and serious scholars raise it. What do you think 'all these things' refers to?"]
+  N2["They: His return."]
+  N3["You: In Luke's version, the same warning begins with Jerusalem surrounded by armies (Lk 21:20), and then Jesus says: 'concerning that day and hour no one knows, not even the Son' (Mt 24:36). Who would invent a failed prophecy and a line like that?"]
+  N4(["Landing: The early Christians kept the verse that looks worst for Jesus. People do that when they are passing on what they heard, not when they are making it up."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Many read "all these things" as the signs He had just described, mainly the destruction of Jerusalem, which happened in AD 70, within a generation. Mt 24:36 then moves to "that day and hour", which "no one knows". Others take "generation" to mean the generation that sees the signs begin. Either way, the evangelists kept the verse, together with Jesus' admission that even He did not know the day. People who invent prophecies don't.
+- **Lewis** (Santi). C. S. Lewis called this "certainly the most embarrassing verse in the Bible". But he saw how it helps: the Gospels preserve both Mt 24:34 and Jesus' statement that He does not know the day (Mk 13:32). He argued this is the mark of honest witnesses, who record facts that seem damaging to their case. He added that, as God, Jesus knew all things; as man, He was ignorant of this.
+- **C. S. Lewis**, _The World's Last Night_, essay "The World's Last Night", p. 98 (1960 ed.) (exact quote). _Lewis is quoting an objector's "he was wrong" and then answering it. He was a Christian, and he did not dodge the problem._ «It is certainly the most embarrassing verse in the Bible.»
+- **C. S. Lewis**, _The World's Last Night_, essay "The World's Last Night", pp. 98-99 (1960 ed.) (exact quote). _On Mk 13:30-32 and 15:34 taken together._ «The evangelists have the first great characteristic of honest witnesses: they mention facts which are, at first sight, damaging to their main contention.»
+
+**If they reply…**
+
+- «Scholars like Albert Schweitzer and Bart Ehrman say Jesus expected the end soon.» → They do, and that is an honest reading some Christians also hold. But the same texts have Jesus say that He does not know the date, tell parables about delay (Mt 25:5, 19), and speak of a gospel preached to all nations first (Mt 24:14). The case is not as simple as a failed date.
+- «Then the Apostles expected a quick return and were wrong.» → Some early Christians hoped for it soon. Peter answers: "the Lord is not slow to fulfil his promise... but is patient toward you" (2 Pet 3:8-9). A promise postponed is not a promise broken.
+
+**Facts & sources**
+
+- Lewis called Mt 24:34 "certainly the most embarrassing verse in the Bible", and held that Mk 13:32 and 15:34 are, together, the "strongest proof that the New Testament is historically reliable", since the evangelists "mention facts which are, at first sight, damaging to their main contention". — _C. S. Lewis, "The World's Last Night" (1960 ed.), pp. 98-99_
+- Jerusalem and the Temple were destroyed by Rome in AD 70. — _Josephus, The Jewish War, books 5-6_
+
+**Further reading**
+
+- _The World's Last Night_ (C. S. Lewis): The essay "The World's Last Night" faces Mt 24:34 head on.
+
+**Scripture & references:** Matthew 24:1-36 · Mark 13:30-32 · Luke 21:20-24 · Mark 9:1 · 2 Peter 3:8-9
+
+**See also:** Jesus never claimed to be God. That was invented later. · Extraordinary claims require extraordinary evidence. · Dead people don't rise. The resurrection is impossible.
+
+---
+
+### 75. The disciples hallucinated, or they stole the body. There are plenty of explanations that don't need a miracle.
+
+`The Bible & Jesus` · ●○○ calm · Moves: Clarify, Just the facts, Take the roof off
+
+**Ask first**
+
+- Which explanation do you prefer: hallucination, stolen body, or something else?
+- What would you need to see before you thought an event really happened?
+
+**Assumptions they may be making**
+
+- That a hallucination can be shared by groups and repeated for weeks.
+- That people who stole a body would die for the claim it had risen.
+- That the tomb was not known, so no one could have checked it.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: They stole the body, or they saw things. People do."]
+  N1["You: Fair, those are the serious alternatives. Take the first: if the disciples stole it, what did they gain?"]
+  N2["They: A movement."]
+  N3["You: They got flogging, prison and, for many, death. And Matthew says even the authorities' answer was 'his disciples stole him' (Mt 28:13), so the tomb was empty. Now take the second: do hallucinations happen to groups of 500, to a sceptic like James, and to an enemy like Paul?"]
+  N4(["Landing: Every alternative explains one fact and breaks on another. The simplest account that fits all of them is the one the disciples gave."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Theft: the disciples had no motive to die for a claim they knew was false, and the tomb was in Jerusalem, where the authorities could have produced the body. Even Matthew's account shows the opponents admitted the tomb was empty (Mt 28:11-15). Hallucination: these are private, not shared, and don't carry the same meaning for sceptics like James or Paul. No single alternative explains the empty tomb, the appearances and the change in Paul.
+- **The early report** (Santi). Paul passes on a list of appearances he "received" (1 Cor 15:3-8), including 500 at once, "most of whom are still alive". Scholars across the spectrum, even the sceptic Gerd Lüdemann, date this tradition to within a few years of the crucifixion. That is too early and too public for legend, and a hallucination does not give 500 people the same vision. Ask: which alternative do you think explains *all* the facts?
+- **N. T. Wright**, _The Resurrection of the Son of God_ (paraphrase). Wright argues that first-century Jews expected a general resurrection at the end of time, not one man rising in the middle of history. So neither "they invented it" nor "they hallucinated what they expected" fits. Something unexpected made them change their beliefs.
+
+**If they reply…**
+
+- «People die for false beliefs all the time.» → Yes, for things they *believe* are true. The disciples were in a position to know whether they had seen Him. Dying for a mistaken belief is common; dying for something you know you made up is not.
+- «Paul only had a vision. It wasn't physical.» → Paul lists his own experience with the others (1 Cor 15:8), and claims it was the same Jesus. His own conversion shows a persecutor changed by the claim, which is the thing needing explaining. Skeptic or believer, both agree something happened to him.
+
+**Facts & sources**
+
+- Gerd Lüdemann, a sceptical New Testament scholar, accepts that Peter and Paul had experiences they took to be appearances of Jesus, and dates the 1 Cor 15:3-8 tradition within about two or three years of the crucifixion. — _Gerd Lüdemann, The Resurrection of Jesus (Fortress, 1994); see also Gary Habermas, The Case for the Resurrection of Jesus (Kregel, 2004)_
+- Gospel writers include the claim that guards were told to say the disciples stole the body, which shows the empty tomb was a fact both sides faced. — _Matthew 28:11-15_
+- N. T. Wright shows that first-century Jews did not expect one person to rise ahead of the end, so the claim was not something they would easily invent. — _N. T. Wright, The Resurrection of the Son of God (Fortress, 2003)_
+
+**Further reading**
+
+- _The Case for the Resurrection of Jesus_ (Gary Habermas): The "minimal facts" case, including the main alternatives.
+- _The Resurrection of the Son of God_ (N. T. Wright): The long scholarly study (Wright).
+
+**Scripture & references:** 1 Corinthians 15:3-8 · Matthew 28:11-15 · John 20:24-29 · Acts 9:1-19 · Luke 24:36-43
+
+**See also:** Dead people don't rise. The resurrection is impossible. · Jesus was not crucified. It only appeared so (Qur'an 4:157). · Extraordinary claims require extraordinary evidence.
+
+---
+
+### 76. God told Abraham to kill his own son. What kind of God does that, and what kind of man obeys?
+
+`The Bible & Jesus` · ●●○ charged · Moves: Clarify, Borrowed ground, Just the facts
+
+**Ask first**
+
+- What do you think the story is meant to teach?
+- By what standard are you judging the command wrong?
+
+**Assumptions they may be making**
+
+- That the story approves of killing children.
+- That God wanted the sacrifice done, not stopped.
+- That Abraham expected to lose Isaac.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: God asked a father to kill his son. That is monstrous."]
+  N1["You: It is shocking, and it was meant to be. How does the story end?"]
+  N2["They: God stops him."]
+  N3["You: Yes, and notice that the Law later forbids child sacrifice as something God hates (Deut 12:31; Jer 7:31). Abraham told his servants, 'we will come back to you' (Gen 22:5), and Hebrews says he reasoned that God could raise the dead (Heb 11:19). What does the story show?"]
+  N4(["Landing: The story is not about God wanting a child's death. It is about a God who tests, then provides: the ram, and in the end His own Son."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The story ends with God stopping the sacrifice and providing a ram (Gen 22:11-13). God's law later forbids child sacrifice as something He hates (Deut 12:31; Jer 7:31). Abraham told his servants, "we will come back to you" (v. 5) and trusted that "God will provide" (v. 8). Hebrews says he reasoned that God could raise the dead (Heb 11:19). It is a test of trust that never ends in a death.
+- **Why the test?** (Santi). Isaac was the long-promised son, the one through whom the promise would come (Gen 21:12). The test asks whether Abraham trusts the Giver more than the gift. For many readers the story points forward: a father who really gives his son (Rom 8:32), and a Son who goes willingly (John 10:18). And the God who stops the knife is the opposite of the gods who demanded children.
+
+**If they reply…**
+
+- «If someone said God told them to kill their child, we'd lock them up.» → So would I. Genesis does not give permission: God stops it, and the whole Law and the prophets say child sacrifice is an abomination. The story is not a pattern to copy but a unique test, with a unique end.
+- «Why would a good God even ask?» → The Bible says God "tested" Abraham (Gen 22:1). The test was passed and never needed to be carried out. Kierkegaard wrote a whole book (*Fear and Trembling*, 1843) about how strange and costly that kind of trust is, without making it a model for killing.
+
+> **Lower the temperature:** Start by agreeing the story is unsettling; it was meant to be. Do not rush to explain it away. Ask what their reaction tells them about their own sense of right and wrong, and ask "how does it end?"
+
+**Facts & sources**
+
+- Child sacrifice is forbidden in the Law and denounced by the prophets as something God "did not command, nor did it come into [his] mind". — _Leviticus 18:21; Deuteronomy 12:31; Jeremiah 7:31_
+- Josephus says Isaac was 25 when this happened, making him a young man who agreed to the sacrifice. This is a later tradition, not the Bible's own statement. — _Josephus, Antiquities of the Jews 1.13.2 (§227)_
+- The New Testament reads the story as a lesson about faith that expected God to raise Isaac. — _Hebrews 11:17-19; James 2:21-23_
+
+**Further reading**
+
+- _Is God a Moral Monster?_ (Paul Copan): Copan on the hard Old Testament texts.
+
+**Scripture & references:** Genesis 22:1-19 · Hebrews 11:17-19 · Deuteronomy 12:31 · Jeremiah 7:31 · Romans 8:32
+
+**See also:** The God of the Old Testament is a moral monster. · God ordered the Israelites to wipe out the Canaanites, children included. How can I worship that God? · A father who kills his son to pay for my sins is a sadist. That is cosmic child abuse.
+
+---
+
+### 77. God ordered the Israelites to wipe out the Canaanites, children included. How can I worship that God?
+
+`The Bible & Jesus` · ●●○ charged · Moves: Clarify, Borrowed ground, Just the facts
+
+**Ask first**
+
+- Is your objection that violence is always wrong, or that this violence was wrong? By what standard?
+- What do you think the text says happened: complete extermination, or something else?
+
+**Assumptions they may be making**
+
+- That the book of Joshua describes the total killing of every Canaanite.
+- That the passage is a model for later violence.
+- That God judging a nation is the same thing as ordinary conquest.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: God commanded genocide. I can't worship that."]
+  N1["You: This is the hardest text in the Old Testament for many believers, so I'll not wave it away. What do you think the Bible says happened in Canaan?"]
+  N2["They: That Israel killed everyone."]
+  N3["You: Joshua says 'he left no one remaining' (10:40), yet Judges 1 lists Canaanite cities that stayed, and Rahab and the Gibeonites lived among them (Josh 6:25; 9). Ancient war texts used big words. And Genesis says God waited 400 years until 'the iniquity of the Amorites' was complete (15:16). What do you make of that?"]
+  N4(["Landing: It is a hard text, and it is not a licence for anyone to kill. Read it as judgment on a specific people at a specific time, in the language of ancient war reports."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Christians read it differently, and honest ones admit it is hard. Three points. The text says it was judgment for the nations' wickedness, not Israel's merit (Deut 9:4-5; Gen 15:16). The war reports use ancient exaggeration: Joshua says every Canaanite was destroyed, but Judges 1 shows many remained. And it is not a pattern: it was a unique commission, and Jesus tells His followers to love their enemies (Mt 5:44) and says His kingdom is "not of this world" (Jn 18:36).
+- **Reading it** (Santi). The Canaanites practised child sacrifice and other brutality (Deut 12:31; Lev 18:21-24). Ancient Near Eastern victory texts routinely claimed total destruction while the people lived on, a literary convention. Egypt's Merneptah Stele (c. 1208 BC) says "Israel is laid waste, his seed is not" while Israel obviously continued. Philosophers Paul Copan and Matt Flannagan argue the commands are "hagiographic hyperbole" (Wolterstorff's term). Not every Christian accepts that reading, but it takes the text's own evidence seriously.
+
+**If they reply…**
+
+- «"Hyperbole" is just an excuse.» → It is what the text itself shows. The same book says "no one left" and then names who was left, and Judges opens with Israel failing to drive them out. If it was literal, the author contradicted himself in the next chapter. If it is a convention, there is no contradiction.
+- «Still, God commanded killing.» → He did, in a particular case, as judgment on a particular people, and He used Israel as the instrument. Jesus never applies it to the church. Christians who have used it to justify violence went against the New Testament.
+- «If it's wrong when people do it, why is it right when God does?» → You are right that nobody has the authority to repeat it. God is the giver of life and, as judge of all the earth, He "does right" (Gen 18:25). Our standard cannot be above the one who made it.
+
+> **Lower the temperature:** Admit the difficulty out loud: many believers lose sleep over this text. Do not defend every detail. Ask what they would need to see to think it is a judgment and not mere violence, then keep the focus on two or three points, not all of them.
+
+**Facts & sources**
+
+- Joshua's total-destruction language sits beside notices that Canaanites remained (Josh 10:40 vs. Judg 1:27-36; Josh 11:22). — _Joshua 10-11; Judges 1_
+- Copan and Flannagan argue the conquest language is ancient-war hyperbole, and the commands were limited in scope. — _Paul Copan & Matt Flannagan, Did God Really Command Genocide? (Baker, 2014)_
+- The Merneptah Stele (c. 1208 BC) is the earliest known mention of Israel, and claims Egypt destroyed Israel's "seed", though Israel clearly survived. — _Merneptah Stele, Cairo Museum; for a discussion see K. Lawson Younger Jr., Ancient Conquest Accounts (JSOT Press, 1990)_
+
+**Further reading**
+
+- _Did God Really Command Genocide?_ (Paul Copan & Matt Flannagan): The fullest recent defence of the hyperbole reading.
+- _Is God a Moral Monster?_ (Paul Copan): A shorter popular version of the same argument.
+
+**Scripture & references:** Genesis 15:13-16 · Deuteronomy 7:1-6; 9:4-5; 20:16-18 · Joshua 6:25; 9; 10:40 · Judges 1:27-36 · Matthew 5:43-45
+
+**See also:** The God of the Old Testament is a moral monster. · God told Abraham to kill his own son. What kind of God does that, and what kind of man obeys? · Noah's flood is impossible. And the story was copied from the Gilgamesh epic.
+
+---
+
 ## Salvation & the gospel
 
-### 72. How can a loving God send people to hell?
+### 78. How can a loving God send people to hell?
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Take the roof off, Borrowed ground
 
@@ -4292,7 +4650,7 @@ flowchart TD
 
 ---
 
-### 73. I'm a good person. If there is a God, He'll let me in.
+### 79. I'm a good person. If there is a God, He'll let me in.
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Mirror, Borrowed ground
 
@@ -4358,7 +4716,7 @@ flowchart TD
 
 ---
 
-### 74. What about people who never heard of Jesus? Do they go to hell?
+### 80. What about people who never heard of Jesus? Do they go to hell?
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Borrowed ground
 
@@ -4415,7 +4773,7 @@ flowchart TD
 
 ---
 
-### 75. It's arrogant to say Jesus is the only way.
+### 81. It's arrogant to say Jesus is the only way.
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Self-refuting, Mirror
 
@@ -4473,7 +4831,7 @@ flowchart TD
 
 ---
 
-### 76. So a murderer can repent on his deathbed and go to heaven? That's unfair.
+### 82. So a murderer can repent on his deathbed and go to heaven? That's unfair.
 
 `Salvation & the gospel` · ●●○ charged · Moves: Clarify, Mirror, Borrowed ground
 
@@ -4531,9 +4889,127 @@ flowchart TD
 
 ---
 
+### 83. A father who kills his son to pay for my sins is a sadist. That is cosmic child abuse.
+
+`Salvation & the gospel` · ●●○ charged · Moves: Clarify, Borrowed ground, Just the facts
+
+**Ask first**
+
+- What makes something child abuse: the pain alone, or that a stronger person forces it on an unwilling child?
+- Which part of the story do you find worst: the Father's role, or that it is "punishment"?
+
+**Assumptions they may be making**
+
+- That the Father and the Son are two separate people with opposing wills, as if the Father were a third party.
+- That the Son was a victim dragged to the cross, not someone who went willingly.
+- That love can never pay a cost for the ones it loves.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: A father who kills his own son to satisfy his anger is a monster."]
+  N1["You: I agree. What would make it abuse? Someone unwilling, someone else carrying the cost, and a motive that is cruelty. Do those fit the cross?"]
+  N2["They: He was the Son. He had no choice."]
+  N3["You: Jesus said: 'No one takes my life from me, but I lay it down of my own accord' (John 10:18). And Paul says that 'God was in Christ reconciling the world to himself' (2 Cor 5:19). Not a third party: God Himself paid."]
+  N4(["Landing: The cross is not a father hurting a stranger. It is God taking the cost of our sin on Himself."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Abuse is a stronger person forcing harm on someone unwilling. The Bible shows the opposite. Jesus laid down His life "of my own accord" (John 10:18). "God was in Christ reconciling the world to himself" (2 Cor 5:19). Father, Son and Spirit act as one God, so God does not punish a stranger: He bears the cost Himself. Your outrage is fair against a cartoon of the cross, but this is not what the New Testament says.
+- **The deeper reading** (Santi). John Stott called it the "self-substitution of God": the judge and the one judged are the same God. Think of a judge who fines a friend, then pays the fine from his own pocket. That is not cruelty, it is justice and love together. **If** the cross is only a father hurting a son, your objection stands. But the New Testament never describes it that way.
+- **John Stott**, _The Cross of Christ_, ch. 6 (paraphrase). Stott argued that at the cross God did not punish a third party. In the person of His Son, God took on Himself the penalty for sin. The one who judges and the one who bears the judgment are the same God.
+
+**If they reply…**
+
+- «But the Bible says God "gave" His Son and "crushed" Him (Isa 53:10).» → Yes, and it says the Son "gave himself" (Gal 2:20) and "for the joy set before him endured the cross" (Heb 12:2). The Father gives, the Son gives Himself: one shared purpose, one love.
+- «Why does anyone need to be punished? Why can't God just forgive?» → He can, and He does. But forgiving without cost treats evil as nothing. When someone wrongs you, forgiving always means *you* absorb the loss. The cross is God absorbing it.
+
+> **Lower the temperature:** Begin by agreeing: some preaching has made it sound exactly like that, and the objection is a moral protest, not a trick. Ask what hurt or disgusted them about the story. Then keep to one verse (John 10:18).
+
+**Facts & sources**
+
+- The phrase "cosmic child abuse" in this debate comes from Steve Chalke and Alan Mann, who used it to criticise one popular version of penal substitution (not the cross as such). — _Steve Chalke & Alan Mann, The Lost Message of Jesus (Zondervan, 2003), p. 182_
+- A feminist critique of the atonement as "divine child abuse" appeared earlier, in an essay by Joanne Carlson Brown and Rebecca Parker (1989). — _Brown & Bohn (eds.), Christianity, Patriarchy, and Abuse (Pilgrim Press, 1989)_
+- Stott argued that the cross is "self-substitution": God Himself, in the person of His Son, bears the penalty. — _John Stott, The Cross of Christ (IVP, 1986), ch. 6, "The Self-substitution of God"_
+
+**Further reading**
+
+- _The Cross of Christ_, ch. 6 (John Stott): The best defence of the cross as God's own self-giving.
+- _The Lost Message of Jesus_ (Steve Chalke & Alan Mann): The critic's side, in his own words (chapter on the cross).
+
+**Scripture & references:** John 10:17-18 · 2 Corinthians 5:19, 21 · Galatians 2:20 · Philippians 2:6-8 · Hebrews 12:2 · Isaiah 53:4-6, 10
+
+**See also:** So a murderer can repent on his deathbed and go to heaven? That's unfair. · The God of the Old Testament is a moral monster. · How can a loving God send people to hell?
+
+---
+
+### 84. Why should I pay for what Adam did? A baby cannot be guilty.
+
+`Salvation & the gospel` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
+
+**Ask first**
+
+- What do you take "original sin" to mean: inherited guilt for a deed, or something else?
+- Do you think people are born good and only later become selfish?
+
+**Assumptions they may be making**
+
+- That the Bible teaches babies carry personal guilt for Adam's act.
+- That we are each judged only for our own acts, and nothing passes from one person to another.
+- That the human race is morally neutral at the start.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: It's unfair to blame me for what Adam did."]
+  N1["You: I would agree if that were the teaching. What do you think it says?"]
+  N2["They: That I'm guilty from birth for his sin."]
+  N3["You: Many Christians say something different: that we inherit a broken condition, not a crime. The Bible adds 'each one dies for his own sin' (Ezek 18:20). Where do you see the broken condition in yourself or others?"]
+  N4(["Landing: Whatever one says about Adam, nobody has to look far to see that something is wrong with us. And the same Bible says Christ undoes it."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Christians differ on how sin passes on, but none teach that a baby is guilty of Adam's act. Ezekiel 18:20 says each is judged for their own sin. Paul says that through one man sin and death entered, and "so death spread to all men because all sinned" (Rom 5:12). We are born in a broken condition and then add our own choices. And the same Paul says Christ undoes what Adam did (Rom 5:18-19).
+- **Mirror** (Santi). If you object to one man's act affecting millions, you must object to the cross too, because Paul's whole argument is that Christ's one act helps millions in the same way (Rom 5:15-19; 1 Cor 15:21-22). Either one person can stand for a family, or neither Adam nor Christ can. Most of us live by that principle already: a parent's debt, a nation's treaty, a family's name.
+- **G. K. Chesterton**, _Orthodoxy_, ch. 2 (exact quote). _Chesterton wrote this in chapter 2 ("The Maniac"), as a joke against theologians who dropped the doctrine._ «Certain new theologians dispute original sin, which is the only part of Christian theology which can really be proved.»
+
+**If they reply…**
+
+- «Then babies who die go to hell?» → The Bible does not say so. David trusted he would be with his dead child (2 Sam 12:23), and God's character (Gen 18:25) is our best guide. Christians hold this hope with humility, not as a precise doctrine.
+- «I don't see anything wrong with people. Most are good.» → Most people are kind to some people much of the time. But look at history, at your own worst moment, at what you hide. Chesterton said original sin is the only part of Christian theology that can really be proved. Whatever the cause, the problem is real.
+
+**Facts & sources**
+
+- Paul's phrase in Rom 5:12 (eph' hō) is debated. The Latin Vulgate has "in quo" ("in whom"), which Augustine took to mean "in Adam"; most modern translations read "because" all sinned. — _Romans 5:12 in the Vulgate and modern translations (ESV, NIV, RVR); see the commentaries on Romans 5:12_
+- The Catholic Church teaches that original sin is "contracted" and not "committed": a state, not a personal act. — _Catechism of the Catholic Church §404-405_
+- Eastern Orthodoxy emphasises inherited mortality and corruption ("ancestral sin") rather than inherited guilt. — _Standard Orthodox theology; for a summary see the entry "ancestral sin" in reference works such as the Oxford Dictionary of the Christian Church_
+
+**Further reading**
+
+- _Orthodoxy_, ch. 2 (G. K. Chesterton): The joke and the serious point about human nature.
+- _Mere Christianity_ (C. S. Lewis): Lewis on "the Fall" and human nature.
+
+**Scripture & references:** Romans 5:12-19 · 1 Corinthians 15:21-22 · Ezekiel 18:20 · Psalm 51:5 · Genesis 3 · Romans 3:23
+
+**See also:** So a murderer can repent on his deathbed and go to heaven? That's unfair. · I'm a good person. If there is a God, He'll let me in. · A father who kills his son to pay for my sins is a sadist. That is cosmic child abuse.
+
+---
+
 ## Spiritual, not religious
 
-### 77. I'm spiritual, but not religious.
+### 85. I'm spiritual, but not religious.
 
 `Spiritual, not religious` · ●○○ calm · Moves: Clarify, Mirror
 
@@ -4585,7 +5061,7 @@ flowchart TD
 
 ---
 
-### 78. I believe in reincarnation and karma. What goes around comes around.
+### 86. I believe in reincarnation and karma. What goes around comes around.
 
 `Spiritual, not religious` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -4639,7 +5115,7 @@ flowchart TD
 
 ---
 
-### 79. I like Buddhism. You don't need a God, just a path to peace.
+### 87. I like Buddhism. You don't need a God, just a path to peace.
 
 `Spiritual, not religious` · ●○○ calm · Moves: Clarify, Bridge
 
@@ -4690,7 +5166,7 @@ flowchart TD
 
 ---
 
-### 80. Karma is fairer than grace. You get what you deserve.
+### 88. Karma is fairer than grace. You get what you deserve.
 
 `Spiritual, not religious` · ●○○ calm · Moves: Clarify, Take the roof off
 
@@ -4740,11 +5216,70 @@ flowchart TD
 
 ---
 
+### 89. What is wrong with tarot, astrology or a ouija board? It's harmless fun.
+
+`Spiritual, not religious` · ●○○ calm · Moves: Clarify, Burden of proof, Just the facts
+
+**Ask first**
+
+- Do you think it works, or is it for fun, or for self-reflection?
+- What do you want from it: prediction, comfort, or a way to think?
+
+**Assumptions they may be making**
+
+- That if you don't "really" believe it, nothing is at stake.
+- That it has ancient, tested roots.
+- That the only options are "real power" or "harmless".
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: It's just a bit of fun. What harm can it do?"]
+  N1["You: Fair. Do you think it predicts or tells you true things?"]
+  N2["They: Sometimes it feels spot on."]
+  N3["You: Controlled tests find it doesn't do better than chance, and 'spot on' readings are what psychologists call the Barnum effect: vague lines most people feel are about them. So there are two options. Either it is nothing, or something is answering. Which do you prefer?"]
+  N4(["Landing: If it is nothing, why trust it with your decisions? If it is something, the Bible warns about asking the unseen for what only God gives."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). Tarot began as a 15th-century Italian card game; the occult meaning was added in the 1700s. In a famous 1985 double-blind test, astrologers could not match birth charts better than chance. A ouija board was patented as a parlour game in 1890-91, and its movement is explained by unconscious muscle action. If it is empty, it is a bad guide. If something real answers, Scripture says not to go there (Deut 18:10-12). Either way, God is the one to ask (Jas 1:5).
+- **Why the Bible warns** (Santi). Deut 18:10-12 lists divination, fortune-telling, mediums and "one who inquires of the dead" as things God's people were not to do, because they seek knowledge and power from sources other than Him. In Acts 16:16-18 Paul frees a woman with a "spirit of divination" who was making money for her owners. In Ephesus, new believers burned their books of magic (Acts 19:19). It is not about being "uptight": it is about whom you trust with your future.
+
+**If they reply…**
+
+- «I use tarot only as a way to reflect, not to predict.» → That is different, and I would not call it sinful to think about your life. But then the cards are random prompts. You could do the same with a poem or a good question, and you'd not be giving a deck authority over you.
+- «Astrology is thousands of years old, so there must be something to it.» → Old does not mean true: bloodletting lasted longer. In the 1985 Nature test, astrologers could not pick the right chart for a person any better than chance. As for the sky: Isaiah mocks Babylon's stargazers who could not save themselves (Isa 47:13-14).
+- «My horoscope was right!» → In a famous classroom test (1949), students rated a "personal" profile 4.3 out of 5 for accuracy. Everyone had been given the same text, assembled from horoscopes. We remember the hits and forget the misses.
+
+**Facts & sources**
+
+- Tarot cards began in 15th-century northern Italy as a card game (*tarocchi*). The occult reading started with Antoine Court de Gébelin in 1781 and was developed later in France. — _Michael Dummett, The Game of Tarot (Duckworth, 1980); Dummett & Mann, A Wicked Pack of Cards (1996)_
+- In a double-blind test, astrologers did not match natal charts to personality profiles better than chance. — _Shawn Carlson, "A double-blind test of astrology", Nature 318 (1985), 419-425 (the study is disputed by some astrologers)_
+- Forer's classroom test: students rated a generic "personality sketch" about 4.3 out of 5 as true of themselves. — _Bertram Forer, "The fallacy of personal validation", Journal of Abnormal and Social Psychology 44 (1949), 118-123_
+- The ouija board was patented in the US by Elijah Bond (filed 28 May 1890, issued 10 February 1891) as a "toy or game". — _US Patent 446,054_
+- Michael Faraday showed in 1853 that table-turning came from unconscious muscle movements of the sitters, not from spirits. — _Michael Faraday, "Experimental investigation of table-moving", The Athenaeum (July 1853)_
+
+**Further reading**
+
+- _Mere Christianity_ (C. S. Lewis): Lewis on why truth matters more than comfort.
+
+**Scripture & references:** Deuteronomy 18:10-12 · Isaiah 47:12-14 · Isaiah 8:19 · Acts 16:16-18 · Acts 19:18-19 · James 1:5
+
+**See also:** I'm spiritual, but not religious. · I believe in reincarnation and karma. What goes around comes around.
+
+---
+
 ## Believers' doubts
 
 _Questions Christians ask themselves. Answer as a friend, not as a debater._
 
-### 81. I have doubts. Maybe I'm not a real Christian.
+### 90. I have doubts. Maybe I'm not a real Christian.
 
 `Believers' doubts` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -4807,7 +5342,7 @@ flowchart TD
 
 ---
 
-### 82. I pray and feel nothing. Maybe God isn't there.
+### 91. I pray and feel nothing. Maybe God isn't there.
 
 `Believers' doubts` · ●●○ charged · Moves: Clarify, Mirror
 
@@ -4867,7 +5402,7 @@ flowchart TD
 
 ---
 
-### 83. How can I know I'm really saved?
+### 92. How can I know I'm really saved?
 
 `Believers' doubts` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -4924,7 +5459,7 @@ flowchart TD
 
 ---
 
-### 84. I'm afraid I have committed the unforgivable sin.
+### 93. I'm afraid I have committed the unforgivable sin.
 
 `Believers' doubts` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -4977,7 +5512,7 @@ flowchart TD
 
 ---
 
-### 85. If I were a real Christian, I wouldn't be depressed.
+### 94. If I were a real Christian, I wouldn't be depressed.
 
 `Believers' doubts` · ●●● sensitive · Moves: Clarify, Just the facts
 
@@ -5031,7 +5566,7 @@ flowchart TD
 
 ---
 
-### 86. My friends are leaving the faith. Maybe they're right.
+### 95. My friends are leaving the faith. Maybe they're right.
 
 `Believers' doubts` · ●●○ charged · Moves: Clarify, Bridge
 
@@ -5090,7 +5625,7 @@ flowchart TD
 
 ---
 
-### 87. I keep falling into porn. God must be sick of me.
+### 96. I keep falling into porn. God must be sick of me.
 
 `Believers' doubts` · ●●● sensitive · Moves: Clarify, Borrowed ground
 
@@ -5146,9 +5681,127 @@ flowchart TD
 
 ---
 
+### 97. My grandfather died without believing. Is he in hell?
+
+`Believers' doubts` · ●●● sensitive · Moves: Clarify, Bridge
+
+**Ask first**
+
+- I'm so sorry. Would you like to tell me about him?
+- What are you most afraid of hearing?
+
+**Assumptions they may be making**
+
+- That the question is only theological, and not also grief.
+- That someone has to give a yes or no.
+- That we know what happened between him and God at the end.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: My grandfather died without believing. Is he in hell?"]
+  N1["You: I'm sorry. Before anything: tell me about him. What was he like?"]
+  N2["They: Good, honest, and he took care of everyone. But he never believed."]
+  N3["You: I can't tell you what happened between him and God, and neither can anyone else. The Bible does not give us a verdict on any single person. What it does say is that 'the Judge of all the earth' will do right (Gen 18:25)."]
+  N4(["Landing: I can't promise you what only God knows. I can tell you who the Judge is: the one who died for your grandfather too."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). I don't know, and I won't pretend to. The Bible says that God "desires all people to be saved" (1 Tim 2:4), and that "the Judge of all the earth" will do right (Gen 18:25). It also says salvation is through Christ alone, and that we are accountable for what we know. It does not tell us what happened between your grandfather and God, in his last years or his last minutes. I'd entrust him to the One who loves him more than we can.
+- **Honest** (Santi). If your grandfather clearly and finally rejected Jesus, Scripture gives me no way to promise otherwise, and I won't. But I also can't tell you that he did. The thief on the cross turned to Jesus in his last hours (Lk 23:43). God knows our frame (Ps 103:14), judges with perfect knowledge, and "does not delight in the death of anyone" (Ezek 18:32). Grief and hope can sit side by side. The loving thing now is for you to meet Jesus.
+- **C. S. Lewis**, _Mere Christianity_ (paraphrase). Lewis wrote that God has not told us in detail what His arrangements are for people outside the Christian community, but that no one is saved except through Christ. He added that people may belong to Christ without knowing it, and that we should not guess about others but get on with our own obedience.
+
+**If they reply…**
+
+- «So you're saying he's in hell.» → No. I'm saying I don't know, and neither does anyone else. I'm not his judge. What I do know is that God is better and fairer than our fears about Him.
+- «Then what is the point of faith, if good people who never believed are fine?» → I didn't say they are all fine either. I said the verdict belongs to God. For the living, faith is not an insurance policy; it is knowing the Person who loved your grandfather and loves you.
+- «That is cold comfort.» → It may feel so today. It is the honest comfort I have: he is in better hands than ours, and God cares about what you feel now. I'm here.
+
+> **Lower the temperature:** This is grief, not a debate. Don't start with doctrine. Listen first, say you're sorry, and let them speak about him. Don't lie to comfort ("he's surely in heaven") and don't pronounce a verdict ("he's in hell"). Say honestly what you know and what only God knows.
+
+**Facts & sources**
+
+- Christian traditions differ on this: some stress that salvation is only through Christ and say God alone knows the heart; others hope for wider mercy. All agree that the final judgment is God's. — _Compare Genesis 18:25; John 14:6; 1 Timothy 2:4; Romans 2:14-16_
+- C. S. Lewis noted that the Bible does not tell us God's arrangements for those who have not heard of Christ, while insisting that no one is saved except through Him. — _C. S. Lewis, Mere Christianity (1952), Book II (paraphrase)_
+
+**Further reading**
+
+- _Mere Christianity_ (C. S. Lewis): Lewis on those who have not heard (book II).
+
+**Scripture & references:** Genesis 18:25 · 1 Timothy 2:4 · Luke 23:39-43 · Romans 2:14-16 · Psalm 103:13-14 · Ezekiel 18:23, 32
+
+**See also:** What about people who never heard of Jesus? Do they go to hell? · I'm a good person. If there is a God, He'll let me in. · How can a loving God send people to hell?
+
+---
+
+### 98. The church I grew up in hurt me. How can I trust God, or any church, again?
+
+`Believers' doubts` · ●●● sensitive · Moves: Clarify, Bridge
+
+**Ask first**
+
+- I'm sorry. Do you want to tell me what happened?
+- What do you miss, if anything, and what do you never want to go back to?
+
+**Assumptions they may be making**
+
+- That the people and system that hurt you are the same as God.
+- That you need to go back to that church, or to any church, before you are ready.
+- That your pain means your faith was never real.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The church I grew up in hurt me. I can't go back."]
+  N1["You: I'm so sorry. You don't have to explain it, but I'm here if you want to. What do you most want people to understand?"]
+  N2["They: That they used God to control and shame us."]
+  N3["You: That was wrong, and it is not what Jesus is like. He reserved His sharpest words for leaders who 'tie up heavy burdens, hard to bear' (Mt 23:4), and He was gentlest with the broken (Ps 34:18)."]
+  N4(["Landing: What happened to you was wrong. It is not who Jesus is, and you are not obliged to go back to the place that hurt you."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). I'm sorry. What was done to you was wrong, and it did not come from Jesus. He saved His harshest words for religious leaders who burden people (Mt 23:4) and warned against anyone who harms the vulnerable (Mt 18:6). God "is near to the brokenhearted" (Ps 34:18). You do not have to go back to the place that hurt you. When you are ready, a safe church and perhaps a counsellor can help, but at your pace.
+- **More** (Santi). The Bible is not silent about abusive shepherds: Ezekiel 34 says God Himself will rescue His sheep from them. Forgiving does not mean excusing, trusting them again, or returning. If anything illegal or abusive happened, it should be reported outside the church too. The studies by Johnson & VanVonderen (1991) and Oakley & Kinmond (2013) describe how spiritual abuse works, and many find it helpful to hear that what they lived has a name.
+
+**If they reply…**
+
+- «Maybe I was never a real Christian.» → Being hurt by religious people does not prove that. Many of the faithful in the Bible cried out in anger and pain (Psalms). Doubt and anger after harm are not signs of fake faith (see *Am I a real Christian?*).
+- «Are you saying I should forgive them?» → Not on a deadline, and not as a way to hush you. Forgiving is a long road, and it can happen without trusting them, going back, or calling the harm small. Take your time.
+- «I don't know what I believe about God any more.» → That is allowed. You can take time with that question, with people who are safe, and with Jesus Himself as He is in the Gospels, apart from anyone who spoke for Him badly.
+
+> **Lower the temperature:** Do not defend the church, explain, or fix. Listen. Say that it was wrong. Don't rush to "but not all churches". Offer a next step only if they ask, and keep it small: a book, a safe person, a counsellor.
+
+**Facts & sources**
+
+- Jesus' harshest words in the Gospels are for religious leaders who burden people, not for the broken. — _Matthew 23:1-36; Luke 11:46_
+- Studies of spiritual abuse describe controlling leaders, shaming and fear as marks of abuse, not of faith. — _David Johnson & Jeff VanVonderen, The Subtle Power of Spiritual Abuse (Bethany, 1991); Lisa Oakley & Kathryn Kinmond, Breaking the Silence on Spiritual Abuse (Palgrave Macmillan, 2013)_
+
+**Further reading**
+
+- _The Subtle Power of Spiritual Abuse_ (David Johnson & Jeff VanVonderen): On how spiritual abuse works and how people recover.
+- _Breaking the Silence on Spiritual Abuse_ (Lisa Oakley & Kathryn Kinmond): A UK study of spiritual abuse.
+
+**Scripture & references:** Matthew 23:1-12 · Matthew 18:6 · Ezekiel 34:1-16 · Psalm 34:18 · Psalm 147:3 · Matthew 11:28-30
+
+**See also:** After all the abuse in the Church, how can you defend it? · I have doubts. Maybe I'm not a real Christian. · I'm spiritual, but not religious.
+
+---
+
 ## Muslims
 
-### 88. The Bible has been corrupted.
+### 99. The Bible has been corrupted.
 
 `Muslims` · ●●○ charged · Moves: Clarify, Just the facts, Take the roof off
 
@@ -5210,7 +5863,7 @@ flowchart TD
 
 ---
 
-### 89. How can God be three? 1 + 1 + 1 = 3.
+### 100. How can God be three? 1 + 1 + 1 = 3.
 
 `Muslims` · ●○○ calm · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -5270,7 +5923,7 @@ flowchart TD
 
 ---
 
-### 90. Show me where Jesus said "I am God, worship me".
+### 101. Show me where Jesus said "I am God, worship me".
 
 `Muslims` · ●○○ calm · Moves: Mirror, Clarify, Just the facts
 
@@ -5325,7 +5978,7 @@ flowchart TD
 
 ---
 
-### 91. Jesus was not crucified. It only appeared so (Qur'an 4:157).
+### 102. Jesus was not crucified. It only appeared so (Qur'an 4:157).
 
 `Muslims` · ●●○ charged · Moves: Just the facts, Take the roof off
 
@@ -5382,7 +6035,7 @@ flowchart TD
 
 ---
 
-### 92. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.
+### 103. The Bible foretells Muhammad: the prophet like Moses, and the Comforter Jesus promised.
 
 `Muslims` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -5437,7 +6090,7 @@ flowchart TD
 
 ---
 
-### 93. No one can produce a chapter like the Qur'an. That proves it is from God.
+### 104. No one can produce a chapter like the Qur'an. That proves it is from God.
 
 `Muslims` · ●○○ calm · Moves: Clarify, Mirror, Burden of proof
 
@@ -5491,7 +6144,7 @@ flowchart TD
 
 ---
 
-### 94. Islam gave women rights fourteen centuries before the West.
+### 105. Islam gave women rights fourteen centuries before the West.
 
 `Muslims` · ●●○ charged · Moves: Bridge, Clarify, Just the facts, Mirror
 
@@ -5556,7 +6209,7 @@ flowchart TD
 
 ---
 
-### 95. Muhammad is the perfect example for all humanity.
+### 106. Muhammad is the perfect example for all humanity.
 
 `Muslims` · ●●○ charged · Moves: Clarify, Burden of proof, Take the roof off
 
@@ -5622,7 +6275,7 @@ flowchart TD
 
 ## Jehovah's Witnesses
 
-### 96. Jesus is a created being. John 1:1 says "the Word was a god".
+### 107. Jesus is a created being. John 1:1 says "the Word was a god".
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -5681,7 +6334,7 @@ flowchart TD
 
 ---
 
-### 97. The Governing Body is God's channel, the "faithful and discreet slave".
+### 108. The Governing Body is God's channel, the "faithful and discreet slave".
 
 `Jehovah's Witnesses` · ●●○ charged · Moves: Burden of proof, Mirror, Bridge, Just the facts
 
@@ -5741,7 +6394,7 @@ flowchart TD
 
 ---
 
-### 98. The holy spirit is God's active force, not a person.
+### 109. The holy spirit is God's active force, not a person.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -5794,7 +6447,7 @@ flowchart TD
 
 ---
 
-### 99. Jesus is Michael the archangel.
+### 110. Jesus is Michael the archangel.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -5848,7 +6501,7 @@ flowchart TD
 
 ---
 
-### 100. The Bible forbids blood. That's why I would never accept a transfusion.
+### 111. The Bible forbids blood. That's why I would never accept a transfusion.
 
 `Jehovah's Witnesses` · ●●● sensitive · Moves: Clarify, Just the facts
 
@@ -5904,7 +6557,7 @@ flowchart TD
 
 ---
 
-### 101. Jesus began to rule invisibly in 1914. The world's troubles since then prove it.
+### 112. Jesus began to rule invisibly in 1914. The world's troubles since then prove it.
 
 `Jehovah's Witnesses` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -5959,7 +6612,7 @@ flowchart TD
 
 ## Latter-day Saints
 
-### 102. Pray about the Book of Mormon, and God will confirm it with a feeling.
+### 113. Pray about the Book of Mormon, and God will confirm it with a feeling.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Mirror, Bridge
 
@@ -6018,7 +6671,7 @@ flowchart TD
 
 ---
 
-### 103. As man now is, God once was; as God now is, man may become.
+### 114. As man now is, God once was; as God now is, man may become.
 
 `Latter-day Saints` · ●○○ calm · Moves: Take the roof off, Just the facts, Clarify
 
@@ -6073,7 +6726,7 @@ flowchart TD
 
 ---
 
-### 104. The church fell into total apostasy and needed to be restored.
+### 115. The church fell into total apostasy and needed to be restored.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Take the roof off
 
@@ -6126,7 +6779,7 @@ flowchart TD
 
 ---
 
-### 105. The Book of Mormon is the true history of ancient America.
+### 116. The Book of Mormon is the true history of ancient America.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Just the facts, Mirror
 
@@ -6181,7 +6834,7 @@ flowchart TD
 
 ---
 
-### 106. We baptise for the dead so they can accept the gospel. Paul mentions it in 1 Corinthians 15:29.
+### 117. We baptise for the dead so they can accept the gospel. Paul mentions it in 1 Corinthians 15:29.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6236,7 +6889,7 @@ flowchart TD
 
 ---
 
-### 107. The Book of Mormon is another testament of Jesus Christ. It doesn't replace the Bible; it completes it.
+### 118. The Book of Mormon is another testament of Jesus Christ. It doesn't replace the Bible; it completes it.
 
 `Latter-day Saints` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6296,7 +6949,7 @@ flowchart TD
 
 _Answered from an evangelical Protestant perspective, as a conversation between people who share the creeds. Aim to clarify, not to win._
 
-### 108. Where does the Bible teach "sola Scriptura"?
+### 119. Where does the Bible teach "sola Scriptura"?
 
 `Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -6358,7 +7011,7 @@ flowchart TD
 
 ---
 
-### 109. The Catholic Church gave you the Bible.
+### 120. The Catholic Church gave you the Bible.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Mirror, Just the facts
 
@@ -6413,7 +7066,7 @@ flowchart TD
 
 ---
 
-### 110. Why don't you pray to Mary and the saints? You ask friends to pray for you.
+### 121. Why don't you pray to Mary and the saints? You ask friends to pray for you.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Take the roof off, Just the facts
 
@@ -6473,7 +7126,7 @@ flowchart TD
 
 ---
 
-### 111. James 2:24 says we are justified by works, not by faith alone.
+### 122. James 2:24 says we are justified by works, not by faith alone.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6527,7 +7180,7 @@ flowchart TD
 
 ---
 
-### 112. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
+### 123. Jesus made Peter the rock of the Church and the first pope (Matthew 16:18).
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6582,7 +7235,7 @@ flowchart TD
 
 ---
 
-### 113. I'm Catholic, but not practising.
+### 124. I'm Catholic, but not practising.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Bridge
 
@@ -6636,7 +7289,7 @@ flowchart TD
 
 ---
 
-### 114. Why don't you believe in purgatory? Nobody is pure enough to go straight to heaven.
+### 125. Why don't you believe in purgatory? Nobody is pure enough to go straight to heaven.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6688,7 +7341,7 @@ flowchart TD
 
 ---
 
-### 115. Why don't you confess to a priest? Jesus gave the apostles power to forgive sins.
+### 126. Why don't you confess to a priest? Jesus gave the apostles power to forgive sins.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6740,7 +7393,7 @@ flowchart TD
 
 ---
 
-### 116. You evangelicals don't respect the Virgin Mary.
+### 127. You evangelicals don't respect the Virgin Mary.
 
 `Catholics` · ●●○ charged · Moves: Clarify, Bridge
 
@@ -6794,7 +7447,7 @@ flowchart TD
 
 ---
 
-### 117. Jesus said "This is my body". Why don't you believe the bread becomes His body?
+### 128. Jesus said "This is my body". Why don't you believe the bread becomes His body?
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6850,7 +7503,7 @@ flowchart TD
 
 ---
 
-### 118. The Pope is infallible. Without him, everyone reads the Bible their own way.
+### 129. The Pope is infallible. Without him, everyone reads the Bible their own way.
 
 `Catholics` · ●○○ calm · Moves: Clarify, Just the facts
 
@@ -6905,11 +7558,70 @@ flowchart TD
 
 ---
 
+### 130. Why does your Bible have fewer books than ours? You took seven out.
+
+`Catholics` · ●○○ calm · Moves: Clarify, Just the facts
+
+**Ask first**
+
+- Which books do you have in mind, and what makes a book Scripture?
+- Do you mean "removed" or "never counted as Scripture"?
+
+**Assumptions they may be making**
+
+- That the Reformers deleted books from a Bible everyone had agreed on.
+- That the church's declaration, not the book itself, makes it Scripture.
+- That what is in a manuscript or a printed Bible is automatically canonical.
+
+**Conversation map**
+
+```mermaid
+flowchart TD
+  N0["They: The Protestants removed seven books from the Bible."]
+  N1["You: Let's look at who counted what. The books you mean (Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees) were never in the Hebrew Bible. Do you know why Jews didn't count them?"]
+  N2["They: But the early church used the Greek Old Testament."]
+  N3["You: Some did, and so we agree they were read and loved. Jerome, who translated the Latin Bible, preferred the Hebrew list. When was the Catholic list fixed as a dogma?"]
+  N4(["Landing: The disagreement is real but old. Both sides respect these books; the question is whether they carry the same authority as Isaiah or the Psalms."])
+  N0 --> N1
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+```
+
+**Answers**
+
+- **Short** (Santi). The seven books (plus parts of Esther and Daniel) were written after the Hebrew canon closed or in Greek, and Jews never counted them as Scripture. Jerome (c. 400) preferred the Hebrew list. Early Bibles in Greek often included them, so they were read and valued. The Council of Trent made them canonical for Catholics in 1546, after Luther's Bible had placed them apart. We don't think they are worthless: Article VI reads them "for example of life and instruction of manners", but not to set doctrine.
+- **Historical** (Santi). Early Christians differed. Melito's list (c. 170) leaves them out, and Athanasius' *Festal Letter* of 367 puts several among books to be "read", not in the canon; others, like the African councils of Hippo (393) and Carthage (397), include them. Luther put them in a separate section in his 1534 German Bible as "useful and good to read" but not equal to Scripture. Spanish Protestant Bibles did the same: the *Biblia del Oso* (1569) kept them in the Old Testament and the 1602 revision moved them to a section between the Testaments.
+
+**If they reply…**
+
+- «The Septuagint included them, and the apostles quoted the Septuagint.» → They often quoted the Greek translation, yes. But quoting a translation is not the same as endorsing every book in its binding. The New Testament never cites these seven the way it does Isaiah or the Psalms ("it is written"), though Hebrews 11:35 may allude to the Maccabean martyrs.
+- «2 Maccabees teaches praying for the dead. That's why you removed them.» → That book does mention it (2 Macc 12:44-45) and it is a central text for purgatory. But we did not reject the books because of that: the Jewish canon and Jerome's list came a thousand years before Luther. The doctrine of purgatory has to be tested against Scripture (see *Purgatory*).
+- «Who are you to decide which books are in?» → We don't decide: we recognise. The church received what God's people already treated as His Word. For the Old Testament, that was the Hebrew list Jesus and the apostles used when they spoke of "the Law and the Prophets" (Lk 24:44).
+
+> **Lower the temperature:** This is a family conversation. Start with what you share: both read the Old Testament, both love Jesus. Ask what the books mean to them. Don't treat a Catholic as ignorant: this debate has serious scholars on both sides.
+
+**Facts & sources**
+
+- The Council of Trent (Session IV, 8 April 1546) defined the Catholic canon, listing Tobit, Judith, Wisdom, Ecclesiasticus (Sirach), Baruch, and 1-2 Maccabees. — _Council of Trent, Session IV, Decree concerning the canonical Scriptures (1546)_
+- Anglican Article VI says the "other books" are read "for example of life and instruction of manners; but yet doth it not apply them to establish any doctrine", citing Jerome. — _Thirty-Nine Articles (1571), Article VI_
+- The first complete Spanish Protestant Bible (the Biblia del Oso, 1569) kept the deuterocanonical books within the Old Testament; Valera's 1602 revision placed them in a separate section between the Testaments. — _Reina-Valera: history of the text; see the introduction to the Biblia del Oso (1569) and Valera (1602)_
+
+**Further reading**
+
+- _The Canon of Scripture_ (F. F. Bruce): The standard history of how the canon formed.
+
+**Scripture & references:** Luke 24:44 · Romans 3:1-2 · Hebrews 11:35 · 2 Timothy 3:16 · 2 Maccabees 12:43-45
+
+**See also:** Where does the Bible teach "sola Scriptura"? · The Catholic Church gave you the Bible. · Why don't you believe in purgatory? Nobody is pure enough to go straight to heaven. · Constantine chose which books went into the Bible at the Council of Nicaea.
+
+---
+
 ## Bible difficulties
 
 _Famous apparent contradictions, worked through honestly: what the text says, what the manuscripts say, and what difference it makes._
 
-### 119. Judas died twice: hanged in Matthew, burst open in Acts.
+### 131. Judas died twice: hanged in Matthew, burst open in Acts.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -6963,7 +7675,7 @@ flowchart TD
 
 ---
 
-### 120. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.
+### 132. Ahaziah was 22 in Kings and 42 in Chronicles. Clear error.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -7018,7 +7730,7 @@ flowchart TD
 
 ---
 
-### 121. Luke's census under Quirinius is historically impossible.
+### 133. Luke's census under Quirinius is historically impossible.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -7073,7 +7785,7 @@ flowchart TD
 
 ---
 
-### 122. The story of the woman caught in adultery was added to the Bible later.
+### 134. The story of the woman caught in adultery was added to the Bible later.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -7128,7 +7840,7 @@ flowchart TD
 
 ---
 
-### 123. The ending of Mark was added later. The resurrection isn't in the original.
+### 135. The ending of Mark was added later. The resurrection isn't in the original.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -7183,7 +7895,7 @@ flowchart TD
 
 ---
 
-### 124. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.
+### 136. 1 John 5:7 was invented to prove the Trinity. Even your own Bibles removed it.
 
 `Bible difficulties` · ●○○ calm · Moves: Just the facts, Clarify
 
@@ -7243,7 +7955,7 @@ flowchart TD
 
 _Objections from friends who keep the name of Christ but want to move past the Bible's teaching. Concede what is true in the concern before disagreeing._
 
-### 125. Jesus was just a social revolutionary. The church turned Him into a religion.
+### 137. Jesus was just a social revolutionary. The church turned Him into a religion.
 
 `Progressive Christianity` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -7301,7 +8013,7 @@ flowchart TD
 
 ---
 
-### 126. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.
+### 138. The Bible's morality evolves, so we should keep evolving past it. Love wins over the old rules.
 
 `Progressive Christianity` · ●●○ charged · Moves: Borrowed ground, Clarify
 
@@ -7354,7 +8066,7 @@ flowchart TD
 
 ---
 
-### 127. Hell was invented by the church to control people. A loving God wouldn't do that.
+### 139. Hell was invented by the church to control people. A loving God wouldn't do that.
 
 `Progressive Christianity` · ●●○ charged · Moves: Clarify, Just the facts, Borrowed ground
 
@@ -7416,7 +8128,7 @@ flowchart TD
 
 _Old objections from a people who read the same Scriptures. Speak as a friend to a friend; remember the history of Christian persecution of Jews._
 
-### 128. Isaiah 53 is about Israel, not a Messiah.
+### 140. Isaiah 53 is about Israel, not a Messiah.
 
 `Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -7474,7 +8186,7 @@ flowchart TD
 
 ---
 
-### 129. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?
+### 141. Jesus didn't abolish the Law. Why don't Christians keep kosher and the Sabbath?
 
 `Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -7532,7 +8244,7 @@ flowchart TD
 
 ---
 
-### 130. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.
+### 142. The Messiah hasn't come: no world peace, no rebuilt temple. So Jesus wasn't the Messiah.
 
 `Jewish friends` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -7593,7 +8305,7 @@ flowchart TD
 
 _Pentecostal churches that baptise in Jesus' name and confess one divine person. A family conversation: we share much, and disagree on how the one God is three._
 
-### 131. Jesus is the Father. God is one Person, not three.
+### 143. Jesus is the Father. God is one Person, not three.
 
 `Oneness Pentecostals` · ●●○ charged · Moves: Clarify, Just the facts
 
@@ -7651,7 +8363,7 @@ flowchart TD
 
 ---
 
-### 132. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.
+### 144. Baptism must be in Jesus' name only, as in Acts, not the Trinity formula.
 
 `Oneness Pentecostals` · ●●○ charged · Moves: Clarify, Just the facts
 
